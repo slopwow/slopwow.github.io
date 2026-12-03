@@ -34,21 +34,21 @@
       "wordless": false,
       "bubble_count": 1,
       "overlap_px": 0,
-      "min_clearance_px": 8.2,
+      "min_clearance_px": 11.0,
       "font_size": 25,
       "art_bbox": [
-        19,
-        381,
-        878,
+        65,
+        448,
+        836,
         817
       ],
       "tail_target": "left",
       "bubble_center": [
-        304.5,
-        243.0
+        282.0,
+        310.0
       ],
       "bubble_side_resolved": "left",
-      "art_height_ratio": 0.5253,
+      "art_height_ratio": 0.4446,
       "cut_index": 1,
       "slot": "top",
       "page": 1

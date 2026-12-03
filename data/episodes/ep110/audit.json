@@ -34,21 +34,21 @@
       "wordless": false,
       "bubble_count": 1,
       "overlap_px": 0,
-      "min_clearance_px": 13.3,
+      "min_clearance_px": 15.8,
       "font_size": 25,
       "art_bbox": [
-        42,
-        302,
-        848,
+        68,
+        372,
+        835,
         817
       ],
       "tail_target": "left",
       "bubble_center": [
-        299.0,
-        162.5
+        306.7,
+        232.5
       ],
       "bubble_side_resolved": "left",
-      "art_height_ratio": 0.6205,
+      "art_height_ratio": 0.5361,
       "cut_index": 1,
       "slot": "top",
       "page": 1
@@ -57,12 +57,12 @@
       "wordless": false,
       "bubble_count": 1,
       "overlap_px": 0,
-      "min_clearance_px": 10.2,
+      "min_clearance_px": 8.1,
       "font_size": 17,
       "art_bbox": [
+        153,
         140,
-        140,
-        704,
+        690,
         427
       ],
       "tail_target": "left",
@@ -85,21 +85,21 @@
       "wordless": false,
       "bubble_count": 1,
       "overlap_px": 0,
-      "min_clearance_px": 10.4,
+      "min_clearance_px": 10.0,
       "font_size": 25,
       "art_bbox": [
-        45,
-        285,
-        851,
+        91,
+        391,
+        825,
         817
       ],
       "tail_target": "left",
       "bubble_center": [
         305.8,
-        147.8
+        253.8
       ],
       "bubble_side_resolved": "left",
-      "art_height_ratio": 0.641,
+      "art_height_ratio": 0.5133,
       "cut_index": 3,
       "slot": "top",
       "page": 2
@@ -126,21 +126,21 @@
       "wordless": false,
       "bubble_count": 1,
       "overlap_px": 0,
-      "min_clearance_px": 10.2,
+      "min_clearance_px": 9.2,
       "font_size": 25,
       "art_bbox": [
-        42,
-        364,
-        852,
+        81,
+        399,
+        848,
         817
       ],
       "tail_target": "left",
       "bubble_center": [
-        285.8,
-        226.8
+        280.9,
+        268.8
       ],
       "bubble_side_resolved": "left",
-      "art_height_ratio": 0.5458,
+      "art_height_ratio": 0.5036,
       "cut_index": 5,
       "slot": "top",
       "page": 3
@@ -149,17 +149,17 @@
       "wordless": false,
       "bubble_count": 1,
       "overlap_px": 0,
-      "min_clearance_px": 12.2,
+      "min_clearance_px": 7.6,
       "font_size": 18,
       "art_bbox": [
-        156,
+        144,
         138,
-        686,
+        698,
         429
       ],
       "tail_target": "left",
       "bubble_center": [
-        245.5,
+        259.1,
         59.8
       ],
       "bubble_side_resolved": "left",

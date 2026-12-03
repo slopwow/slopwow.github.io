@@ -149,22 +149,22 @@
       "wordless": false,
       "bubble_count": 1,
       "overlap_px": 0,
-      "min_clearance_px": 8.5,
+      "min_clearance_px": 10.3,
       "font_size": 18,
       "art_bbox": [
-        254,
-        138,
-        590,
+        210,
+        139,
+        633,
         429
       ],
       "tail_target": "left",
       "bubble_center": [
-        296.2,
+        269.0,
         59.8
       ],
       "bubble_side_resolved": "left",
       "layout_mode_resolved": "top_left",
-      "art_height_ratio": 0.6674,
+      "art_height_ratio": 0.6651,
       "cut_index": 6,
       "slot": "bottom",
       "page": 3

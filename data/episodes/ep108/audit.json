@@ -34,21 +34,21 @@
       "wordless": false,
       "bubble_count": 1,
       "overlap_px": 0,
-      "min_clearance_px": 16.5,
+      "min_clearance_px": 16.2,
       "font_size": 25,
       "art_bbox": [
-        54,
-        244,
-        864,
+        90,
+        374,
+        799,
         816
       ],
       "tail_target": "left",
       "bubble_center": [
         338.4,
-        107.6
+        237.6
       ],
       "bubble_side_resolved": "left",
-      "art_height_ratio": 0.6892,
+      "art_height_ratio": 0.5325,
       "cut_index": 1,
       "slot": "top",
       "page": 1
@@ -85,21 +85,21 @@
       "wordless": false,
       "bubble_count": 1,
       "overlap_px": 0,
-      "min_clearance_px": 11.7,
+      "min_clearance_px": 20.2,
       "font_size": 25,
       "art_bbox": [
-        79,
-        367,
-        820,
+        76,
+        311,
+        796,
         817
       ],
       "tail_target": "left",
       "bubble_center": [
         329.3,
-        230.0
+        181.0
       ],
       "bubble_side_resolved": "left",
-      "art_height_ratio": 0.5422,
+      "art_height_ratio": 0.6096,
       "cut_index": 3,
       "slot": "top",
       "page": 2
