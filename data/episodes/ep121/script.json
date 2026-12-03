@@ -1,0 +1,120 @@
+{
+  "episode_number": 121,
+  "source_post_no": "94038",
+  "source_title": "아침부터 쉽지 않네",
+  "source_url": "https://gall.dcinside.com/mgallery/board/view/?id=wowforever&no=94038",
+  "subtitle": "아침 아이언포지서 하트 폭격 버프 매크로에 3초 뇌정지 온 법사",
+  "cuts": [
+    {
+      "cut_index": 1,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "스카이본 마법사"
+      ],
+      "speaker": "스카이본 마법사",
+      "dialogue": "흐암… 아침 아이언포지 조용하네.\n느긋하게 경매장이나 갈까.",
+      "wordless": false,
+      "visual_prompt": "Low-angle full-body head-to-boots (66 percent frame height) sleepy peaceful morning Ironforge stroll well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white open space for bubble (ONLY a tiny self-contained warm gray dwarven cobblestone floor oval directly under boots; NEVER full-width floors, stone walls, forge backdrops, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading, simple cute anime dot nose, ZERO semi-realistic shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left-to-center strolling leisurely forward tallest as the clearly highest silhouette in the left half, cozy half-asleep morning Skyborne Mage (fair peach skin, sky-blue high side-ponytail, pointed elf ears, sleepy half-lidded blinking cyan star-pupil SD eyes, cute dainty morning yawn with one clean empty hand gently covering her mouth, tilted blue wizard hat with gold band and smiling white cloud-wing badge, fluffy white-edged blue cloud capelet, blue-and-white gold-trimmed wizard tunic with NO sailor collar and NO sailor outfit, dark belt with fluffy white Polymorph Sheep plush charm at hip, white knee socks, blue boots, ONE blue crystal staff stowed neatly on her back) enjoys a calm morning walk.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 2,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "노움 도적",
+        "스카이본 마법사"
+      ],
+      "speaker": "노움 도적",
+      "dialogue": "법사님! 지나가시는 길에\n멋진 버프 하나만 부탁드립니다!!",
+      "wordless": false,
+      "visual_prompt": "Side-profile sudden-macro-ambush full-body head-to-boots (62 percent frame height) over-the-top-buff-begging-macro shot placed left-to-center well inside generous pure #FFFFFF margins on ALL 4 edges leaving the ENTIRE top-right corner completely open pure #FFFFFF for the tooltip card (ONLY tiny self-contained gray cobblestone ovals directly under boots; NEVER full-width floors, walls, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading, simple cute anime dot nose, ZERO semi-realistic shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left sliding dramatically to a stop in side-profile waving both clean empty hands energetically as the clearly tallest silhouette in the left half, shamelessly beaming Gnome Rogue (fair peach skin, round human ears, full wispy blonde bangs and bare unadorned blonde twin pigtails with pink and blue tips bouncing and STRICTLY ZERO hairpins, green forehead goggles, dazzling sparkly bright blue SD eyes, black chin mask pulled below an overly polite theatrical grin, dark hooded rogue cloak, brown leather tunic, green poison-vial belt, brown boots, EXACTLY TWO green daggers sheathed neatly at her waist) unleashes a blinding cheesy aura of 4 to 5 compact floating cartoon pink heart shapes and golden star sparkles right around herself. Slightly lower in the center (strictly keeping the entire top-right quadrant completely empty pure #FFFFFF), halting abruptly mid-step blinking in stunned bewilderment, startled Skyborne Mage (fair peach skin, sky-blue high side-ponytail, pointed elf ears, wide startled cyan star-pupil SD eyes, tilted blue wizard hat with gold band and smiling white cloud-wing badge, fluffy white-edged blue cloud capelet, blue-and-white gold-trimmed wizard tunic with NO sailor collar and NO sailor outfit, dark belt with fluffy white Polymorph Sheep plush charm at hip, white knee socks, blue boots, ONE blue crystal staff stowed neatly on her back, clean empty hands frozen) gets hit point-blank by the sudden charm offensive.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "버프 구걸 자동 매크로",
+        "wowhead_item_id": null,
+        "quality": "rare",
+        "slot_left": "아이언포지 길거리 스킬",
+        "slot_right": "재사용 대기 0초",
+        "lines": [
+          "대상 지정: 지나가는 모든 버프 직업 (%t)",
+          "효과: 하트 폭격과 극존칭으로 대상 3초간 뇌정지"
+        ],
+        "equip_effects": [
+          "사용 효과: 당황한 마법사가 반사적으로 신비한 지능을 걸어 주게 만듭니다."
+        ],
+        "icon_name": "spell_holy_magicalsentry",
+        "preferred_corner": "top_right",
+        "target_width": 288
+      }
+    },
+    {
+      "cut_index": 3,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "스카이본 마법사",
+        "노움 도적"
+      ],
+      "speaker": "스카이본 마법사",
+      "dialogue": "어… 내 이름까지 딱 찍어서\n하트 매크로를 날리네… 뭐지?",
+      "wordless": false,
+      "visual_prompt": "High-angle awkward-staredown full-body head-to-boots (64 percent frame height) stunned-buff-beggar-confrontation shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white open space for bubble (ONLY tiny self-contained gray cobblestone ovals under boots; NEVER full-width floors, walls, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading, simple cute anime dot nose, ZERO semi-realistic shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left leaning slightly back with a puzzled sweat drop tallest as the clearly highest silhouette in the left half, thoroughly bewildered Skyborne Mage (fair peach skin, sky-blue high side-ponytail, pointed elf ears, wide perplexed cyan star-pupil SD eyes, tiny confused mouth, tilted blue wizard hat with gold band and smiling white cloud-wing badge, fluffy white-edged blue cloud capelet, blue-and-white gold-trimmed wizard tunic with NO sailor collar and NO sailor outfit, dark belt with fluffy white Polymorph Sheep plush charm at hip, white knee socks, blue boots, ONE blue crystal staff stowed neatly on her back, clean empty hands hovering awkwardly) stares down in utter confusion. On the right standing right in front of her clasping both clean hands beneath her chin with expectant sparkling puppy eyes, unwavering Gnome Rogue (fair peach skin, round human ears, full wispy blonde bangs and bare unadorned blonde twin pigtails with pink and blue tips and STRICTLY ZERO hairpins, green forehead goggles, gleaming hopeful bright blue SD eyes, black chin mask, dark hooded rogue cloak, brown leather tunic, green poison-vial belt, brown boots, EXACTLY TWO green daggers sheathed neatly at her waist) waits shamelessly surrounded by two tiny pink comic hearts.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 4,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "스카이본 마법사"
+      ],
+      "speaker": null,
+      "dialogue": null,
+      "wordless": true,
+      "visual_prompt": "SINGLE SOLO CHARACTER ONLY — NEVER a turnaround sheet or multiple copies; centered Dutch-tilt extreme big bust-up close-up (80 percent frame height) three-second-brain-freeze freeze-frame well inside generous pure #FFFFFF margins on ALL 4 edges (NO ground strips, NO walls, NO edge-touching effects) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading, simple cute anime dot nose, ZERO semi-realistic shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. Completely brain-frozen for three full seconds, dazed solo Skyborne Mage (fair peach skin, sky-blue high side-ponytail, pointed elf ears, huge glassy blank vacant cyan star-pupil SD eyes frozen in total mental static, tiny parted speechless mouth, tilted blue wizard hat with gold band and smiling white cloud-wing badge, fluffy white-edged blue cloud capelet collar, blue-and-white gold-trimmed wizard tunic with NO sailor collar and NO sailor outfit, top crystal tip of her ONE blue crystal staff peeking neatly behind her shoulder) stares blankly dead-center framed tightly by one single big cold sweat drop and two tiny floating pink heart sparkles lingering helplessly beside her hat well inside generous pure #FFFFFF margins.",
+      "tail_target": "center",
+      "bubble_side": null,
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 5,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "스카이본 마법사",
+        "노움 도적"
+      ],
+      "speaker": "스카이본 마법사",
+      "dialogue": "아 몰라 일단 지능 버프 줄게…\n3초 멍때리다 반사로 눌렀네.",
+      "wordless": false,
+      "visual_prompt": "Over-the-shoulder reflexive-buff-cast full-body head-to-boots (64 percent frame height) autopilot-arcane-intellect shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white open space for bubble (ONLY tiny self-contained gray cobblestone ovals under boots; NEVER full-width floors, walls, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading, simple cute anime dot nose, ZERO semi-realistic shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left raising one clean empty palm weakly in bewildered autopilot tallest as the clearly highest silhouette in the left half, half-dazed Skyborne Mage (fair peach skin, sky-blue high side-ponytail, pointed elf ears, weary perplexed half-lidded cyan star-pupil SD eyes with a tiny sweat drop, tilted blue wizard hat with gold band and smiling white cloud-wing badge, fluffy white-edged blue cloud capelet, blue-and-white gold-trimmed wizard tunic with NO sailor collar and NO sailor outfit, dark belt with fluffy white Polymorph Sheep plush charm at hip, white knee socks, blue boots, ONE blue crystal staff stowed neatly on her back) emits crisp glowing sky-blue Arcane Intellect star-sparkles from her fingertips. On the right bathed happily in bright sparkling blue Arcane Intellect magic rings and tiny golden sparkles, ecstatic victorious Gnome Rogue (fair peach skin, round human ears, full wispy blonde bangs and bare unadorned blonde twin pigtails with pink and blue tips bouncing and STRICTLY ZERO hairpins, green forehead goggles, joyful curved laughing bright blue SD eyes, black chin mask pulled below a huge delighted grin, dark hooded rogue cloak, brown leather tunic, green poison-vial belt, brown boots, EXACTLY TWO green daggers sheathed neatly at her waist, clean empty hands pumping happily in victory) celebrates another successful macro hit.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 6,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "스카이본 마법사",
+        "노움 도적"
+      ],
+      "speaker": "스카이본 마법사",
+      "dialogue": "저기 또 똑같은 매크로 날리네…\n아침부터 진짜 쉽지 않네…",
+      "wordless": false,
+      "visual_prompt": "Back-view three-quarter morning-sigh finale full-body head-to-boots (64 percent frame height) serial-buff-macro-punchline shot well inside generous pure #FFFFFF margins on ALL 4 edges with generous pure #FFFFFF bubble space at top-left (ONLY tiny self-contained gray cobblestone ovals directly under boots; NEVER full-width floors, walls, or edge-touching props) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading, simple cute anime dot nose, ZERO semi-realistic shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left resting one clean empty palm wearily against her forehead tallest as the clearly highest silhouette in the left half, thoroughly drained sighing Skyborne Mage (fair peach skin, sky-blue high side-ponytail, pointed elf ears, heavy-lidded deadpan exasperated cyan star-pupil SD eyes, weary sighing mouth, tilted blue wizard hat with gold band and smiling white cloud-wing badge, fluffy white-edged blue cloud capelet, blue-and-white gold-trimmed wizard tunic with NO sailor collar and NO sailor outfit, dark belt with fluffy white Polymorph Sheep plush charm at hip, white knee socks, blue boots, ONE blue crystal staff stowed neatly on her back) watches in tired resignation. Farther away on the right seen in lively three-quarter back-view already bouncing up to a tiny innocent extra 2.5-head chibi SD passerby (cute chibi silhouette in simple medieval cloak — STRICTLY 2D thin-ink chibi SD style), tireless Gnome Rogue (fair peach skin, round human ears, full wispy blonde bangs and bare unadorned blonde twin pigtails with pink and blue tips fluttering and STRICTLY ZERO hairpins, green forehead goggles, dark hooded rogue cloak, brown leather tunic, green poison-vial belt, brown boots, EXACTLY TWO green daggers sheathed neatly at her waist) throws up the exact same burst of 3 tiny floating pink cartoon hearts all over again.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    }
+  ]
+}

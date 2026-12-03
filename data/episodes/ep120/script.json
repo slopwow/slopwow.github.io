@@ -1,0 +1,120 @@
+{
+  "episode_number": 120,
+  "source_post_no": "118430",
+  "source_title": "잔달라부족이 뭐 잘못한거 있음?",
+  "source_url": "https://gall.dcinside.com/mgallery/board/view/?id=wowforever&no=118430",
+  "subtitle": "무법항 여관 '잔달라부족 사절'을 출입 금지로 읽은 트롤",
+  "cuts": [
+    {
+      "cut_index": 1,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "트롤 주술사",
+        "언데드 성기사"
+      ],
+      "speaker": "트롤 주술사",
+      "dialogue": "오 무법항 여관 시원하네!\n어? 저기 트롤 이름표가 뭐야?",
+      "wordless": false,
+      "visual_prompt": "Low-angle full-body head-to-boots (66 percent frame height) lively Booty Bay neutral tavern arrival well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white open space for bubble (ONLY tiny self-contained warm wooden tavern plank floor ovals directly under boots and ONE small round wooden tavern barrel prop; NEVER full-width floors, walls, ceilings, or edge-touching furniture) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading, simple cute anime dot nose, ZERO semi-realistic shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left stepping eagerly inside tallest as the clearly highest silhouette in the left half, cheerful bubbly Troll Shaman (fair peach skin, sky-blue plush troll hood with red mohawk, pierced ears and tiny ivory tusks, mint bob, sparkling curious emerald SD eyes, sky-blue tunic, tribal scarf, mini waist totems, ONE wooden totem staff stowed neatly on her back, clean empty hand pointing curiously ahead) spots an NPC standing by a small wooden tavern barrel. On the right strolling casually behind her with sleepy indifference, mellow Undead Paladin (fair peach skin, round white skull cap with black skull eye sockets, silver bob, drowsy half-lidded golden SD eyes, white-gold paladin cape with neck bow, white-gold tunic and boots, ONE golden warhammer stowed neatly on her back, clean empty hands relaxed at her sides) follows along.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 2,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "트롤 주술사"
+      ],
+      "speaker": "트롤 주술사",
+      "dialogue": "뭐?! '잔달라부족 사절'?!\n여관에서 잔달라만 출입 금지야?!",
+      "wordless": false,
+      "visual_prompt": "Side-profile shocked-misreading full-body head-to-boots (62 percent frame height) outraged-homonym-confusion shot placed left-to-center well inside generous pure #FFFFFF margins on ALL 4 edges leaving the ENTIRE top-right corner completely open pure #FFFFFF for the tooltip card (ONLY tiny self-contained wooden tavern plank ovals under boots and a compact wooden barrel; NEVER full-width floors, walls, or edge-touching furniture) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading, simple cute anime dot nose, ZERO semi-realistic shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left jolting backward in dramatic side-profile tallest as the clearly highest silhouette in the left half, scandalized Troll Shaman (fair peach skin, sky-blue plush troll hood with red mohawk puffing up, pierced ears and tiny ivory tusks, mint bob bouncing, huge shocked outraged emerald SD eyes with flying panic sweat drops, sky-blue tunic, tribal scarf, mini waist totems, ONE wooden totem staff stowed neatly on her back, clean empty hands thrown up in dramatic shock) gasps pointing toward the center. Standing calmly by a tiny wooden barrel in the center (strictly keeping the entire top-right quadrant completely empty pure #FFFFFF), a dignified adorable plump 2.5-head chibi SD Zandalari Troll ambassador NPC (cute chibi proportions, ornate red-and-gold tribal feathered mask headdress, crimson-gold robe, friendly blinking chibi eyes — STRICTLY 2D thin-ink anime SD chibi style, NEVER scary or realistic) stands peacefully holding a tiny rolled diplomatic scroll with strictly zero text or letters.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "잔달라부족 사절",
+        "wowhead_item_id": null,
+        "quality": "uncommon",
+        "slot_left": "중립 NPC · 무법항 여관",
+        "slot_right": "사절(使節) = 외교관",
+        "lines": [
+          "원래 뜻: 잔달라 부족이 파견한 공식 외교 사절",
+          "뉴비 오해: '잔달라부족 출입 사절(謝絶)'"
+        ],
+        "equip_effects": [
+          "참고: 정작 이름표 바로 밑에 서 있는 본인이 잔달라 트롤입니다."
+        ],
+        "icon_name": "inv_jewelry_necklace_19",
+        "preferred_corner": "top_right",
+        "target_width": 288
+      }
+    },
+    {
+      "cut_index": 3,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "트롤 주술사",
+        "언데드 성기사"
+      ],
+      "speaker": "트롤 주술사",
+      "dialogue": "잔달라가 뭘 잘못했길래\n대놓고 사절을 박아?! 너무하잖아!",
+      "wordless": false,
+      "visual_prompt": "High-angle righteous-indignation full-body head-to-boots (64 percent frame height) heated-troll-rights-rant shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white open space for bubble (ONLY tiny self-contained wooden tavern plank floor ovals under boots; NEVER full-width floors, walls, ceilings, or edge-touching props) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading, simple cute anime dot nose, ZERO semi-realistic shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left stomping her boot passionately tallest as the clearly highest silhouette in the left half, hilariously fired-up Troll Shaman (fair peach skin, sky-blue plush troll hood with red mohawk, pierced ears and tiny ivory tusks, mint bob, bright emerald indignant teary SD eyes with a compact red comic anger puff, sky-blue tunic, tribal scarf, mini waist totems, ONE wooden totem staff stowed neatly on her back, both clean empty fists shaking passionately in protest) passionately defends Zandalari honor. On the right standing completely still squinting sideways in dry exhausted disbelief, deadpan Undead Paladin (fair peach skin, round white skull cap with black skull eye sockets, silver bob, deeply tired half-lidded golden SD eyes with a single tiny sweat drop, white-gold paladin cape with neck bow, white-gold tunic and boots, ONE golden warhammer stowed neatly on her back, clean empty arms crossed) stares silently at Shaman's confident ignorance.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 4,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "언데드 성기사"
+      ],
+      "speaker": null,
+      "dialogue": null,
+      "wordless": true,
+      "visual_prompt": "SINGLE SOLO CHARACTER ONLY — NEVER a turnaround sheet or multiple copies; centered Dutch-tilt extreme big bust-up close-up (78 percent frame height) deadpan-vocabulary-fatigue freeze-frame well inside generous pure #FFFFFF margins on ALL 4 edges (NO ground strips, NO walls, NO edge-touching effects) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading, simple cute anime dot nose, ZERO semi-realistic shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. Profoundly exhausted by her friend's Korean homonym mix-up, deadpan solo Undead Paladin (fair peach skin with pale-blue weary shadow across her upper forehead, round white skull cap with black skull eye sockets, silver bob, heavy half-lidded lifeless sighing golden SD eyes, tiny straight deadpan mouth puffing a tiny weary sigh, white-gold paladin cape collar with neck bow, top head of her ONE golden warhammer peeking neatly behind her shoulder) stares straight ahead dead-center framed tightly by compact pale-blue vertical silence lines well inside generous pure #FFFFFF margins.",
+      "tail_target": "center",
+      "bubble_side": null,
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 5,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "언데드 성기사",
+        "트롤 주술사"
+      ],
+      "speaker": "언데드 성기사",
+      "dialogue": "출입 사절이 아니라… 저 트롤이\n잔달라에서 온 외교 사절이야.",
+      "wordless": false,
+      "visual_prompt": "Over-the-shoulder dry-fact-check full-body head-to-boots (64 percent frame height) calm-explanation-reveal shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white open space for bubble (ONLY tiny self-contained wooden tavern plank ovals under boots; NEVER full-width floors, walls, or edge-touching props) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading, simple cute anime dot nose, ZERO semi-realistic shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left pointing lazily with one clean empty index finger tallest as the clearly highest silhouette in the left half, coolly unbothered Undead Paladin (fair peach skin, round white skull cap with black skull eye sockets, silver bob, tired matter-of-fact golden SD eyes, white-gold paladin cape with neck bow, white-gold tunic and boots, ONE golden warhammer stowed neatly on her back) casually explains the actual meaning of the word. On the right freezing completely mid-rant as her brain finally clicks, stunned Troll Shaman (fair peach skin turning instantly rosy pink with sudden realization, sky-blue plush troll hood with red mohawk, pierced ears and tiny ivory tusks, mint bob, huge blank embarrassed emerald SD eyes with flying realization sweat drops, sky-blue tunic, tribal scarf, mini waist totems, ONE wooden totem staff stowed neatly on her back, clean empty hands frozen mid-air) locks eyes with the tiny chibi Zandalari Troll ambassador NPC standing politely nearby giving a friendly little wave.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 6,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "트롤 주술사",
+        "언데드 성기사"
+      ],
+      "speaker": "트롤 주술사",
+      "dialogue": "아… 사절단의 그 사절?!\n괜히 같은 트롤이라고 급발진했네…",
+      "wordless": false,
+      "visual_prompt": "Back-view three-quarter mortified-blush finale full-body head-to-boots (64 percent frame height) sheepish-embarrassment punchline shot well inside generous pure #FFFFFF margins on ALL 4 edges with generous pure #FFFFFF bubble space at top-left (ONLY tiny self-contained wooden tavern plank ovals directly under boots; NEVER full-width floors, walls, or edge-touching furniture) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading, simple cute anime dot nose, ZERO semi-realistic shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left hunched bashfully hugging her plush troll hood rim down over her blushing face tallest as the clearly highest silhouette in the left half, adorably mortified Troll Shaman (fair peach skin blushing bright crimson-pink across her cheeks, sky-blue plush troll hood with red mohawk, pierced ears and tiny ivory tusks, mint bob, swirly bashful embarrassed emerald SD eyes with tiny comical steam puffs, sky-blue tunic, tribal scarf, mini waist totems, ONE wooden totem staff stowed neatly on her back, clean empty hands fidgeting shyly) shrinks in sheepish embarrassment. On the right strolling calmly toward the exit in three-quarter back-view glancing wryly back over her shoulder, amused deadpan Undead Paladin (fair peach skin, round white skull cap with black skull eye sockets, silver bob, faintly smirking tired golden SD eyes, white-gold paladin cape with neck bow, white-gold tunic and boots, ONE golden warhammer stowed neatly on her back, clean empty hand giving a tiny wry wave) leaves her to apologize to the cheerful mini chibi Zandalari Troll ambassador waving politely in the background.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    }
+  ]
+}
