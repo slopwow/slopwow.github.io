@@ -134,13 +134,13 @@
       "min_clearance_px": 999.0,
       "font_size": null,
       "art_bbox": [
-        200,
-        32,
-        699,
-        805
+        28,
+        96,
+        871,
+        829
       ],
       "art_cx": 449.5,
-      "art_height_ratio": 0.9313,
+      "art_height_ratio": 0.8831,
       "cut_index": 5,
       "slot": "top",
       "page": 3

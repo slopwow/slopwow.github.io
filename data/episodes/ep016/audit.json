@@ -107,9 +107,9 @@
       "min_clearance_px": 999.0,
       "font_size": null,
       "art_bbox": [
-        32,
+        44,
         0,
-        812,
+        800,
         435
       ],
       "art_cx": 422.0,

@@ -132,12 +132,12 @@
       "font_size": null,
       "art_bbox": [
         28,
-        79,
+        142,
         871,
-        758
+        696
       ],
       "art_cx": 449.5,
-      "art_height_ratio": 0.8181,
+      "art_height_ratio": 0.6675,
       "cut_index": 5,
       "slot": "top",
       "page": 3

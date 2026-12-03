@@ -117,16 +117,21 @@
       "wordless": false,
       "bubble_count": 1,
       "overlap_px": 0,
-      "min_clearance_px": 11.7,
+      "min_clearance_px": 32.8,
       "font_size": 25,
       "art_bbox": [
-        51,
-        379,
-        867,
-        817
+        49,
+        357,
+        846,
+        816
       ],
       "tail_target": "right",
-      "art_height_ratio": 0.5277,
+      "bubble_center": [
+        597.2,
+        241.8
+      ],
+      "bubble_side_resolved": "right",
+      "art_height_ratio": 0.553,
       "cut_index": 5,
       "slot": "top",
       "page": 3

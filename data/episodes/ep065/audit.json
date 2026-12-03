@@ -149,17 +149,17 @@
       "wordless": false,
       "bubble_count": 1,
       "overlap_px": 0,
-      "min_clearance_px": 8.1,
+      "min_clearance_px": 6.3,
       "font_size": 20,
       "art_bbox": [
-        176,
+        231,
         153,
-        668,
+        612,
         429
       ],
       "tail_target": "right",
       "bubble_center": [
-        578.0,
+        546.7,
         63.8
       ],
       "bubble_side_resolved": "right",
