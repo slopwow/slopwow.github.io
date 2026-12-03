@@ -1,0 +1,21 @@
+{
+  "episode_id": "ep101",
+  "episode_number": 101,
+  "title": "진짜 있넹 노움잠수함",
+  "subtitle": "던모로 북쪽 바닷속 워크2 노움 잠수함 진짜 찾아낸 썰",
+  "source_post_no": "133029",
+  "source_url": "https://gall.dcinside.com/mgallery/board/view/?id=wowforever&no=133029",
+  "created_at": "2026-12-02T15:32:12+09:00",
+  "cut_count": 6,
+  "cast_used": [
+    "노움 도적",
+    "트롤 주술사"
+  ],
+  "full_image_rel": "data/episodes/ep101/episode_full.jpg",
+  "thumb_image_rel": "data/episodes/ep101/thumb.jpg",
+  "page_images_rel": [
+    "data/episodes/ep101/page_1.png",
+    "data/episodes/ep101/page_2.png",
+    "data/episodes/ep101/page_3.png"
+  ]
+}

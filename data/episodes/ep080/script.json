@@ -1,0 +1,120 @@
+{
+  "episode_number": 80,
+  "source_post_no": "64074",
+  "source_title": "18칸가방 얻는법",
+  "source_url": "https://gall.dcinside.com/mgallery/board/view/?id=wowforever&no=64074",
+  "subtitle": "하이잘 다 밀고 오면 개쉽다는 18칸 가방 퀘스트 함정",
+  "cuts": [
+    {
+      "cut_index": 1,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "인간 흑마법사",
+        "드워프 사냥꾼"
+      ],
+      "speaker": "인간 흑마법사",
+      "dialogue": "영혼석 땜에 가방 터져요…\n공짜 18칸 가방 팁 있어요?",
+      "wordless": false,
+      "visual_prompt": "Low-angle full-body head-to-boots (64-72% height) overflowing bag plea shot framed well inside generous pure #FFFFFF margins on ALL 4 edges (ONLY tiny self-contained stone floor ovals under boots; NEVER full-width ground strips, walls, doorways, or edge-touching rocks) in delicate thin-ink 2-to-2.5 head cute plump Korean anime SD chibi style on pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, distressed Human Warlock (fair peach skin, dark-purple Warlock hood UP, TWO twin black-purple pigtails, bright violet eyes glistening with desperation, dark-purple gothic hooded robe dress and black boots, purple spellbook at hip) struggles clutching an overstuffed bulging small brown cloth pouch overflowing with glowing violet soul shards while EXACTLY ONE floating squishy purple Voidwalker with TWO cute glowing oval eyes, starry belly, twin gold bracers, and wispy tail anxiously juggles two extra violet shards beside her. On the right, breezy veteran young ginger-haired female anime Ranger girl (clean bare smooth girly anime face and rosy cheeks, wooden clasp below open bare neck, green fur-trimmed ranger hood and short cape, two orange braids strictly over shoulders, amber eyes, brown fur-trimmed leather coat and boots, ONE wooden blunderbuss rifle stowed neatly on her back, clean empty hands) grins proudly with hands on hips beside EXACTLY ONE cute chubby brown baby bear with cream belly and green scarf smiling happily.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 2,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "드워프 사냥꾼"
+      ],
+      "speaker": "드워프 사냥꾼",
+      "dialogue": "개쉬워! 하이잘 다 밀고\n최상부 여관 우편 퀘 받아!",
+      "wordless": false,
+      "visual_prompt": "Side-profile full-body head-to-boots (64-70% height) solo breezy veteran quest tip shot framed well inside generous pure #FFFFFF margins on ALL 4 edges (ONLY tiny self-contained stone floor oval under boots; entire upper-left quadrant kept completely empty pure #FFFFFF for item tooltip overlay; NEVER full-width ground strips, walls, doorways, or edge-touching rocks) in delicate thin-ink 2-to-2.5 head cute plump Korean anime SD chibi style on pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. Positioned cleanly on the right side, cheerful confident young ginger-haired female anime Ranger girl (clean bare smooth girly anime face and rosy cheeks, wooden clasp below open bare neck, green fur-trimmed ranger hood and short cape, two orange braids strictly over shoulders, sparkling amber eyes, brown fur-trimmed leather coat and boots, ONE wooden blunderbuss rifle stowed neatly on her back) poses brightly in side-profile holding up a handsome large stitched leather 18-slot courier bag with brass buckle in one hand and pointing skyward with the other while EXACTLY ONE cute chubby brown baby bear with cream belly and green scarf sits beside her boots cheerfully lifting one tiny paw.",
+      "tail_target": "right",
+      "bubble_side": "right",
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "하이잘 우편 가방",
+        "wowhead_item_id": null,
+        "quality": "rare",
+        "slot_left": "18칸 가방",
+        "slot_right": "",
+        "lines": [
+          "획득 시 귀속",
+          "요구 레벨 56"
+        ],
+        "equip_effects": [
+          "보상 조건: 하이잘 전역 완료 후 눈망루 우편 연계"
+        ],
+        "icon_name": "inv_misc_bag_17",
+        "preferred_corner": "top_left",
+        "target_width": 288
+      }
+    },
+    {
+      "cut_index": 3,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "인간 흑마법사",
+        "드워프 사냥꾼"
+      ],
+      "speaker": "드워프 사냥꾼",
+      "dialogue": "눈망루 우편 잃어버렸대서\n여명에서 다시 찾으면 끝!",
+      "wordless": false,
+      "visual_prompt": "High-angle full-body head-to-boots (64-72% height) escalating errand explanation shot framed well inside generous pure #FFFFFF margins on ALL 4 edges (ONLY tiny self-contained stone floor ovals under boots; NEVER full-width ground strips, walls, doorways, or edge-touching rocks) in delicate thin-ink 2-to-2.5 head cute plump Korean anime SD chibi style on pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, sweating overwhelmed Human Warlock (fair peach skin, dark-purple Warlock hood UP, TWO twin black-purple pigtails, wide dazed violet eyes, dark-purple gothic hooded robe dress and black boots, purple spellbook at hip) holds a rolled blank cream parchment scroll (strictly zero text or letters) with a giant nervous sweat drop while EXACTLY ONE floating squishy purple Voidwalker with TWO cute glowing oval eyes, starry belly, twin gold bracers, and wispy tail wobbles dizzily beside her. On the right, carefree young ginger-haired female anime Ranger girl (clean bare smooth girly anime face and rosy cheeks, wooden clasp below open bare neck, green fur-trimmed ranger hood and short cape, two orange braids strictly over shoulders, cheerful amber eyes, brown fur-trimmed leather coat and boots, ONE wooden blunderbuss rifle stowed neatly on her back, clean empty hands) casually ticks off steps on her fingers smiling serenely beside EXACTLY ONE cute chubby brown baby bear with cream belly and green scarf nodding happily.",
+      "tail_target": "right",
+      "bubble_side": "right",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 4,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "인간 흑마법사"
+      ],
+      "speaker": null,
+      "dialogue": null,
+      "wordless": true,
+      "visual_prompt": "SINGLE SOLO OWNER WITH COMPANION full-body head-to-boots (66-72% height) — NEVER a turnaround sheet or multiple copies; centered Dutch-tilt full-body silent shock freeze-frame well inside generous pure #FFFFFF margins on ALL 4 edges (ONLY tiny self-contained stone floor oval under boots; NEVER crop legs or boots; keep all shock and gloom accents strictly compact around her head inside pure #FFFFFF margins) in delicate thin-ink 2-to-2.5 head cute plump Korean anime SD chibi style on pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. Utterly shell-shocked Human Warlock (fair peach skin, dark-purple Warlock hood UP, TWO twin black-purple pigtails, dark-purple gothic hooded robe dress and black boots, purple spellbook at hip, clean empty hands clutching her tiny overflowing cloth pouch against her waist) stands frozen motionless with wide blank white shock circles for eyes, dropped jaw, and a cold sweat drop, while EXACTLY ONE floating squishy purple Voidwalker with TWO cute glowing oval eyes, starry belly, twin gold bracers, and wispy tail ALSO freezes beside her with blank white shock eyes and a matching sweat drop.",
+      "tail_target": "center",
+      "bubble_side": null,
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 5,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "드워프 사냥꾼",
+        "인간 흑마법사"
+      ],
+      "speaker": "드워프 사냥꾼",
+      "dialogue": "바로 18칸 주는 쉬운 퀘야!\n다들 18칸부터 ㄱㄱㄱ!",
+      "wordless": false,
+      "visual_prompt": "Three-quarter dynamic action full-body head-to-boots (64-72% height) oblivious thumbs-up pitch shot framed well inside generous pure #FFFFFF margins on ALL 4 edges (BOTH characters 100% full-body head-to-boots standing on tiny self-contained stone floor ovals well inside generous pure #FFFFFF margins on ALL 4 edges; NEVER full-width ground strips, walls, doorways, or edge-touching rocks) in delicate thin-ink 2-to-2.5 head cute plump Korean anime SD chibi style on pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, blissfully proud young ginger-haired female anime Ranger girl (clean bare smooth girly anime face and rosy cheeks, wooden clasp below open bare neck, green fur-trimmed ranger hood and short cape, two orange braids strictly over shoulders, dazzling sparkling amber eyes, brown fur-trimmed leather coat and boots, ONE wooden blunderbuss rifle stowed neatly on her back, clean empty hands) is leaping cheerfully thrusting an enthusiastic thumbs-up surrounded by sparkles while EXACTLY ONE cute chubby brown baby bear with cream belly and green scarf raises both paws cheering joyfully. On the right, outraged Human Warlock (fair peach skin, dark-purple Warlock hood UP, TWO twin black-purple pigtails, blazing exasperated violet eyes, dark-purple gothic hooded robe dress and black boots, purple spellbook at hip, clean empty hands) leans backward waving both empty hands in furious disbelief as EXACTLY ONE floating squishy purple Voidwalker with TWO cute glowing oval eyes, starry belly, twin gold bracers, and wispy tail panics with flailing arms.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 6,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "인간 흑마법사",
+        "드워프 사냥꾼"
+      ],
+      "speaker": "인간 흑마법사",
+      "dialogue": "하이잘 다 밀면 이미 만렙이잖아!\n어디가 쉬운 퀘야?!",
+      "wordless": false,
+      "visual_prompt": "Back-view full-body head-to-boots (64-72% height) exhausted newbie meltdown finale framed well inside generous pure #FFFFFF margins on ALL 4 edges (ONLY tiny self-contained stone floor ovals under boots; NEVER full-width ground strips, walls, doorways, or edge-touching rocks) in delicate thin-ink 2-to-2.5 head cute plump Korean anime SD chibi style on pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, drained exasperated Human Warlock (fair peach skin, dark-purple Warlock hood UP, TWO twin black-purple pigtails, tearful half-lidded violet eyes, dark-purple gothic hooded robe dress and black boots, purple spellbook at hip, clean empty hands) sits slumped on her floor oval surrounded by four tiny scattered glowing violet soul shards shouting after her mentor while EXACTLY ONE floating squishy purple Voidwalker with TWO cute glowing oval eyes, starry belly, twin gold bracers, and wispy tail gently pats her hooded head. On the right, unbothered young ginger-haired female anime Ranger girl seen from behind walking cheerfully away (clean bare smooth girly anime face glanced back over her shoulder with rosy cheeks, wooden clasp below open bare neck, green fur-trimmed ranger hood and short cape, two orange braids strictly over shoulders, brown fur-trimmed leather coat and boots, ONE wooden blunderbuss rifle stowed neatly on her back, clean empty hands) waves breezily goodbye as EXACTLY ONE cute chubby brown baby bear with cream belly and green scarf waddles merrily behind her boots.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    }
+  ]
+}

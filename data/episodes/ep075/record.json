@@ -1,0 +1,22 @@
+{
+  "episode_id": "ep075",
+  "episode_number": 75,
+  "title": "뉴비 길드 들어가서 여긴 엉더시티~ 채팅치니까 추방 당함 시발",
+  "subtitle": "나이부터 묻던 뉴비 길드에서 드립 쳤다가 칼추방당한 썰",
+  "source_post_no": "60549",
+  "source_url": "https://gall.dcinside.com/mgallery/board/view/?id=wowforever&no=60549",
+  "created_at": "2026-11-29T14:26:32+09:00",
+  "cut_count": 6,
+  "cast_used": [
+    "언데드 성기사",
+    "노움 도적",
+    "타우렌 드루이드"
+  ],
+  "full_image_rel": "data/episodes/ep075/episode_full.jpg",
+  "thumb_image_rel": "data/episodes/ep075/thumb.jpg",
+  "page_images_rel": [
+    "data/episodes/ep075/page_1.png",
+    "data/episodes/ep075/page_2.png",
+    "data/episodes/ep075/page_3.png"
+  ]
+}

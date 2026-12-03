@@ -1,0 +1,119 @@
+{
+  "episode_number": 102,
+  "source_post_no": "93838",
+  "source_title": "애드온받았는데 이거뭐노 ;;",
+  "source_url": "https://gall.dcinside.com/mgallery/board/view/?id=wowforever&no=93838",
+  "subtitle": "그리핀 비행 중 심심풀이 애드온 켰다 도트 미니게임에 빠진 술사",
+  "cuts": [
+    {
+      "cut_index": 1,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "트롤 주술사",
+        "인간 흑마법사"
+      ],
+      "speaker": "트롤 주술사",
+      "dialogue": "그리핀 비행 경로만 10분…\n지루해서 뭐 하고 버티냐?",
+      "wordless": false,
+      "visual_prompt": "Low-angle full-body head-to-boots (66 percent frame height) bored pre-flight groaning shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white open space for bubble (ONLY tiny self-contained stone landing-perch floor ovals under boots; NEVER full-width ground strips, walls, towers, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, standing taller as the clearly highest silhouette in the left half, groaning weary Troll Shaman (fair peach skin, sky-blue plush troll hood with TWO dark charcoal hood eyes, red mohawk, pierced hood ears and tiny tusks, mint bob, drooping bored half-lidded emerald SD eyes, sky-blue tunic, tribal scarf, mini waist totems, brown tattered skirt and black leggings, STRICTLY ZERO spiked tail, ONE wooden totem staff stowed neatly on her back, clean empty hands) slumps forward dramatically letting out a tiny gloomy sigh puff. On the right, smugly grinning Human Warlock (fair peach skin, dark-purple Warlock hood UP, black twin pigtails with purple tips, sly twinkling bright violet SD eyes, dark-purple gothic hooded robe dress and black boots, small purple spellbook tucked at her waist) leans in mischievously holding up a glowing miniature purple-and-gold magical addon rune-crystal in one hand while EXACTLY ONE cute round squishy floating purple Voidwalker companion (0.45x height, starry belly, cute smug glowing eyes, gold bracers) hovers right beside her nodding knowingly with tiny violet sparkles.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 2,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "트롤 주술사"
+      ],
+      "speaker": "트롤 주술사",
+      "dialogue": "심심풀이 애드온 켰더니\n비행 중 도트 미니게임이?!",
+      "wordless": false,
+      "visual_prompt": "Side-profile dynamic mid-flight full-body (60 percent frame height) mid-air addon surprise shot placed left-to-center well inside generous pure #FFFFFF margins on ALL 4 edges leaving the ENTIRE top-right corner completely open pure #FFFFFF for the tooltip card (STRICTLY pure #FFFFFF background on ALL 4 edges — NEVER blue sky background, NEVER full-width clouds; convey mid-flight ONLY via two tiny self-contained fluffy white wind-puff wisps tucked directly beneath the gryphon's wings and paws) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left-to-center, positioned upright as the clearly tallest highest silhouette in the left half above the mount, startled Troll Shaman (fair peach skin, sky-blue plush troll hood with TWO dark charcoal hood eyes, red mohawk, pierced hood ears and tiny tusks, mint bob fluttering lightly, wide amazed sparkling emerald SD eyes, sky-blue tunic, tribal scarf, mini waist totems, brown tattered skirt and black leggings, STRICTLY ZERO spiked tail, ONE wooden totem staff stowed neatly on her back, clean empty hands raised in surprise) rides astride an adorable plump 2.5-head chibi SD fluffy golden-brown-and-white feathered gryphon mount (big glossy cute anime eyes, stubby spread wings, cute rounded lion paws, miniature leather saddle — STRICTLY 2D thin-ink anime SD chibi style, NEVER realistic) gliding rightward. Floating neatly in front of Shaman toward center-middle (strictly well below the open pure #FFFFFF top-right corner) is a compact glowing translucent pale-cyan arcane magic hologram frame displaying ONLY a tiny colorful retro blocky pixel-art stone dungeon corridor and a minuscule blocky red pixel demon silhouette icon (pure glowing fantasy magic frame, STRICTLY ZERO text, letters, or digits).",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "비행 중 미니게임 애드온",
+        "wowhead_item_id": null,
+        "quality": "rare",
+        "slot_left": "와우 애드온",
+        "slot_right": "비행 경로 전용",
+        "lines": [
+          "그리핀·와이번 이동 중 자동 실행",
+          "고전 도트 던전 슈팅 미니게임 탑재"
+        ],
+        "equip_effects": [
+          "사용 효과: 10분 비행이 순식간에 지나가지만 내릴 타이밍을 놓칩니다."
+        ],
+        "icon_name": "ability_mount_gryphon_01",
+        "preferred_corner": "top_right",
+        "target_width": 288
+      }
+    },
+    {
+      "cut_index": 3,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "트롤 주술사"
+      ],
+      "speaker": "트롤 주술사",
+      "dialogue": "오 이 도트 슈팅 손맛 미쳤네!\n잠깐, 보스방 코앞이야!",
+      "wordless": false,
+      "visual_prompt": "High-angle dynamic mid-flight action full-body (62 percent frame height) totally-hooked aerial minigame frenzy shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white open space for bubble (STRICTLY pure #FFFFFF background on ALL 4 edges — NEVER blue sky background, NEVER full-width clouds; ONLY two tiny self-contained fluffy white wind-swoosh puffs directly under the gliding gryphon) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left-to-center, seated highest as the clearly tallest silhouette in the left half, frantically hooked Troll Shaman (fair peach skin, sky-blue plush troll hood with TWO dark charcoal hood eyes, red mohawk, pierced hood ears and tiny tusks, mint bob, blazing hyped-up sparkling emerald SD eyes, eager wide-open grin, sky-blue tunic, tribal scarf, mini waist totems, brown tattered skirt and black leggings, STRICTLY ZERO spiked tail, ONE wooden totem staff stowed neatly on her back) leans eagerly forward astride the chibi gryphon furiously tapping tiny glowing translucent cyan floating arcane air-rune control tiles in mid-air with both hands (tiny bright action sparks popping around her fingertips) right before the compact glowing arcane pixel-dungeon hologram frame showing tiny blocky pixel stone dungeon bricks and a tiny blocky red pixel demon boss icon (STRICTLY ZERO text, letters, or digits). Directly underneath her, the adorable plump 2.5-head chibi SD fluffy golden-brown-and-white feathered gryphon glides steadily forward glancing back sideways at its overly hyped rider with huge comical bewildered eyes and a big anime sweat drop.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 4,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "트롤 주술사"
+      ],
+      "speaker": null,
+      "dialogue": null,
+      "wordless": true,
+      "visual_prompt": "SINGLE SOLO CHARACTER ONLY — NEVER a turnaround sheet or multiple copies; centered Dutch-tilt big bust-up extreme close-up (76 percent frame height) hyper-focused locked-in gamer-zone freeze-frame well inside generous pure #FFFFFF margins on ALL 4 edges (NO gryphon, NO hologram text, NO ground strips, NO walls, NO edge-touching effects) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. Completely locked-in solo Troll Shaman (fair peach skin, sky-blue plush troll hood with TWO dark charcoal hood eyes, red mohawk, pierced hood ears and tiny tusks, mint bob, intensely narrowed laser-focused glowing emerald SD eyes shimmering with bright cyan-and-gold determination glints, fierce gritted-teeth grin of pure concentration, sky-blue tunic collar, tribal scarf, top tip of her ONE wooden totem staff peeking neatly behind her shoulder, STRICTLY ZERO spiked tail) leans sharply forward dead-center framed tightly by compact electric cyan-and-gold anime concentration sparks encircling only her head well inside generous pure #FFFFFF margins.",
+      "tail_target": "center",
+      "bubble_side": null,
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 5,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "트롤 주술사",
+        "인간 흑마법사"
+      ],
+      "speaker": "트롤 주술사",
+      "dialogue": "잠깐! 보스방 다 깼는데\n내리면 초기화돼!!",
+      "wordless": false,
+      "visual_prompt": "Over-the-shoulder dynamic gryphon-landing action full-body head-to-boots (64 percent frame height) refusing-to-dismount comedy shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white open space for bubble (ONLY tiny self-contained stone landing-perch floor ovals directly under the landed gryphon paws and Warlock's boots; NEVER full-width platforms, walls, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, perched highest as the clearly tallest silhouette in the left half, wildly panicked Troll Shaman (fair peach skin, sky-blue plush troll hood with TWO dark charcoal hood eyes, red mohawk, pierced hood ears and tiny tusks, mint bob, wide frantic desperate emerald SD eyes with flying panic sweat drops, sky-blue tunic, tribal scarf, mini waist totems, brown tattered skirt and black leggings, STRICTLY ZERO spiked tail, ONE wooden totem staff stowed neatly on her back) clings stubbornly to the saddle of the landed adorable plump 2.5-head chibi SD fluffy golden-brown-and-white gryphon (sitting patiently on its stone oval blinking with an exhausted sweat drop) waving one hand urgently while her other hand frantically taps the tiny glowing cyan pixel-dungeon arcane hologram frame (tiny blocky dungeon bricks only, STRICTLY ZERO text, letters, or digits). On the right, standing on her stone perch oval, bemused Human Warlock (fair peach skin, dark-purple Warlock hood UP, black twin pigtails with purple tips, amused wide-blinking violet SD eyes, dark-purple gothic hooded robe dress and black boots, small purple spellbook tucked at her waist, clean empty hand frozen mid-wave) pauses her welcome greeting in funny disbelief while EXACTLY ONE cute round squishy floating purple Voidwalker companion (0.45x height, starry belly, cute confused glowing eyes, gold bracers) hovers beside her tilting its round body curiously.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 6,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "인간 흑마법사",
+        "트롤 주술사"
+      ],
+      "speaker": "인간 흑마법사",
+      "dialogue": "비행 기다리라고 깔아줬더니\n그리핀 위에서 겜만 하네ㅋㅋ",
+      "wordless": false,
+      "visual_prompt": "Back-view three-quarter laughing finale full-body head-to-boots (64 percent frame height) cracking-up landing-perch punchline well inside generous pure #FFFFFF margins on ALL 4 edges with generous pure #FFFFFF bubble space at top-left (ONLY tiny self-contained stone landing-perch floor ovals directly under Warlock's boots and the resting gryphon; NEVER full-width floor strips, walls, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, standing tallest as the clearly highest silhouette in the left half, cracking-up Human Warlock (fair peach skin, dark-purple Warlock hood UP, black twin pigtails with purple tips, joyful squeezed-shut crescent laughing violet SD eyes with tiny happy tears, wide amused laugh, dark-purple gothic hooded robe dress and black boots, small purple spellbook tucked at her waist) clutches her belly with one clean empty hand while pointing cheerfully back over her shoulder toward Shaman with her other hand, while EXACTLY ONE cute round squishy floating purple Voidwalker companion (0.45x height, starry belly, cute happy squinty laughing glowing eyes, gold bracers) hovers happily beside her giggling with tiny pastel laugh sparkles. On the right, completely oblivious hunched forward atop the landed chibi 2.5-head fluffy golden-brown-and-white gryphon (lying curled up drowsily on its stone perch oval resting its little beak tiredly on its paws with half-lidded sleepy eyes), intensely engrossed Troll Shaman (fair peach skin, sky-blue plush troll hood with TWO dark charcoal hood eyes, red mohawk, pierced hood ears and tiny tusks, mint bob, glued-on sparkling emerald SD eyes, sky-blue tunic, tribal scarf, mini waist totems, brown tattered skirt and black leggings, STRICTLY ZERO spiked tail, ONE wooden totem staff stowed neatly on her back) keeps frantically tapping glowing translucent cyan arcane air-rune tiles in front of her compact blocky pixel-dungeon hologram frame (STRICTLY ZERO text, letters, or digits).",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    }
+  ]
+}

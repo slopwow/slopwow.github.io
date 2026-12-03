@@ -1,0 +1,22 @@
+{
+  "episode_id": "ep085",
+  "episode_number": 85,
+  "title": "뉴비를 위한 입찰룰",
+  "subtitle": "입찰룰 묻자 침묵하던 필요입 기사 파장한테서 도망쳐라",
+  "source_post_no": "84917",
+  "source_url": "https://gall.dcinside.com/mgallery/board/view/?id=wowforever&no=84917",
+  "created_at": "2026-11-30T15:42:35+09:00",
+  "cut_count": 6,
+  "cast_used": [
+    "나이트엘프 사제",
+    "트롤 주술사",
+    "언데드 성기사"
+  ],
+  "full_image_rel": "data/episodes/ep085/episode_full.jpg",
+  "thumb_image_rel": "data/episodes/ep085/thumb.jpg",
+  "page_images_rel": [
+    "data/episodes/ep085/page_1.png",
+    "data/episodes/ep085/page_2.png",
+    "data/episodes/ep085/page_3.png"
+  ]
+}

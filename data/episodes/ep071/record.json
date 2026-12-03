@@ -1,0 +1,22 @@
+{
+  "episode_id": "ep071",
+  "episode_number": 71,
+  "title": "야 마법사들 요즘 니네얘기 많이나와 씨발련들아",
+  "subtitle": "말 한마디 없이 거래창부터 들이민 전사와 법사의 물빵 기싸움",
+  "source_post_no": "132626",
+  "source_url": "https://gall.dcinside.com/mgallery/board/view/?id=wowforever&no=132626",
+  "created_at": "2026-11-29T14:17:37+09:00",
+  "cut_count": 6,
+  "cast_used": [
+    "오크 전사",
+    "스카이본 마법사",
+    "인간 흑마법사"
+  ],
+  "full_image_rel": "data/episodes/ep071/episode_full.jpg",
+  "thumb_image_rel": "data/episodes/ep071/thumb.jpg",
+  "page_images_rel": [
+    "data/episodes/ep071/page_1.png",
+    "data/episodes/ep071/page_2.png",
+    "data/episodes/ep071/page_3.png"
+  ]
+}

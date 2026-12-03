@@ -1,0 +1,121 @@
+{
+  "episode_number": 95,
+  "source_post_no": "144516",
+  "source_title": "현재 포에버 해외섭에서 일어나고 잇는 일",
+  "source_url": "https://gall.dcinside.com/mgallery/board/view/?id=wowforever&no=144516",
+  "subtitle": "흑마 초대해 4명 다 소환받고 칼추방하는 해외섭 악질 팟",
+  "cuts": [
+    {
+      "cut_index": 1,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "오크 전사",
+        "인간 흑마법사"
+      ],
+      "speaker": "오크 전사",
+      "dialogue": "흑마님 던전 앞이시죠?\n파티원 좀 소환해 주세요!",
+      "wordless": false,
+      "visual_prompt": "Low-angle full-body head-to-boots (66 percent frame height) overly sweet dungeon-summon invite shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white empty space for bubble (ONLY tiny self-contained stone floor ovals under boots; NEVER full-width ground strips, walls, doorways, or edge-touching rocks) in delicate thin-ink 2-to-2.5 head Korean anime SD chibi style on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, deceptively cheerful Orc Warrior party leader (fair peach skin, green plush orc hood with ivory horns and tiny fangs, high black ponytail with red hairband, sparkling overly polite crimson eyes with a sly grin, spiked red pauldrons, silver breastplate, red pleated skirt and red cape, ONE battle axe stowed neatly on her back, clean empty hands clasped together pleadingly) leans forward begging sweetly for a dungeon summon. On the right, earnest obliging Human Warlock (fair peach skin, dark-purple Warlock hood UP, black twin pigtails with purple tips, bright eager violet eyes, dark-purple gothic hooded robe dress and black boots, clutching her small purple spellbook politely) nods happily while her round squishy floating purple Voidwalker companion (starry belly, cute cheerful glowing eyes, gold bracers, 0.45x height) hovers right beside her waving both stubby arms enthusiastically.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 2,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "인간 흑마법사",
+        "노움 도적"
+      ],
+      "speaker": "인간 흑마법사",
+      "dialogue": "영혼의 조각 아끼지 말아야지!\n4명 전부 소환 완료!",
+      "wordless": false,
+      "visual_prompt": "Side-profile dynamic casting full-body head-to-boots (62 percent frame height) hardworking Ritual of Summoning shot placed left-to-center well inside generous pure #FFFFFF margins on ALL 4 edges leaving the ENTIRE top-right corner completely empty pure #FFFFFF for the tooltip card (ONLY tiny self-contained stone floor ovals under boots; NEVER full-width ground strips, walls, doorways, or edge-touching rocks) in delicate thin-ink 2-to-2.5 head Korean anime SD chibi style on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, earnestly sweating Human Warlock (fair peach skin, dark-purple Warlock hood UP, black twin pigtails with purple tips, focused bright violet eyes, dark-purple gothic hooded robe dress and black boots, purple spellbook tucked at her waist) leans forward in side-profile channeling glowing violet summoning magic between both outstretched clean hands as three luminous violet crystal Soul Shards orbit tightly around her palms, while her round squishy floating purple Voidwalker companion (starry belly, cute determined glowing eyes, gold bracers, 0.45x height) hovers eagerly beside her boosting tiny violet sparkles. In the center, arriving Gnome Rogue (fair peach skin, bare unadorned blonde twin pigtails with pink-to-purple ombre tips and ZERO hairpins, green forehead goggles, bright casual blue eyes, black chin mask, dark hooded rogue cloak, brown leather tunic, green poison-vial belt, brown boots, twin green daggers sheathed neatly at her waist, clean empty hands) steps casually out of a compact swirling violet summoning rift portal (ZERO text, runes, or letters).",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "소환의 의식",
+        "wowhead_item_id": null,
+        "quality": "common",
+        "slot_left": "흑마법사 스킬",
+        "slot_right": "영혼의 조각 1개",
+        "lines": [
+          "파티원 2명의 클릭으로 원거리 아군 즉시 소환",
+          "시전 시간 5초 · 조각 소모"
+        ],
+        "equip_effects": [
+          "경고: 4명 다 소환해 주면 그 자리에서 파티 추방당할 수 있습니다."
+        ],
+        "icon_name": "spell_shadow_twilight",
+        "preferred_corner": "top_right",
+        "target_width": 288
+      }
+    },
+    {
+      "cut_index": 3,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "오크 전사",
+        "인간 흑마법사"
+      ],
+      "speaker": "오크 전사",
+      "dialogue": "4명 다 왔네, 수고!\n딴 딜러 받게 흑마는 추방함.",
+      "wordless": false,
+      "visual_prompt": "High-angle dynamic betrayal full-body head-to-boots (66 percent frame height) ruthless instant party-kick shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white empty space for bubble (ONLY tiny self-contained stone floor ovals under boots; NEVER full-width ground strips, walls, doorways, or edge-touching rocks) in delicate thin-ink 2-to-2.5 head Korean anime SD chibi style on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, coldly smirking Orc Warrior party leader (fair peach skin, green plush orc hood with ivory horns and tiny fangs, high black ponytail with red hairband, chilly unbothered half-lidded crimson eyes, spiked red pauldrons, silver breastplate, red pleated skirt and red cape, ONE battle axe stowed neatly on her back) casually rips a small blank parchment party-invite scroll cleanly in two with both hands without a shred of guilt. On the right, stunned Human Warlock (fair peach skin, dark-purple Warlock hood UP, black twin pigtails with purple tips, huge wide shocked violet eyes, dark-purple gothic hooded robe dress and black boots, clutching an empty open leather Soul Shard pouch in both hands) recoils mid-step in utter shock while her round squishy floating purple Voidwalker companion (starry belly, wide startled glowing eyes, gold bracers, 0.45x height) jolts backward beside her with tiny comic shock sparks.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 4,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "인간 흑마법사"
+      ],
+      "speaker": null,
+      "dialogue": null,
+      "wordless": true,
+      "visual_prompt": "SINGLE SOLO CHARACTER — NEVER a turnaround sheet or multiple copies; centered Dutch-tilt big bust-up extreme close-up (78 percent frame height) heartbroken betrayed warlock freeze-frame well inside generous pure #FFFFFF margins on ALL 4 edges (NO companion pet in this solo close-up; NO ground strips, walls, or edge-touching effects) in delicate thin-ink 2-to-2.5 head Korean anime SD chibi style on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. Utterly crushed dumbfounded solo Human Warlock (fair peach skin, dark-purple Warlock hood UP, black twin pigtails with purple tips, huge hollow glassy shocked violet SD eyes brimming with giant comical anime tears, quivering mouth frozen agape in pure betrayal, dark-purple gothic hooded robe collar) stands dead-center weakly holding up her empty upside-down cloth Soul Shard pouch with one tiny violet dust puff drifting out as compact pale-blue vertical gloom lines and one tiny translucent comic soul wisp tightly frame only her head well inside pure #FFFFFF margins.",
+      "tail_target": "center",
+      "bubble_side": null,
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 5,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "노움 도적",
+        "인간 흑마법사"
+      ],
+      "speaker": "노움 도적",
+      "dialogue": "해외섭엔 소환 먹고 파추하는\n악질 메모 애드온까지 생겼대!",
+      "wordless": false,
+      "visual_prompt": "Over-the-shoulder conspiratorial whisper full-body head-to-boots (66 percent frame height) overseas blacklist-addon gossip shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white empty space for bubble (ONLY tiny self-contained stone floor ovals under boots; NEVER full-width ground strips, walls, doorways, or edge-touching rocks) in delicate thin-ink 2-to-2.5 head Korean anime SD chibi style on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, sympathetic whispering Gnome Rogue (fair peach skin, bare unadorned blonde twin pigtails with pink-to-purple ombre tips and ZERO hairpins, green forehead goggles, knowing sly bright blue eyes, black chin mask, dark hooded rogue cloak, brown leather tunic, green poison-vial belt, brown boots, twin green daggers sheathed neatly at her waist) leans in cupping one clean empty hand beside her mouth while gesturing toward a fresh rolled blank parchment scroll in her other hand. On the right, burning-mad Human Warlock (fair peach skin, dark-purple Warlock hood UP, black twin pigtails with purple tips, blazing vengeful violet eyes with tear tracks still on her cheeks, dark-purple gothic hooded robe dress and black boots) grips a feathered wooden quill pen fiercely in one hand while her round squishy floating purple Voidwalker companion (starry belly, fiercely furrowed glowing eyes, gold bracers, 0.45x height) puffs up angrily beside her shaking both stubby arms.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 6,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "인간 흑마법사",
+        "노움 도적"
+      ],
+      "speaker": "인간 흑마법사",
+      "dialogue": "방금 파장 1번으로 적었다!\n공짜 소환은 오늘로 끝이야!",
+      "wordless": false,
+      "visual_prompt": "Back-view three-quarter dynamic action full-body head-to-boots (64 percent frame height) furious blacklist-scribbling finale well inside generous pure #FFFFFF margins on ALL 4 edges with generous pure #FFFFFF bubble space at top-left (ONLY tiny self-contained stone floor ovals under boots; NEVER full-width ground strips, walls, doorways, or edge-touching rocks) in delicate thin-ink 2-to-2.5 head Korean anime SD chibi style on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, kneeling intently in fierce concentration, furious Human Warlock (fair peach skin, dark-purple Warlock hood UP, black twin pigtails with purple tips, glowing outraged violet eyes with tiny red comic anger puffs tightly near her hood, dark-purple gothic hooded robe dress and black boots) vigorously scribbles wavy blank ink squiggles (STRICTLY ZERO letters, words, or digits) onto a long unrolled blank cream parchment blacklist scroll with a feathered quill pen while her round squishy floating purple Voidwalker companion (starry belly, intensely squinting determined eyes, gold bracers, 0.45x height) pins down the far edge of the blank parchment scroll with both stubby arms radiating compact violet fury sparks. On the right, walking briskly away glancing back over her shoulder with a wry nervous sweat drop, amused Gnome Rogue (fair peach skin, bare unadorned blonde twin pigtails with pink-to-purple ombre tips and ZERO hairpins, green forehead goggles, bright laughing blue eyes, black chin mask, dark hooded rogue cloak, brown leather tunic, green poison-vial belt, brown boots, twin green daggers sheathed neatly at her waist, clean empty hands) waves a cheeky goodbye kicking up tiny white comedic sprint puffs.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    }
+  ]
+}

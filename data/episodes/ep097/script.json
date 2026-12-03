@@ -1,0 +1,121 @@
+{
+  "episode_number": 97,
+  "source_post_no": "145676",
+  "source_title": "뉴비들은 모르는 보호기사 숨은 생존기",
+  "source_url": "https://gall.dcinside.com/mgallery/board/view/?id=wowforever&no=145676",
+  "subtitle": "천보 캔슬·도발 비기 배웠다가 연타로 0.1초 만에 꺼버린 보기",
+  "cuts": [
+    {
+      "cut_index": 1,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "언데드 성기사",
+        "트롤 주술사"
+      ],
+      "speaker": "언데드 성기사",
+      "dialogue": "보기 무적 천보 쓰레기 아님?\n켜면 어글 풀려 전멸이잖아!",
+      "wordless": false,
+      "visual_prompt": "Low-angle full-body head-to-boots (66 percent frame height) newbie tank grumbling shot well inside generous pure #FFFFFF margins on ALL 4 edges (ONLY tiny self-contained stone floor ovals under boots; NEVER full-width ground strips, walls, doorways, or edge-touching rocks) in delicate thin-ink 2-to-2.5 head Korean anime SD chibi style on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, skeptical newbie Protection Paladin tank Undead Paladin (fair peach skin, round white skull cap with black skull eye sockets, silver bob, unconvinced half-lidded golden eyes, white-and-gold paladin cape with neck bow, white-gold tunic and boots) slouches slightly holding a gleaming golden tank kite shield on her left arm and a compact one-handed golden mace in her right hand while grumbling with a tiny baffled sweat drop. On the right, animated veteran Troll Shaman (fair peach skin, sky-blue plush troll hood with TWO dark charcoal hood eyes, red mohawk, pierced hood ears and tiny tusks, mint bob, bright confident emerald eyes, sky-blue tunic, tribal scarf, mini waist totems, brown tattered skirt and black leggings, ZERO spiked tail, ONE wooden totem staff stowed neatly on her back, clean empty hands) leaps sideways waving one finger energetically ready to blow the newbie's mind.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 2,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "트롤 주술사",
+        "언데드 성기사"
+      ],
+      "speaker": "트롤 주술사",
+      "dialogue": "천보 캔슬 매크로 몰라?\n켰다 꺼서 디버프·방가 지워!",
+      "wordless": false,
+      "visual_prompt": "Side-profile full-body head-to-boots (64 percent frame height) veteran tank-secret lecture shot placed left-to-center well inside generous pure #FFFFFF margins on ALL 4 edges leaving the ENTIRE top-right corner completely open pure #FFFFFF for the tooltip card (ONLY tiny self-contained stone floor ovals under boots; NEVER full-width ground strips, walls, doorways, or edge-touching rocks) in delicate thin-ink 2-to-2.5 head Korean anime SD chibi style on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, passionate veteran Troll Shaman (fair peach skin, sky-blue plush troll hood with TWO dark charcoal hood eyes, red mohawk, pierced hood ears and tiny tusks, mint bob, sparkling enthusiastic emerald eyes, sky-blue tunic, tribal scarf, mini waist totems, brown tattered skirt and black leggings, ZERO spiked tail, ONE wooden totem staff stowed neatly on her back, clean empty hands) leans forward in side-profile holding up one pointing index finger while gesturing toward a tiny miniature glowing translucent golden Divine Shield bubble popping cleanly above her other palm, dispersing tiny dark purple debuff smoke wisps into sparkling golden light. In the center-right, attentive newbie Protection Paladin tank Undead Paladin (fair peach skin, round white skull cap with black skull eye sockets, silver bob, widening intrigued golden eyes, white-and-gold paladin cape with neck bow, white-gold tunic and boots) stands holding her gleaming golden tank kite shield on one arm and her compact one-handed golden mace in her other hand leaning in intently.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "천상의 보호막",
+        "wowhead_item_id": null,
+        "quality": "rare",
+        "slot_left": "성기사 스킬",
+        "slot_right": "보기 숨은 생존기",
+        "lines": [
+          "무적 + 모든 디버프 즉시 해제",
+          "비기: 캔슬 매크로 & 무적 중 6초 도발 탱킹"
+        ],
+        "equip_effects": [
+          "경고: 급해서 매크로 연타하면 천보가 0.1초 만에 바로 꺼집니다!"
+        ],
+        "icon_name": "spell_holy_divineintervention",
+        "preferred_corner": "top_right",
+        "target_width": 288
+      }
+    },
+    {
+      "cut_index": 3,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "트롤 주술사",
+        "언데드 성기사"
+      ],
+      "speaker": "트롤 주술사",
+      "dialogue": "천보 도발하면 6초 무적 탱!\n단, 연타하면 바로 꺼져!",
+      "wordless": false,
+      "visual_prompt": "High-angle full-body head-to-boots (66 percent frame height) second-trick revelation and warning shot well inside generous pure #FFFFFF margins on ALL 4 edges (ONLY tiny self-contained stone floor ovals under boots; NEVER full-width ground strips, walls, doorways, or edge-touching rocks) in delicate thin-ink 2-to-2.5 head Korean anime SD chibi style on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, earnest veteran Troll Shaman (fair peach skin, sky-blue plush troll hood with TWO dark charcoal hood eyes, red mohawk, pierced hood ears and tiny tusks, mint bob, serious focused emerald eyes, sky-blue tunic, tribal scarf, mini waist totems, brown tattered skirt and black leggings, ZERO spiked tail, ONE wooden totem staff stowed neatly on her back, clean empty hands) leans forward wagging a warning finger emphatically with small golden exclamation sparkles beside her hood (strictly zero text or punctuation). On the right, thrilled newbie Protection Paladin tank Undead Paladin (fair peach skin, round white skull cap with black skull eye sockets, silver bob, glowing wide amazed golden eyes, white-and-gold paladin cape with neck bow, white-gold tunic and boots) raises her gleaming golden tank kite shield and compact one-handed golden mace excitedly surrounded by bright warm golden epiphany sparkles as she barely hears the warning.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 4,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "언데드 성기사"
+      ],
+      "speaker": null,
+      "dialogue": null,
+      "wordless": true,
+      "visual_prompt": "SINGLE SOLO CHARACTER ONLY — NEVER a turnaround sheet or multiple copies; centered Dutch-tilt big bust-up extreme close-up (76 percent frame height) starry-eyed enlightenment freeze-frame well inside generous pure #FFFFFF margins on ALL 4 edges (NO ground strips, walls, or edge-touching effects) in delicate thin-ink 2-to-2.5 head Korean anime SD chibi style on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. Blissfully enlightened solo Protection Paladin tank Undead Paladin (fair peach skin, round white skull cap with black skull eye sockets, silver bob, huge dazzling starry-eyed sparkling golden SD eyes glowing with four-point anime star highlights, radiant rosy cheeks, awe-struck open smile, white-and-gold paladin cape with neck bow, upper rim of her gleaming golden tank kite shield and hilt of her compact one-handed golden mace peeking neatly beside her shoulders) gleams dead-center framed by compact warm golden starburst rays and floating holy epiphany sparkles tightly encircling only her head well inside generous pure #FFFFFF margins.",
+      "tail_target": "center",
+      "bubble_side": null,
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 5,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "언데드 성기사",
+        "나이트엘프 사제"
+      ],
+      "speaker": "언데드 성기사",
+      "dialogue": "지금이다! 천보 매크로—\n어?! 0.1초 만에 꺼졌어?!",
+      "wordless": false,
+      "visual_prompt": "Over-the-shoulder dynamic combat-panic action full-body head-to-boots (64 percent frame height) accidental bubble-cancel disaster shot well inside generous pure #FFFFFF margins on ALL 4 edges (ONLY tiny self-contained dungeon stone ovals under boots; NEVER full-width ground strips, walls, doorways, or edge-touching rocks) in delicate thin-ink 2-to-2.5 head Korean anime SD chibi style on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, wildly panicked Protection Paladin tank Undead Paladin (fair peach skin, round white skull cap with black skull eye sockets, silver bob, huge terrified shrunk-pupil golden eyes, white-and-gold paladin cape with neck bow, white-gold tunic and boots) lunges awkwardly holding her gleaming golden tank kite shield on her left arm and her compact one-handed golden mace in her right hand as her translucent golden Divine Shield bubble shatters instantaneously into popping sparkles right around her in mid-cast while a chunky cute 2.5-head chibi SD grumpy fiery red dragonkin dungeon boss (plump adorable SD proportions, tiny horns and ember glow, NEVER realistic) looms comically in the center-back winding up a bonk. On the right, horrified healer Night Elf Priest (fair peach skin, lavender half-up hair, gold crescent tiara, pointed elf ears, blown-wide shocked lavender-silver SD eyes, purple gold-trimmed priest robe with short purple skirt, white sleeves and white stockings, waist mini Holy Book and gold Rosary, ZERO angel halo and ZERO wings) grips her gold cross staff with both hands leaping back with huge flying panic sweat drops.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 6,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "나이트엘프 사제",
+        "언데드 성기사"
+      ],
+      "speaker": "나이트엘프 사제",
+      "dialogue": "보기님!! 급해서 연타하면\n천보 바로 꺼진다니까요!!",
+      "wordless": false,
+      "visual_prompt": "Back-view dynamic chaotic healer-rescue action full-body head-to-boots (66 percent frame height) emergency-heal scolding finale well inside generous pure #FFFFFF margins on ALL 4 edges (ONLY tiny self-contained dungeon stone ovals under boots; NEVER full-width ground strips, walls, doorways, or edge-touching rocks) in delicate thin-ink 2-to-2.5 head Korean anime SD chibi style on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, frantically yelling healer Night Elf Priest (fair peach skin, lavender half-up hair, gold crescent tiara, pointed elf ears, wide stressed-out exasperated lavender-silver SD eyes, purple gold-trimmed priest robe with short purple skirt, white sleeves and white stockings, waist mini Holy Book and gold Rosary, ZERO angel halo and ZERO wings) spins back over her shoulder raising her gold cross staff high to channel urgent frantic golden healing sparkles with huge flying sweat drops and a tiny red stress puff near her tiara. On the right, battered dizzy Protection Paladin tank Undead Paladin (fair peach skin, round white skull cap tilted slightly askew with black skull eye sockets, silver bob, dizzy swirling golden spiral eyes, white-and-gold paladin cape with neck bow, white-gold tunic and boots) sits collapsed back on her stone oval amid tiny comedic white dust puffs and fading popped golden bubble sparkles, hugging her gleaming golden tank kite shield and compact one-handed golden mace weakly.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    }
+  ]
+}

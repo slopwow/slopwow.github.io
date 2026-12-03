@@ -1,0 +1,122 @@
+{
+  "episode_number": 88,
+  "source_post_no": "124983",
+  "source_title": "신발 재봉술로 만들려는데 뚤레가 뭐냐",
+  "source_url": "https://gall.dcinside.com/mgallery/board/view/?id=wowforever&no=124983",
+  "subtitle": "물레를 뚤레로 읽고 대도시를 뒤진 재봉사 법사",
+  "cuts": [
+    {
+      "cut_index": 1,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "스카이본 마법사",
+        "노움 도적"
+      ],
+      "speaker": "스카이본 마법사",
+      "dialogue": "재봉 신발 재료 다 모았는데\n왜 제작이 안 눌려?",
+      "wordless": false,
+      "visual_prompt": "High-angle full-body head-to-boots (64 percent frame height) tailoring confusion shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white empty space for bubble (ONLY tiny self-contained stone floor ovals under boots; NEVER full-width ground strips, walls, doorways, or edge-touching rocks) in delicate thin-ink 2-to-2.5 head Korean anime SD chibi style on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, frustrated Skyborne Mage (fair peach skin, sky-blue high side-ponytail, pointed elf ears, star-pupil teal eyes, tilted pointed blue wizard hat with gold band and smiling white cloud-wing badge, blue cloud-trimmed capelet, blue-and-white gold-trimmed mage tunic — NO sailor outfit, dark shorts, white stockings, blue-gold boots, fluffy white Polymorph Sheep charm hanging from belt, ONE blue crystal staff stowed neatly on her back, clean empty hands) crouches beside a tiny neat pile of tied parchment scrolls, plump white silk thread spools, and corked magenta glass dye vials, poking annoyedly at an unrolled blank recipe parchment with puffed cheeks. On the right, curious Gnome Rogue (fair peach skin, bare unadorned blonde twin pigtails with pink-blue tips and ZERO hairpins, green forehead goggles, blue eyes, black chin mask, dark hooded rogue cloak and tunic, green poison-vial belt, brown boots, twin green daggers sheathed neatly at her waist, clean empty hands on her knees) leans in squinting playfully at the materials.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 2,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "스카이본 마법사",
+        "트롤 주술사"
+      ],
+      "speaker": "스카이본 마법사",
+      "dialogue": "근데 뚤레가 대체 뭐야?\n작업대 같은 건가?",
+      "wordless": false,
+      "visual_prompt": "Side-profile full-body head-to-boots (64 percent frame height) misread-recipe question shot placed left-to-center well inside generous pure #FFFFFF margins on ALL 4 edges leaving the entire top-right corner completely empty pure #FFFFFF for tooltip (ONLY tiny self-contained stone floor ovals under boots; NEVER full-width ground strips, walls, doorways, or edge-touching rocks) in delicate thin-ink 2-to-2.5 head Korean anime SD chibi style on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, puzzled Skyborne Mage (fair peach skin, sky-blue high side-ponytail, pointed elf ears, squinting star-pupil teal eyes, tilted pointed blue wizard hat with gold band and smiling white cloud-wing badge, blue cloud-trimmed capelet, blue-and-white gold-trimmed mage tunic — NO sailor outfit, fluffy white Polymorph Sheep charm on belt, ONE blue crystal staff stowed neatly on her back) holds up a rolled blank tailoring recipe parchment very close to her squinting face while gesturing cluelessly with her other clean hand. In the center, bewildered Troll Shaman (fair peach skin, sky-blue plush troll hood with red mohawk, pierced hood ears and tiny white tusks, mint bob, wide confused emerald eyes, brown tribal scarf, sky-blue tunic, mini waist totems, brown tattered skirt, black leggings, ZERO spiked tail, ONE wooden totem staff stowed neatly on her back, clean empty hands) tilts her head deeply in total confusion.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "금박 끌신",
+        "wowhead_item_id": null,
+        "quality": "rare",
+        "slot_left": "발",
+        "slot_right": "천 · 재봉술",
+        "lines": [
+          "필요: 물레",
+          "재료: 마법 두루마리 8, 큰 비단 실타래 4",
+          "자홍색 염료 2"
+        ],
+        "equip_effects": [
+          "참고: 포에버 재봉 캠핑 장비 '물레' (뚤레 아님!)"
+        ],
+        "icon_name": "inv_boots_cloth_05",
+        "preferred_corner": "top_right",
+        "target_width": 288
+      }
+    },
+    {
+      "cut_index": 3,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "트롤 주술사",
+        "스카이본 마법사"
+      ],
+      "speaker": "스카이본 마법사",
+      "dialogue": "빨간 글씨로 필요 뚤레라잖아!\n대도시 다 뒤졌는데 없어!",
+      "wordless": false,
+      "visual_prompt": "Over-the-shoulder dynamic full-body head-to-boots (66 percent frame height) insisting-on-typo shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white empty space for bubble (ONLY tiny self-contained stone floor ovals under boots; NEVER full-width ground strips, walls, doorways, or edge-touching rocks) in delicate thin-ink 2-to-2.5 head Korean anime SD chibi style on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. In the foreground left-side three-quarter back view, Troll Shaman (fair peach skin, sky-blue plush troll hood with red mohawk, pierced hood ears and tiny white tusks, mint bob, squinting suspicious emerald eyes, tribal scarf, sky-blue tunic, mini waist totems, brown tattered skirt, black leggings, ZERO spiked tail, ONE wooden totem staff stowed neatly on her back, clean empty hands) leans forward peering intently at the blank parchment scroll. On the right, exasperated Skyborne Mage (fair peach skin, sky-blue high side-ponytail, pointed elf ears, wide insistent star-pupil teal eyes, tilted pointed blue wizard hat with gold band and smiling white cloud-wing badge, blue cloud-trimmed capelet, blue-and-white gold-trimmed mage tunic — NO sailor outfit, fluffy white Polymorph Sheep charm on belt, ONE blue crystal staff stowed neatly on her back) thrusts the blank tailoring parchment scroll forward with one hand and waves her other clean hand dramatically in exasperated complaint.",
+      "tail_target": "right",
+      "bubble_side": "right",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 4,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "트롤 주술사"
+      ],
+      "speaker": null,
+      "dialogue": null,
+      "wordless": true,
+      "visual_prompt": "SINGLE SOLO CHARACTER — NEVER a turnaround sheet or multiple copies; centered Dutch-tilt big bust-up close-up (78 percent frame height) silent utter-disbelief freeze-frame well inside generous pure #FFFFFF margins on ALL 4 edges (NEVER panel borders, gray washes, text, letters, digits, SFX, or speech bubbles) in delicate thin-ink 2-to-2.5 head Korean anime SD chibi style on a pure #FFFFFF background. Stunned Troll Shaman (fair peach skin, sky-blue plush troll hood with red mohawk, pierced hood ears and tiny white tusks, mint bob, brown tribal scarf, sky-blue tunic, ZERO spiked tail) fills the center with soul-leaving deadpan shock: tiny wide-open stunned emerald eyes, twitching brow, mouth frozen agape, a giant glossy sweat drop on her cheek, one clean empty hand slapping her own forehead in total disbelief as compact blue shock lines radiate tightly around her hood well inside pure #FFFFFF margins.",
+      "tail_target": "center",
+      "bubble_side": null,
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 5,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "트롤 주술사",
+        "스카이본 마법사"
+      ],
+      "speaker": "트롤 주술사",
+      "dialogue": "뚤레가 아니라 물레잖아!!\n돋보기부터 챙겨!",
+      "wordless": false,
+      "visual_prompt": "Low-angle dynamic comedy outburst full-body head-to-boots (66 percent frame height) punchline correction shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white empty space for bubble (ONLY tiny self-contained stone floor ovals under boots; NEVER full-width ground strips, walls, doorways, or edge-touching rocks) in delicate thin-ink 2-to-2.5 head Korean anime SD chibi style on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, roaring Troll Shaman (fair peach skin, sky-blue plush troll hood with red mohawk, pierced hood ears and tiny white tusks, mint bob, fiery wide emerald eyes, tribal scarf, sky-blue tunic, mini waist totems, brown tattered skirt, black leggings, ZERO spiked tail, ONE wooden totem staff stowed neatly on her back) lunges forward waving a cute chunky antique brass magnifying glass in one hand and pointing emphatically with the other. On the right, flustered Skyborne Mage (fair peach skin, sky-blue high side-ponytail, pointed elf ears, huge shocked star-pupil teal eyes, tilted pointed blue wizard hat with gold band and smiling white cloud-wing badge popping slightly up off her head in surprise, blue cloud-trimmed capelet, blue-and-white gold-trimmed mage tunic — NO sailor outfit, fluffy white Polymorph Sheep charm on belt, ONE blue crystal staff stowed neatly on her back, clean empty hands raised in recoil) stumbles backward blushing furiously.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 6,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "스카이본 마법사",
+        "노움 도적"
+      ],
+      "speaker": "스카이본 마법사",
+      "dialogue": "아… 물레였네, 민망해…\n경매장서 사야지…",
+      "wordless": false,
+      "visual_prompt": "Three-quarter comedic finale full-body head-to-boots (64 percent frame height) spinning-wheel reveal shot well inside generous pure #FFFFFF margins on ALL 4 edges with generous pure #FFFFFF bubble space at top-left (ONLY tiny self-contained stone floor ovals under boots and the spinning wheel; NEVER full-width ground strips, walls, doorways, or edge-touching rocks) in delicate thin-ink 2-to-2.5 head Korean anime SD chibi style on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left in back-view, embarrassed Skyborne Mage (fair peach skin, sky-blue high side-ponytail, pointed elf ears, shy blushing cheeks and sheepish star-pupil teal eyes, tilted pointed blue wizard hat with gold band and smiling white cloud-wing badge, blue cloud-trimmed capelet, blue-and-white gold-trimmed mage tunic — NO sailor outfit, fluffy white Polymorph Sheep charm on belt, ONE blue crystal staff stowed neatly on her back, clean empty hands) walks slightly away looking back over her shoulder covering her bright red cheek with one hand. In the center sits a cute compact 2.5-head chibi medieval wooden spinning wheel with wooden spoked wheel, spindle, and fluffy white wool tuft resting neatly on a tiny floor oval. On the right facing FRONT three-quarter toward the Mage (CHEST AND FACE BOTH FACING FORWARD-LEFT, NEVER backwards torso or twisted neck), cheeky grinning Gnome Rogue (fair peach skin, bare unadorned blonde twin pigtails with pink-blue tips and ZERO hairpins, green forehead goggles, sparkling blue eyes, black chin mask, dark hooded rogue cloak open in front showing brown tunic with diagonal leather chest strap and green poison-vial belt, brown boots, twin green daggers tucked behind her waist out of sight, clean empty hands spread proudly toward the spinning wheel) presents the spinning wheel with a smug grin.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    }
+  ]
+}

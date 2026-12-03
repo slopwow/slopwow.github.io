@@ -1,0 +1,121 @@
+{
+  "episode_number": 99,
+  "source_post_no": "135276",
+  "source_title": "인간 혐오가 걸리는 게임이다....",
+  "source_url": "https://gall.dcinside.com/mgallery/board/view/?id=wowforever&no=135276",
+  "subtitle": "와우는 꿀잼인데 2골짜리 천템 15골에 파는 파티원",
+  "cuts": [
+    {
+      "cut_index": 1,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "나이트엘프 사제",
+        "트롤 주술사"
+      ],
+      "speaker": "나이트엘프 사제",
+      "dialogue": "와우 진짜 명성대로 꿀잼인데…\n시간 가는 줄 모르겠어!",
+      "wordless": false,
+      "visual_prompt": "Low-angle full-body head-to-boots (66 percent frame height) enchanted first-time WoW newbie dungeon shot well inside generous pure #FFFFFF margins on ALL 4 edges (ONLY tiny self-contained stone floor ovals under boots; NEVER full-width ground strips, walls, doorways, or edge-touching rocks) in delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, starry-eyed rookie Night Elf Priest (fair peach skin, lavender half-up hair, gold crescent tiara, pointed elf ears, huge sparkling joyful lavender-silver SD eyes with rosy cheeks, purple gold-trimmed priest robe with short purple skirt, white sleeves and white stockings, waist mini Holy Book and gold Rosary, STRICTLY ZERO angel halo and STRICTLY ZERO wings, ONE gold cross staff stowed neatly on her back, clean empty hands clasped happily near her chest) bounces lightly surrounded by bright pastel starlight sparkles in pure newbie delight. On the right, cheerful veteran Troll Shaman (fair peach skin, sky-blue plush troll hood with TWO dark charcoal hood eyes, red mohawk, pierced hood ears and tiny tusks, mint bob, warm amused emerald SD eyes, sky-blue tunic, tribal scarf, mini waist totems, brown tattered skirt and black leggings, STRICTLY ZERO spiked tail, ONE wooden totem staff stowed neatly on her back, clean empty hands) gives a friendly welcoming thumbs-up.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 2,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "노움 도적",
+        "나이트엘프 사제"
+      ],
+      "speaker": "노움 도적",
+      "dialogue": "못 입는 천템이지만 입찰함!\n필요하면 15골에 사 갈래?",
+      "wordless": false,
+      "visual_prompt": "Side-profile full-body head-to-boots (64 percent frame height) shameless loot-resale trade offer shot placed left-to-center well inside generous pure #FFFFFF margins on ALL 4 edges leaving the ENTIRE top-right corner completely open pure #FFFFFF for the tooltip card (ONLY tiny self-contained stone floor ovals under boots; NEVER full-width ground strips, walls, doorways, or edge-touching rocks) in delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, brazenly grinning Gnome Rogue (fair peach skin, round human ears, bare unadorned blonde twin pigtails with pink and blue tips and STRICTLY ZERO hairpins, green forehead goggles, sly scheming bright blue SD eyes, black chin mask pulled below a cheeky smirk, dark hooded rogue cloak, brown leather tunic, poison-vial belt, EXACTLY TWO green daggers sheathed neatly at her waist) leans forward in side-profile dangling a folded glowing purple-and-gold caster cloth cowl in one hand and a chunky 6-sided white-and-gold loot die with round dot pips only (strictly no digits) plus a plump tied brown leather coin pouch bursting with gleaming blank round gold coins in her other hand. In the center-right, stunned newbie Night Elf Priest (fair peach skin, lavender half-up hair, gold crescent tiara, pointed elf ears, wide shocked lavender-silver SD eyes, purple gold-trimmed priest robe with short purple skirt, white sleeves and white stockings, waist mini Holy Book and gold Rosary, STRICTLY ZERO angel halo and STRICTLY ZERO wings, ONE gold cross staff stowed neatly on her back, clean empty hands raised in bewildered freeze) recoils back with flying cold sweat drops.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "파티원 거래 창",
+        "wowhead_item_id": null,
+        "quality": "rare",
+        "slot_left": "던전 전리품",
+        "slot_right": "상점가 2골드",
+        "lines": [
+          "내 직업 장비 아닌데 일단 입찰로 획득",
+          "제시 가격: 파티원 특가(?) 15골드"
+        ],
+        "equip_effects": [
+          "부작용: 뉴비에게 즉각적인 인간 혐오 디버프를 부여합니다."
+        ],
+        "icon_name": "inv_misc_coin_02",
+        "preferred_corner": "top_right",
+        "target_width": 288
+      }
+    },
+    {
+      "cut_index": 3,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "나이트엘프 사제",
+        "노움 도적"
+      ],
+      "speaker": "나이트엘프 사제",
+      "dialogue": "안 쓰는 장비면 양보하시지…\n파티원한테 그걸 파세요?!",
+      "wordless": false,
+      "visual_prompt": "High-angle dynamic confrontation full-body head-to-boots (66 percent frame height) newbie-vs-profiteer loot dispute shot well inside generous pure #FFFFFF margins on ALL 4 edges (ONLY tiny self-contained stone floor ovals under boots; NEVER full-width ground strips, walls, doorways, or edge-touching rocks) in delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, distressed indignant Night Elf Priest (fair peach skin, lavender half-up hair, gold crescent tiara, pointed elf ears, wide tear-brimmed disbelieving lavender-silver SD eyes, purple gold-trimmed priest robe with short purple skirt, white sleeves and white stockings, waist mini Holy Book and gold Rosary, STRICTLY ZERO angel halo and STRICTLY ZERO wings, ONE gold cross staff stowed neatly on her back) leans forward pleadingly holding just two tiny gleaming blank gold coins in one palm while gesturing incredulously toward the cloth item with her other clean empty hand. On the right, shamelessly unbothered Gnome Rogue (fair peach skin, round human ears, bare unadorned blonde twin pigtails with pink and blue tips and STRICTLY ZERO hairpins, green forehead goggles, smug half-lidded bright blue SD eyes, black chin mask, dark hooded rogue cloak, brown leather tunic, poison-vial belt, EXACTLY TWO green daggers sheathed neatly at her waist) casually hugs the folded glowing purple cloth caster cowl under one arm while impatiently holding out her open greedy palm expecting a huge pile of gold.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 4,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "나이트엘프 사제"
+      ],
+      "speaker": null,
+      "dialogue": null,
+      "wordless": true,
+      "visual_prompt": "SINGLE SOLO CHARACTER — NEVER a turnaround sheet or multiple copies; centered Dutch-tilt big bust-up extreme close-up (74 percent frame height) soul-drained dumbfounded freeze-frame well inside generous pure #FFFFFF margins on ALL 4 edges (NO ground strips, walls, or edge-touching props) in delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. Utterly disillusioned Night Elf Priest (fair peach skin with pale blue comic shock shadow across upper forehead, lavender half-up hair, gold crescent tiara, pointed elf ears, hollow lifeless white-ringed shocked lavender-silver SD eyes, mouth dropped slightly open in silent existential dread, purple gold-trimmed priest robe, white sleeves, STRICTLY ZERO angel halo and STRICTLY ZERO wings, top tip of her ONE gold cross staff peeking neatly behind her shoulder, clean empty hands hanging limp) freezes dead-center with compact pale-blue vertical gloom lines tightly framing only her head and one tiny translucent comic soul wisp drifting upward just above her tiara well inside generous pure #FFFFFF margins.",
+      "tail_target": "center",
+      "bubble_side": null,
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 5,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "트롤 주술사",
+        "노움 도적"
+      ],
+      "speaker": "트롤 주술사",
+      "dialogue": "상점가 2골짜릴 15골에 판다고?\n진짜 쌩양아치네!",
+      "wordless": false,
+      "visual_prompt": "Over-the-shoulder disgusted callout full-body head-to-boots (66 percent frame height) shameless-scalper scolding shot well inside generous pure #FFFFFF margins on ALL 4 edges (ONLY tiny self-contained stone floor ovals under boots; NEVER full-width ground strips, walls, doorways, or edge-touching rocks) in delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, outraged Troll Shaman (fair peach skin, sky-blue plush troll hood with TWO dark charcoal hood eyes, red mohawk, pierced hood ears and tiny tusks, mint bob, fierce glaring emerald SD eyes, sky-blue tunic, tribal scarf, mini waist totems, brown tattered skirt and black leggings, STRICTLY ZERO spiked tail, ONE wooden totem staff stowed neatly on her back, clean empty hands) shakes her head fiercely crossing one hand on her hip while pointing accusingly at the Rogue with compact red comic anger marks near her hood. On the right, shamelessly thick-skinned Gnome Rogue (fair peach skin, round human ears, bare unadorned blonde twin pigtails with pink and blue tips and STRICTLY ZERO hairpins, green forehead goggles, carefree squinting bright blue SD eyes, black chin mask, dark hooded rogue cloak, brown leather tunic, poison-vial belt, EXACTLY TWO green daggers sheathed neatly at her waist) shrugs nonchalantly looking away whistling while still clutching the folded glowing purple cloth cowl and a plump brown leather gold pouch.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 6,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "나이트엘프 사제",
+        "트롤 주술사"
+      ],
+      "speaker": "나이트엘프 사제",
+      "dialogue": "게임은 죄가 없는데…\n이번 파티는 제발 정상인이겠죠?",
+      "wordless": false,
+      "visual_prompt": "Three-quarter dynamic walking full-body head-to-boots (64 percent frame height) nervous next-dungeon queue finale well inside generous pure #FFFFFF margins on ALL 4 edges (ONLY tiny self-contained stone floor ovals under boots; NEVER full-width ground strips, walls, doorways, or edge-touching rocks) in delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, anxious sighing Night Elf Priest (fair peach skin, lavender half-up hair, gold crescent tiara, pointed elf ears, weary nervous lavender-silver SD eyes with slight anxious sweat drops, purple gold-trimmed priest robe with short purple skirt, white sleeves and white stockings, waist mini Holy Book and gold Rosary, STRICTLY ZERO angel halo and STRICTLY ZERO wings, ONE gold cross staff stowed neatly on her back, clean empty hands clasped tightly together in a nervous prayer) is tiptoeing cautiously forward in a natural front-three-quarter stride toward the next dungeon. On the right, supportive sympathetic Troll Shaman (fair peach skin, sky-blue plush troll hood with TWO dark charcoal hood eyes, red mohawk, pierced hood ears and tiny tusks, mint bob, wry empathetic emerald SD eyes, sky-blue tunic, tribal scarf, mini waist totems, brown tattered skirt and black leggings, STRICTLY ZERO spiked tail, ONE wooden totem staff stowed neatly on her back, clean empty hands) walks gently alongside her in a natural front-three-quarter stride patting the Priest's shoulder reassuringly with a nervous little sweat drop of her own.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    }
+  ]
+}

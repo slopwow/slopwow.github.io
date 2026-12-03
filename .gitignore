@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Secrets & local overrides
+.env
+.env.*
+!.env.example
+
+# Generated raw cuts, local caches, logs & editor artifacts
+data/raw_cuts/
+data/cache/
+data/logs/
+*.log
+logs/
+*.tmp
+*.bak
+*.orig
+*.swp
+.coverage
+htmlcov/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
