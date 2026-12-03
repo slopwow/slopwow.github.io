@@ -64,8 +64,8 @@ def build_cut_image_prompt(
     lore_hints = build_cut_visual_lore_hints(cut.visual_prompt, cut.characters)
 
     ref_lines = [
-        "- Ref 1 (`diorama_style_ref.jpg`): STYLE ONLY — cute plump 2-to-2.5 head round soft SD chibi, "
-        "thin crisp ink, 2-tier cel shading, lively gag faces, pure #FFFFFF. DO NOT copy Ref 1's characters!"
+        "- Ref 1 (`style_master_ep077.jpg` / `diorama_style_ref.jpg`): STYLE ONLY — cute plump 2-to-2.5 head round soft SD chibi, "
+        "thin crisp ink, clean 2-tier cel shading, simple cute anime dot nose, ZERO semi-realistic shading, lively gag faces, pure #FFFFFF. DO NOT copy Ref 1's characters!"
     ]
     next_idx = 2
     if attached_turnarounds:

@@ -479,3 +479,93 @@ def test_paid_api_hard_lock_blocks_unapproved_calls(
         artist.generate_cut_image(cut, tmp_path / "blocked.png", settings=settings)
     with pytest.raises(RuntimeError, match="SLOPTOON_ALLOW_PAID_API=1"):
         writer.generate_episode_script(_sample_post(), episode_number=99, settings=settings)
+
+
+def test_dwarf_hunter_beard_gate_and_ref_composer_combo_sheet(tmp_path: Path) -> None:
+    from PIL import Image
+    from wow_sloptoon.models import EpisodeScript
+    from wow_sloptoon.ref_composer import build_cut_cast_ref_sheet
+
+    # 1. audit_script_quality rejects affirmative beard / chin braid on Dwarf Hunter
+    post = _sample_post()
+    bad_cuts = [
+        ComicCut(
+            cut_index=1,
+            layout_slot="top",
+            aspect_ratio="4:3",
+            characters=["드워프 사냥꾼", "노움 도적"],
+            speaker="드워프 사냥꾼",
+            dialogue="경매장 옷감 시세 체크해 볼까?",
+            tail_target="left",
+            wordless=False,
+            visual_prompt="Low-angle shot of Dwarf Hunter with thick ginger pigtails and ginger chin braid.",
+        ),
+        ComicCut(
+            cut_index=2,
+            layout_slot="bottom",
+            aspect_ratio="16:9",
+            characters=["노움 도적"],
+            speaker="노움 도적",
+            dialogue="어라 수상한 매물이네!",
+            tail_target="left",
+            wordless=False,
+            visual_prompt="Side-profile shot of Gnome Rogue inspecting cloth.",
+        ),
+        ComicCut(
+            cut_index=3,
+            layout_slot="top",
+            aspect_ratio="4:3",
+            characters=["드워프 사냥꾼"],
+            speaker=None,
+            dialogue=None,
+            tail_target="center",
+            wordless=True,
+            visual_prompt="Dutch-tilt extreme close-up of Dwarf Hunter (clean smooth beardless girl chin, strictly zero beard, never a 3rd chin braid).",
+        ),
+        ComicCut(
+            cut_index=4,
+            layout_slot="bottom",
+            aspect_ratio="16:9",
+            characters=["노움 도적"],
+            speaker="노움 도적",
+            dialogue="깔끔하게 정리 완료!",
+            tail_target="left",
+            wordless=False,
+            visual_prompt="Back-view walk-off of Gnome Rogue smiling.",
+        ),
+    ]
+    bad_script = EpisodeScript(
+        episode_number=999,
+        source_post_no=post.post_no,
+        source_title=post.title,
+        source_url=post.url,
+        subtitle="수염 게이트 테스트",
+        cuts=bad_cuts,
+    )
+    bad_rep = writer.audit_script_quality(bad_script)
+    assert bad_rep["passed"] is False
+    assert any("beard" in err.lower() for err in bad_rep["errors"])
+
+    # Negated beardless guard passes cleanly
+    clean_cuts = list(bad_cuts)
+    clean_cuts[0] = bad_cuts[0].model_copy(
+        update={
+            "visual_prompt": "Low-angle shot of Dwarf Hunter (clean smooth beardless chin, strictly zero beard, never a 3rd chin braid)."
+        }
+    )
+    clean_script = bad_script.model_copy(update={"cuts": clean_cuts})
+    clean_rep = writer.audit_script_quality(clean_script)
+    assert clean_rep["passed"] is True
+    assert not clean_rep["errors"]
+
+    # 2. ref_composer packs 2 owners + 2 fixed companions into ONE pure-white board
+    settings = load_settings(PROJECT_ROOT)
+    out = build_cut_cast_ref_sheet(
+        ["인간 흑마법사", "드워프 사냥꾼"],
+        settings.turnarounds_dir,
+        tmp_path / "combo_ref.jpg",
+    )
+    assert out is not None and out.exists()
+    with Image.open(out) as im:
+        assert im.size[0] > im.size[1]
+        assert im.getpixel((0, 0)) == (255, 255, 255)
