@@ -150,6 +150,8 @@ def test_cast_bible_route_a_sd_invariants_and_single_warlock_voidwalker() -> Non
     hunter = CAST_BY_ID["dwarf_hunter"]
     assert hunter.companion_id == "hunter_bear"
     assert hunter.companion_name == "아기 곰"
+    assert "beardless" in hunter.appearance_anchor.lower()
+    assert "zero beard" in hunter.appearance_anchor.lower()
     assert "baby bear" in hunter.companion_anchor.lower()
 
     # Optional fields default cleanly on CastMember

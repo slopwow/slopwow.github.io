@@ -140,7 +140,8 @@ CAST_BIBLE: tuple[CastMember, ...] = (
         personality="파티가 난장판이 되어도 한 발짝 떨어져 느긋하게 구경하다가 전리품엔 진심이고 위기엔 죽척하는 사냥꾼.",
         speech_style="여유롭고 능청스러운 구어체, 상황 관전 멘트와 뻔뻔한 입찰 논리.",
         appearance_anchor=(
-            f"{_SD_PREFIX}green fur-trimmed ranger hood & short cape, thick ginger braided pigtails, "
+            f"{_SD_PREFIX}clean smooth beardless girl chin (ZERO beard, ZERO facial hair, NEVER a 3rd chin braid), "
+            "green fur-trimmed ranger hood & short cape, ONLY TWO thick ginger braided pigtails, "
             "amber eyes, brown fur-trimmed leather coat & boots."
         ),
         default_prop="Back-slung blunderbuss rifle.",

@@ -144,6 +144,10 @@ _TWO_HAND_HOLD_RE = re.compile(
     r"\b(?:two-handed|2h|greataxe|greatsword|battle\s*axe|warhammer)\b",
     re.IGNORECASE,
 )
+_DWARF_BEARD_RE = re.compile(
+    r"\b(?:beard|bearded|chin\s+braid|braided\s+beard|goatee|mustache|facial\s+hair)\b",
+    re.IGNORECASE,
+)
 _VISUAL_TRAP_PATTERNS: tuple[tuple[str, str], ...] = (
     (r"\b(?:juice\s*(?:box|carton)|tetra\s*pak|plastic\s*straw|soda\s*can)\b", "modern drink packaging"),
     (r"\b(?:prison\s*chains?|iron\s*shackles?|handcuffs?)\b", "literal prison chains"),
@@ -162,11 +166,11 @@ _CAMERA_ANGLE_TAGS: tuple[tuple[str, str], ...] = (
 
 def _is_negated_match(text: str, match_start: int) -> bool:
     """Return True if a matched phrase in `text` is explicitly negated (e.g., 'NOT a juice box')."""
-    prefix = text[max(0, match_start - 36) : match_start].lower().strip()
+    prefix = text[max(0, match_start - 48) : match_start].lower().strip()
     return bool(
         re.search(
-            r"\b(?:no|not|never|zero|without|avoid|instead\s+of)"
-            r"(?:\s+(?:a|an|any|literal|modern|real|paper|metal|red|plush))*$",
+            r"\b(?:no|not|never|zero|without|avoid|instead\s+of|strictly\s+zero)"
+            r"(?:\s+(?:a|an|any|literal|modern|real|paper|metal|red|plush|3rd|third|middle|center|central|extra|orange|ginger|braided|dwarven|dwarf|hair|or|and|,))*$",
             prefix,
         )
     )
@@ -364,6 +368,15 @@ def audit_script_quality(
         resolved_cut_members = [
             m for m in (resolve_cast_member(c) for c in cut.characters) if m is not None
         ]
+        if any(m.id == "dwarf_hunter" for m in resolved_cut_members):
+            for match in _DWARF_BEARD_RE.finditer(vp):
+                if not _is_negated_match(vp, match.start()):
+                    visual_prompt_clean = False
+                    errors.append(
+                        f"Dwarf Hunter beard violation in {loc}: prompt requests facial hair ('{match.group(0)}') "
+                        "— Dwarf Hunter must have a clean smooth beardless chin with ONLY TWO side braids."
+                    )
+                    break
         has_tank_class = any(m.id in {"orc_warrior", "undead_paladin"} for m in resolved_cut_members)
         if has_tank_class:
             combined_cut_lower = f"{dlg} {vp}".lower()
