@@ -1,0 +1,21 @@
+{
+  "episode_id": "ep110",
+  "episode_number": 110,
+  "title": "게임에 씨발 왤캐 뻔뻔한새끼들이 많지",
+  "subtitle": "지하감옥 풀파 모이자마자 저습지 퀘 받으러 간다는 뻔뻔 딜러",
+  "source_post_no": "138538",
+  "source_url": "https://gall.dcinside.com/mgallery/board/view/?id=wowforever&no=138538",
+  "created_at": "2026-12-03T10:04:41+09:00",
+  "cut_count": 6,
+  "cast_used": [
+    "인간 흑마법사",
+    "드워프 사냥꾼"
+  ],
+  "full_image_rel": "data/episodes/ep110/episode_full.jpg",
+  "thumb_image_rel": "data/episodes/ep110/thumb.jpg",
+  "page_images_rel": [
+    "data/episodes/ep110/page_1.png",
+    "data/episodes/ep110/page_2.png",
+    "data/episodes/ep110/page_3.png"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "episode_id": "ep105",
+  "episode_number": 105,
+  "title": "중국 와우엔 재밌는 애드온이 있었네",
+  "subtitle": "머리 위 닌자 점수 띄우는 애드온, 막히자 이름만 바꿔 부활",
+  "source_post_no": "93765",
+  "source_url": "https://gall.dcinside.com/mgallery/board/view/?id=wowforever&no=93765",
+  "created_at": "2026-12-03T09:57:56+09:00",
+  "cut_count": 6,
+  "cast_used": [
+    "트롤 주술사",
+    "스카이본 마법사",
+    "언데드 성기사"
+  ],
+  "full_image_rel": "data/episodes/ep105/episode_full.jpg",
+  "thumb_image_rel": "data/episodes/ep105/thumb.jpg",
+  "page_images_rel": [
+    "data/episodes/ep105/page_1.png",
+    "data/episodes/ep105/page_2.png",
+    "data/episodes/ep105/page_3.png"
+  ]
+}
