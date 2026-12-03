@@ -1,0 +1,21 @@
+{
+  "episode_id": "ep117",
+  "episode_number": 117,
+  "title": "엘윈숲 어제밤 상황",
+  "subtitle": "해골마 탄 고렙 언데드 기사에게 돌격했다 전멸한 8렙 노움들",
+  "source_post_no": "89855",
+  "source_url": "https://gall.dcinside.com/mgallery/board/view/?id=wowforever&no=89855",
+  "created_at": "2026-12-03T17:39:25+09:00",
+  "cut_count": 6,
+  "cast_used": [
+    "언데드 성기사",
+    "노움 도적"
+  ],
+  "full_image_rel": "data/episodes/ep117/episode_full.jpg",
+  "thumb_image_rel": "data/episodes/ep117/thumb.jpg",
+  "page_images_rel": [
+    "data/episodes/ep117/page_1.png",
+    "data/episodes/ep117/page_2.png",
+    "data/episodes/ep117/page_3.png"
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "episode_number": 117,
+  "source_post_no": "89855",
+  "source_title": "엘윈숲 어제밤 상황",
+  "source_url": "https://gall.dcinside.com/mgallery/board/view/?id=wowforever&no=89855",
+  "subtitle": "해골마 탄 고렙 언데드 기사에게 돌격했다 전멸한 8렙 노움들",
+  "cuts": [
+    {
+      "cut_index": 1,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "언데드 성기사"
+      ],
+      "speaker": "언데드 성기사",
+      "dialogue": "엘윈숲 밤 공기 조용하네~\n구경만 좀 하다 가야지.",
+      "wordless": false,
+      "visual_prompt": "Low-angle full-body mounted sightseeing shot (64 percent frame height) peaceful-night-ride opening well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white open space for bubble (ONLY a tiny self-contained soft mossy-dirt trail oval directly under the steed's hooves; NEVER full-width ground strips, night-blue skies, forest walls, or edge-touching trees) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left-to-center, seated relaxed and upright as the clearly tallest silhouette in the left half, sleepy mellow Undead Paladin (fair peach skin, round white skull cap with black skull eye sockets, silver bob, half-lidded serene tired golden SD eyes, tiny peaceful smile, white-and-gold paladin cape with neck bow, white-gold tunic and boots, ONE golden warhammer stowed neatly on her back, clean empty hands holding the reins loosely) rides calmly astride an adorable plump 2.5-head chibi SD Undead skeletal pony mount (cute glossy big round glowing pale-blue eyes, stylized smooth rounded cream-white bone barding with cozy purple cloth saddle — STRICTLY 2D thin-ink cute anime SD chibi style, NEVER scary or realistic) trotting peacefully along.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 2,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "노움 도적",
+        "언데드 성기사"
+      ],
+      "speaker": "노움 도적",
+      "dialogue": "야!! 엘윈숲에 호드 침입자다!!\n8렙 노움 특공대, 전원 돌격!!",
+      "wordless": false,
+      "visual_prompt": "Side-profile dynamic rallying-charge full-body head-to-boots (62 percent frame height) fearless-level-8-gnome-rally shot placed left-to-center well inside generous pure #FFFFFF margins on ALL 4 edges leaving the ENTIRE top-right corner completely open pure #FFFFFF for the tooltip card (ONLY tiny self-contained grass-and-dirt ovals directly under boots and hooves; NEVER full-width ground strips, trees, walls, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, leaping valiantly forward in side-profile tallest as the clearly highest silhouette in the left half, wildly hyped fearless level-8 Gnome Rogue (fair peach skin, round human ears, bare unadorned blonde twin pigtails with pink and blue tips fluttering heroically and STRICTLY ZERO hairpins, green forehead goggles, blazing overconfident starry bright blue SD eyes, black chin mask pulled below a fierce battle-cry grin, dark hooded rogue cloak, brown leather tunic, green poison-vial belt, brown boots, pointing forward heroically holding ONE compact green starter dagger) charges bravely ahead while three tiny extra 2.5-head chibi SD starter-gear gnomes (adorable pint-sized chibi silhouettes wearing tiny beginner linen tunics and waving tiny wooden sticks, STRICTLY 2D thin-ink anime SD chibi style) scramble loyally right at her heels. Lower in the center-right (strictly keeping the entire top-right quadrant completely empty pure #FFFFFF), calmly blinking sideways atop her cute plump 2.5-head chibi SD skeletal pony mount, utterly unbothered Undead Paladin (fair peach skin, round white skull cap with black skull eye sockets, silver bob, drowsy surprised blinking golden SD eyes, white-and-gold paladin cape with neck bow, white-gold tunic and boots, ONE golden warhammer stowed neatly on her back) watches the pint-sized charge approaching.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "해골 군마 고삐",
+        "wowhead_item_id": null,
+        "quality": "epic",
+        "slot_left": "탈것",
+        "slot_right": "언데드 전용",
+        "lines": [
+          "요구 레벨 60 (8렙 시점: 붉은 ?? 해골 표시)",
+          "사용 효과: 매우 빠른 해골 군마를 소환합니다."
+        ],
+        "equip_effects": [
+          "현장 참고: 8렙 노움 4명이 달려들어도 공격 전부 빗나감 후 신성화 1틱에 전멸합니다."
+        ],
+        "icon_name": "ability_mount_undeadhorse",
+        "preferred_corner": "top_right",
+        "target_width": 288
+      }
+    },
+    {
+      "cut_index": 3,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "노움 도적",
+        "언데드 성기사"
+      ],
+      "speaker": "노움 도적",
+      "dialogue": "얼라이언스를 위하여!! 받아라!\n어… 왜 전부 '빗나감'만 떠?!",
+      "wordless": false,
+      "visual_prompt": "High-angle dynamic comedic-bonking action full-body head-to-boots (64 percent frame height) futile-low-level-whiffing shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white open space for bubble (ONLY tiny self-contained grass-and-dirt ovals under boots and hooves; NEVER full-width ground strips, walls, trees, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, hopping wildly mid-swing as the clearly highest silhouette in the left half, frantically bewildered level-8 Gnome Rogue (fair peach skin, round human ears, bare unadorned blonde twin pigtails with pink and blue tips bouncing wildly and STRICTLY ZERO hairpins, green forehead goggles, wide panicked confused bright blue SD eyes with flying sweat drops, black chin mask, dark hooded rogue cloak, brown leather tunic, green poison-vial belt, brown boots) swings her compact green dagger furiously only for comical tiny white whiff-air puff circles (strictly zero text, words, or letters) to bounce harmlessly off Paladin's golden shin armor while tiny extra chibi starter gnomes poke uselessly around the pony's ankles. On the right, sitting completely unscathed atop her cute plump 2.5-head chibi SD skeletal pony mount (which blinks patiently with an unbothered cute expression), deadpan Undead Paladin (fair peach skin, round white skull cap with black skull eye sockets, silver bob, totally unimpressed half-lidded golden SD eyes, white-and-gold paladin cape with neck bow, white-gold tunic and boots, ONE golden warhammer stowed neatly on her back, clean empty chin resting lazily on one palm) feels zero damage at all.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 4,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "언데드 성기사"
+      ],
+      "speaker": null,
+      "dialogue": null,
+      "wordless": true,
+      "visual_prompt": "SINGLE SOLO CHARACTER ONLY — NEVER a turnaround sheet or multiple copies; strictly solo Undead Paladin with NO mount and NO gnomes in this cut; centered Dutch-tilt big bust-up extreme close-up (76 percent frame height) exhausted-sighing-one-tap-consecration freeze-frame well inside generous pure #FFFFFF margins on ALL 4 edges (NO ground strips, NO walls, NO edge-touching effects) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. Mildly exasperated deadpan solo Undead Paladin (fair peach skin, round white skull cap with black skull eye sockets, silver bob, deeply tired half-lidded sighing golden SD eyes glancing calmly downward, weary sigh puff from her slightly parted lips, white-and-gold paladin cape collar with neck bow, top head of her ONE golden warhammer peeking neatly behind her shoulder) casually raises just one clean empty glowing-gold fingertip dead-center sparked tightly by compact warm golden Holy Consecration light-rune sparkles well inside generous pure #FFFFFF margins.",
+      "tail_target": "center",
+      "bubble_side": null,
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 5,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "언데드 성기사",
+        "노움 도적"
+      ],
+      "speaker": "언데드 성기사",
+      "dialogue": "가만히 구경만 했는데\n왜 8렙들이 단체로 달려드냐…",
+      "wordless": false,
+      "visual_prompt": "Over-the-shoulder dynamic comedic-wipe aftermath full-body head-to-boots (64 percent frame height) single-holy-glow-knockout shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white open space for bubble (ONLY tiny self-contained grass-and-dirt ovals under boots and hooves glowing faintly with one compact golden Consecration ring directly around Paladin's mount; NEVER full-width ground strips, walls, trees, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, perched highest atop her cute plump 2.5-head chibi SD skeletal pony mount as the clearly tallest silhouette in the left half, bemused sighing Undead Paladin (fair peach skin, round white skull cap with black skull eye sockets, silver bob, weary half-lidded golden SD eyes with a single tiny baffled sweat drop, white-and-gold paladin cape with neck bow, white-gold tunic and boots, ONE golden warhammer stowed neatly on her back, clean empty hands resting lazily on the saddle) looks down in mild confusion at the instant wipe. On the right, tumbled dramatically onto the grass oval amid tiny fading golden holy sparkles and comical cartoon white dust puffs, knocked-out Gnome Rogue (fair peach skin, round human ears, bare unadorned blonde twin pigtails with pink and blue tips splayed out and STRICTLY ZERO hairpins, green forehead goggles slightly askew, dizzy spiral knockout bright blue SD eyes, black chin mask, dark hooded rogue cloak, brown leather tunic, green poison-vial belt, brown boots, EXACTLY TWO green daggers sheathed neatly at her waist) and two tiny extra chibi starter gnomes lie dramatically sprawled with tiny cute comic spirit wisps floating upward.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 6,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "노움 도적",
+        "언데드 성기사"
+      ],
+      "speaker": "노움 도적",
+      "dialogue": "무모했지만 후회는 없다…\n다음엔 10렙 찍고 다시 온다…",
+      "wordless": false,
+      "visual_prompt": "Back-view three-quarter heroic-defeat finale full-body head-to-boots (64 percent frame height) zero-regrets-sprawled-gnome punchline shot well inside generous pure #FFFFFF margins on ALL 4 edges with generous pure #FFFFFF bubble space at top-left (ONLY tiny self-contained grass-and-dirt floor ovals under Rogue and the departing skeletal pony; NEVER full-width ground strips, trees, walls, or edge-touching props) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, propped weakly up on one elbow while raising a shaking heroic thumbs-up tallest as the clearly highest silhouette in the left half, hilariously proud knocked-out Gnome Rogue (fair peach skin, round human ears, bare unadorned blonde twin pigtails with pink and blue tips disheveled and STRICTLY ZERO hairpins, green forehead goggles crooked, sparkly teary-yet-undaunted bright blue SD eyes, proud triumphant tiny smile, dark hooded rogue cloak, brown leather tunic, green poison-vial belt, brown boots, EXACTLY TWO green daggers sheathed neatly at her waist) refuses to admit defeat while a tiny translucent comic spirit wisp hovers cutely right above her pigtails. Farther on the right riding calmly away in peaceful back-view atop her adorable plump 2.5-head chibi SD skeletal pony mount, utterly unbothered Undead Paladin (fair peach skin, round white skull cap with black skull eye sockets, silver bob, white-and-gold paladin cape with neck bow flowing gently, white-gold tunic and boots, ONE golden warhammer stowed neatly on her back, clean empty hand giving a lazy sleepy farewell wave) trots peacefully back into the night.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    }
+  ]
+}
