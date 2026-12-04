@@ -1,11 +1,14 @@
-"""Dynamic cast+companion reference board builder for 3-Ref Style Lock image generation.
+"""Dynamic cast+companion reference board builder for Dual-Master 3-Ref Style Lock.
 
-Solves the `ImagePaths` 3-image ceiling without EVER dropping `assets/diorama_style_ref.jpg`:
-- Ref 1 (ALWAYS LOCKED): `assets/diorama_style_ref.jpg` (Canonical Route A thin-ink 2-to-2.5 head SD style master)
-- Ref 2 (DYNAMIC COMBO): 1 composite clean `#FFFFFF` reference board combining the front views of all
-  active cast members + fixed companions (`hunter_bear`, `warlock_voidwalker`) for the cut
-- Ref 3 (EPISODE ANCHOR): `epXXX_cut_01` (once cut 1 is approved, attach it as Ref 3 for cuts 2..N so every
-  cut in the same episode shares identical line weight, eye sheen, pastel cel palette, and head ratio)
+Solves the 3-image reference ceiling cleanly without over-stuffing prompts with text rules:
+- Ref 1 (ALWAYS LOCKED): `assets/style_master_ep077.jpg` (fallback `assets/diorama_style_ref.jpg` —
+  thin crisp ink, clean 2-tier cel shading, simple cute dot nose, plump 2-to-2.5 head SD feel)
+- Ref 2 (DYNAMIC COMBO): 1 composite clean `#FFFFFF` front-view reference board combining active
+  cast members + fixed companions (`hunter_bear`, `warlock_voidwalker`), saved inside the workspace
+  staging folder (`data/raw_cuts/_new_refs/ref2/`) so image subagents always resolve the exact path
+- Ref 3 (COMPANION / EPISODE ANCHOR): `assets/style_master_ep025.jpg` for Stage 1 `cut_01`
+  (full-body white-margin charm & framing feel), then the approved `epXXX_cut_01` anchor for
+  Stage 2 `cut_02..N` so every cut naturally stays in one consistent hand and palette
 """
 
 from __future__ import annotations

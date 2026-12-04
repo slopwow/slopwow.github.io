@@ -569,3 +569,56 @@ def test_dwarf_hunter_beard_gate_and_ref_composer_combo_sheet(tmp_path: Path) ->
     with Image.open(out) as im:
         assert im.size[0] > im.size[1]
         assert im.getpixel((0, 0)) == (255, 255, 255)
+
+
+def test_dual_master_settings_and_natural_builtin_cut_brief(tmp_path: Path) -> None:
+    """Verify Dual-Master settings (ep077 + ep025) and compact positive-first 3-Ref briefs."""
+    settings = load_settings(PROJECT_ROOT)
+    assert settings.style_master_path.name == "style_master_ep077.jpg"
+    assert settings.style_master_path.exists()
+    assert settings.style_companion_path.name == "style_master_ep025.jpg"
+    assert settings.style_companion_path.exists()
+
+    # Natural positive cast canon refinements stay crisp and contradiction-free
+    assert "green snout" in CAST_BY_ID["orc_warrior"].appearance_anchor.lower()
+    assert "bright cyan star-pupil eyes" in CAST_BY_ID["skyborne_mage"].appearance_anchor.lower()
+    assert "cream belly" in CAST_BY_ID["dwarf_hunter"].companion_anchor.lower()
+    assert "legless mouthless" in CAST_BY_ID["human_warlock"].companion_anchor.lower()
+
+    ref2 = tmp_path / "ep999_cut01_ref2.jpg"
+    Image.new("RGB", (120, 80), (255, 255, 255)).save(ref2, format="JPEG")
+
+    cut1 = ComicCut(
+        cut_index=1,
+        aspect_ratio="4:3",
+        layout_slot="top",
+        characters=["스카이본 마법사", "인간 흑마법사"],
+        speaker="스카이본 마법사",
+        dialogue="물 5덩이 1골드요!",
+        wordless=False,
+        tail_target="left",
+        visual_prompt="Low-angle cheerful Stormwind plaza water pitch.",
+    )
+    brief1, refs1 = artist.build_builtin_cut_brief(cut1, "ep999", ref2, settings=settings)
+    assert len(refs1) == 3
+    assert refs1[0] == settings.style_master_path
+    assert refs1[1] == ref2
+    assert refs1[2] == settings.style_companion_path
+    assert len(brief1) < 2200, f"Built-in cut brief bloated: {len(brief1)} chars"
+    assert "Generate ONCE only" in brief1
+    _assert_zero_contradiction_tokens(brief1, "build_builtin_cut_brief(stage1)")
+
+    # Stage 2 locks Ref 3 onto the approved cut_01 anchor
+    ep_anchor = tmp_path / "ep999_cut01_anchor.jpg"
+    Image.new("RGB", (120, 90), (255, 255, 255)).save(ep_anchor, format="JPEG")
+    brief2, refs2 = artist.build_builtin_cut_brief(
+        cut1.model_copy(update={"cut_index": 2, "aspect_ratio": "16:9", "layout_slot": "bottom"}),
+        "ep999",
+        ref2,
+        episode_anchor_path=ep_anchor,
+        settings=settings,
+    )
+    assert refs2 == [settings.style_master_path, ref2, ep_anchor]
+    assert "EPISODE CONTINUITY ANCHOR" in brief2
+    assert len(brief2) < 2200
+    _assert_zero_contradiction_tokens(brief2, "build_builtin_cut_brief(stage2)")

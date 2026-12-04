@@ -1,10 +1,12 @@
 """Official 9-Race x 9-Class Cast Bible (+ 2 Fixed Round Companion Mascots) for WOW Forever Sloptoon.
 
 Route A Single Canonical Art Style:
-- Cute plump 2-to-2.5 head Korean anime SD chibi girls matching `assets/diorama_style_ref.jpg`
-  (Style Master) and the 2.5-head 3-view turnaround sheets (`assets/turnarounds/<id>.jpg`).
+- Cute plump 2-to-2.5 head Korean anime SD chibi girls matching the Dual Style Masters
+  (`assets/style_master_ep077.jpg` + `assets/style_master_ep025.jpg`, legacy fallback
+  `assets/diorama_style_ref.jpg`) and 2.5-head 3-view turnaround sheets (`assets/turnarounds/<id>.jpg`).
 - Fixed ultra-cute round companion mascots (`hunter_bear.jpg` baby brown bear for Dwarf Hunter
-  and `warlock_voidwalker.jpg` purple Voidwalker for Human Warlock) auto-attach with their owners.
+  and `warlock_voidwalker.jpg` legless mouthless purple Voidwalker for Human Warlock) auto-attach
+  with their owners. Keep anchors concise and positive so visual references carry the natural charm.
 """
 
 from __future__ import annotations
@@ -71,10 +73,11 @@ CAST_BIBLE: tuple[CastMember, ...] = (
         personality="근거 없는 자신감으로 먼저 돌진했다가 위기엔 다급하게 힐러를 찾는 직진형 전사·전탱.",
         speech_style="시원하고 솔직한 반말, 당당한 허세와 다급한 하소연의 대비.",
         appearance_anchor=(
-            f"{_SD_PREFIX}green plush orc hood (horns/fangs), black ponytail, crimson eyes, "
-            "spiked red pauldrons, silver armor, red skirt & cape."
+            f"{_SD_PREFIX}green plush orc hood (green snout, floppy side ears, ivory horns, hood fangs), "
+            "full black bangs & high ponytail, crimson eyes, green sleeves, spiked red pauldrons, "
+            "silver breastplate, red pleated skirt over dark shorts & red cape."
         ),
-        default_prop="Back battle axe (1H sword+steel shield if tank).",
+        default_prop="Back battle axe (1H sword+steel shield held from behind if tank).",
         aliases=(
             "오크 전사", "오크전사", "전사", "오전", "무전", "분전", "방전", "전탱",
             "orc_warrior", "orc warrior", "warrior",
@@ -117,8 +120,8 @@ CAST_BIBLE: tuple[CastMember, ...] = (
         personality="눈치 빠르고 장난기 많으며 위기엔 제일 먼저 소멸·도주하는 깐족 도적.",
         speech_style="빠르고 재치 있는 반말, 얄미운 팩트 체크와 즉각적인 도주 멘트.",
         appearance_anchor=(
-            f"{_SD_PREFIX}bare unadorned blonde twin pigtails (pink/blue tips), green forehead goggles, "
-            "blue eyes, chin mask, dark rogue cloak & poison-vial belt."
+            f"{_SD_PREFIX}full wispy blonde bangs, bare unadorned blonde twin pigtails (pink/blue tips, zero hairpins), "
+            "green forehead goggles, blue eyes, chin mask, dark rogue cloak & poison-vial belt."
         ),
         default_prop="Waist-sheathed twin green daggers.",
         aliases=(
@@ -140,9 +143,9 @@ CAST_BIBLE: tuple[CastMember, ...] = (
         personality="파티가 난장판이 되어도 한 발짝 떨어져 느긋하게 구경하다가 전리품엔 진심이고 위기엔 죽척하는 사냥꾼.",
         speech_style="여유롭고 능청스러운 구어체, 상황 관전 멘트와 뻔뻔한 입찰 논리.",
         appearance_anchor=(
-            f"{_SD_PREFIX}clean smooth beardless girl chin (ZERO beard, ZERO facial hair, NEVER a 3rd chin braid), "
-            "green fur-trimmed ranger hood & short cape, ONLY TWO thick ginger braided pigtails, "
-            "amber eyes, brown fur-trimmed leather coat & boots."
+            f"{_SD_PREFIX}smooth beardless girl chin (zero beard), green fur-trimmed ranger hood & short cape, "
+            "soft orange bangs with two thick ginger braided side pigtails, amber eyes, "
+            "brown fur-trimmed leather coat & boots."
         ),
         default_prop="Back-slung blunderbuss rifle.",
         aliases=(
@@ -153,7 +156,7 @@ CAST_BIBLE: tuple[CastMember, ...] = (
         lore_note="Alliance Hunter (Ironforge/Dun Morogh outdoor faction).",
         companion_id="hunter_bear",
         companion_name="아기 곰",
-        companion_anchor="Round chubby brown baby bear (~0.45x, cream muzzle, cute smile, green scarf) beside her.",
+        companion_anchor="Round chubby brown baby bear (~0.45x, cream muzzle & cream belly, cute smile, green scarf) beside her.",
     ),
     CastMember(
         id="troll_shaman",
@@ -167,8 +170,8 @@ CAST_BIBLE: tuple[CastMember, ...] = (
         personality="분위기 띄우기 좋아하고 던전 사건을 신나게 중계하며 사이다 팩폭을 날리는 수다쟁이 주술사.",
         speech_style="리듬감 있고 호들갑스러운 구어체, 빠른 리액션과 관객 공감 유도.",
         appearance_anchor=(
-            f"{_SD_PREFIX}sky-blue plush troll hood (red mohawk, pierced ears, tiny tusks), mint bob, "
-            "emerald eyes, sky-blue tunic, tribal scarf & mini waist totems."
+            f"{_SD_PREFIX}sky-blue plush troll hood (two hood eyes, red mohawk, pierced ears, tiny tusks), "
+            "mint bob, emerald eyes, long-sleeved sky-blue hoodie, tribal scarf, brown skirt & mini waist totems."
         ),
         default_prop="Back wooden totem staff.",
         aliases=(
@@ -248,7 +251,10 @@ CAST_BIBLE: tuple[CastMember, ...] = (
         lore_note="Alliance Warlock (Stormwind/Elwynn/Goldshire outdoor faction).",
         companion_id="warlock_voidwalker",
         companion_name="공허방랑자",
-        companion_anchor="Round squishy floating purple Voidwalker (~0.45x, starry belly, cute eyes, gold bracers) beside her.",
+        companion_anchor=(
+            "Round squishy legless mouthless floating purple Voidwalker (~0.45x, wispy curled ghost tail, "
+            "starry belly, glowing golden eyes only, gold bracers) beside her."
+        ),
     ),
     CastMember(
         id="skyborne_mage",
@@ -262,7 +268,7 @@ CAST_BIBLE: tuple[CastMember, ...] = (
         personality="제프라스 섬 출신 자칭 천재 마법사. 평소엔 도도하지만 공짜 물빵 요구나 지능 템 입찰 억까 앞에서는 정색·폭발한다.",
         speech_style="새침하고 자신감 있는 반말, 억까 앞에서의 서늘한 정적과 즉각적인 버럭.",
         appearance_anchor=(
-            f"{_SD_PREFIX}sky-blue high side-ponytail, elf ears, star-pupil eyes, tilted blue wizard hat "
+            f"{_SD_PREFIX}sky-blue high side-ponytail, elf ears, bright cyan star-pupil eyes, tilted blue wizard hat "
             "(smiling cloud-wing badge), cloud capelet, blue-white tunic & waist Polymorph Sheep charm."
         ),
         default_prop="Back blue crystal staff.",

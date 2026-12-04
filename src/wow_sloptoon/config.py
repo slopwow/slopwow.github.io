@@ -77,6 +77,8 @@ class Settings:
     cast_sheet_path: Path
     turnarounds_dir: Path
     style_ref_path: Path
+    style_master_path: Path
+    style_companion_path: Path
     gemini_api_key: str
     text_model: str
     image_model: str
@@ -126,6 +128,8 @@ def load_settings(project_root: Path | None = None) -> Settings:
         cast_sheet_path=assets_dir / "cast_sheet_c.jpg",
         turnarounds_dir=assets_dir / "turnarounds",
         style_ref_path=assets_dir / "diorama_style_ref.jpg",
+        style_master_path=assets_dir / "style_master_ep077.jpg",
+        style_companion_path=assets_dir / "style_master_ep025.jpg",
         gemini_api_key=gemini_api_key,
         text_model=text_model,
         image_model=image_model,
