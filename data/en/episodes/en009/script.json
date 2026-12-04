@@ -1,0 +1,102 @@
+{
+  "episode_number": 9,
+  "source_post_no": "en009",
+  "source_title": "Tank Tax on Green Loot",
+  "source_url": "",
+  "subtitle": "A healer rolls Greed on a random green drop and learns about a brand-new dungeon rule.",
+  "cuts": [
+    {
+      "cut_index": 1,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "타우렌 드루이드"
+      ],
+      "speaker": "타우렌 드루이드",
+      "dialogue": "Ooh, a green drop!\nEasy Greed roll.",
+      "wordless": false,
+      "visual_prompt": "High-angle medium shot in cute 2.5-head chibi SD comic style on a pure #FFFFFF background. On the left, Tauren Druid (she/her, leafy wooden staff neatly strapped to her back) happily holds up a chunky 6-sided white-and-gold cube die with round dot pips only (no digits) above a small glowing green loot pouch on a minimal dungeon stone floor patch.",
+      "tail_target": "right",
+      "bubble_side": "right",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 2,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "오크 전사",
+        "타우렌 드루이드"
+      ],
+      "speaker": "오크 전사",
+      "dialogue": "Hey! All dungeon greens go\nto the tank—why'd you roll?!",
+      "wordless": false,
+      "visual_prompt": "Dynamic low-angle side-profile confrontation shot in cute 2.5-head chibi SD comic style on a pure #FFFFFF background with a minimal stone floor patch. On the left, Orc Warrior tank (she/her, steel shield strapped to her left arm and one-handed axe cleanly sheathed at her waist) leans forward aggressively, pointing an accusing finger with her free right hand at Tauren Druid (she/her) on the right, who flinches back in startled confusion with tiny sweatdrops and her leafy wooden staff stowed on her back.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 3,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "타우렌 드루이드",
+        "오크 전사"
+      ],
+      "speaker": "타우렌 드루이드",
+      "dialogue": "Tank tax on random green trash?\nForget this, I'm out.",
+      "wordless": false,
+      "visual_prompt": "Over-the-shoulder shot from behind Orc Warrior tank (she/her, steel shield and one-handed axe on her back) in the right foreground looking at Tauren Druid (she/her) on the left, in cute 2.5-head chibi SD comic style on a pure #FFFFFF background. Tauren Druid throws both hands up in frustrated disbelief as she turns toward the exit, her leafy wooden staff safely stowed on her back.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 4,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "타우렌 드루이드"
+      ],
+      "speaker": null,
+      "dialogue": null,
+      "wordless": true,
+      "visual_prompt": "Extreme big bust-up close-up filling 80 percent of the frame height in cute 2.5-head chibi SD comic style on a pure #FFFFFF background. Centered Tauren Druid (she/her) is frozen in utter comical shock with huge blank white wide eyes, jaw dropped open, a tiny chibi ghost soul floating out from her head, and a comical red impact starburst with blue kick-teleport sparkles erupting behind her (zero text or letters).",
+      "tail_target": "center",
+      "bubble_side": null,
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 5,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "노움 도적",
+        "오크 전사"
+      ],
+      "speaker": "노움 도적",
+      "dialogue": "Wait... you actually kicked a\nrare healer who was already leaving?",
+      "wordless": false,
+      "visual_prompt": "Three-quarter shot on a minimal dungeon floor patch in cute 2.5-head chibi SD comic style on a pure #FFFFFF background. On the right, Orc Warrior tank (she/her) stands smugly with arms crossed and her one-handed axe and steel shield strapped cleanly to her back; on the left, Gnome Rogue (she/her, bare unadorned blonde twin pigtails with zero hairpins, daggers sheathed at waist) gives her a flat deadpan stare while pointing a thumb toward an empty dungeon doorway.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 6,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "타우렌 드루이드"
+      ],
+      "speaker": "타우렌 드루이드",
+      "dialogue": "Insta-kicked for rolling Greed...\nTank tax on greens is a new low.",
+      "wordless": false,
+      "visual_prompt": "High-angle wide finale shot in cute 2.5-head chibi SD comic style on a pure #FFFFFF background. Centered on a minimal stone floor patch outside a small cute swirling blue dungeon portal, Tauren Druid (she/her) sits slumped alone on the ground with her leafy wooden staff resting neatly beside her, dizzy swirl lines over her head and an utterly exhausted deadpan expression.",
+      "tail_target": "center",
+      "bubble_side": "right",
+      "item_tooltip": null
+    }
+  ]
+}

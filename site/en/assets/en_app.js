@@ -29,9 +29,9 @@
   function applyReadMarks(rootEl) {
     var readSet = loadReadSet();
     if (!readSet.length) return;
-    (rootEl || document).querySelectorAll(".ep-card[data-id], .recommend-card[data-id]").forEach(function (card) {
+    (rootEl || document).querySelectorAll(".strip-card[data-id]").forEach(function (card) {
       var id = card.getAttribute("data-id");
-      var mark = card.querySelector(".ep-read-mark");
+      var mark = card.querySelector(".strip-read-mark");
       if (mark && id && readSet.indexOf(id) !== -1) {
         mark.hidden = false;
       }
@@ -46,7 +46,7 @@
     clearTimeout(el._timer);
     el._timer = setTimeout(function () {
       el.hidden = true;
-    }, 2400);
+    }, 2200);
   }
 
   function copyText(text) {
@@ -95,14 +95,14 @@
     var resetBtn = document.getElementById("resetFiltersBtn");
     if (!grid) return;
 
-    var cards = Array.prototype.slice.call(grid.querySelectorAll(".ep-card"));
+    var cards = Array.prototype.slice.call(grid.querySelectorAll(".strip-card"));
     var activeCast = "";
     var params = new URLSearchParams(window.location.search);
     if (params.get("cast")) activeCast = params.get("cast");
 
-    function updateFilterChips() {
+    function updateTabs() {
       if (!castBar) return;
-      castBar.querySelectorAll(".filter-chip").forEach(function (btn) {
+      castBar.querySelectorAll(".cast-tab").forEach(function (btn) {
         var val = btn.getAttribute("data-cast") || "";
         var match = val === activeCast;
         btn.classList.toggle("is-active", match);
@@ -131,17 +131,17 @@
         grid.appendChild(card);
       });
       if (resultMeta) {
-        resultMeta.textContent = "Showing " + visible + " of " + cards.length + " original strips";
+        resultMeta.textContent = visible + " of " + cards.length + " strips";
       }
       if (emptyState) emptyState.hidden = visible > 0;
     }
 
     if (castBar) {
       castBar.addEventListener("click", function (ev) {
-        var btn = ev.target.closest(".filter-chip");
+        var btn = ev.target.closest(".cast-tab");
         if (!btn) return;
         activeCast = btn.getAttribute("data-cast") || "";
-        updateFilterChips();
+        updateTabs();
         applyFilters();
       });
     }
@@ -152,12 +152,12 @@
         activeCast = "";
         if (searchInput) searchInput.value = "";
         if (sortSelect) sortSelect.value = "newest";
-        updateFilterChips();
+        updateTabs();
         applyFilters();
       });
     }
 
-    updateFilterChips();
+    updateTabs();
     applyFilters();
     applyReadMarks(grid);
   }
@@ -201,8 +201,8 @@
         var url = btn.getAttribute("data-share-url") || window.location.href;
         var orig = btn.textContent;
         copyText(url).then(function () {
-          showToast("Link copied! " + url);
-          btn.textContent = "✓ Copied";
+          showToast("Copied link to clipboard");
+          btn.textContent = "Copied";
           clearTimeout(btn._t);
           btn._t = setTimeout(function () { btn.textContent = orig; }, 1800);
         });
@@ -250,10 +250,10 @@
       var cards = Array.prototype.slice.call(castGrid.querySelectorAll(".cast-card"));
       var defaultMeta = castCountMeta ? castCountMeta.textContent : "";
       factionFilter.addEventListener("click", function (ev) {
-        var btn = ev.target.closest(".filter-chip");
+        var btn = ev.target.closest(".cast-tab");
         if (!btn) return;
         var faction = btn.getAttribute("data-faction") || "";
-        factionFilter.querySelectorAll(".filter-chip").forEach(function (b) {
+        factionFilter.querySelectorAll(".cast-tab").forEach(function (b) {
           var active = b === btn;
           b.classList.toggle("is-active", active);
           b.setAttribute("aria-pressed", active ? "true" : "false");
@@ -266,7 +266,7 @@
         });
         if (castCountMeta) {
           castCountMeta.textContent = faction
-            ? "Showing " + visible + " characters in this faction (" + cards.length + " total)"
+            ? visible + " of " + cards.length + " characters"
             : defaultMeta;
         }
       });
@@ -274,7 +274,6 @@
 
     var lightbox = document.getElementById("lightbox");
     var lightboxImg = document.getElementById("lightboxImg");
-    var lightboxCaption = document.getElementById("lightboxCaption");
     var lightboxClose = document.getElementById("lightboxClose");
     if (lightbox && lightboxImg) {
       var closeLb = function () {
@@ -289,7 +288,6 @@
           if (!src) return;
           lightboxImg.src = src;
           lightboxImg.alt = img ? img.alt : "Character turnaround";
-          if (lightboxCaption) lightboxCaption.textContent = img ? img.alt : "";
           lightbox.hidden = false;
           document.body.style.overflow = "hidden";
         });
@@ -304,23 +302,11 @@
     }
   }
 
-  function initBackToTop() {
-    var btn = document.getElementById("backToTopBtn");
-    if (!btn) return;
-    var toggle = function () { btn.hidden = window.scrollY < 420; };
-    window.addEventListener("scroll", toggle, { passive: true });
-    btn.addEventListener("click", function () {
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    });
-    toggle();
-  }
-
   document.addEventListener("DOMContentLoaded", function () {
     var page = document.body.getAttribute("data-page");
     if (page === "home") initHomePage();
     if (page === "episode") initEpisodePage();
     if (page === "cast") initCastPage();
     initRandomButtons();
-    initBackToTop();
   });
 })();

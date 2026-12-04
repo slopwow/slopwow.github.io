@@ -21,6 +21,7 @@ data/raw_cuts/
 data/cache/
 data/x_kit/
 data/logs/
+.taste-skill/
 *.log
 logs/
 *.tmp

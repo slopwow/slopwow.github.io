@@ -111,7 +111,7 @@ def test_x_branding_assets_dimensions_and_en_composer_primitives() -> None:
     branding = PROJECT_ROOT / "assets" / "x_branding"
     expected_dims = {
         "profile_avatar_800x800.png": (800, 800),
-        "profile_avatar_alt_mage_800x800.png": (800, 800),
+        "profile_avatar_alt_dice_800x800.png": (800, 800),
         "header_banner_1500x500.png": (1500, 500),
         "og_card_1200x630.png": (1200, 630),
     }

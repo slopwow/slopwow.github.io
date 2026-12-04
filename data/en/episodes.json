@@ -3,7 +3,7 @@
     "episode_id": "en001",
     "episode_number": 1,
     "title": "Morning Buff Ambush",
-    "subtitle": "When a heart-spamming buff macro freezes a Mage's brain for three full seconds",
+    "subtitle": "A heart-spamming buff macro freezes a Mage in Ironforge for three full seconds.",
     "created_at": "2026-12-04T09:00:00Z",
     "cut_count": 6,
     "cast_used": [
@@ -22,8 +22,8 @@
   {
     "episode_id": "en002",
     "episode_number": 2,
-    "title": "Line of Sight, Please!",
-    "subtitle": "A sprout tank calls a textbook corner pull — until the Hunter decides otherwise",
+    "title": "Line of Sight, Please",
+    "subtitle": "A new tank calls a clean corner pull, then watches the Hunter send the bear straight in.",
     "created_at": "2026-12-04T10:00:00Z",
     "cut_count": 6,
     "cast_used": [
@@ -44,7 +44,7 @@
     "episode_id": "en003",
     "episode_number": 3,
     "title": "Free Summons End Today",
-    "subtitle": "Burning four Soul Shards to summon the whole squad — only to meet the Kick button",
+    "subtitle": "A Warlock burns four Soul Shards to summon the whole group and meets the Kick button.",
     "created_at": "2026-12-04T11:00:00Z",
     "cut_count": 6,
     "cast_used": [
@@ -65,7 +65,7 @@
     "episode_id": "en004",
     "episode_number": 4,
     "title": "Hot Take: Delay the Raid",
-    "subtitle": "A dead-serious soapbox manifesto for the good of the realm — backed by honest logic",
+    "subtitle": "A Paladin delivers a serious soapbox speech to postpone raid launch for one personal reason.",
     "created_at": "2026-12-04T12:00:00Z",
     "cut_count": 6,
     "cast_used": [
@@ -85,7 +85,7 @@
     "episode_id": "en005",
     "episode_number": 5,
     "title": "Stormwind's Finest Roof",
-    "subtitle": "When the grand marble Stormwind Auction House fails a basic drizzle test",
+    "subtitle": "Stormwind's marble Auction House fails a basic drizzle test during morning bidding.",
     "created_at": "2026-12-04T13:00:00Z",
     "cut_count": 6,
     "cast_used": [
@@ -105,7 +105,7 @@
     "episode_id": "en006",
     "episode_number": 6,
     "title": "Authentic Rogue Roleplay",
-    "subtitle": "\"Free lockpicking!\" — why you always read the fine print before trading ten boxes",
+    "subtitle": "Free lockpicking turns into a lesson in reading the fine print before trading ten boxes.",
     "created_at": "2026-12-04T14:00:00Z",
     "cut_count": 6,
     "cast_used": [
@@ -125,7 +125,7 @@
     "episode_id": "en007",
     "episode_number": 7,
     "title": "The 0 / 44 / 0 Gigachad",
-    "subtitle": "Zero Affliction, zero Destruction — total devotion to the middle talent column",
+    "subtitle": "Zero Affliction and zero Destruction: forty-four straight points down the Demonology column.",
     "created_at": "2026-12-04T15:00:00Z",
     "cut_count": 6,
     "cast_used": [
@@ -145,7 +145,7 @@
     "episode_id": "en008",
     "episode_number": 8,
     "title": "10-Minute Flight Path Trap",
-    "subtitle": "Installing a flight-path minigame addon to beat boredom — and refusing to dismount",
+    "subtitle": "A flight-path minigame addon cures boredom so well the Shaman refuses to dismount.",
     "created_at": "2026-12-04T16:00:00Z",
     "cut_count": 6,
     "cast_used": [
@@ -160,5 +160,26 @@
       "data/en/episodes/en008/page_3.png"
     ],
     "x_hook": "Installed a retro pixel-shooter addon for 10-minute flight paths. Now the Shaman refuses to dismount because she's at the final boss."
+  },
+  {
+    "episode_id": "en009",
+    "episode_number": 9,
+    "title": "Tank Tax on Green Loot",
+    "subtitle": "A healer rolls Greed on a random green drop and learns about a brand-new dungeon rule.",
+    "created_at": "2026-12-04T17:00:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Tauren Druid",
+      "Orc Warrior",
+      "Gnome Rogue"
+    ],
+    "full_image_rel": "data/en/episodes/en009/episode_full.jpg",
+    "thumb_image_rel": "data/en/episodes/en009/thumb.jpg",
+    "page_images_rel": [
+      "data/en/episodes/en009/page_1.png",
+      "data/en/episodes/en009/page_2.png",
+      "data/en/episodes/en009/page_3.png"
+    ],
+    "x_hook": "Rolled Greed on a random green drop. Tank yelled 'ALL GREENS ARE TANK TAX' and insta-kicked the healer who was already leaving."
   }
 ]

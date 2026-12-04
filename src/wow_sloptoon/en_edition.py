@@ -1,9 +1,12 @@
 """Global English Original Edition (`SlopWowToon`) pipeline and static web archive builder.
 
-Features:
-- Lossless clean artwork extraction from existing `overlap_px == 0` composed pages via `audit.json`
-- Original English comic composition (`lang="en"`, zero Korean gallery references or post IDs)
-- Standalone pure-white (`#FFFFFF`) English static web archive at `site/en/` built for X (`@slopwowtoon`) discovery
+Design direction (tasteskill 2.5 — Sheet & Ink editorial manga archive):
+- Ground `#FFFFFF` manga paper, `#F5F5F3` subtle surface, `#141414` crisp ink, `#1A4BE0` link accent,
+  inverted `#141414` footer (95% neutral so the chibi comic art carries all the color)
+- Dealt display/body pairing: `Mona Sans` + `Geist Mono`, sentence case, tight display tracking
+- Hero showcases actual existing iconic comic cuts (`style_master_ep025.jpg`, `style_master_ep077.jpg`,
+  and the latest episode) in crisp `2px #141414` manga panel borders, zero captions, zero stat strips
+- Zero DCInside / Korean gallery references or post numbers anywhere in `/en/`
 """
 
 from __future__ import annotations
@@ -18,7 +21,7 @@ from typing import Any, Mapping
 from urllib.parse import quote
 
 import numpy as np
-from PIL import Image, ImageDraw, ImageFilter
+from PIL import Image
 from pydantic import BaseModel, ConfigDict, Field
 
 from wow_sloptoon.cast import CAST_BIBLE, CastMember, resolve_cast_member
@@ -38,15 +41,14 @@ from wow_sloptoon.config import DEFAULT_ARCHIVE_BASE_URL
 from wow_sloptoon.models import EpisodeScript
 
 EN_SITE_NAME = "SlopWowToon"
-EN_SITE_TAGLINE = "Original Azeroth Chibi Comedy Strips"
+EN_SITE_TAGLINE = "Original six-panel fantasy MMO comic strips"
 EN_SITE_DESCRIPTION = (
-    "Short, punchy 2.5-head chibi fantasy MMO comedy strips featuring 9 original Azeroth "
-    "adventurers and 2 tiny companions. Pure white panels, zero filler, pure dungeon chaos."
+    "Original six-panel fantasy MMO comic strips starring nine chibi adventurers "
+    "and two tiny companions. Pure white panels, free to read in your browser."
 )
 EN_LEGAL_NOTICE = (
-    "SlopWowToon is an unofficial fan-made original comedy webcomic series inspired by classic "
-    "Azeroth adventures. All characters, scripts, and situations are original parody fan fiction "
-    "and are not affiliated with or endorsed by Blizzard Entertainment."
+    "SlopWowToon is an unofficial fan-made comedy webcomic inspired by classic Azeroth adventures. "
+    "All scripts and situations are original parody fan fiction, not affiliated with Blizzard Entertainment."
 )
 X_HANDLE = "@slopwowtoon"
 X_PROFILE_URL = "https://x.com/slopwowtoon"
@@ -60,7 +62,7 @@ class EnEpisodeRecord(BaseModel):
     episode_id: str = Field(..., description="Zero-padded English episode ID such as 'en001'.")
     episode_number: int = Field(..., ge=1, description="Sequential English episode number.")
     title: str = Field(..., description="Original English strip title.")
-    subtitle: str = Field(..., description="Short witty English tagline.")
+    subtitle: str = Field(..., description="Short English episode summary.")
     created_at: str = Field(..., description="ISO-8601 timestamp or YYYY-MM-DD publication date.")
     cut_count: int = Field(..., ge=1, description="Number of comic cuts.")
     cast_used: list[str] = Field(
@@ -102,12 +104,9 @@ EN_CAST_PROFILES: dict[str, EnCastProfile] = {
         race="Orc",
         wow_class="Warrior",
         faction_label="Horde",
-        role_tag="Charge-First Tank",
-        personality=(
-            "Charges into every pull with boundless confidence, then immediately yells for heals "
-            "the moment three extra packs show up."
-        ),
-        tags=("Tank", "Charge", "Rage", "Zero Chill"),
+        role_tag="Charge-first tank",
+        personality="Charges first, asks for heals later.",
+        tags=("Tank", "Charge", "Rage"),
     ),
     "undead_paladin": EnCastProfile(
         id="undead_paladin",
@@ -115,12 +114,12 @@ EN_CAST_PROFILES: dict[str, EnCastProfile] = {
         race="Undead",
         wow_class="Paladin",
         faction_label="Horde",
-        role_tag="Deadpan Tired Tank",
+        role_tag="Deadpan tired tank",
         personality=(
-            "Perpetually exhausted under a cozy skull cap, yet reliably holds aggro while "
-            "delivering icy, brutally honest one-liners."
+            "Perpetually exhausted under her round skull cap, yet she holds dungeon threat "
+            "without flinching while delivering dry one-liners that stop raid drama cold."
         ),
-        tags=("Prot", "Deadpan", "Bubble", "Realist"),
+        tags=("Prot", "Deadpan", "Bubble"),
     ),
     "gnome_rogue": EnCastProfile(
         id="gnome_rogue",
@@ -128,12 +127,12 @@ EN_CAST_PROFILES: dict[str, EnCastProfile] = {
         race="Gnome",
         wow_class="Rogue",
         faction_label="Alliance",
-        role_tag="Chaos Gremlin Rogue",
+        role_tag="Chaos gremlin rogue",
         personality=(
-            "Fast-talking prankster armed with shameless buff macros, questionable lockbox deals, "
+            "Fast-talking prankster armed with buff macros, sketchy lockbox offers, "
             "and a hair-trigger Vanish key."
         ),
-        tags=("Stealth", "Vanish", "Lockpicking", "Gremlin"),
+        tags=("Stealth", "Vanish", "Lockpicking"),
     ),
     "dwarf_hunter": EnCastProfile(
         id="dwarf_hunter",
@@ -141,14 +140,14 @@ EN_CAST_PROFILES: dict[str, EnCastProfile] = {
         race="Dwarf",
         wow_class="Hunter",
         faction_label="Alliance",
-        role_tag="Laid-Back Wildcard",
+        role_tag="Laid-back wildcard",
         personality=(
-            "Watches dungeon wipes from a comfortable distance, rolls Need with zero hesitation, "
-            "and lets her baby bear handle the frontline."
+            "Watches dungeon wipes from max range, rolls Need without pausing, "
+            "and lets her baby bear tank the room."
         ),
-        tags=("Ranged", "Feign Death", "Need Roll", "Pet Pull"),
+        tags=("Ranged", "Feign Death", "Pet Pull"),
         companion_name="Baby Bear",
-        companion_desc="Chubby round brown bear cub wearing a green scarf.",
+        companion_desc="Round brown bear cub wearing a green scarf.",
     ),
     "troll_shaman": EnCastProfile(
         id="troll_shaman",
@@ -156,12 +155,12 @@ EN_CAST_PROFILES: dict[str, EnCastProfile] = {
         race="Troll",
         wow_class="Shaman",
         faction_label="Horde",
-        role_tag="Hype Play-by-Play",
+        role_tag="Loud play-by-play",
         personality=(
-            "High-energy chatterbox who treats every dungeon disaster like live sports commentary "
-            "and gets hopelessly hooked on flight-path minigames."
+            "High-energy chatterbox who narrates every dungeon mistake and gets hooked "
+            "on flight-path minigame addons."
         ),
-        tags=("Totems", "Hype", "Addons", "Loud"),
+        tags=("Totems", "Addons", "Loud"),
     ),
     "tauren_druid": EnCastProfile(
         id="tauren_druid",
@@ -169,12 +168,12 @@ EN_CAST_PROFILES: dict[str, EnCastProfile] = {
         race="Tauren",
         wow_class="Druid",
         faction_label="Horde",
-        role_tag="Soft-Hearted Healer",
+        role_tag="Soft-hearted healer",
         personality=(
-            "Sweet, trusting nature-lover who gets scammed by rogues and goes OOM keeping "
-            "reckless party members alive."
+            "Trusting healer who falls for free-lockpicking trades and burns every mana bar "
+            "saving reckless party members."
         ),
-        tags=("Resto", "OOM", "Wholesome", "Easily Tricked"),
+        tags=("Resto", "OOM", "Loot Dice"),
     ),
     "nightelf_priest": EnCastProfile(
         id="nightelf_priest",
@@ -182,12 +181,12 @@ EN_CAST_PROFILES: dict[str, EnCastProfile] = {
         race="Night Elf",
         wow_class="Priest",
         faction_label="Alliance",
-        role_tag="Smiling Menace Healer",
+        role_tag="Polite threat healer",
         personality=(
-            "Polite and patient while mana lasts—cross her line once and she smiles sweetly "
-            "while deciding who does not get healed."
+            "Patient while mana lasts; cross her line once and she smiles sweetly "
+            "while deciding who stops getting healed."
         ),
-        tags=("Healer", "Mana", "Mind Control", "Polite Threat"),
+        tags=("Healer", "Mana", "Mind Control"),
     ),
     "human_warlock": EnCastProfile(
         id="human_warlock",
@@ -195,14 +194,14 @@ EN_CAST_PROFILES: dict[str, EnCastProfile] = {
         race="Human",
         wow_class="Warlock",
         faction_label="Alliance",
-        role_tag="Earnest Goth Caster",
+        role_tag="Earnest goth caster",
         personality=(
-            "Takes dark magic dead seriously, spends Soul Shards summoning the whole party, "
-            "and travels everywhere with her round starry Voidwalker."
+            "Spends Soul Shards summoning the entire squad to the instance, always "
+            "accompanied by her starry purple Voidwalker."
         ),
-        tags=("Summons", "Soul Shards", "Demo", "Goth"),
+        tags=("Summons", "Soul Shards", "Demo"),
         companion_name="Voidwalker",
-        companion_desc="Squishy starry purple shadow buddy with tiny gold bracers.",
+        companion_desc="Round starry purple shadow buddy with gold bracers.",
     ),
     "skyborne_mage": EnCastProfile(
         id="skyborne_mage",
@@ -210,12 +209,12 @@ EN_CAST_PROFILES: dict[str, EnCastProfile] = {
         race="Skyborne",
         wow_class="Mage",
         faction_label="Skyborne",
-        role_tag="Vending Machine Mage",
+        role_tag="Vending machine mage",
         personality=(
-            "Just wants a quiet morning stroll in peace, only to be ambushed for Arcane Intellect "
-            "and free conjured water every five steps."
+            "Wants one peaceful stroll to the Auction House without being ambushed for "
+            "Arcane Intellect or conjured water."
         ),
-        tags=("Arcane", "Portals", "Free Water", "Sheep"),
+        tags=("Arcane", "Portals", "Sheep"),
     ),
 }
 
@@ -246,11 +245,7 @@ def _erase_speech_bubbles_scipy(
     art_bbox: list[int] | None,
     bubble_center: list[float] | None,
 ) -> np.ndarray:
-    """Erase 8-connected speech bubble outlines, tails, and enclosed text using `scipy.ndimage`.
-
-    Because `overlap_px == 0` and `min_clearance_px >= 5.0`, a 1px dilation merges diagonal
-    1px tail tips without ever touching character art.
-    """
+    """Erase 8-connected speech bubble outlines, tails, and enclosed text using `scipy.ndimage`."""
     from scipy import ndimage
 
     h, w, _ = arr.shape
@@ -261,7 +256,6 @@ def _erase_speech_bubbles_scipy(
     if n_feat == 0:
         return arr
 
-    # Build strict outside-art mask (expanded 2px beyond recorded art_bbox)
     outside_art = np.ones((h, w), dtype=bool)
     if art_bbox and len(art_bbox) == 4:
         ax0, ay0, ax1, ay1 = [int(v) for v in art_bbox]
@@ -273,7 +267,6 @@ def _erase_speech_bubbles_scipy(
     sat = arr.max(axis=2).astype(np.int16) - arr.min(axis=2).astype(np.int16)
     dark_neutral = (arr.max(axis=2) < 120) & (sat <= 20)
 
-    # Collect every label ID that belongs to the speech bubble outline or text outside art_bbox
     bubble_labels: set[int] = set()
     if bubble_center and len(bubble_center) == 2:
         bx = int(np.clip(round(float(bubble_center[0])), 2, w - 3))
@@ -283,9 +276,7 @@ def _erase_speech_bubbles_scipy(
                 bubble_labels.add(int(labels[y, bx]))
                 break
 
-    # Any component with dark neutral pixels strictly outside art_bbox is bubble/text/tail
-    outside_dark_labels = np.unique(labels[dark_neutral & outside_art])
-    for lbl in outside_dark_labels:
+    for lbl in np.unique(labels[dark_neutral & outside_art]):
         if lbl > 0:
             bubble_labels.add(int(lbl))
 
@@ -295,18 +286,13 @@ def _erase_speech_bubbles_scipy(
     erase_mask = np.zeros((h, w), dtype=bool)
     for lbl in bubble_labels:
         comp = labels == lbl
-        # Safety check: never erase a large colorful character component
         comp_ink = comp & non_white
         if int(comp_ink.sum()) == 0:
             continue
-        colorful_ratio = float((sat[comp_ink] > 28).mean())
-        if colorful_ratio > 0.15:
+        if float((sat[comp_ink] > 28).mean()) > 0.15:
             continue
-        # Fill enclosed interior of closed bubble outlines to wipe all letters inside
-        filled = ndimage.binary_fill_holes(comp)
-        erase_mask |= filled
+        erase_mask |= ndimage.binary_fill_holes(comp)
 
-    # Dilate by 1px to clean anti-aliased fringe while staying safely clear of character art
     erase_mask = ndimage.binary_dilation(erase_mask, structure=struct8)
     out = arr.copy()
     out[erase_mask] = 255
@@ -317,11 +303,7 @@ def extract_clean_cuts_from_episode(
     ep_dir: Path,
     out_dir: Path,
 ) -> dict[int, Path]:
-    """Losslessly recover clean text-free artwork cuts from an existing episode's `page_*.png`.
-
-    Requires `audit.json` with `total_overlap_px == 0` and `total_tooltip_overlap_px == 0`.
-    Returns `{cut_index: extracted_png_path}`.
-    """
+    """Losslessly recover clean text-free artwork cuts from an existing episode's `page_*.png`."""
     ep_dir = Path(ep_dir)
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -365,7 +347,6 @@ def extract_clean_cuts_from_episode(
         arr = np.asarray(slot_im).copy()
         sh, sw, _ = arr.shape
 
-        # Erase the 3.5px black box frame border on boxed panels
         if slot in ("bottom", "epilogue_box"):
             b = 5
             arr[:b, :, :] = 255
@@ -373,19 +354,16 @@ def extract_clean_cuts_from_episode(
             arr[:, :b, :] = 255
             arr[:, sw - b :, :] = 255
 
-        # Erase tooltip rectangle if present
         tt_bbox = cut_audit.get("tooltip_bbox")
         if tt_bbox and len(tt_bbox) == 4:
             tx0, ty0, tx1, ty1 = [int(v) for v in tt_bbox]
             arr[max(0, ty0 - 5) : min(sh, ty1 + 6), max(0, tx0 - 5) : min(sw, tx1 + 6), :] = 255
 
-        # Erase speech bubble + tail + enclosed text cleanly via 8-connected components
         if not wordless:
             art_bbox = cut_audit.get("art_bbox")
             bub_center = cut_audit.get("bubble_center")
             arr = _erase_speech_bubbles_scipy(arr, art_bbox, bub_center)
 
-            # Final hard safety clip: anything completely outside art_bbox (+4px margin) -> white
             if art_bbox and len(art_bbox) == 4:
                 ax0, ay0, ax1, ay1 = [int(v) for v in art_bbox]
                 pad = 4
@@ -498,7 +476,7 @@ def compose_en_episode(
         full_image_rel=_rel(result.full_image_path),
         thumb_image_rel=_rel(result.thumb_path),
         page_images_rel=[_rel(p) for p in result.page_paths],
-        x_hook=x_hook or f"EP.{script.episode_number}: {script.title if hasattr(script, 'title') else script.source_title}",
+        x_hook=x_hook or f"EP.{script.episode_number}: {script.source_title}",
     )
     (out_dir / "record.json").write_text(
         json.dumps(record.model_dump(mode="json"), ensure_ascii=False, indent=2) + "\n",
@@ -508,7 +486,7 @@ def compose_en_episode(
 
 
 # ---------------------------------------------------------------------------
-# Standalone English Static Web Archive Builder (`site/en/`)
+# Standalone English Editorial Web Archive (`site/en/`) — tasteskill 2.5
 # ---------------------------------------------------------------------------
 
 def _safe_json(obj: Any) -> str:
@@ -546,140 +524,1071 @@ def _format_en_date(raw: str) -> str:
     return s or "2026-12-04"
 
 
-_EN_BRAND_SVG = (
-    '<svg class="brand-mark" width="28" height="28" viewBox="0 0 64 64" fill="none" aria-hidden="true">'
-    '<rect width="64" height="64" rx="16" fill="#111318"/>'
-    '<rect x="11" y="13" width="42" height="17" rx="5" fill="#ffffff"/>'
-    '<rect x="11" y="34" width="24" height="17" rx="4" fill="#ffffff"/>'
-    '<rect x="39" y="34" width="14" height="17" rx="4" fill="#0ea5e9"/>'
-    "</svg>"
-)
+_EN_STYLE_CSS = """/* SlopWowToon English Edition — tasteskill 2.5 Sheet & Ink System */
+:root {
+  --bg: #ffffff;
+  --surface: #f5f5f3;
+  --ink: #141414;
+  --muted: #5c5f66;
+  --line: rgba(20, 20, 20, 0.14);
+  --line-strong: #141414;
+  --accent: #1a4be0;
+  --accent-hover: #1338ab;
+  --font-display: "Mona Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-body: "Mona Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --nav-h: 68px;
+  --gut: 48px;
+  --wrap-max: 1240px;
+  --r-panel: 2px;
+  --r-ctrl: 4px;
+}
 
-_EN_EXTRA_CSS = """/* SlopWowToon English Edition Enhancements */
-.nav-x-cta {
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.wrap {
+  width: min(100% - 2 * var(--gut), var(--wrap-max));
+  margin-inline: auto;
+}
+
+.skip-link {
+  position: fixed;
+  top: -80px;
+  left: 16px;
+  z-index: 100;
+  background: var(--ink);
+  color: #ffffff;
+  padding: 10px 16px;
+  border-radius: var(--r-ctrl);
+  font-size: 14px;
+  font-weight: 600;
+}
+.skip-link:focus {
+  top: 12px;
+}
+
+.read-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  z-index: 50;
+  background: transparent;
+}
+.read-progress-bar {
+  height: 100%;
+  width: 0;
+  background: var(--ink);
+}
+
+/* ---------- Navigation (fixed, opaque, single hairline) ---------- */
+.en-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: var(--nav-h);
+  z-index: 30;
+  background: #ffffff;
+  border-bottom: 1px solid var(--line);
+}
+
+.en-nav-inner {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.en-brand {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.en-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.en-nav-link {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--muted);
+  padding: 10px 0;
+  position: relative;
+  background: none;
+  border: 0;
+  font-family: inherit;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: color 0.16s ease;
+}
+
+.en-nav-link:hover,
+.en-nav-link[aria-current="page"] {
+  color: var(--ink);
+}
+
+.en-nav-link[aria-current="page"]::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 4px;
+  height: 2px;
+  background: var(--ink);
+}
+
+/* ---------- Buttons (one strict system: solid primary + 1.5px outline secondary) ---------- */
+.btn {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  height: 34px;
-  padding: 0 14px;
-  border-radius: 999px;
-  background: #111318;
-  color: #ffffff !important;
-  font-size: 0.84rem;
-  font-weight: 700;
-  text-decoration: none;
-  letter-spacing: -0.01em;
-  transition: transform 0.16s ease, background 0.16s ease;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 22px;
+  border-radius: var(--r-ctrl);
+  font-family: var(--font-body);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: transform 0.15s ease, background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
 }
-.nav-x-cta:hover {
-  background: #0ea5e9;
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.btn-primary {
+  background: var(--ink);
+  color: #ffffff;
+  border: 1.5px solid var(--ink);
+}
+
+.btn-primary:hover {
+  background: #2b2b2b;
+  border-color: #2b2b2b;
   transform: translateY(-1px);
 }
-.x-promo-banner {
-  margin: 24px 0 32px;
-  border: 1.5px solid #e5e7eb;
-  border-radius: 20px;
-  background: linear-gradient(135deg, #ffffff 0%, #f0f9ff 100%);
-  padding: 20px 24px;
+
+.btn-secondary {
+  background: #ffffff;
+  color: var(--ink);
+  border: 1.5px solid var(--ink);
+}
+
+.btn-secondary:hover {
+  background: var(--surface);
+  transform: translateY(-1px);
+}
+
+.btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+/* ---------- Main shell ---------- */
+.en-main {
+  flex: 1 0 auto;
+  padding-top: var(--nav-h);
+}
+
+/* ---------- Screen 1: Editorial Split Hero ---------- */
+.en-hero {
+  min-height: calc(100svh - var(--nav-h));
+  display: flex;
+  align-items: center;
+  padding: 56px 0 64px;
+  border-bottom: 1px solid var(--line);
+}
+
+.hero-split {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 24px;
+  align-items: center;
+}
+
+.hero-copy {
+  grid-column: 1 / span 5;
+}
+
+.hero-meta-line {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--muted);
+  margin: 0 0 18px;
+}
+
+.hero-h1 {
+  font-family: var(--font-display);
+  font-size: clamp(2.35rem, 3.8vw, 3.45rem);
+  font-weight: 600;
+  line-height: 1.06;
+  letter-spacing: -0.038em;
+  color: var(--ink);
+  margin: 0 0 22px;
+  max-width: 15ch;
+}
+
+.hero-lead {
+  font-size: 17px;
+  line-height: 1.62;
+  color: var(--muted);
+  margin: 0 0 32px;
+  max-width: 44ch;
+}
+
+.hero-manga-spread {
+  grid-column: 6 / span 7;
+  display: grid;
+  grid-template-columns: 1.12fr 0.5fr 0.5fr;
+  grid-template-rows: 220px 220px;
+  gap: 14px;
+}
+
+.manga-panel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  border: 2.5px solid var(--line-strong);
+  border-radius: var(--r-panel);
+  overflow: hidden;
+  padding: 10px;
+  transition: transform 0.2s ease;
+}
+
+.manga-panel--tall {
+  grid-column: 1;
+  grid-row: 1 / span 2;
+  padding: 14px;
+}
+
+.manga-panel--wide {
+  grid-column: 2 / span 2;
+  grid-row: 1;
+  padding: 0 8px;
+  align-items: flex-end;
+}
+
+.manga-panel--bust {
+  padding: 6px 6px 0;
+  align-items: flex-end;
+}
+
+.manga-panel img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.28s ease;
+}
+
+.manga-panel--bust img {
+  object-position: center bottom;
+}
+
+a.manga-panel:hover {
+  transform: translateY(-2px);
+}
+
+a.manga-panel:hover img {
+  transform: scale(1.025);
+}
+
+/* ---------- Hero entrance (once on load, respects reduced motion) ---------- */
+@keyframes enEnter {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+[data-enter] {
+  animation: enEnter 0.48s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-enter] {
+    animation: none;
+  }
+  .btn,
+  .manga-panel,
+  .manga-panel img,
+  .strip-card,
+  .strip-card img {
+    transition: none;
+  }
+}
+
+/* ---------- Screen 2: Archive Grid ---------- */
+.en-section {
+  padding: 88px 0 96px;
+}
+
+.section-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.section-h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 2.4vw, 2.25rem);
+  font-weight: 600;
+  letter-spacing: -0.032em;
+  line-height: 1.12;
+  margin: 0 0 8px;
+}
+
+.section-sub {
+  font-size: 16px;
+  color: var(--muted);
+  margin: 0;
+}
+
+.archive-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.en-input,
+.en-select {
+  height: 44px;
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-ctrl);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 15px;
+}
+
+.en-input {
+  width: 240px;
+}
+
+.en-input:focus,
+.en-select:focus {
+  background: #ffffff;
+  border-color: var(--ink);
+}
+
+.cast-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  padding-bottom: 28px;
+  margin-bottom: 32px;
+  border-bottom: 1px solid var(--line);
+}
+
+.cast-tab {
+  min-height: 36px;
+  padding: 0 11px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-ctrl);
+  background: #ffffff;
+  color: var(--muted);
+  font-family: var(--font-body);
+  font-size: 13.5px;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+}
+
+.cast-tab:hover {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+
+.cast-tab.is-active {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #ffffff;
+}
+
+.strip-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.strip-card {
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border: 1.5px solid var(--line-strong);
+  border-radius: var(--r-panel);
+  overflow: hidden;
+  transition: transform 0.18s ease;
+}
+
+.strip-card:hover {
+  transform: translateY(-2px);
+}
+
+.strip-card-link {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.strip-thumb-box {
+  aspect-ratio: 4 / 3;
+  background: #ffffff;
+  overflow: hidden;
+  border-bottom: 1px solid var(--line);
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.strip-thumb-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.25s ease;
+}
+
+.strip-card:hover .strip-thumb-box img {
+  transform: scale(1.025);
+}
+
+.strip-body {
+  padding: 20px 20px 22px;
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  gap: 8px;
+}
+
+.strip-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.strip-read-mark {
+  color: var(--accent);
+  font-weight: 500;
+}
+
+.strip-title {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: -0.024em;
+  line-height: 1.25;
+  margin: 2px 0 0;
+  color: var(--ink);
+}
+
+.strip-sub {
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--muted);
+  margin: 0;
+}
+
+.strip-cast-line {
+  margin-top: auto;
+  padding-top: 12px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.empty-state {
+  text-align: left;
+  padding: 48px 0;
+  border-top: 1px solid var(--line);
+}
+
+.empty-state p {
+  margin: 0 0 16px;
+  font-size: 16px;
+  color: var(--muted);
+}
+
+/* ---------- Episode Reader ---------- */
+.reader-wrap {
+  width: min(100% - 2 * var(--gut), 940px);
+  margin-inline: auto;
+  padding: 36px 0 96px;
+}
+
+.reader-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 20px;
+  margin-bottom: 32px;
+  border-bottom: 1px solid var(--line);
+}
+
+.text-link {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--accent);
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.text-link:hover {
+  color: var(--accent-hover);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.reader-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.seg-toggle {
+  display: inline-flex;
+  border: 1px solid var(--ink);
+  border-radius: var(--r-ctrl);
+  overflow: hidden;
+}
+
+.mode-btn {
+  min-height: 40px;
+  padding: 0 14px;
+  border: 0;
+  background: #ffffff;
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.mode-btn.is-active {
+  background: var(--ink);
+  color: #ffffff;
+}
+
+.reader-head {
+  margin-bottom: 36px;
+}
+
+.reader-kicker {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--muted);
+  margin: 0 0 12px;
+}
+
+.reader-h1 {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.2vw, 2.75rem);
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  line-height: 1.1;
+  margin: 0 0 14px;
+}
+
+.reader-lead {
+  font-size: 17px;
+  color: var(--muted);
+  margin: 0 0 22px;
+  max-width: 60ch;
+}
+
+.reader-head-row {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 16px;
 }
-.x-promo-left {
+
+.cast-inline-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.cast-inline-links a {
+  color: var(--muted);
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 2px;
+}
+
+.cast-inline-links a:hover {
+  color: var(--ink);
+  border-color: var(--ink);
+}
+
+.comic-stage {
+  margin: 0 auto 48px;
+  background: #ffffff;
+}
+
+.reader-full-img,
+.reader-page-img {
+  width: 100%;
+  max-width: 900px;
+  margin-inline: auto;
+  background: #ffffff;
+}
+
+.reader-pages-view {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.reader-page-item {
+  margin: 0;
+}
+
+.reader-action-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 28px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 40px;
+}
+
+.reader-action-copy {
+  font-size: 16px;
+  color: var(--ink);
+  font-weight: 500;
+  margin: 0;
+}
+
+.pager-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 72px;
+}
+
+.pager-card {
   display: flex;
   align-items: center;
   gap: 16px;
-  min-width: 0;
-  flex: 1 1 320px;
+  padding: 16px;
+  border: 1.5px solid var(--line-strong);
+  border-radius: var(--r-panel);
+  background: #ffffff;
+  transition: transform 0.16s ease;
 }
-.x-promo-avatar {
-  width: 64px;
-  height: 64px;
-  border-radius: 50%;
-  border: 2.5px solid #111318;
-  object-fit: cover;
+
+.pager-card:hover {
+  transform: translateY(-2px);
+}
+
+.pager-card.is-disabled {
+  border-color: var(--line);
+  color: var(--muted);
+  pointer-events: none;
+}
+
+.pager-thumb {
+  width: 88px;
+  height: 66px;
+  object-fit: contain;
   flex-shrink: 0;
-  background: #e0f2fe;
-}
-.x-promo-kicker {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.06em;
-  color: #0284c7;
-  text-transform: uppercase;
-  margin-bottom: 4px;
-}
-.x-promo-title {
-  margin: 0 0 4px;
-  font-size: 1.12rem;
-  font-weight: 800;
-  color: #111318;
-}
-.x-promo-sub {
-  margin: 0;
-  font-size: 0.9rem;
-  color: #525866;
-}
-.x-promo-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  align-items: center;
-}
-.btn-x-follow {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 11px 20px;
-  border-radius: 999px;
-  background: #111318;
-  color: #ffffff;
-  font-weight: 800;
-  font-size: 0.9rem;
-  text-decoration: none;
-  border: none;
-  cursor: pointer;
-  transition: transform 0.16s ease, background 0.16s ease;
-}
-.btn-x-follow:hover {
-  background: #0ea5e9;
-  transform: translateY(-1px);
-}
-.btn-x-share {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 9px 15px;
-  border-radius: 999px;
-  background: #111318;
-  color: #ffffff;
-  font-weight: 700;
-  font-size: 0.86rem;
-  text-decoration: none;
-  border: 1.5px solid #111318;
-  transition: transform 0.15s ease, background 0.15s ease;
-}
-.btn-x-share:hover {
-  background: #0ea5e9;
-  border-color: #0ea5e9;
-  transform: translateY(-1px);
-}
-.en-banner-showcase {
-  margin: 0 0 28px;
-  border-radius: 20px;
-  overflow: hidden;
-  border: 1.5px solid #e5e7eb;
   background: #ffffff;
 }
-.en-banner-showcase img {
+
+.pager-dir {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+
+.pager-title {
+  display: block;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.3;
+}
+
+.pager-next {
+  justify-content: space-between;
+  text-align: right;
+}
+
+.recommend-block {
+  padding-top: 8px;
+}
+
+/* ---------- Cast Page ---------- */
+.cast-head {
+  padding: 56px 0 40px;
+  border-bottom: 1px solid var(--line);
+}
+
+.cast-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.cast-card {
+  display: flex;
+  flex-direction: column;
+  border: 1.5px solid var(--line-strong);
+  border-radius: var(--r-panel);
+  background: #ffffff;
+  padding: 22px;
+  gap: 14px;
+}
+
+.cast-top {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.cast-portrait {
+  width: 84px;
+  height: 84px;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  border-radius: var(--r-panel);
+  flex-shrink: 0;
+  background: #ffffff;
+}
+
+.cast-code {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--muted);
+  margin: 0 0 4px;
+}
+
+.cast-name {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin: 0 0 2px;
+}
+
+.cast-role {
+  font-size: 14px;
+  color: var(--muted);
+  margin: 0;
+}
+
+.cast-bio {
+  font-size: 15px;
+  line-height: 1.58;
+  color: var(--ink);
+  margin: 0;
+}
+
+.sheet-btn {
   display: block;
   width: 100%;
-  height: auto;
+  padding: 8px;
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: var(--r-panel);
+  cursor: pointer;
+  transition: border-color 0.15s ease;
+}
+
+.sheet-btn:hover {
+  border-color: var(--ink);
+}
+
+.sheet-btn img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+}
+
+.cast-foot {
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.cast-count {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* ---------- Lightbox ---------- */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  background: rgba(20, 20, 20, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.lightbox[hidden] {
+  display: none;
+}
+
+.lightbox-inner {
+  max-width: 1080px;
+  width: 100%;
+  background: #ffffff;
+  padding: 16px;
+  border-radius: var(--r-panel);
+}
+
+.lightbox-close {
+  position: fixed;
+  top: 20px;
+  right: 24px;
+  min-width: 44px;
+  min-height: 44px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: var(--r-ctrl);
+  background: var(--ink);
+  color: #ffffff;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* ---------- Footer (Inverted Sheet & Ink) ---------- */
+.en-footer {
+  background: var(--ink);
+  color: #ffffff;
+  padding: 64px 0 40px;
+  margin-top: auto;
+}
+
+.footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 32px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.footer-brand {
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  margin: 0 0 10px;
+}
+
+.footer-desc {
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.72);
+  margin: 0;
+  max-width: 46ch;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.footer-links a {
+  color: rgba(255, 255, 255, 0.86);
+  padding: 8px 0;
+}
+
+.footer-links a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.footer-legal {
+  padding-top: 24px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.62);
+}
+
+.footer-legal p {
+  margin: 0;
+}
+
+.toast {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 90;
+  background: var(--ink);
+  color: #ffffff;
+  padding: 12px 18px;
+  border-radius: var(--r-ctrl);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* ---------- Responsive (1024, 768, 390) ---------- */
+@media (max-width: 1080px) {
+  .strip-grid,
+  .cast-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .hero-copy {
+    grid-column: 1 / -1;
+  }
+  .hero-manga-spread {
+    grid-column: 1 / -1;
+    grid-template-rows: 200px 200px;
+  }
+}
+
+@media (max-width: 680px) {
+  :root {
+    --gut: 20px;
+    --nav-h: 60px;
+  }
+  .en-brand {
+    font-size: 18px;
+  }
+  .en-nav-inner {
+    gap: 10px;
+  }
+  .en-nav-links {
+    gap: 12px;
+  }
+  .en-nav-random {
+    display: none;
+  }
+  .en-nav-links .btn {
+    min-height: 36px;
+    padding: 0 12px;
+    font-size: 13px;
+  }
+  .en-hero {
+    min-height: auto;
+    padding: 28px 0 40px;
+  }
+  .hero-manga-spread {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: 170px;
+    gap: 10px;
+  }
+  .manga-panel--tall {
+    grid-column: 1;
+    grid-row: 1;
+    padding: 8px;
+  }
+  .manga-panel--wide {
+    grid-column: 2;
+    grid-row: 1;
+    padding: 0 4px;
+  }
+  .manga-panel--mobile-hide {
+    display: none;
+  }
+  .strip-grid,
+  .cast-grid,
+  .pager-grid {
+    grid-template-columns: 1fr;
+  }
+  .en-input {
+    width: 100%;
+  }
+  .archive-controls {
+    width: 100%;
+  }
+  .en-hero .btn-row .btn {
+    width: 100%;
+  }
 }
 """
 
@@ -714,9 +1623,9 @@ _EN_APP_JS = r"""(function () {
   function applyReadMarks(rootEl) {
     var readSet = loadReadSet();
     if (!readSet.length) return;
-    (rootEl || document).querySelectorAll(".ep-card[data-id], .recommend-card[data-id]").forEach(function (card) {
+    (rootEl || document).querySelectorAll(".strip-card[data-id]").forEach(function (card) {
       var id = card.getAttribute("data-id");
-      var mark = card.querySelector(".ep-read-mark");
+      var mark = card.querySelector(".strip-read-mark");
       if (mark && id && readSet.indexOf(id) !== -1) {
         mark.hidden = false;
       }
@@ -731,7 +1640,7 @@ _EN_APP_JS = r"""(function () {
     clearTimeout(el._timer);
     el._timer = setTimeout(function () {
       el.hidden = true;
-    }, 2400);
+    }, 2200);
   }
 
   function copyText(text) {
@@ -780,14 +1689,14 @@ _EN_APP_JS = r"""(function () {
     var resetBtn = document.getElementById("resetFiltersBtn");
     if (!grid) return;
 
-    var cards = Array.prototype.slice.call(grid.querySelectorAll(".ep-card"));
+    var cards = Array.prototype.slice.call(grid.querySelectorAll(".strip-card"));
     var activeCast = "";
     var params = new URLSearchParams(window.location.search);
     if (params.get("cast")) activeCast = params.get("cast");
 
-    function updateFilterChips() {
+    function updateTabs() {
       if (!castBar) return;
-      castBar.querySelectorAll(".filter-chip").forEach(function (btn) {
+      castBar.querySelectorAll(".cast-tab").forEach(function (btn) {
         var val = btn.getAttribute("data-cast") || "";
         var match = val === activeCast;
         btn.classList.toggle("is-active", match);
@@ -816,17 +1725,17 @@ _EN_APP_JS = r"""(function () {
         grid.appendChild(card);
       });
       if (resultMeta) {
-        resultMeta.textContent = "Showing " + visible + " of " + cards.length + " original strips";
+        resultMeta.textContent = visible + " of " + cards.length + " strips";
       }
       if (emptyState) emptyState.hidden = visible > 0;
     }
 
     if (castBar) {
       castBar.addEventListener("click", function (ev) {
-        var btn = ev.target.closest(".filter-chip");
+        var btn = ev.target.closest(".cast-tab");
         if (!btn) return;
         activeCast = btn.getAttribute("data-cast") || "";
-        updateFilterChips();
+        updateTabs();
         applyFilters();
       });
     }
@@ -837,12 +1746,12 @@ _EN_APP_JS = r"""(function () {
         activeCast = "";
         if (searchInput) searchInput.value = "";
         if (sortSelect) sortSelect.value = "newest";
-        updateFilterChips();
+        updateTabs();
         applyFilters();
       });
     }
 
-    updateFilterChips();
+    updateTabs();
     applyFilters();
     applyReadMarks(grid);
   }
@@ -886,8 +1795,8 @@ _EN_APP_JS = r"""(function () {
         var url = btn.getAttribute("data-share-url") || window.location.href;
         var orig = btn.textContent;
         copyText(url).then(function () {
-          showToast("Link copied! " + url);
-          btn.textContent = "✓ Copied";
+          showToast("Copied link to clipboard");
+          btn.textContent = "Copied";
           clearTimeout(btn._t);
           btn._t = setTimeout(function () { btn.textContent = orig; }, 1800);
         });
@@ -935,10 +1844,10 @@ _EN_APP_JS = r"""(function () {
       var cards = Array.prototype.slice.call(castGrid.querySelectorAll(".cast-card"));
       var defaultMeta = castCountMeta ? castCountMeta.textContent : "";
       factionFilter.addEventListener("click", function (ev) {
-        var btn = ev.target.closest(".filter-chip");
+        var btn = ev.target.closest(".cast-tab");
         if (!btn) return;
         var faction = btn.getAttribute("data-faction") || "";
-        factionFilter.querySelectorAll(".filter-chip").forEach(function (b) {
+        factionFilter.querySelectorAll(".cast-tab").forEach(function (b) {
           var active = b === btn;
           b.classList.toggle("is-active", active);
           b.setAttribute("aria-pressed", active ? "true" : "false");
@@ -951,7 +1860,7 @@ _EN_APP_JS = r"""(function () {
         });
         if (castCountMeta) {
           castCountMeta.textContent = faction
-            ? "Showing " + visible + " characters in this faction (" + cards.length + " total)"
+            ? visible + " of " + cards.length + " characters"
             : defaultMeta;
         }
       });
@@ -959,7 +1868,6 @@ _EN_APP_JS = r"""(function () {
 
     var lightbox = document.getElementById("lightbox");
     var lightboxImg = document.getElementById("lightboxImg");
-    var lightboxCaption = document.getElementById("lightboxCaption");
     var lightboxClose = document.getElementById("lightboxClose");
     if (lightbox && lightboxImg) {
       var closeLb = function () {
@@ -974,7 +1882,6 @@ _EN_APP_JS = r"""(function () {
           if (!src) return;
           lightboxImg.src = src;
           lightboxImg.alt = img ? img.alt : "Character turnaround";
-          if (lightboxCaption) lightboxCaption.textContent = img ? img.alt : "";
           lightbox.hidden = false;
           document.body.style.overflow = "hidden";
         });
@@ -989,38 +1896,27 @@ _EN_APP_JS = r"""(function () {
     }
   }
 
-  function initBackToTop() {
-    var btn = document.getElementById("backToTopBtn");
-    if (!btn) return;
-    var toggle = function () { btn.hidden = window.scrollY < 420; };
-    window.addEventListener("scroll", toggle, { passive: true });
-    btn.addEventListener("click", function () {
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    });
-    toggle();
-  }
-
   document.addEventListener("DOMContentLoaded", function () {
     var page = document.body.getAttribute("data-page");
     if (page === "home") initHomePage();
     if (page === "episode") initEpisodePage();
     if (page === "cast") initCastPage();
     initRandomButtons();
-    initBackToTop();
   });
 })();
 """
 
 
-def _en_head_assets(root_to_site: str, root_to_en: str, main_css_qs: str, en_css_qs: str) -> str:
+def _en_head_assets(root_to_site: str, root_to_en: str, en_css_qs: str) -> str:
     return "\n".join([
         '  <meta name="theme-color" content="#ffffff">',
+        '  <meta name="page-type" content="product">',
+        '  <meta name="site-kind" content="other">',
         f'  <link rel="icon" href="{root_to_site}assets/favicon.svg" type="image/svg+xml">',
         '  <link rel="preconnect" href="https://fonts.googleapis.com">',
         '  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>',
-        '  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap">',
-        f'  <link rel="stylesheet" href="{root_to_site}assets/style.css{main_css_qs}">',
-        f'  <link rel="stylesheet" href="{root_to_en}assets/en_extra.css{en_css_qs}">',
+        '  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap">',
+        f'  <link rel="stylesheet" href="{root_to_en}assets/en_style.css{en_css_qs}">',
     ])
 
 
@@ -1046,7 +1942,7 @@ def _en_social_meta(
     lines = [
         f'  <meta name="description" content="{html.escape(description)}">',
         f'  <meta property="og:site_name" content="{html.escape(EN_SITE_NAME)}">',
-        f'  <meta property="og:locale" content="en_US">',
+        '  <meta property="og:locale" content="en_US">',
         f'  <meta property="og:type" content="{html.escape(og_type)}">',
         f'  <meta property="og:title" content="{html.escape(title)}">',
         f'  <meta property="og:description" content="{html.escape(description)}">',
@@ -1065,26 +1961,18 @@ def _en_social_meta(
 
 
 def _en_nav(active: str, root_to_en: str = "") -> str:
-    def _attrs(key: str) -> str:
-        if active == key or (active == "episode" and key == "home"):
-            return 'class="nav-link is-active" aria-current="page"' if active == key else 'class="nav-link is-active"'
-        return 'class="nav-link"'
-
+    home_curr = ' aria-current="page"' if active == "home" else ""
+    cast_curr = ' aria-current="page"' if active == "cast" else ""
     return f"""
-    <header class="site-header">
-      <div class="container header-inner">
-        <a class="brand" href="{root_to_en}index.html" aria-label="SlopWowToon Home">
-          {_EN_BRAND_SVG}
-          <span class="brand-text">
-            <span class="brand-name">{EN_SITE_NAME}</span>
-            <span class="brand-tag">ORIGINAL COMICS</span>
-          </span>
-        </a>
-        <nav class="site-nav" aria-label="Primary navigation">
-          <a {_attrs('home')} href="{root_to_en}index.html">Strips</a>
-          <a {_attrs('cast')} href="{root_to_en}cast.html">Cast</a>
-          <button type="button" class="nav-pill-random js-random-ep" title="Jump to a random comic strip">🎲 Random Strip</button>
-          <a class="nav-x-cta" href="{X_PROFILE_URL}" target="_blank" rel="noopener noreferrer">Follow {X_HANDLE} ↗</a>
+    <header class="en-nav">
+      <div class="wrap en-nav-inner">
+        <a class="skip-link" href="#main-content">Skip to content</a>
+        <a class="en-brand" href="{root_to_en}index.html">{EN_SITE_NAME}</a>
+        <nav class="en-nav-links" aria-label="Primary navigation">
+          <a class="en-nav-link" href="{root_to_en}index.html"{home_curr}>Strips</a>
+          <a class="en-nav-link" href="{root_to_en}cast.html"{cast_curr}>Cast</a>
+          <button type="button" class="en-nav-link en-nav-random js-random-ep">Random</button>
+          <a class="btn btn-primary" href="{X_PROFILE_URL}" target="_blank" rel="noopener noreferrer">Follow on X</a>
         </nav>
       </div>
     </header>
@@ -1093,47 +1981,32 @@ def _en_nav(active: str, root_to_en: str = "") -> str:
 
 def _en_footer(total_episodes: int, root_to_en: str = "") -> str:
     return f"""
-    <footer class="site-footer">
-      <div class="container footer-inner">
-        <div class="footer-brand">
-          <div class="footer-eyebrow"><span class="dot-sky" aria-hidden="true"></span>{EN_SITE_TAGLINE}</div>
-          <p class="footer-desc">
-            Original 2.5-head chibi fantasy MMO comedy strips starring 9 quirky heroes and 2 loyal companions.
-            Currently featuring <strong>{total_episodes} original strips</strong> in the archive.
-          </p>
+    <footer class="en-footer">
+      <div class="wrap">
+        <div class="footer-top">
+          <div>
+            <p class="footer-brand">{EN_SITE_NAME}</p>
+            <p class="footer-desc">
+              Original six-panel fantasy MMO comedy strips starring nine chibi adventurers and two companions.
+              Currently hosting {total_episodes} strips free in the browser.
+            </p>
+          </div>
+          <div class="footer-links">
+            <a href="{root_to_en}index.html">All strips</a>
+            <a href="{root_to_en}cast.html">Meet the cast</a>
+            <a href="{X_PROFILE_URL}" target="_blank" rel="noopener noreferrer">X ({X_HANDLE})</a>
+          </div>
         </div>
-        <div class="footer-links">
-          <a href="{root_to_en}index.html">All Strips</a>
-          <a href="{root_to_en}cast.html">Meet the Cast</a>
-          <a href="{X_PROFILE_URL}" target="_blank" rel="noopener noreferrer">X ({X_HANDLE}) ↗</a>
+        <div class="footer-legal">
+          <p>{EN_LEGAL_NOTICE}</p>
         </div>
-      </div>
-      <div class="container footer-legal">
-        <p class="legal-notice">{EN_LEGAL_NOTICE}</p>
       </div>
     </footer>
-    <button type="button" id="backToTopBtn" class="back-to-top" aria-label="Back to top" hidden>↑ Top</button>
     <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
     """.strip()
 
 
-def _en_cast_chip(name: str, root_to_en: str = "") -> str:
-    member, prof = resolve_en_cast_profile(name)
-    color = member.color_hex if member else "#111318"
-    label = html.escape(prof.name if prof else name)
-    target = f"{root_to_en}cast.html#{html.escape(prof.id)}" if prof else f"{root_to_en}cast.html"
-    return (
-        f'<a class="cast-chip" href="{target}">'
-        f'<span class="cast-dot" style="background:{html.escape(color)};"></span>'
-        f"{label}</a>"
-    )
-
-
 def _en_episode_card(ep: dict[str, Any], *, root_to_en: str = "", include_filter_attrs: bool = False) -> str:
-    chips = "".join(
-        f'<span class="mini-chip"><span class="cast-dot" style="background:{html.escape(ch["color"])};"></span>{html.escape(ch["name"])}</span>'
-        for ch in ep["cast_chips"]
-    )
     id_attr = f'\n              data-id="{html.escape(ep["episode_id"])}"'
     filter_attrs = id_attr
     if include_filter_attrs:
@@ -1145,22 +2018,21 @@ def _en_episode_card(ep: dict[str, Any], *, root_to_en: str = "", include_filter
             f'\n              data-cast="{html.escape("|".join(ep["cast_used"]))}"'
         )
     href = f"{root_to_en}episodes/{html.escape(ep['episode_id'])}.html"
+    cast_text = " · ".join(ep["cast_used"])
     return f"""
-            <article class="ep-card"{filter_attrs}>
-              <a class="ep-card-link" href="{href}">
-                <div class="ep-thumb-wrap">
-                  <img src="{root_to_en}{html.escape(ep['thumb_image'])}" alt="EP.{ep['episode_number']} {html.escape(ep['title'])}" class="ep-thumb" width="800" height="600" loading="lazy" decoding="async">
-                  <span class="thumb-cuts">{ep['cut_count']} panels</span>
+            <article class="strip-card"{filter_attrs}>
+              <a class="strip-card-link" href="{href}">
+                <div class="strip-thumb-box">
+                  <img src="{root_to_en}{html.escape(ep['thumb_image'])}" alt="EP.{ep['episode_number']:02d} {html.escape(ep['title'])}" width="800" height="600" loading="lazy" decoding="async">
                 </div>
-                <div class="ep-card-body">
-                  <div class="meta-row">
-                    <span class="ep-index">EP.{ep['episode_number']}</span>
-                    <span class="meta-date">{html.escape(ep['date_short'])}</span>
-                    <span class="ep-read-mark" hidden>✓ Read</span>
+                <div class="strip-body">
+                  <div class="strip-meta">
+                    <span>EP.{ep['episode_number']:02d} · {ep['cut_count']} panels</span>
+                    <span class="strip-read-mark" hidden>Read</span>
                   </div>
-                  <h3 class="ep-card-title">{html.escape(ep['title'])}</h3>
-                  <p class="ep-card-sub">{html.escape(ep['subtitle'])}</p>
-                  <div class="mini-chip-row">{chips}</div>
+                  <h3 class="strip-title">{html.escape(ep['title'])}</h3>
+                  <p class="strip-sub">{html.escape(ep['subtitle'])}</p>
+                  <div class="strip-cast-line">{html.escape(cast_text)}</div>
                 </div>
               </a>
             </article>
@@ -1178,16 +2050,19 @@ def _render_en_index(
     cast_payload: list[dict[str, Any]],
     *,
     base_url: str,
-    banner_rel_in_en: str,
-    avatar_rel_in_en: str,
+    hero_dice_rel: str,
+    hero_pala_rel: str,
+    hero_mage_rel: str,
+    hero_orc_rel: str,
     og_rel_from_site: str,
-    main_css_qs: str,
     en_css_qs: str,
     en_js_qs: str,
 ) -> str:
     newest_first = list(reversed(en_episodes))
     latest = newest_first[0] if newest_first else None
-    page_title = f"{EN_SITE_NAME} — {EN_SITE_TAGLINE}"
+    latest_href = f"episodes/{html.escape(latest['episode_id'])}.html" if latest else "index.html"
+
+    page_title = f"{EN_SITE_NAME}: {EN_SITE_TAGLINE}"
     social_meta = _en_social_meta(
         title=page_title,
         description=EN_SITE_DESCRIPTION,
@@ -1198,79 +2073,13 @@ def _render_en_index(
         root_to_site="../",
     )
 
-    banner_html = ""
-    if banner_rel_in_en:
-        banner_html = f"""
-        <section class="en-banner-showcase" aria-label="SlopWowToon Banner">
-          <img src="{html.escape(banner_rel_in_en)}" alt="SlopWowToon Original Azeroth Chibi Comedy Strips Banner" width="1500" height="500" loading="eager" decoding="async">
-        </section>
-        """
-
-    hero_html = ""
-    if latest:
-        latest_href = f"episodes/{html.escape(latest['episode_id'])}.html"
-        latest_chips = "".join(_en_cast_chip(c, "") for c in latest["cast_used"])
-        hero_html = f"""
-        <section class="hero-section" aria-label="Latest comic strip" data-enter="2">
-          <div class="hero-card">
-            <a class="hero-thumb-link" href="{latest_href}" aria-label="Read latest strip EP.{latest['episode_number']} {html.escape(latest['title'])}">
-              <img src="{html.escape(latest['thumb_image'])}" alt="EP.{latest['episode_number']} {html.escape(latest['title'])}" class="hero-thumb" width="800" height="600" loading="eager" decoding="async" fetchpriority="high">
-              <span class="thumb-cuts">{latest['cut_count']} panels</span>
-            </a>
-            <div class="hero-body">
-              <div class="meta-row hero-meta-top">
-                <span class="hero-kicker">LATEST</span>
-                <span class="ep-index">EP.{latest['episode_number']}</span>
-                <span class="meta-sep" aria-hidden="true">·</span>
-                <span class="meta-date">{html.escape(latest['date_short'])}</span>
-              </div>
-              <h2 class="hero-title"><a href="{latest_href}">{html.escape(latest['title'])}</a></h2>
-              <p class="hero-sub">{html.escape(latest['subtitle'])}</p>
-              <div class="chip-row">{latest_chips}</div>
-              <div class="hero-actions">
-                <a class="btn btn-primary" href="{latest_href}">Read Latest Strip →</a>
-                <a class="btn btn-outline" href="cast.html">Meet the Cast</a>
-              </div>
-            </div>
-          </div>
-        </section>
-        """
-
-    x_avatar_img = (
-        f'<img src="{html.escape(avatar_rel_in_en)}" alt="SlopWowToon Avatar" class="x-promo-avatar" width="64" height="64" loading="lazy">'
-        if avatar_rel_in_en
-        else ""
-    )
-    x_promo_html = f"""
-    <section class="x-promo-banner" aria-label="Follow SlopWowToon on X">
-      <div class="x-promo-left">
-        {x_avatar_img}
-        <div>
-          <div class="x-promo-kicker">OFFICIAL X CHANNEL · {X_HANDLE}</div>
-          <h2 class="x-promo-title">Fresh Azeroth chibi comedy strips straight to your feed</h2>
-          <p class="x-promo-sub">Dungeon wipes, buff macros, sketchy rogues, and zero-chill tanks — bite-sized 6-panel original comics.</p>
-        </div>
-      </div>
-      <div class="x-promo-actions">
-        <a class="btn-x-follow" href="{X_PROFILE_URL}" target="_blank" rel="noopener noreferrer">Follow {X_HANDLE} on X ↗</a>
-      </div>
-    </section>
-    """
-
-    cast_chips = [
-        f'<button type="button" class="filter-chip is-active" data-cast="" aria-pressed="true">All <span class="filter-count">{len(en_episodes)}</span></button>'
+    cast_tabs = [
+        '<button type="button" class="cast-tab is-active" data-cast="" aria-pressed="true">All</button>'
     ]
     for c in cast_payload:
-        avatar_markup = (
-            f'<img class="filter-avatar" src="../{html.escape(c["portrait"])}" alt="" width="24" height="24" loading="lazy" decoding="async">'
-            if c.get("portrait")
-            else f'<span class="cast-dot" style="background:{html.escape(c["color_hex"])};"></span>'
-        )
-        cast_chips.append(
-            f'<button type="button" class="filter-chip" data-cast="{html.escape(c["name"])}" aria-pressed="false">'
-            f"{avatar_markup}"
-            f'<span class="filter-name">{html.escape(c["name"])}</span>'
-            f'<span class="filter-count">{c["episode_count"]}</span></button>'
+        cast_tabs.append(
+            f'<button type="button" class="cast-tab" data-cast="{html.escape(c["name"])}" aria-pressed="false">'
+            f'{html.escape(c["name"])}</button>'
         )
 
     cards_html = "".join(
@@ -1288,69 +2097,77 @@ def _render_en_index(
     })
 
     return f"""<!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-type="product">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>{html.escape(page_title)}</title>
 {social_meta}
-{_en_head_assets("../", "", main_css_qs, en_css_qs)}
+{_en_head_assets("../", "", en_css_qs)}
 </head>
 <body data-page="home">
-  <a class="skip-link" href="#main-content">Skip to content</a>
   {_en_nav("home", "")}
 
-  <main id="main-content" class="container main-content">
-    <section class="masthead" data-enter="1">
-      <div class="masthead-main">
-        <p class="masthead-eyebrow"><span class="dot-sky" aria-hidden="true"></span>ORIGINAL CHIBI FANTASY MMO WEBCOMIC</p>
-        <h1 class="masthead-title">{EN_SITE_NAME}</h1>
-        <p class="masthead-sub">Bite-sized 6-panel Azeroth comedy strips starring 9 original chibi adventurers and 2 tiny companions. Pure white panels, instant punchlines.</p>
-      </div>
-      <div class="masthead-stats" aria-label="Archive summary">
-        <span class="stat-item"><strong>{len(en_episodes)}</strong> Original Strips</span>
-        <span class="stat-item"><strong>9</strong> Chibi Heroes · 2 Pets</span>
-        <span class="stat-item"><strong>{X_HANDLE}</strong> on X</span>
+  <main id="main-content" class="en-main">
+    <section class="en-hero" data-enter>
+      <div class="wrap hero-split">
+        <div class="hero-copy">
+          <p class="hero-meta-line">{len(en_episodes)} strips online · {X_HANDLE}</p>
+          <h1 class="hero-h1">Original six-panel fantasy MMO comic strips.</h1>
+          <p class="hero-lead">
+            Short dungeon comedy featuring nine chibi adventurers and two tiny companions.
+            Read all {len(en_episodes)} strips free in your browser, with new releases posted on X.
+          </p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="{latest_href}">Read latest strip</a>
+            <a class="btn btn-secondary" href="{X_PROFILE_URL}" target="_blank" rel="noopener noreferrer">Follow {X_HANDLE}</a>
+          </div>
+        </div>
+        <div class="hero-manga-spread">
+          <a class="manga-panel manga-panel--tall" href="{latest_href}" aria-label="Read Tank Tax on Green Loot">
+            <img src="{html.escape(hero_dice_rel)}" alt="Tauren Druid lifting a golden loot dice over a green loot pouch" width="760" height="620" loading="eager" decoding="async" fetchpriority="high">
+          </a>
+          <a class="manga-panel manga-panel--wide" href="cast.html#undead_paladin" aria-label="Meet the Undead Paladin cast member">
+            <img src="{html.escape(hero_pala_rel)}" alt="Smiling Undead Paladin chibi portrait with golden sparkles" width="900" height="500" loading="eager" decoding="async">
+          </a>
+          <a class="manga-panel manga-panel--bust manga-panel--mobile-hide" href="episodes/en001.html" aria-label="Read Morning Buff Ambush">
+            <img src="{html.escape(hero_mage_rel)}" alt="Brain-frozen Skyborne Mage reaction panel" width="460" height="440" loading="eager" decoding="async">
+          </a>
+          <a class="manga-panel manga-panel--bust manga-panel--mobile-hide" href="episodes/en002.html" aria-label="Read Line of Sight, Please">
+            <img src="{html.escape(hero_orc_rel)}" alt="Angry Orc Warrior tank reaction panel" width="460" height="440" loading="eager" decoding="async">
+          </a>
+        </div>
       </div>
     </section>
 
-    {banner_html}
-    {hero_html}
-    {x_promo_html}
-
-    <section class="archive-section" aria-label="All strips">
-      <div class="section-head">
-        <div>
-          <h2 class="section-title">All Original Strips</h2>
-          <p class="section-meta" id="resultCountMeta">Showing {len(en_episodes)} of {len(en_episodes)} original strips</p>
-        </div>
-        <div class="controls-right">
-          <div class="search-box">
-            <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="11" cy="11" r="8"></circle>
-              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-            </svg>
-            <input type="search" id="searchInput" class="search-input" placeholder="Search title, joke, or class..." aria-label="Search comic strips" autocomplete="off">
+    <section class="en-section" id="strips" aria-label="Comic strip archive">
+      <div class="wrap">
+        <div class="section-bar">
+          <div>
+            <h2 class="section-h2">All comic strips</h2>
+            <p class="section-sub" id="resultCountMeta">{len(en_episodes)} of {len(en_episodes)} strips</p>
           </div>
-          <select id="sortSelect" class="ep-jump-select" aria-label="Sort strips">
-            <option value="newest">Newest first</option>
-            <option value="oldest">Oldest first</option>
-          </select>
+          <div class="archive-controls">
+            <input type="search" id="searchInput" class="en-input" placeholder="Search title or class" aria-label="Search comic strips" autocomplete="off">
+            <select id="sortSelect" class="en-select" aria-label="Sort comic strips">
+              <option value="newest">Newest first</option>
+              <option value="oldest">Oldest first</option>
+            </select>
+          </div>
         </div>
-      </div>
 
-      <div class="cast-filter-bar" id="castFilterBar" role="group" aria-label="Filter by character">
-        {''.join(cast_chips)}
-      </div>
+        <div class="cast-tabs" id="castFilterBar" role="group" aria-label="Filter by character">
+          {''.join(cast_tabs)}
+        </div>
 
-      <div class="episode-grid" id="episodeGrid">
-        {cards_html}
-      </div>
+        <div class="strip-grid" id="episodeGrid">
+          {cards_html}
+        </div>
 
-      <div id="emptyState" class="empty-filter" hidden>
-        <p class="empty-filter-title">No matching strips found.</p>
-        <p class="empty-filter-sub">Try clearing the search query or character filter.</p>
-        <button type="button" id="resetFiltersBtn" class="btn btn-outline">Reset filters</button>
+        <div id="emptyState" class="empty-state" hidden>
+          <p>No strips match that search or character filter.</p>
+          <button type="button" id="resetFiltersBtn" class="btn btn-secondary">Reset filters</button>
+        </div>
       </div>
     </section>
   </main>
@@ -1372,7 +2189,6 @@ def _render_en_episode_reader(
     root_to_site: str,
     base_url: str,
     og_fallback_from_site: str,
-    main_css_qs: str,
     en_css_qs: str,
     en_js_qs: str,
 ) -> str:
@@ -1386,13 +2202,13 @@ def _render_en_episode_reader(
     next_ep = en_episodes[idx + 1] if idx < len(en_episodes) - 1 else None
     recs = _select_en_recommended(en_episodes, idx, limit=3)
 
-    page_title = f"EP.{current_ep['episode_number']} {current_ep['title']} — {EN_SITE_NAME}"
+    page_title = f"EP.{current_ep['episode_number']:02d} {current_ep['title']} | {EN_SITE_NAME}"
     og_img_from_site = f"en/{current_ep['thumb_image'].split('?', 1)[0]}"
     en_path_from_site = f"en/episodes/{current_ep['episode_id']}.html"
     clean_base = (base_url or "").strip().rstrip("/")
     share_url = f"{clean_base}/{en_path_from_site}" if clean_base else en_path_from_site
 
-    tweet_text = f"EP.{current_ep['episode_number']}: {current_ep['title']} — {current_ep['subtitle']} via {X_HANDLE} #WorldOfWarcraft #WoWClassic #Webcomic"
+    tweet_text = f"EP.{current_ep['episode_number']:02d}: {current_ep['title']} via {X_HANDLE} #WorldOfWarcraft #WoWClassic #Webcomic"
     x_intent_url = (
         "https://twitter.com/intent/tweet?text="
         + quote(tweet_text, safe="")
@@ -1410,49 +2226,43 @@ def _render_en_episode_reader(
         root_to_site=root_to_site,
     )
 
-    chips_html = "".join(_en_cast_chip(c, root_to_en) for c in current_ep["cast_used"])
-    total_pages = len(current_ep["page_images"])
+    cast_links_html = "".join(
+        f'<a href="{root_to_en}cast.html#{html.escape(ch["id"])}">{html.escape(ch["name"])}</a>'
+        for ch in current_ep["cast_chips"]
+    )
     pages_html = "".join(
-        f'<figure class="reader-page-item"><figcaption class="reader-page-label">PAGE {p_idx:02d} / {total_pages:02d}</figcaption>'
-        f'<img src="{root_to_en}{html.escape(p_rel)}" alt="EP.{current_ep["episode_number"]} Page {p_idx}" class="reader-page-img" loading="lazy" decoding="async"></figure>'
+        f'<figure class="reader-page-item">'
+        f'<img src="{root_to_en}{html.escape(p_rel)}" alt="EP.{current_ep["episode_number"]:02d} Page {p_idx}" class="reader-page-img" loading="lazy" decoding="async"></figure>'
         for p_idx, p_rel in enumerate(current_ep["page_images"], start=1)
     )
 
     jump_options = "".join(
         f'<option value="{html.escape(e["episode_id"])}"'
         f'{" selected" if e["episode_id"] == current_ep["episode_id"] else ""}>'
-        f'EP.{e["episode_number"]} · {html.escape(e["title"])}</option>'
+        f'EP.{e["episode_number"]:02d} {html.escape(e["title"])}</option>'
         for e in reversed(en_episodes)
     )
 
     def _pager_card(target: dict[str, Any] | None, is_next: bool) -> str:
         if not target:
             if is_next:
-                return '<div class="nav-ep-card nav-ep-next is-disabled"><div class="nav-ep-info"><span class="nav-ep-dir">Next Strip →</span><strong class="nav-ep-title">You\'re caught up on the latest strip!</strong><span class="nav-ep-sub">Try Random Strip or follow @slopwowtoon on X.</span></div></div>'
-            return '<div class="nav-ep-card is-disabled"><div class="nav-ep-info"><span class="nav-ep-dir">← Previous Strip</span><strong class="nav-ep-title">This is Episode 1</strong><span class="nav-ep-sub">Binge forward from the beginning.</span></div></div>'
+                return '<div class="pager-card pager-next is-disabled"><div><span class="pager-dir">Next strip</span><span class="pager-title">Latest episode reached</span></div></div>'
+            return '<div class="pager-card is-disabled"><div><span class="pager-dir">Previous strip</span><span class="pager-title">Episode 01</span></div></div>'
         href = f"{root_to_en}episodes/{html.escape(target['episode_id'])}.html"
-        thumb = (
-            f'<div class="nav-ep-thumb-wrap">'
-            f'<img src="{root_to_en}{html.escape(target["thumb_image"])}" alt="EP.{target["episode_number"]} {html.escape(target["title"])}" class="nav-ep-thumb" width="800" height="600" loading="lazy" decoding="async">'
-            f"</div>"
-        )
+        thumb = f'<img src="{root_to_en}{html.escape(target["thumb_image"])}" alt="EP.{target["episode_number"]:02d}" class="pager-thumb" width="88" height="66" loading="lazy">'
         if is_next:
             return (
-                f'<a class="nav-ep-card nav-ep-next" href="{href}">'
-                f'<div class="nav-ep-info">'
-                f'<span class="nav-ep-dir nav-ep-dir-accent">Next Strip <kbd class="key-hint" aria-hidden="true">→</kbd></span>'
-                f'<strong class="nav-ep-title">EP.{target["episode_number"]} {html.escape(target["title"])}</strong>'
-                f'<span class="nav-ep-sub">{html.escape(target["subtitle"])}</span>'
-                f"</div>{thumb}</a>"
+                f'<a class="pager-card pager-next" href="{href}">'
+                f'<div><span class="pager-dir">Next strip</span>'
+                f'<span class="pager-title">EP.{target["episode_number"]:02d} {html.escape(target["title"])}</span></div>'
+                f"{thumb}</a>"
             )
         return (
-            f'<a class="nav-ep-card" href="{href}">'
+            f'<a class="pager-card" href="{href}">'
             f"{thumb}"
-            f'<div class="nav-ep-info">'
-            f'<span class="nav-ep-dir"><kbd class="key-hint" aria-hidden="true">←</kbd> Previous Strip</span>'
-            f'<strong class="nav-ep-title">EP.{target["episode_number"]} {html.escape(target["title"])}</strong>'
-            f'<span class="nav-ep-sub">{html.escape(target["subtitle"])}</span>'
-            f"</div></a>"
+            f'<div><span class="pager-dir">Previous strip</span>'
+            f'<span class="pager-title">EP.{target["episode_number"]:02d} {html.escape(target["title"])}</span></div>'
+            f"</a>"
         )
 
     rec_cards_html = "".join(
@@ -1470,84 +2280,73 @@ def _render_en_episode_reader(
     })
 
     return f"""<!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-type="product">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>{html.escape(page_title)}</title>
 {social_meta}
-{_en_head_assets(root_to_site, root_to_en, main_css_qs, en_css_qs)}
+{_en_head_assets(root_to_site, root_to_en, en_css_qs)}
 </head>
 <body data-page="episode">
-  <a class="skip-link" href="#main-content">Skip to strip</a>
   <div class="read-progress" aria-hidden="true"><div class="read-progress-bar" id="readProgressBar"></div></div>
   {_en_nav("episode", root_to_en)}
 
-  <main id="main-content" class="container reader-container">
-    <div id="episodeRoot">
-      <div class="reader-top-bar">
-        <a class="back-link" href="{root_to_en}index.html">← All Strips</a>
-        <div class="reader-mode-toggle" role="group" aria-label="Reading view mode">
-          <button type="button" class="mode-btn is-active" data-mode="full" aria-pressed="true">Full Strip</button>
-          <button type="button" class="mode-btn" data-mode="pages" aria-pressed="false">By Page</button>
-        </div>
-        <div class="reader-top-actions">
-          <select id="epJumpSelect" class="ep-jump-select" aria-label="Jump to strip">{jump_options}</select>
-          <button type="button" class="btn btn-outline btn-sm js-share-url" data-share-url="{html.escape(share_url)}">🔗 Copy Link</button>
+  <main id="main-content" class="en-main">
+    <div class="reader-wrap">
+      <div class="reader-bar">
+        <a class="text-link" href="{root_to_en}index.html">All strips</a>
+        <div class="reader-tools">
+          <div class="seg-toggle" role="group" aria-label="Reading mode">
+            <button type="button" class="mode-btn is-active" data-mode="full" aria-pressed="true">Full strip</button>
+            <button type="button" class="mode-btn" data-mode="pages" aria-pressed="false">By page</button>
+          </div>
+          <select id="epJumpSelect" class="en-select" aria-label="Jump to strip">{jump_options}</select>
+          <button type="button" class="btn btn-secondary js-share-url" data-share-url="{html.escape(share_url)}">Copy link</button>
         </div>
       </div>
 
-      <header class="episode-header" data-enter="1">
-        <div class="meta-row">
-          <span class="ep-index" id="epBadge">EP.{current_ep['episode_number']}</span>
-          <span class="meta-sep" aria-hidden="true">·</span>
-          <span class="meta-date" id="epDate">{html.escape(current_ep['date_short'])}</span>
-          <span class="meta-sep" aria-hidden="true">·</span>
-          <span class="meta-cuts" id="epCuts">{current_ep['cut_count']}-panel original strip</span>
-        </div>
-        <h1 class="episode-title" id="epTitle">{html.escape(current_ep['title'])}</h1>
-        <p class="episode-sub" id="epSub">{html.escape(current_ep['subtitle'])}</p>
-        <div class="episode-header-foot">
-          <div class="chip-row" id="epCastRow">{chips_html}</div>
-          <a class="btn-x-share" href="{html.escape(x_intent_url)}" target="_blank" rel="noopener noreferrer">Share on X ↗</a>
+      <header class="reader-head" data-enter>
+        <p class="reader-kicker">EP.{current_ep['episode_number']:02d} · {html.escape(current_ep['date_short'])} · {current_ep['cut_count']} panels</p>
+        <h1 class="reader-h1">{html.escape(current_ep['title'])}</h1>
+        <p class="reader-lead">{html.escape(current_ep['subtitle'])}</p>
+        <div class="reader-head-row">
+          <div class="cast-inline-links">{cast_links_html}</div>
+          <a class="btn btn-secondary" href="{html.escape(x_intent_url)}" target="_blank" rel="noopener noreferrer">Share on X</a>
         </div>
       </header>
 
-      <section class="comic-stage" aria-label="Comic panels">
-        <div id="readerFullView" class="reader-full-view">
-          <img src="{root_to_en}{html.escape(current_ep['full_image'])}" alt="EP.{current_ep['episode_number']} {html.escape(current_ep['title'])} full comic strip" class="reader-full-img" width="900" loading="eager" decoding="async" fetchpriority="high">
+      <section class="comic-stage" aria-label="Comic strip">
+        <div id="readerFullView">
+          <img src="{root_to_en}{html.escape(current_ep['full_image'])}" alt="EP.{current_ep['episode_number']:02d} {html.escape(current_ep['title'])} comic strip" class="reader-full-img" width="900" loading="eager" decoding="async" fetchpriority="high">
         </div>
         <div id="readerPagesView" class="reader-pages-view" hidden>
           {pages_html}
         </div>
       </section>
 
-      <section class="episode-action-strip" aria-label="Share and follow">
-        <div class="action-strip-copy">
-          <strong>Enjoyed this Azeroth comic strip?</strong>
-          <span>Share it with your guildies on X or follow {X_HANDLE} for new episodes!</span>
-        </div>
-        <div class="action-strip-btns">
-          <a class="btn-x-share" href="{html.escape(x_intent_url)}" target="_blank" rel="noopener noreferrer">Share on X ↗</a>
-          <button type="button" id="shareCopyBtn" class="btn btn-outline btn-sm js-share-url" data-share-url="{html.escape(share_url)}">🔗 Copy Link</button>
-          <button type="button" id="bottomRandomBtn" class="btn btn-primary btn-sm js-random-ep">🎲 Random Strip</button>
+      <section class="reader-action-bar" aria-label="Share and follow">
+        <p class="reader-action-copy">Follow {X_HANDLE} on X for new strips.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="{html.escape(x_intent_url)}" target="_blank" rel="noopener noreferrer">Share on X</a>
+          <button type="button" id="shareCopyBtn" class="btn btn-secondary js-share-url" data-share-url="{html.escape(share_url)}">Copy link</button>
+          <button type="button" id="bottomRandomBtn" class="btn btn-secondary js-random-ep">Random strip</button>
         </div>
       </section>
 
-      <nav class="episode-pager" id="epPager" aria-label="Episode navigation">
+      <nav class="pager-grid" aria-label="Episode navigation">
         {_pager_card(prev_ep, False)}
         {_pager_card(next_ep, True)}
       </nav>
 
-      <section class="recommend-section" id="epRecommendSection" aria-label="More original strips">
-        <div class="section-head">
+      <section class="recommend-block" aria-label="More strips">
+        <div class="section-bar">
           <div>
-            <h2 class="section-title">More Original Strips</h2>
-            <p class="section-meta">Keep scrolling through Azeroth chaos.</p>
+            <h2 class="section-h2">More strips</h2>
           </div>
-          <a class="btn btn-outline btn-sm" href="{root_to_en}index.html">All Strips →</a>
+          <a class="text-link" href="{root_to_en}index.html">View all strips</a>
         </div>
-        <div class="recommend-grid" id="epRecommendGrid">
+        <div class="strip-grid">
           {rec_cards_html}
         </div>
       </section>
@@ -1569,14 +2368,13 @@ def _render_en_cast(
     *,
     base_url: str,
     og_rel_from_site: str,
-    main_css_qs: str,
     en_css_qs: str,
     en_js_qs: str,
 ) -> str:
-    page_title = f"Meet the Chibi Cast — {EN_SITE_NAME}"
+    page_title = f"Cast | {EN_SITE_NAME}"
     social_meta = _en_social_meta(
         title=page_title,
-        description="Meet all 9 original 2.5-head chibi adventurers and 2 adorable companions of SlopWowToon.",
+        description="Meet all nine original chibi adventurers and two companions of SlopWowToon.",
         og_type="website",
         en_path_from_site_root="en/cast.html",
         image_rel_from_site_root=og_rel_from_site,
@@ -1584,21 +2382,11 @@ def _render_en_cast(
         root_to_site="../",
     )
 
-    horde_cnt = sum(1 for c in cast_payload if c["faction"] == "Horde")
-    ally_cnt = sum(1 for c in cast_payload if c["faction"] == "Alliance")
-    sky_cnt = sum(1 for c in cast_payload if c["faction"] == "Neutral-Skyborne")
-
     cards: list[str] = []
     for idx, c in enumerate(cast_payload, start=1):
         appearances = [ep for ep in en_episodes if c["name"] in ep["cast_used"]]
-        app_links = "".join(
-            f'<a class="cast-ep-link" href="episodes/{html.escape(ep["episode_id"])}.html">EP.{ep["episode_number"]} {html.escape(ep["title"])}</a>'
-            for ep in reversed(appearances[:5])
-        ) or '<span class="cast-ep-empty">Coming in upcoming strips!</span>'
-
-        tags_html = "".join(f'<span class="alias-tag">#{html.escape(t)}</span>' for t in c["tags"])
         avatar_html = (
-            f'<img src="../{html.escape(c["portrait"])}" alt="{html.escape(c["name"])} chibi portrait" class="cast-avatar" width="360" height="360" loading="lazy">'
+            f'<img src="../{html.escape(c["portrait"])}" alt="{html.escape(c["name"])} portrait" class="cast-portrait" width="84" height="84" loading="lazy">'
             if c.get("portrait")
             else ""
         )
@@ -1606,52 +2394,40 @@ def _render_en_cast(
         if c.get("turnaround"):
             t_src = f"../{html.escape(c['turnaround'])}"
             turnaround_html = (
-                f'<div class="cast-turnaround-wrap">'
-                f'<button type="button" class="cast-turnaround-btn" data-lightbox-src="{t_src}" '
-                f'aria-label="Enlarge {html.escape(c["name"])} 3-view character turnaround">'
-                f'<span class="cast-turnaround-stage"><img src="{t_src}" alt="{html.escape(c["name"])} 3-view turnaround sheet" class="cast-turnaround-img" loading="lazy"></span>'
-                f'<span class="cast-turnaround-caption">2.5-Head SD 3-View Sheet · Zoom ↗</span>'
-                f"</button></div>"
+                f'<button type="button" class="sheet-btn" data-lightbox-src="{t_src}" '
+                f'aria-label="Zoom {html.escape(c["name"])} three-view turnaround">'
+                f'<img src="{t_src}" alt="{html.escape(c["name"])} three-view character turnaround" loading="lazy">'
+                f"</button>"
             )
         comp_html = ""
         if c.get("companion_name") and c.get("companion_turnaround"):
             ct_src = f"../{html.escape(c['companion_turnaround'])}"
             cn = html.escape(c["companion_name"])
             comp_html = (
-                f'<div class="cast-turnaround-wrap">'
-                f'<button type="button" class="cast-turnaround-btn" data-lightbox-src="{ct_src}" '
-                f'aria-label="Enlarge companion {cn} turnaround">'
-                f'<span class="cast-turnaround-stage"><img src="{ct_src}" alt="{cn} companion turnaround sheet" class="cast-turnaround-img" loading="lazy"></span>'
-                f'<span class="cast-turnaround-caption">Companion Pet · {cn} · Zoom ↗</span>'
-                f"</button></div>"
+                f'<p class="cast-code">Companion: {cn}</p>'
+                f'<button type="button" class="sheet-btn" data-lightbox-src="{ct_src}" '
+                f'aria-label="Zoom {cn} companion turnaround">'
+                f'<img src="{ct_src}" alt="{cn} companion turnaround" loading="lazy">'
+                f"</button>"
             )
 
         cards.append(
             f"""
             <article class="cast-card" id="{html.escape(c['id'])}" data-faction="{html.escape(c['faction'])}">
-              <div class="cast-card-accent" style="background:{html.escape(c['color_hex'])};"></div>
-              <div class="cast-card-top">
-                <div class="cast-avatar-wrap">{avatar_html}</div>
-                <div class="cast-identity">
-                  <div class="cast-index-row">
-                    <span class="cast-num">0{idx}</span>
-                    <span class="cast-race-label">
-                      <span class="cast-dot" style="background:{html.escape(c['color_hex'])};"></span>
-                      {html.escape(c['race'])} · {html.escape(c['wow_class'])} · {html.escape(c['faction_label'])}
-                    </span>
-                  </div>
-                  <h3 class="cast-name">{html.escape(c['name'])}</h3>
+              <div class="cast-top">
+                {avatar_html}
+                <div>
+                  <p class="cast-code">0{idx} · {html.escape(c['faction_label'])}</p>
+                  <h2 class="cast-name">{html.escape(c['name'])}</h2>
                   <p class="cast-role">{html.escape(c['role_tag'])}</p>
                 </div>
               </div>
               <p class="cast-bio">{html.escape(c['personality'])}</p>
               {turnaround_html}
               {comp_html}
-              <div class="alias-row">{tags_html}</div>
-              <div class="cast-card-foot">
-                <div class="cast-foot-label">Featured Strips ({len(appearances)})</div>
-                <div class="cast-ep-list">{app_links}</div>
-                <a class="cast-filter-link" href="index.html?cast={quote(c['name'], safe='')}">Filter strips with {html.escape(c['name'])} →</a>
+              <div class="cast-foot">
+                <span class="cast-count">{len(appearances)} {"strip" if len(appearances) == 1 else "strips"}</span>
+                <a class="text-link" href="index.html?cast={quote(c['name'], safe='')}">Filter strips</a>
               </div>
             </article>
             """
@@ -1667,57 +2443,56 @@ def _render_en_cast(
     })
 
     return f"""<!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-type="product">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>{html.escape(page_title)}</title>
 {social_meta}
-{_en_head_assets("../", "", main_css_qs, en_css_qs)}
+{_en_head_assets("../", "", en_css_qs)}
 </head>
 <body data-page="cast">
-  <a class="skip-link" href="#main-content">Skip to cast</a>
   {_en_nav("cast", "")}
 
-  <main id="main-content" class="container main-content">
-    <section class="masthead">
-      <div class="masthead-main">
-        <p class="masthead-eyebrow"><span class="dot-sky" aria-hidden="true"></span>ORIGINAL CHIBI SQUAD · 9 HEROES + 2 COMPANIONS</p>
-        <h1 class="masthead-title">Meet the Cast</h1>
-        <p class="masthead-sub">Nine 2.5-head chibi adventurers and two round sidekicks powering every dungeon wipe, buff ambush, and chaotic raid speech in SlopWowToon.</p>
-      </div>
-      <div class="masthead-stats" aria-label="Cast summary">
-        <span class="stat-item"><strong>9</strong> Main Heroes</span>
-        <span class="stat-item"><strong>2</strong> Companion Pets</span>
-        <span class="stat-item">3-View Turnarounds</span>
+  <main id="main-content" class="en-main">
+    <section class="cast-head" data-enter>
+      <div class="wrap">
+        <p class="hero-meta-line">9 adventurers · 2 companions</p>
+        <h1 class="hero-h1">Meet the chibi cast.</h1>
+        <p class="hero-lead">
+          Nine characters across Horde, Alliance, and Skyborne, plus Baby Bear and Voidwalker.
+          Select any character sheet to inspect the full turnaround.
+        </p>
       </div>
     </section>
 
-    <section class="cast-grid-section" aria-label="Character profiles">
-      <div class="section-head">
-        <div>
-          <h2 class="section-title">Character Profiles (9)</h2>
-          <p class="section-meta" id="castCountMeta">Filter by faction or click any 3-view sheet to zoom in.</p>
+    <section class="en-section" aria-label="Character directory">
+      <div class="wrap">
+        <div class="section-bar">
+          <div>
+            <h2 class="section-h2">Character profiles</h2>
+            <p class="section-sub" id="castCountMeta">9 characters</p>
+          </div>
+          <div class="cast-tabs" id="castFactionFilter" role="group" aria-label="Filter by faction" style="border:0;padding:0;margin:0;">
+            <button type="button" class="cast-tab is-active" data-faction="" aria-pressed="true">All</button>
+            <button type="button" class="cast-tab" data-faction="Horde" aria-pressed="false">Horde</button>
+            <button type="button" class="cast-tab" data-faction="Alliance" aria-pressed="false">Alliance</button>
+            <button type="button" class="cast-tab" data-faction="Neutral-Skyborne" aria-pressed="false">Skyborne</button>
+          </div>
         </div>
-        <div class="faction-filter-bar" id="castFactionFilter" role="group" aria-label="Filter by faction">
-          <button type="button" class="filter-chip is-active" data-faction="" aria-pressed="true">All 9</button>
-          <button type="button" class="filter-chip" data-faction="Horde" aria-pressed="false">Horde <span class="filter-count">{horde_cnt}</span></button>
-          <button type="button" class="filter-chip" data-faction="Alliance" aria-pressed="false">Alliance <span class="filter-count">{ally_cnt}</span></button>
-          <button type="button" class="filter-chip" data-faction="Neutral-Skyborne" aria-pressed="false">Skyborne <span class="filter-count">{sky_cnt}</span></button>
+
+        <div class="cast-grid" id="castGrid">
+          {''.join(cards)}
         </div>
-      </div>
-      <div class="cast-grid" id="castGrid">
-        {''.join(cards)}
       </div>
     </section>
   </main>
 
-  <div id="lightbox" class="lightbox" hidden aria-modal="true" role="dialog" aria-label="Image zoom">
-    <button type="button" id="lightboxClose" class="lightbox-close" aria-label="Close">✕</button>
-    <figure class="lightbox-figure">
-      <img id="lightboxImg" alt="Turnaround preview" class="lightbox-img">
-      <figcaption id="lightboxCaption" class="lightbox-caption"></figcaption>
-    </figure>
+  <div id="lightbox" class="lightbox" hidden aria-modal="true" role="dialog" aria-label="Character turnaround zoom">
+    <button type="button" id="lightboxClose" class="lightbox-close" aria-label="Close">×</button>
+    <div class="lightbox-inner">
+      <img id="lightboxImg" alt="Turnaround preview">
+    </div>
   </div>
 
   {_en_footer(len(en_episodes), "")}
@@ -1740,10 +2515,7 @@ def build_en_static_site(
     archive_base_url: str = DEFAULT_ARCHIVE_BASE_URL,
     main_css_qs: str = "",
 ) -> list[str]:
-    """Build the standalone English web archive under `site_dir / 'en'`.
-
-    Returns a list of generated canonical URLs (for inclusion in root `sitemap.xml`).
-    """
+    """Build the standalone English web archive under `site_dir / 'en'`."""
     en_episodes_json = Path(en_episodes_json)
     if not en_episodes_json.exists():
         return []
@@ -1761,34 +2533,66 @@ def build_en_static_site(
     en_assets_dir = en_root / "assets"
     en_ep_assets_dir = en_assets_dir / "episodes"
     en_branding_dir = en_assets_dir / "branding"
+    en_showcase_dir = en_assets_dir / "showcase"
     en_ep_html_dir = en_root / "episodes"
     en_data_dir = en_root / "data"
 
-    for d in (en_root, en_assets_dir, en_ep_assets_dir, en_branding_dir, en_ep_html_dir, en_data_dir):
+    for d in (
+        en_root,
+        en_assets_dir,
+        en_ep_assets_dir,
+        en_branding_dir,
+        en_showcase_dir,
+        en_ep_html_dir,
+        en_data_dir,
+    ):
         d.mkdir(parents=True, exist_ok=True)
 
-    # Sync public-safe branding assets (header banner, avatar, OG card)
+    # Sync tight-cropped iconic comic cuts for the hero 4-panel manga spread
     x_branding_src = assets_dir / "x_branding"
-    banner_rel_in_en = ""
-    avatar_rel_in_en = ""
-    og_rel_from_site = "assets/cast/cast_sheet_c.jpg"
+    hero_dice_rel = ""
+    hero_pala_rel = ""
+    hero_mage_rel = ""
+    hero_orc_rel = ""
 
+    for src_candidates, dst_name, attr_slot in (
+        ((x_branding_src / "showcase_dice.jpg", assets_dir / "style_master_ep025.jpg"), "hero_dice.jpg", "dice"),
+        ((x_branding_src / "showcase_paladin.jpg", assets_dir / "style_master_ep077.jpg"), "hero_paladin.jpg", "pala"),
+        ((x_branding_src / "showcase_mage.png",), "hero_mage.png", "mage"),
+        ((x_branding_src / "showcase_orc.png",), "hero_orc.png", "orc"),
+    ):
+        chosen = next((p for p in src_candidates if p.exists()), None)
+        if chosen is not None:
+            dst = en_showcase_dir / dst_name
+            _copy_if_diff(chosen, dst)
+            rel_val = f"assets/showcase/{dst_name}{_hash_qs(dst)}"
+            if attr_slot == "dice":
+                hero_dice_rel = rel_val
+            elif attr_slot == "pala":
+                hero_pala_rel = rel_val
+            elif attr_slot == "mage":
+                hero_mage_rel = rel_val
+            elif attr_slot == "orc":
+                hero_orc_rel = rel_val
+
+    # Sync public-safe branding assets (header banner, avatars, OG card)
+    og_rel_from_site = "assets/cast/cast_sheet_c.jpg"
     if x_branding_src.exists():
-        b_src = x_branding_src / "header_banner_1500x500.png"
-        if b_src.exists():
-            b_dst = en_branding_dir / "header_banner_1500x500.png"
-            _copy_if_diff(b_src, b_dst)
-            banner_rel_in_en = f"assets/branding/header_banner_1500x500.png{_hash_qs(b_dst)}"
-        a_src = x_branding_src / "profile_avatar_800x800.png"
-        if a_src.exists():
-            a_dst = en_branding_dir / "profile_avatar_800x800.png"
-            _copy_if_diff(a_src, a_dst)
-            avatar_rel_in_en = f"assets/branding/profile_avatar_800x800.png{_hash_qs(a_dst)}"
-        og_src = x_branding_src / "og_card_1200x630.png"
-        if og_src.exists():
-            og_dst = en_branding_dir / "og_card_1200x630.png"
-            _copy_if_diff(og_src, og_dst)
+        for fname in (
+            "header_banner_1500x500.png",
+            "profile_avatar_800x800.png",
+            "profile_avatar_alt_dice_800x800.png",
+            "og_card_1200x630.png",
+        ):
+            src_f = x_branding_src / fname
+            if src_f.exists():
+                _copy_if_diff(src_f, en_branding_dir / fname)
+        if (en_branding_dir / "og_card_1200x630.png").exists():
             og_rel_from_site = "en/assets/branding/og_card_1200x630.png"
+
+    # Clean legacy stylesheet and obsolete v1 branding files if left behind
+    (en_assets_dir / "en_extra.css").unlink(missing_ok=True)
+    (en_branding_dir / "profile_avatar_alt_mage_800x800.png").unlink(missing_ok=True)
 
     # Sync English episode media & clean orphan directories
     valid_ids = {r.episode_id for r in records}
@@ -1842,7 +2646,7 @@ def build_en_static_site(
                 cast_chips.append({
                     "id": prof.id if prof else "",
                     "name": cname,
-                    "color": member.color_hex if member else "#111318",
+                    "color": member.color_hex if member else "#141414",
                 })
 
         en_site_episodes.append({
@@ -1862,8 +2666,14 @@ def build_en_static_site(
             "canonical_url": f"{canonical_base}/en/episodes/{rec.episode_id}.html",
         })
 
-    if og_rel_from_site == "assets/cast/cast_sheet_c.jpg" and en_site_episodes:
-        og_rel_from_site = f"en/{en_site_episodes[-1]['thumb_image'].split('?', 1)[0]}"
+    if not hero_dice_rel and en_site_episodes:
+        hero_dice_rel = en_site_episodes[0]["thumb_image"]
+    if not hero_pala_rel and en_site_episodes:
+        hero_pala_rel = en_site_episodes[-1]["thumb_image"]
+    if not hero_mage_rel:
+        hero_mage_rel = hero_pala_rel
+    if not hero_orc_rel:
+        hero_orc_rel = hero_dice_rel
 
     cast_payload: list[dict[str, Any]] = []
     for member in CAST_BIBLE:
@@ -1886,9 +2696,9 @@ def build_en_static_site(
             "episode_count": ep_counts.get(prof.name, 0),
         })
 
-    en_css_path = en_assets_dir / "en_extra.css"
+    en_css_path = en_assets_dir / "en_style.css"
     en_js_path = en_assets_dir / "en_app.js"
-    en_css_path.write_text(_EN_EXTRA_CSS, encoding="utf-8")
+    en_css_path.write_text(_EN_STYLE_CSS, encoding="utf-8")
     en_js_path.write_text(_EN_APP_JS, encoding="utf-8")
     en_css_qs = _hash_qs(en_css_path)
     en_js_qs = _hash_qs(en_js_path)
@@ -1903,10 +2713,11 @@ def build_en_static_site(
             en_site_episodes,
             cast_payload,
             base_url=clean_base,
-            banner_rel_in_en=banner_rel_in_en,
-            avatar_rel_in_en=avatar_rel_in_en,
+            hero_dice_rel=hero_dice_rel,
+            hero_pala_rel=hero_pala_rel,
+            hero_mage_rel=hero_mage_rel,
+            hero_orc_rel=hero_orc_rel,
             og_rel_from_site=og_rel_from_site,
-            main_css_qs=main_css_qs,
             en_css_qs=en_css_qs,
             en_js_qs=en_js_qs,
         ),
@@ -1922,7 +2733,6 @@ def build_en_static_site(
             root_to_site="../",
             base_url=clean_base,
             og_fallback_from_site=og_rel_from_site,
-            main_css_qs=main_css_qs,
             en_css_qs=en_css_qs,
             en_js_qs=en_js_qs,
         ),
@@ -1943,7 +2753,6 @@ def build_en_static_site(
                 root_to_site="../../",
                 base_url=clean_base,
                 og_fallback_from_site=og_rel_from_site,
-                main_css_qs=main_css_qs,
                 en_css_qs=en_css_qs,
                 en_js_qs=en_js_qs,
             ),
@@ -1956,16 +2765,14 @@ def build_en_static_site(
             en_site_episodes,
             base_url=clean_base,
             og_rel_from_site=og_rel_from_site,
-            main_css_qs=main_css_qs,
             en_css_qs=en_css_qs,
             en_js_qs=en_js_qs,
         ),
         encoding="utf-8",
     )
 
-    sitemap_urls = [
+    return [
         f"{canonical_base}/en/",
         f"{canonical_base}/en/cast.html",
         *(f"{canonical_base}/en/episodes/{e['episode_id']}.html" for e in en_site_episodes),
     ]
-    return sitemap_urls
