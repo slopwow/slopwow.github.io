@@ -548,6 +548,10 @@ _EN_STYLE_CSS = """/* SlopWowToon English Edition — tasteskill 2.5 Sheet & Ink
   box-sizing: border-box;
 }
 
+[hidden] {
+  display: none !important;
+}
+
 html {
   background: var(--bg);
   color: var(--ink);
@@ -1212,6 +1216,10 @@ a.manga-panel:hover img {
   display: flex;
   flex-direction: column;
   gap: 32px;
+}
+
+.reader-pages-view[hidden] {
+  display: none;
 }
 
 .reader-page-item {

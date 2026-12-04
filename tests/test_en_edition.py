@@ -100,6 +100,11 @@ def test_en_site_zero_dc_gallery_references_and_links_valid() -> None:
         if prof.companion_name:
             assert prof.companion_name in cast_html
 
+    en_css = (en_site / "assets" / "en_style.css").read_text(encoding="utf-8")
+    assert "[hidden]" in en_css and "display: none !important" in en_css, (
+        "en_style.css must enforce `[hidden] { display: none !important; }` so hidden reader views/cards never duplicate"
+    )
+
     sitemap_text = (PROJECT_ROOT / "site" / "sitemap.xml").read_text(encoding="utf-8")
     assert "slopwow.github.io/en/" in sitemap_text
     assert "slopwow.github.io/en/cast.html" in sitemap_text
