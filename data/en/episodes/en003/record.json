@@ -1,0 +1,21 @@
+{
+  "episode_id": "en003",
+  "episode_number": 3,
+  "title": "Free Summons End Today",
+  "subtitle": "Burning four Soul Shards to summon the whole squad — only to meet the Kick button",
+  "created_at": "2026-12-04T11:00:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Orc Warrior",
+    "Human Warlock",
+    "Gnome Rogue"
+  ],
+  "full_image_rel": "data/en/episodes/en003/episode_full.jpg",
+  "thumb_image_rel": "data/en/episodes/en003/thumb.jpg",
+  "page_images_rel": [
+    "data/en/episodes/en003/page_1.png",
+    "data/en/episodes/en003/page_2.png",
+    "data/en/episodes/en003/page_3.png"
+  ],
+  "x_hook": "Burn 4 Soul Shards summoning the entire party to the dungeon -> get kicked 2 seconds later for another DPS. Warlock pain is eternal."
+}

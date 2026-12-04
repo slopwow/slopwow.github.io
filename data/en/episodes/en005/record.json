@@ -1,0 +1,20 @@
+{
+  "episode_id": "en005",
+  "episode_number": 5,
+  "title": "Stormwind's Finest Roof",
+  "subtitle": "When the grand marble Stormwind Auction House fails a basic drizzle test",
+  "created_at": "2026-12-04T13:00:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Skyborne Mage",
+    "Human Warlock"
+  ],
+  "full_image_rel": "data/en/episodes/en005/episode_full.jpg",
+  "thumb_image_rel": "data/en/episodes/en005/thumb.jpg",
+  "page_images_rel": [
+    "data/en/episodes/en005/page_1.png",
+    "data/en/episodes/en005/page_2.png",
+    "data/en/episodes/en005/page_3.png"
+  ],
+  "x_hook": "Stormwind's grand marble Auction House has a 0% waterproof rating. Guess they really should've paid the Stonemasons Guild."
+}

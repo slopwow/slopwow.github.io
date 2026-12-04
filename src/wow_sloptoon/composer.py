@@ -61,6 +61,13 @@ WATERMARK_BADGE_TEXT = "와우 포에버 슬롭툰  |  WOW FOREVER SLOPTOON"
 WATERMARK_CTA_PREFIX = "다음 화 & 전편 정주행"
 WATERMARK_SUBTEXT = "디시 WOW 포에버 마이너 갤러리 개념글 100% 상황극 아카이브"
 
+EN_HEADER_BADGE_TEXT = "SLOPWOWTOON  ·  ORIGINAL AZEROTH COMICS"
+EN_SERIES_TITLE_TEXT = "SLOPWOWTOON"
+EN_DEFAULT_WATERMARK_URL = "slopwow.github.io/en"
+EN_WATERMARK_BADGE_TEXT = "SLOPWOWTOON  |  ORIGINAL AZEROTH CHIBI COMICS"
+EN_WATERMARK_CTA_PREFIX = "READ MORE STRIPS"
+EN_WATERMARK_SUBTEXT = "Follow @slopwowtoon on X · Original fantasy MMO comedy strips"
+
 _TRAILING_PAREN_RE = re.compile(r"^(.*?)(\s*\([^()]{2,34}\))\s*$")
 
 
@@ -2658,16 +2665,20 @@ def _compose_bottom_box_panel(
     return _try_top_speaker_layout(top_side, fs_start=fs_top)
 
 
-def build_header(script: EpisodeScript) -> Image.Image:
+def build_header(script: EpisodeScript, *, lang: str = "ko") -> Image.Image:
     """Build the 900x244 pure `#FFFFFF` minimal modern Sloptoon episode header."""
     canvas = Image.new("RGB", (PAGE_W, HEADER_H), PURE_WHITE)
     cx = PAGE_W / 2.0
+    is_en = lang.lower() == "en"
+
+    badge_text = EN_HEADER_BADGE_TEXT if is_en else HEADER_BADGE_TEXT
+    series_title = EN_SERIES_TITLE_TEXT if is_en else SERIES_TITLE_TEXT
 
     draw_minimal_pill(
         canvas,
         cx,
         40,
-        HEADER_BADGE_TEXT,
+        badge_text,
         bg_col=INK_BLACK,
         txt_col=PURE_WHITE,
         dot_col=PILL_DOT_BLUE,
@@ -2677,17 +2688,20 @@ def build_header(script: EpisodeScript) -> Image.Image:
     )
 
     d = ImageDraw.Draw(canvas)
-    f_title = load_font(50, weight="Black")
-    tbb = d.textbbox((0, 0), SERIES_TITLE_TEXT, font=f_title)
-    tw = float(d.textlength(SERIES_TITLE_TEXT, font=f_title))
+    f_title = load_font(48 if is_en else 50, weight="Black")
+    tbb = d.textbbox((0, 0), series_title, font=f_title)
+    tw = float(d.textlength(series_title, font=f_title))
     d.text(
         (round(cx - tw / 2.0), round(104 - (tbb[3] - tbb[1]) / 2.0 - tbb[1])),
-        SERIES_TITLE_TEXT,
+        series_title,
         font=f_title,
         fill=INK_BLACK,
     )
 
-    ep_badge = f"EP.{script.episode_number} {script.source_title} (#{script.source_post_no})"
+    if is_en:
+        ep_badge = f"EP.{script.episode_number}  {script.source_title}"
+    else:
+        ep_badge = f"EP.{script.episode_number} {script.source_title} (#{script.source_post_no})"
     draw_minimal_pill(
         canvas,
         cx,
@@ -2827,11 +2841,18 @@ def _normalize_watermark_site_url(site_url: str) -> str:
 def render_watermark_footer(
     width: int = PAGE_W,
     site_url: str = DEFAULT_WATERMARK_URL,
+    *,
+    lang: str = "ko",
 ) -> Image.Image:
     """Render a crisp pure-`#FFFFFF` Sloptoon bottom watermark CTA banner (900x132)."""
     w = max(320, int(round(width)))
     h = WATERMARK_FOOTER_H
-    display_url = _normalize_watermark_site_url(site_url) or DEFAULT_WATERMARK_URL
+    is_en = lang.lower() == "en"
+    default_url = EN_DEFAULT_WATERMARK_URL if is_en else DEFAULT_WATERMARK_URL
+    display_url = _normalize_watermark_site_url(site_url) or default_url
+    wm_badge_text = EN_WATERMARK_BADGE_TEXT if is_en else WATERMARK_BADGE_TEXT
+    wm_cta_prefix = EN_WATERMARK_CTA_PREFIX if is_en else WATERMARK_CTA_PREFIX
+    wm_subtext = EN_WATERMARK_SUBTEXT if is_en else WATERMARK_SUBTEXT
 
     canvas = Image.new("RGB", (w, h), PURE_WHITE)
     cx = w / 2.0
@@ -2875,7 +2896,7 @@ def render_watermark_footer(
         canvas,
         cx=cx,
         cy=31,
-        text=WATERMARK_BADGE_TEXT,
+        text=wm_badge_text,
         bg_col=INK_BLACK,
         txt_col=PURE_WHITE,
         dot_col=WATERMARK_ACCENT_BLUE,
@@ -2885,7 +2906,7 @@ def render_watermark_footer(
     )
 
     d = ImageDraw.Draw(canvas)
-    cta_prefix = WATERMARK_CTA_PREFIX
+    cta_prefix = wm_cta_prefix
     cta_sep = "  >>  "
     cta_fs = 22
 
@@ -2926,15 +2947,15 @@ def render_watermark_footer(
 
     sub_fs = 13
     f_sub = load_font(sub_fs, weight="Medium")
-    while float(d.textlength(WATERMARK_SUBTEXT, font=f_sub)) > inner_max_w and sub_fs > 9:
+    while float(d.textlength(wm_subtext, font=f_sub)) > inner_max_w and sub_fs > 9:
         sub_fs -= 1
         f_sub = load_font(sub_fs, weight="Medium")
-    sub_bb = d.textbbox((0, 0), WATERMARK_SUBTEXT, font=f_sub)
-    sub_w = float(d.textlength(WATERMARK_SUBTEXT, font=f_sub))
+    sub_bb = d.textbbox((0, 0), wm_subtext, font=f_sub)
+    sub_w = float(d.textlength(wm_subtext, font=f_sub))
     sub_h = float(sub_bb[3] - sub_bb[1])
     d.text(
         (round(cx - sub_w / 2.0), round(105.0 - sub_h / 2.0 - sub_bb[1])),
-        WATERMARK_SUBTEXT,
+        wm_subtext,
         font=f_sub,
         fill=MUTED_INK,
     )
@@ -2945,6 +2966,8 @@ def render_watermark_footer(
 def append_watermark_footer(
     image: Image.Image,
     site_url: str = DEFAULT_WATERMARK_URL,
+    *,
+    lang: str = "ko",
 ) -> Image.Image:
     """Append the Sloptoon bottom watermark CTA banner seamlessly onto `image`."""
     rgb = _flatten_to_white_rgb(image)
@@ -2952,7 +2975,7 @@ def append_watermark_footer(
     if not clean_url:
         return rgb.copy()
 
-    footer = render_watermark_footer(width=rgb.width, site_url=clean_url)
+    footer = render_watermark_footer(width=rgb.width, site_url=clean_url, lang=lang)
     out = Image.new("RGB", (rgb.width, rgb.height + footer.height), PURE_WHITE)
     out.paste(rgb, (0, 0))
     out.paste(footer, (0, rgb.height))
@@ -2992,6 +3015,8 @@ def compose_episode(
     raw_cut_paths: Mapping[int, Path | str],
     output_dir: Path,
     watermark_url: str | None = DEFAULT_WATERMARK_URL,
+    *,
+    lang: str = "ko",
 ) -> ComposeResult:
     """Compose a complete Sloptoon episode into header, pages, stitched JPG, thumb, and audit.json.
 
@@ -3018,7 +3043,7 @@ def compose_episode(
             loaded_raws.append(im.copy())
 
     # 1. Build Header (900 x 244)
-    header_im = build_header(script)
+    header_im = build_header(script, lang=lang)
     header_path = out_dir / "header.png"
     header_im.save(header_path, format="PNG", optimize=True)
 
@@ -3113,7 +3138,7 @@ def compose_episode(
     if wm_url:
         raw_full_path = out_dir / "episode_full_raw.jpg"
         full_im.save(raw_full_path, format="JPEG", quality=95, subsampling=0)
-        full_im = append_watermark_footer(full_im, site_url=wm_url)
+        full_im = append_watermark_footer(full_im, site_url=wm_url, lang=lang)
 
     full_image_path = out_dir / "episode_full.jpg"
     full_im.save(full_image_path, format="JPEG", quality=95, subsampling=0)

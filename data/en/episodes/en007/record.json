@@ -1,0 +1,20 @@
+{
+  "episode_id": "en007",
+  "episode_number": 7,
+  "title": "The 0 / 44 / 0 Gigachad",
+  "subtitle": "Zero Affliction, zero Destruction — total devotion to the middle talent column",
+  "created_at": "2026-12-04T15:00:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Orc Warrior",
+    "Human Warlock"
+  ],
+  "full_image_rel": "data/en/episodes/en007/episode_full.jpg",
+  "thumb_image_rel": "data/en/episodes/en007/thumb.jpg",
+  "page_images_rel": [
+    "data/en/episodes/en007/page_1.png",
+    "data/en/episodes/en007/page_2.png",
+    "data/en/episodes/en007/page_3.png"
+  ],
+  "x_hook": "'Are you Affliction or Destruction?' 'Neither. 0/44/0. I clicked every single box in the Demonology tree.' Pure gigachad energy."
+}

@@ -19,6 +19,7 @@ from PIL import Image
 from wow_sloptoon.cast import CAST_BIBLE, CAST_BY_NAME, CastMember, resolve_cast_member
 from wow_sloptoon.composer import clean_white_bg, extract_art_bbox
 from wow_sloptoon.config import DEFAULT_ARCHIVE_BASE_URL, DEFAULT_GALLERY_ID
+from wow_sloptoon.en_edition import build_en_static_site
 from wow_sloptoon.models import EpisodeRecord
 
 SITE_NAME = "와우 포에버 슬롭툰"
@@ -494,7 +495,11 @@ def _select_recommended_episodes(
     return (non_adjacent + adjacent)[:limit]
 
 
-def _render_sitemap_xml(site_episodes: list[dict[str, Any]], base_url: str) -> str:
+def _render_sitemap_xml(
+    site_episodes: list[dict[str, Any]],
+    base_url: str,
+    extra_urls: list[str] | None = None,
+) -> str:
     clean_base = _normalize_base_url(base_url) or DEFAULT_ARCHIVE_BASE_URL
     latest_date = site_episodes[-1]["date_short"] if site_episodes else ""
 
@@ -520,6 +525,8 @@ def _render_sitemap_xml(site_episodes: list[dict[str, Any]], base_url: str) -> s
                 priority="0.9",
             )
         )
+    for url in extra_urls or []:
+        entries.append(_entry(url, lastmod=latest_date, changefreq="weekly", priority="0.85"))
 
     return (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
@@ -565,13 +572,19 @@ def _render_head_assets(root_prefix: str = "", css_suffix: str = "") -> str:
     ])
 
 
-def _render_nav(active: str, root_prefix: str = "") -> str:
+def _render_nav(active: str, root_prefix: str = "", *, has_en: bool = False) -> str:
     def _nav_attrs(key: str) -> str:
         if active == key:
             return 'class="nav-link is-active" aria-current="page"'
         if active == "episode" and key == "home":
             return 'class="nav-link is-active"'
         return 'class="nav-link"'
+
+    en_link = (
+        f'\n          <a class="nav-link" href="{root_prefix}en/index.html" title="English Original Comics">EN</a>'
+        if has_en
+        else ""
+    )
 
     return f"""
     <header class="site-header">
@@ -587,7 +600,7 @@ def _render_nav(active: str, root_prefix: str = "") -> str:
           <a {_nav_attrs('home')} href="{root_prefix}index.html">에피소드</a>
           <a {_nav_attrs('cast')} href="{root_prefix}cast.html">SD 캐스트 도감</a>
           <button type="button" class="nav-pill-random js-random-ep" title="무작위 다른 에피소드로 이동">🎲 랜덤 화 보기</button>
-          <a class="nav-link nav-ext" href="{DC_GALLERY_RECOMMEND_URL}" target="_blank" rel="noopener noreferrer">포에버갤 개념글 ↗</a>
+          <a class="nav-link nav-ext" href="{DC_GALLERY_RECOMMEND_URL}" target="_blank" rel="noopener noreferrer">포에버갤 개념글 ↗</a>{en_link}
         </nav>
       </div>
     </header>
@@ -687,6 +700,7 @@ def _render_index_html(
     fallback_og_image: str = "",
     css_suffix: str = "",
     js_suffix: str = "",
+    has_en: bool = False,
 ) -> str:
     newest_first = list(reversed(site_episodes))
     latest = newest_first[0] if newest_first else None
@@ -785,7 +799,7 @@ def _render_index_html(
 </head>
 <body data-page="home">
   <a class="skip-link" href="#main-content">본문으로 바로가기</a>
-  {_render_nav('home')}
+  {_render_nav('home', has_en=has_en)}
 
   <main id="main-content" class="container main-content">
     <section class="masthead" data-enter="1">
@@ -864,6 +878,7 @@ def _render_episode_reader_html(
     fallback_og_image: str = "",
     css_suffix: str = "",
     js_suffix: str = "",
+    has_en: bool = False,
 ) -> str:
     """Render `episode.html` (dynamic `?id=...`) or a static `episodes/<id>.html` page."""
     ep = default_episode
@@ -1070,7 +1085,7 @@ def _render_episode_reader_html(
 <body data-page="episode">
   <a class="skip-link" href="#main-content">본문으로 바로가기</a>
   <div class="read-progress" aria-hidden="true"><div class="read-progress-bar" id="readProgressBar"></div></div>
-  {_render_nav('episode', root_prefix=root_prefix)}
+  {_render_nav('episode', root_prefix=root_prefix, has_en=has_en)}
 
   <main id="main-content" class="container reader-container">
     <div id="episodeRoot">
@@ -1095,6 +1110,7 @@ def _render_cast_html(
     base_url: str = DEFAULT_ARCHIVE_BASE_URL,
     css_suffix: str = "",
     js_suffix: str = "",
+    has_en: bool = False,
 ) -> str:
     total_episodes = len(site_episodes)
     page_title = f"SD 9인 캐스트 도감 — {SITE_NAME}"
@@ -1259,7 +1275,7 @@ def _render_cast_html(
 </head>
 <body data-page="cast">
   <a class="skip-link" href="#main-content">본문으로 바로가기</a>
-  {_render_nav('cast')}
+  {_render_nav('cast', has_en=has_en)}
 
   <main id="main-content" class="container main-content">
     <section class="masthead" data-enter="1">
@@ -4214,9 +4230,25 @@ def build_static_site(
         json.dumps(site_episodes, ensure_ascii=False, indent=2),
         encoding="utf-8",
     )
+    # 4.5 Build standalone English Global Edition (`/en/`) when `data/en/episodes.json` exists
+    en_episodes_json = episodes_json.parent / "en" / "episodes.json"
+    en_sitemap_urls: list[str] = []
+    if en_episodes_json.exists():
+        en_sitemap_urls = build_en_static_site(
+            en_episodes_json,
+            site_dir,
+            assets_dir,
+            portraits=portraits,
+            turnarounds=turnarounds,
+            companion_turnarounds=companion_turnarounds,
+            archive_base_url=clean_base,
+            main_css_qs=css_suffix,
+        )
+    has_en = bool(en_sitemap_urls)
+
     (site_dir / ".nojekyll").write_text("", encoding="utf-8")
     (site_dir / "sitemap.xml").write_text(
-        _render_sitemap_xml(site_episodes, canonical_base),
+        _render_sitemap_xml(site_episodes, canonical_base, extra_urls=en_sitemap_urls),
         encoding="utf-8",
     )
     (site_dir / "robots.txt").write_text(
@@ -4235,6 +4267,7 @@ def build_static_site(
             fallback_og_image=fallback_og_image,
             css_suffix=css_suffix,
             js_suffix=js_suffix,
+            has_en=has_en,
         ),
         encoding="utf-8",
     )
@@ -4249,6 +4282,7 @@ def build_static_site(
             fallback_og_image=fallback_og_image,
             css_suffix=css_suffix,
             js_suffix=js_suffix,
+            has_en=has_en,
         ),
         encoding="utf-8",
     )
@@ -4269,6 +4303,7 @@ def build_static_site(
                 fallback_og_image=fallback_og_image,
                 css_suffix=css_suffix,
                 js_suffix=js_suffix,
+                has_en=has_en,
             ),
             encoding="utf-8",
         )
@@ -4281,6 +4316,7 @@ def build_static_site(
             base_url=clean_base,
             css_suffix=css_suffix,
             js_suffix=js_suffix,
+            has_en=has_en,
         ),
         encoding="utf-8",
     )

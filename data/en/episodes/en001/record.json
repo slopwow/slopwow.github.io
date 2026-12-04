@@ -1,0 +1,20 @@
+{
+  "episode_id": "en001",
+  "episode_number": 1,
+  "title": "Morning Buff Ambush",
+  "subtitle": "When a heart-spamming buff macro freezes a Mage's brain for three full seconds",
+  "created_at": "2026-12-04T09:00:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Skyborne Mage",
+    "Gnome Rogue"
+  ],
+  "full_image_rel": "data/en/episodes/en001/episode_full.jpg",
+  "thumb_image_rel": "data/en/episodes/en001/thumb.jpg",
+  "page_images_rel": [
+    "data/en/episodes/en001/page_1.png",
+    "data/en/episodes/en001/page_2.png",
+    "data/en/episodes/en001/page_3.png"
+  ],
+  "x_hook": "That 3-second brain freeze when a Rogue ambushes you in Ironforge with a custom %t heart-spam buff macro..."
+}

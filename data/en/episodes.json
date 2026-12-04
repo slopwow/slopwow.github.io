@@ -1,0 +1,164 @@
+[
+  {
+    "episode_id": "en001",
+    "episode_number": 1,
+    "title": "Morning Buff Ambush",
+    "subtitle": "When a heart-spamming buff macro freezes a Mage's brain for three full seconds",
+    "created_at": "2026-12-04T09:00:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Skyborne Mage",
+      "Gnome Rogue"
+    ],
+    "full_image_rel": "data/en/episodes/en001/episode_full.jpg",
+    "thumb_image_rel": "data/en/episodes/en001/thumb.jpg",
+    "page_images_rel": [
+      "data/en/episodes/en001/page_1.png",
+      "data/en/episodes/en001/page_2.png",
+      "data/en/episodes/en001/page_3.png"
+    ],
+    "x_hook": "That 3-second brain freeze when a Rogue ambushes you in Ironforge with a custom %t heart-spam buff macro..."
+  },
+  {
+    "episode_id": "en002",
+    "episode_number": 2,
+    "title": "Line of Sight, Please!",
+    "subtitle": "A sprout tank calls a textbook corner pull — until the Hunter decides otherwise",
+    "created_at": "2026-12-04T10:00:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Orc Warrior",
+      "Night Elf Priest",
+      "Dwarf Hunter"
+    ],
+    "full_image_rel": "data/en/episodes/en002/episode_full.jpg",
+    "thumb_image_rel": "data/en/episodes/en002/thumb.jpg",
+    "page_images_rel": [
+      "data/en/episodes/en002/page_1.png",
+      "data/en/episodes/en002/page_2.png",
+      "data/en/episodes/en002/page_3.png"
+    ],
+    "x_hook": "Every sprout tank's canon event: setting up a textbook Line-of-Sight pull and watching the Hunter immediately send the pet in."
+  },
+  {
+    "episode_id": "en003",
+    "episode_number": 3,
+    "title": "Free Summons End Today",
+    "subtitle": "Burning four Soul Shards to summon the whole squad — only to meet the Kick button",
+    "created_at": "2026-12-04T11:00:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Orc Warrior",
+      "Human Warlock",
+      "Gnome Rogue"
+    ],
+    "full_image_rel": "data/en/episodes/en003/episode_full.jpg",
+    "thumb_image_rel": "data/en/episodes/en003/thumb.jpg",
+    "page_images_rel": [
+      "data/en/episodes/en003/page_1.png",
+      "data/en/episodes/en003/page_2.png",
+      "data/en/episodes/en003/page_3.png"
+    ],
+    "x_hook": "Burn 4 Soul Shards summoning the entire party to the dungeon -> get kicked 2 seconds later for another DPS. Warlock pain is eternal."
+  },
+  {
+    "episode_id": "en004",
+    "episode_number": 4,
+    "title": "Hot Take: Delay the Raid",
+    "subtitle": "A dead-serious soapbox manifesto for the good of the realm — backed by honest logic",
+    "created_at": "2026-12-04T12:00:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Undead Paladin",
+      "Orc Warrior"
+    ],
+    "full_image_rel": "data/en/episodes/en004/episode_full.jpg",
+    "thumb_image_rel": "data/en/episodes/en004/thumb.jpg",
+    "page_images_rel": [
+      "data/en/episodes/en004/page_1.png",
+      "data/en/episodes/en004/page_2.png",
+      "data/en/episodes/en004/page_3.png"
+    ],
+    "x_hook": "When someone climbs on a crate in town with a dead-serious manifesto on why the raid launch MUST be delayed..."
+  },
+  {
+    "episode_id": "en005",
+    "episode_number": 5,
+    "title": "Stormwind's Finest Roof",
+    "subtitle": "When the grand marble Stormwind Auction House fails a basic drizzle test",
+    "created_at": "2026-12-04T13:00:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Skyborne Mage",
+      "Human Warlock"
+    ],
+    "full_image_rel": "data/en/episodes/en005/episode_full.jpg",
+    "thumb_image_rel": "data/en/episodes/en005/thumb.jpg",
+    "page_images_rel": [
+      "data/en/episodes/en005/page_1.png",
+      "data/en/episodes/en005/page_2.png",
+      "data/en/episodes/en005/page_3.png"
+    ],
+    "x_hook": "Stormwind's grand marble Auction House has a 0% waterproof rating. Guess they really should've paid the Stonemasons Guild."
+  },
+  {
+    "episode_id": "en006",
+    "episode_number": 6,
+    "title": "Authentic Rogue Roleplay",
+    "subtitle": "\"Free lockpicking!\" — why you always read the fine print before trading ten boxes",
+    "created_at": "2026-12-04T14:00:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Gnome Rogue",
+      "Tauren Druid"
+    ],
+    "full_image_rel": "data/en/episodes/en006/episode_full.jpg",
+    "thumb_image_rel": "data/en/episodes/en006/thumb.jpg",
+    "page_images_rel": [
+      "data/en/episodes/en006/page_1.png",
+      "data/en/episodes/en006/page_2.png",
+      "data/en/episodes/en006/page_3.png"
+    ],
+    "x_hook": "'Free lockpicking!' -> hands back 3 silver in vendor copper and sprints off with 10 lockboxes of loot. Peak Rogue roleplay."
+  },
+  {
+    "episode_id": "en007",
+    "episode_number": 7,
+    "title": "The 0 / 44 / 0 Gigachad",
+    "subtitle": "Zero Affliction, zero Destruction — total devotion to the middle talent column",
+    "created_at": "2026-12-04T15:00:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Orc Warrior",
+      "Human Warlock"
+    ],
+    "full_image_rel": "data/en/episodes/en007/episode_full.jpg",
+    "thumb_image_rel": "data/en/episodes/en007/thumb.jpg",
+    "page_images_rel": [
+      "data/en/episodes/en007/page_1.png",
+      "data/en/episodes/en007/page_2.png",
+      "data/en/episodes/en007/page_3.png"
+    ],
+    "x_hook": "'Are you Affliction or Destruction?' 'Neither. 0/44/0. I clicked every single box in the Demonology tree.' Pure gigachad energy."
+  },
+  {
+    "episode_id": "en008",
+    "episode_number": 8,
+    "title": "10-Minute Flight Path Trap",
+    "subtitle": "Installing a flight-path minigame addon to beat boredom — and refusing to dismount",
+    "created_at": "2026-12-04T16:00:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Troll Shaman",
+      "Human Warlock"
+    ],
+    "full_image_rel": "data/en/episodes/en008/episode_full.jpg",
+    "thumb_image_rel": "data/en/episodes/en008/thumb.jpg",
+    "page_images_rel": [
+      "data/en/episodes/en008/page_1.png",
+      "data/en/episodes/en008/page_2.png",
+      "data/en/episodes/en008/page_3.png"
+    ],
+    "x_hook": "Installed a retro pixel-shooter addon for 10-minute flight paths. Now the Shaman refuses to dismount because she's at the final boss."
+  }
+]

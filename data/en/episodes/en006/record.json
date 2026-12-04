@@ -1,0 +1,20 @@
+{
+  "episode_id": "en006",
+  "episode_number": 6,
+  "title": "Authentic Rogue Roleplay",
+  "subtitle": "\"Free lockpicking!\" — why you always read the fine print before trading ten boxes",
+  "created_at": "2026-12-04T14:00:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Gnome Rogue",
+    "Tauren Druid"
+  ],
+  "full_image_rel": "data/en/episodes/en006/episode_full.jpg",
+  "thumb_image_rel": "data/en/episodes/en006/thumb.jpg",
+  "page_images_rel": [
+    "data/en/episodes/en006/page_1.png",
+    "data/en/episodes/en006/page_2.png",
+    "data/en/episodes/en006/page_3.png"
+  ],
+  "x_hook": "'Free lockpicking!' -> hands back 3 silver in vendor copper and sprints off with 10 lockboxes of loot. Peak Rogue roleplay."
+}

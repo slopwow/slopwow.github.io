@@ -1,0 +1,20 @@
+{
+  "episode_id": "en004",
+  "episode_number": 4,
+  "title": "Hot Take: Delay the Raid",
+  "subtitle": "A dead-serious soapbox manifesto for the good of the realm — backed by honest logic",
+  "created_at": "2026-12-04T12:00:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Undead Paladin",
+    "Orc Warrior"
+  ],
+  "full_image_rel": "data/en/episodes/en004/episode_full.jpg",
+  "thumb_image_rel": "data/en/episodes/en004/thumb.jpg",
+  "page_images_rel": [
+    "data/en/episodes/en004/page_1.png",
+    "data/en/episodes/en004/page_2.png",
+    "data/en/episodes/en004/page_3.png"
+  ],
+  "x_hook": "When someone climbs on a crate in town with a dead-serious manifesto on why the raid launch MUST be delayed..."
+}

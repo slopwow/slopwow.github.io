@@ -1,0 +1,286 @@
+[
+  {
+    "episode_id": "en001",
+    "episode_number": 1,
+    "title": "Morning Buff Ambush",
+    "subtitle": "When a heart-spamming buff macro freezes a Mage's brain for three full seconds",
+    "created_at": "2026-12-04T09:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "Skyborne Mage",
+      "Gnome Rogue"
+    ],
+    "cast_chips": [
+      {
+        "id": "skyborne_mage",
+        "name": "Skyborne Mage",
+        "color": "#29B6F6"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "Gnome Rogue",
+        "color": "#FFC107"
+      }
+    ],
+    "full_image": "assets/episodes/en001/episode_full.jpg?v=d899ef67",
+    "thumb_image": "assets/episodes/en001/thumb.jpg?v=6fb4b062",
+    "page_images": [
+      "assets/episodes/en001/page_1.png?v=81e7fdba",
+      "assets/episodes/en001/page_2.png?v=e74fbf0c",
+      "assets/episodes/en001/page_3.png?v=d4a981b6"
+    ],
+    "x_hook": "That 3-second brain freeze when a Rogue ambushes you in Ironforge with a custom %t heart-spam buff macro...",
+    "canonical_url": "https://slopwow.github.io/en/episodes/en001.html"
+  },
+  {
+    "episode_id": "en002",
+    "episode_number": 2,
+    "title": "Line of Sight, Please!",
+    "subtitle": "A sprout tank calls a textbook corner pull — until the Hunter decides otherwise",
+    "created_at": "2026-12-04T10:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "Orc Warrior",
+      "Night Elf Priest",
+      "Dwarf Hunter"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "Orc Warrior",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Night Elf Priest",
+        "color": "#7E57C2"
+      },
+      {
+        "id": "dwarf_hunter",
+        "name": "Dwarf Hunter",
+        "color": "#2E7D32"
+      }
+    ],
+    "full_image": "assets/episodes/en002/episode_full.jpg?v=c8bbb850",
+    "thumb_image": "assets/episodes/en002/thumb.jpg?v=511ad974",
+    "page_images": [
+      "assets/episodes/en002/page_1.png?v=378d37d8",
+      "assets/episodes/en002/page_2.png?v=40788ac2",
+      "assets/episodes/en002/page_3.png?v=252cc5b5"
+    ],
+    "x_hook": "Every sprout tank's canon event: setting up a textbook Line-of-Sight pull and watching the Hunter immediately send the pet in.",
+    "canonical_url": "https://slopwow.github.io/en/episodes/en002.html"
+  },
+  {
+    "episode_id": "en003",
+    "episode_number": 3,
+    "title": "Free Summons End Today",
+    "subtitle": "Burning four Soul Shards to summon the whole squad — only to meet the Kick button",
+    "created_at": "2026-12-04T11:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "Orc Warrior",
+      "Human Warlock",
+      "Gnome Rogue"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "Orc Warrior",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "human_warlock",
+        "name": "Human Warlock",
+        "color": "#6A1B9A"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "Gnome Rogue",
+        "color": "#FFC107"
+      }
+    ],
+    "full_image": "assets/episodes/en003/episode_full.jpg?v=e9737901",
+    "thumb_image": "assets/episodes/en003/thumb.jpg?v=f625351f",
+    "page_images": [
+      "assets/episodes/en003/page_1.png?v=bde8a798",
+      "assets/episodes/en003/page_2.png?v=290ec305",
+      "assets/episodes/en003/page_3.png?v=289d574a"
+    ],
+    "x_hook": "Burn 4 Soul Shards summoning the entire party to the dungeon -> get kicked 2 seconds later for another DPS. Warlock pain is eternal.",
+    "canonical_url": "https://slopwow.github.io/en/episodes/en003.html"
+  },
+  {
+    "episode_id": "en004",
+    "episode_number": 4,
+    "title": "Hot Take: Delay the Raid",
+    "subtitle": "A dead-serious soapbox manifesto for the good of the realm — backed by honest logic",
+    "created_at": "2026-12-04T12:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "Undead Paladin",
+      "Orc Warrior"
+    ],
+    "cast_chips": [
+      {
+        "id": "undead_paladin",
+        "name": "Undead Paladin",
+        "color": "#9E9E9E"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "Orc Warrior",
+        "color": "#4CAF50"
+      }
+    ],
+    "full_image": "assets/episodes/en004/episode_full.jpg?v=99874b08",
+    "thumb_image": "assets/episodes/en004/thumb.jpg?v=2e9d2508",
+    "page_images": [
+      "assets/episodes/en004/page_1.png?v=63d19ac4",
+      "assets/episodes/en004/page_2.png?v=b0f37aef",
+      "assets/episodes/en004/page_3.png?v=0e49e7d6"
+    ],
+    "x_hook": "When someone climbs on a crate in town with a dead-serious manifesto on why the raid launch MUST be delayed...",
+    "canonical_url": "https://slopwow.github.io/en/episodes/en004.html"
+  },
+  {
+    "episode_id": "en005",
+    "episode_number": 5,
+    "title": "Stormwind's Finest Roof",
+    "subtitle": "When the grand marble Stormwind Auction House fails a basic drizzle test",
+    "created_at": "2026-12-04T13:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "Skyborne Mage",
+      "Human Warlock"
+    ],
+    "cast_chips": [
+      {
+        "id": "skyborne_mage",
+        "name": "Skyborne Mage",
+        "color": "#29B6F6"
+      },
+      {
+        "id": "human_warlock",
+        "name": "Human Warlock",
+        "color": "#6A1B9A"
+      }
+    ],
+    "full_image": "assets/episodes/en005/episode_full.jpg?v=6c1d6559",
+    "thumb_image": "assets/episodes/en005/thumb.jpg?v=73a20203",
+    "page_images": [
+      "assets/episodes/en005/page_1.png?v=ce23e92a",
+      "assets/episodes/en005/page_2.png?v=ef553df7",
+      "assets/episodes/en005/page_3.png?v=3e9e36c7"
+    ],
+    "x_hook": "Stormwind's grand marble Auction House has a 0% waterproof rating. Guess they really should've paid the Stonemasons Guild.",
+    "canonical_url": "https://slopwow.github.io/en/episodes/en005.html"
+  },
+  {
+    "episode_id": "en006",
+    "episode_number": 6,
+    "title": "Authentic Rogue Roleplay",
+    "subtitle": "\"Free lockpicking!\" — why you always read the fine print before trading ten boxes",
+    "created_at": "2026-12-04T14:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "Gnome Rogue",
+      "Tauren Druid"
+    ],
+    "cast_chips": [
+      {
+        "id": "gnome_rogue",
+        "name": "Gnome Rogue",
+        "color": "#FFC107"
+      },
+      {
+        "id": "tauren_druid",
+        "name": "Tauren Druid",
+        "color": "#8D6E63"
+      }
+    ],
+    "full_image": "assets/episodes/en006/episode_full.jpg?v=1ccca5a3",
+    "thumb_image": "assets/episodes/en006/thumb.jpg?v=b852f73f",
+    "page_images": [
+      "assets/episodes/en006/page_1.png?v=3c47e1d8",
+      "assets/episodes/en006/page_2.png?v=140beb5f",
+      "assets/episodes/en006/page_3.png?v=b32c3d60"
+    ],
+    "x_hook": "'Free lockpicking!' -> hands back 3 silver in vendor copper and sprints off with 10 lockboxes of loot. Peak Rogue roleplay.",
+    "canonical_url": "https://slopwow.github.io/en/episodes/en006.html"
+  },
+  {
+    "episode_id": "en007",
+    "episode_number": 7,
+    "title": "The 0 / 44 / 0 Gigachad",
+    "subtitle": "Zero Affliction, zero Destruction — total devotion to the middle talent column",
+    "created_at": "2026-12-04T15:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "Orc Warrior",
+      "Human Warlock"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "Orc Warrior",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "human_warlock",
+        "name": "Human Warlock",
+        "color": "#6A1B9A"
+      }
+    ],
+    "full_image": "assets/episodes/en007/episode_full.jpg?v=fefa6b04",
+    "thumb_image": "assets/episodes/en007/thumb.jpg?v=16fa1d7c",
+    "page_images": [
+      "assets/episodes/en007/page_1.png?v=a8993640",
+      "assets/episodes/en007/page_2.png?v=51a6b858",
+      "assets/episodes/en007/page_3.png?v=462bb075"
+    ],
+    "x_hook": "'Are you Affliction or Destruction?' 'Neither. 0/44/0. I clicked every single box in the Demonology tree.' Pure gigachad energy.",
+    "canonical_url": "https://slopwow.github.io/en/episodes/en007.html"
+  },
+  {
+    "episode_id": "en008",
+    "episode_number": 8,
+    "title": "10-Minute Flight Path Trap",
+    "subtitle": "Installing a flight-path minigame addon to beat boredom — and refusing to dismount",
+    "created_at": "2026-12-04T16:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "Troll Shaman",
+      "Human Warlock"
+    ],
+    "cast_chips": [
+      {
+        "id": "troll_shaman",
+        "name": "Troll Shaman",
+        "color": "#00ACC1"
+      },
+      {
+        "id": "human_warlock",
+        "name": "Human Warlock",
+        "color": "#6A1B9A"
+      }
+    ],
+    "full_image": "assets/episodes/en008/episode_full.jpg?v=1e93dd7d",
+    "thumb_image": "assets/episodes/en008/thumb.jpg?v=cb965972",
+    "page_images": [
+      "assets/episodes/en008/page_1.png?v=f25fc5e5",
+      "assets/episodes/en008/page_2.png?v=4cb6ce13",
+      "assets/episodes/en008/page_3.png?v=d63ff62c"
+    ],
+    "x_hook": "Installed a retro pixel-shooter addon for 10-minute flight paths. Now the Shaman refuses to dismount because she's at the final boss.",
+    "canonical_url": "https://slopwow.github.io/en/episodes/en008.html"
+  }
+]
