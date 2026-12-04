@@ -1,14 +1,14 @@
 {
   "episode_id": "en009",
   "episode_number": 9,
-  "title": "Tank Tax on Green Loot",
-  "subtitle": "A healer rolls Greed on a random green drop and learns about a brand-new dungeon rule.",
-  "created_at": "2026-12-04T17:00:00Z",
+  "title": "If I Can Equip It, I Roll Need",
+  "subtitle": "A Protection Paladin rolls Need on melee, healing, and cloth gear in one Scarlet Monastery run.",
+  "created_at": "2026-12-04T14:00:00Z",
   "cut_count": 6,
   "cast_used": [
-    "Tauren Druid",
-    "Orc Warrior",
-    "Gnome Rogue"
+    "Night Elf Priest",
+    "Undead Paladin",
+    "Skyborne Mage"
   ],
   "full_image_rel": "data/en/episodes/en009/episode_full.jpg",
   "thumb_image_rel": "data/en/episodes/en009/thumb.jpg",
@@ -17,5 +17,5 @@
     "data/en/episodes/en009/page_2.png",
     "data/en/episodes/en009/page_3.png"
   ],
-  "x_hook": "Rolled Greed on a random green drop. Tank yelled 'ALL GREENS ARE TANK TAX' and insta-kicked the healer who was already leaving."
+  "x_hook": "Tank Paladin rolls Need on the melee mace, the healer hammer, AND the caster cloth earlier. 'If I can equip it, I roll Need.'"
 }

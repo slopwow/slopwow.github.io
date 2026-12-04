@@ -2,12 +2,13 @@
   {
     "episode_id": "en001",
     "episode_number": 1,
-    "title": "Morning Buff Ambush",
-    "subtitle": "A heart-spamming buff macro freezes a Mage in Ironforge for three full seconds.",
-    "created_at": "2026-12-04T09:00:00Z",
+    "title": "Free Summons End Today",
+    "subtitle": "A Warlock burns four Soul Shards summoning the group and gets kicked right before pull.",
+    "created_at": "2026-12-04T06:00:00Z",
     "cut_count": 6,
     "cast_used": [
-      "Skyborne Mage",
+      "Orc Warrior",
+      "Human Warlock",
       "Gnome Rogue"
     ],
     "full_image_rel": "data/en/episodes/en001/episode_full.jpg",
@@ -17,19 +18,19 @@
       "data/en/episodes/en001/page_2.png",
       "data/en/episodes/en001/page_3.png"
     ],
-    "x_hook": "That 3-second brain freeze when a Rogue ambushes you in Ironforge with a custom %t heart-spam buff macro..."
+    "x_hook": "Burn 4 Soul Shards summoning the entire party to the entrance, get kicked 2 seconds later for another DPS. Warlock pain is eternal."
   },
   {
     "episode_id": "en002",
     "episode_number": 2,
-    "title": "Line of Sight, Please",
-    "subtitle": "A new tank calls a clean corner pull, then watches the Hunter send the bear straight in.",
-    "created_at": "2026-12-04T10:00:00Z",
+    "title": "Six Hours in Blackrock Depths",
+    "subtitle": "A cheerful first-time healer loves dungeons until a full Blackrock Depths run breaks her.",
+    "created_at": "2026-12-04T07:00:00Z",
     "cut_count": 6,
     "cast_used": [
-      "Orc Warrior",
-      "Night Elf Priest",
-      "Dwarf Hunter"
+      "Tauren Druid",
+      "Gnome Rogue",
+      "Human Warlock"
     ],
     "full_image_rel": "data/en/episodes/en002/episode_full.jpg",
     "thumb_image_rel": "data/en/episodes/en002/thumb.jpg",
@@ -38,19 +39,18 @@
       "data/en/episodes/en002/page_2.png",
       "data/en/episodes/en002/page_3.png"
     ],
-    "x_hook": "Every sprout tank's canon event: setting up a textbook Line-of-Sight pull and watching the Hunter immediately send the pet in."
+    "x_hook": "'Dungeons are so fun! How long could Blackrock Depths take?' Famous last words before a 6-hour labyrinth run."
   },
   {
     "episode_id": "en003",
     "episode_number": 3,
-    "title": "Free Summons End Today",
-    "subtitle": "A Warlock burns four Soul Shards to summon the whole group and meets the Kick button.",
-    "created_at": "2026-12-04T11:00:00Z",
+    "title": "Two Mice in Duskwood",
+    "subtitle": "A Rogue ducks into a roadside tent to hide from Stitches and finds company already inside.",
+    "created_at": "2026-12-04T08:00:00Z",
     "cut_count": 6,
     "cast_used": [
-      "Orc Warrior",
-      "Human Warlock",
-      "Gnome Rogue"
+      "Gnome Rogue",
+      "Dwarf Hunter"
     ],
     "full_image_rel": "data/en/episodes/en003/episode_full.jpg",
     "thumb_image_rel": "data/en/episodes/en003/thumb.jpg",
@@ -59,18 +59,18 @@
       "data/en/episodes/en003/page_2.png",
       "data/en/episodes/en003/page_3.png"
     ],
-    "x_hook": "Burn 4 Soul Shards summoning the entire party to the dungeon -> get kicked 2 seconds later for another DPS. Warlock pain is eternal."
+    "x_hook": "Ducking into a tiny Duskwood tent to hide from roaming Stitches, only to lock eyes with the Hunter already hiding inside."
   },
   {
     "episode_id": "en004",
     "episode_number": 4,
-    "title": "Hot Take: Delay the Raid",
-    "subtitle": "A Paladin delivers a serious soapbox speech to postpone raid launch for one personal reason.",
-    "created_at": "2026-12-04T12:00:00Z",
+    "title": "Thanks for Clearing the Mob",
+    "subtitle": "A Druid fights a Gnoll guarding a quest chest only for a stealthed Rogue to stroll off with it.",
+    "created_at": "2026-12-04T09:00:00Z",
     "cut_count": 6,
     "cast_used": [
-      "Undead Paladin",
-      "Orc Warrior"
+      "Tauren Druid",
+      "Gnome Rogue"
     ],
     "full_image_rel": "data/en/episodes/en004/episode_full.jpg",
     "thumb_image_rel": "data/en/episodes/en004/thumb.jpg",
@@ -79,18 +79,19 @@
       "data/en/episodes/en004/page_2.png",
       "data/en/episodes/en004/page_3.png"
     ],
-    "x_hook": "When someone climbs on a crate in town with a dead-serious manifesto on why the raid launch MUST be delayed..."
+    "x_hook": "Sweating through a Gnoll guarding a quest chest while a stealthed Rogue casually walks up, loots it, waves thanks, and Sprints away."
   },
   {
     "episode_id": "en005",
     "episode_number": 5,
-    "title": "Stormwind's Finest Roof",
-    "subtitle": "Stormwind's marble Auction House fails a basic drizzle test during morning bidding.",
-    "created_at": "2026-12-04T13:00:00Z",
+    "title": "Wrong Bubble, Good Luck",
+    "subtitle": "Under a sudden Horde ambush, a Paladin mixes up Blessing of Protection with Divine Shield.",
+    "created_at": "2026-12-04T10:00:00Z",
     "cut_count": 6,
     "cast_used": [
       "Skyborne Mage",
-      "Human Warlock"
+      "Undead Paladin",
+      "Orc Warrior"
     ],
     "full_image_rel": "data/en/episodes/en005/episode_full.jpg",
     "thumb_image_rel": "data/en/episodes/en005/thumb.jpg",
@@ -99,18 +100,18 @@
       "data/en/episodes/en005/page_2.png",
       "data/en/episodes/en005/page_3.png"
     ],
-    "x_hook": "Stormwind's grand marble Auction House has a 0% waterproof rating. Guess they really should've paid the Stonemasons Guild."
+    "x_hook": "'Horde gank! Blessing of Protection, hurry!' -> Paladin panics, hits Divine Shield on HERSELF, and sprints away."
   },
   {
     "episode_id": "en006",
     "episode_number": 6,
-    "title": "Authentic Rogue Roleplay",
-    "subtitle": "Free lockpicking turns into a lesson in reading the fine print before trading ten boxes.",
-    "created_at": "2026-12-04T14:00:00Z",
+    "title": "The Infinite Bread Glitch",
+    "subtitle": "A brand-new Mage tries to fund her mount by auctioning free conjured food and water.",
+    "created_at": "2026-12-04T11:00:00Z",
     "cut_count": 6,
     "cast_used": [
-      "Gnome Rogue",
-      "Tauren Druid"
+      "Skyborne Mage",
+      "Dwarf Hunter"
     ],
     "full_image_rel": "data/en/episodes/en006/episode_full.jpg",
     "thumb_image_rel": "data/en/episodes/en006/thumb.jpg",
@@ -119,18 +120,19 @@
       "data/en/episodes/en006/page_2.png",
       "data/en/episodes/en006/page_3.png"
     ],
-    "x_hook": "'Free lockpicking!' -> hands back 3 silver in vendor copper and sprints off with 10 lockboxes of loot. Peak Rogue roleplay."
+    "x_hook": "Every brand-new Mage's first business plan: conjure infinite free bread and water, auction it all, buy Stormwind."
   },
   {
     "episode_id": "en007",
     "episode_number": 7,
-    "title": "The 0 / 44 / 0 Gigachad",
-    "subtitle": "Zero Affliction and zero Destruction: forty-four straight points down the Demonology column.",
-    "created_at": "2026-12-04T15:00:00Z",
+    "title": "Tank Tax on Green Loot",
+    "subtitle": "A healer rolls Greed on a random green drop and learns about a brand-new dungeon rule.",
+    "created_at": "2026-12-04T12:00:00Z",
     "cut_count": 6,
     "cast_used": [
+      "Tauren Druid",
       "Orc Warrior",
-      "Human Warlock"
+      "Gnome Rogue"
     ],
     "full_image_rel": "data/en/episodes/en007/episode_full.jpg",
     "thumb_image_rel": "data/en/episodes/en007/thumb.jpg",
@@ -139,18 +141,19 @@
       "data/en/episodes/en007/page_2.png",
       "data/en/episodes/en007/page_3.png"
     ],
-    "x_hook": "'Are you Affliction or Destruction?' 'Neither. 0/44/0. I clicked every single box in the Demonology tree.' Pure gigachad energy."
+    "x_hook": "Rolled Greed on a random green drop. Tank yelled 'ALL GREENS ARE TANK TAX' and insta-kicked the healer who was already leaving."
   },
   {
     "episode_id": "en008",
     "episode_number": 8,
-    "title": "10-Minute Flight Path Trap",
-    "subtitle": "A flight-path minigame addon cures boredom so well the Shaman refuses to dismount.",
-    "created_at": "2026-12-04T16:00:00Z",
+    "title": "Level 30 Mage Reality Check",
+    "subtitle": "Two wild boars humble a cocky sprout Mage right before Frostbolt Rank 5 and her first dungeon.",
+    "created_at": "2026-12-04T13:00:00Z",
     "cut_count": 6,
     "cast_used": [
-      "Troll Shaman",
-      "Human Warlock"
+      "Skyborne Mage",
+      "Orc Warrior",
+      "Night Elf Priest"
     ],
     "full_image_rel": "data/en/episodes/en008/episode_full.jpg",
     "thumb_image_rel": "data/en/episodes/en008/thumb.jpg",
@@ -159,19 +162,19 @@
       "data/en/episodes/en008/page_2.png",
       "data/en/episodes/en008/page_3.png"
     ],
-    "x_hook": "Installed a retro pixel-shooter addon for 10-minute flight paths. Now the Shaman refuses to dismount because she's at the final boss."
+    "x_hook": "Dying to two same-level boars -> hitting Level 30 expecting an epic new spell -> getting Frostbolt Rank 5 -> falling in love with your first dungeon."
   },
   {
     "episode_id": "en009",
     "episode_number": 9,
-    "title": "Tank Tax on Green Loot",
-    "subtitle": "A healer rolls Greed on a random green drop and learns about a brand-new dungeon rule.",
-    "created_at": "2026-12-04T17:00:00Z",
+    "title": "If I Can Equip It, I Roll Need",
+    "subtitle": "A Protection Paladin rolls Need on melee, healing, and cloth gear in one Scarlet Monastery run.",
+    "created_at": "2026-12-04T14:00:00Z",
     "cut_count": 6,
     "cast_used": [
-      "Tauren Druid",
-      "Orc Warrior",
-      "Gnome Rogue"
+      "Night Elf Priest",
+      "Undead Paladin",
+      "Skyborne Mage"
     ],
     "full_image_rel": "data/en/episodes/en009/episode_full.jpg",
     "thumb_image_rel": "data/en/episodes/en009/thumb.jpg",
@@ -180,6 +183,69 @@
       "data/en/episodes/en009/page_2.png",
       "data/en/episodes/en009/page_3.png"
     ],
-    "x_hook": "Rolled Greed on a random green drop. Tank yelled 'ALL GREENS ARE TANK TAX' and insta-kicked the healer who was already leaving."
+    "x_hook": "Tank Paladin rolls Need on the melee mace, the healer hammer, AND the caster cloth earlier. 'If I can equip it, I roll Need.'"
+  },
+  {
+    "episode_id": "en010",
+    "episode_number": 10,
+    "title": "Six Stacks of Mage Water",
+    "subtitle": "A friendly Mage offers free dungeon water and gets hit with a wholesale order from the healer.",
+    "created_at": "2026-12-04T15:00:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Skyborne Mage",
+      "Tauren Druid",
+      "Dwarf Hunter"
+    ],
+    "full_image_rel": "data/en/episodes/en010/episode_full.jpg",
+    "thumb_image_rel": "data/en/episodes/en010/thumb.jpg",
+    "page_images_rel": [
+      "data/en/episodes/en010/page_1.png",
+      "data/en/episodes/en010/page_2.png",
+      "data/en/episodes/en010/page_3.png"
+    ],
+    "x_hook": "'Need water before we pull?' -> Healer holds up 6 fingers: 'Just 6 stacks please, 120 bottles!' Mage's soul instantly leaves her body."
+  },
+  {
+    "episode_id": "en011",
+    "episode_number": 11,
+    "title": "Reset Your Damage Meter",
+    "subtitle": "A boastful Warlock flames the Hunter's DPS until someone points out the unreset meter.",
+    "created_at": "2026-12-04T16:00:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Human Warlock",
+      "Dwarf Hunter",
+      "Troll Shaman"
+    ],
+    "full_image_rel": "data/en/episodes/en011/episode_full.jpg",
+    "thumb_image_rel": "data/en/episodes/en011/thumb.jpg",
+    "page_images_rel": [
+      "data/en/episodes/en011/page_1.png",
+      "data/en/episodes/en011/page_2.png",
+      "data/en/episodes/en011/page_3.png"
+    ],
+    "x_hook": "Cocky Warlock flames Hunter's DPS -> 'Uh, you forgot to reset your meter from last dungeon.' -> clicks reset -> drops to dead last and sprints out."
+  },
+  {
+    "episode_id": "en012",
+    "episode_number": 12,
+    "title": "Newbie Tank Pep Talk",
+    "subtitle": "A veteran Warrior cheers up a nervous first-time tank and accidentally roasts every DPS nearby.",
+    "created_at": "2026-12-04T17:00:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Undead Paladin",
+      "Orc Warrior",
+      "Dwarf Hunter"
+    ],
+    "full_image_rel": "data/en/episodes/en012/episode_full.jpg",
+    "thumb_image_rel": "data/en/episodes/en012/thumb.jpg",
+    "page_images_rel": [
+      "data/en/episodes/en012/page_1.png",
+      "data/en/episodes/en012/page_2.png",
+      "data/en/episodes/en012/page_3.png"
+    ],
+    "x_hook": "Veteran tank giving a wholesome pep talk to a nervous sprout tank... then casually obliterating every DPS standing in earshot."
   }
 ]

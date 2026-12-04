@@ -1,0 +1,104 @@
+{
+  "episode_number": 10,
+  "source_post_no": "en010",
+  "source_title": "Six Stacks of Mage Water",
+  "source_url": "",
+  "subtitle": "A friendly Mage offers free dungeon water and gets hit with a wholesale order from the healer.",
+  "cuts": [
+    {
+      "cut_index": 1,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "스카이본 마법사",
+        "타우렌 드루이드"
+      ],
+      "speaker": "스카이본 마법사",
+      "dialogue": "Anyone need water before pull?\nI'll conjure plenty right now!",
+      "wordless": false,
+      "visual_prompt": "Low-angle shot at a minimal dungeon stone entrance step in cute 2.5-head chibi SD style on a pure #FFFFFF background. On the left, Skyborne Mage (sky-blue high side-ponytail, tilted blue wizard hat with smiling cloud-wing badge, cloud capelet, single blue crystal staff stowed on back) cheerfully conjures glowing blue water sparkles between both empty hands. On the right, Tauren Druid healer (single leafy wooden staff stowed on back) trots up holding open a big brown leather backpack with expectant eyes.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 2,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "타우렌 드루이드",
+        "스카이본 마법사"
+      ],
+      "speaker": "타우렌 드루이드",
+      "dialogue": "Healer here, six stacks please!\n120 bottles should keep me comfy.",
+      "wordless": false,
+      "visual_prompt": "Over-the-shoulder shot from behind Skyborne Mage (tilted blue wizard hat with cloud-wing badge in left foreground, single blue crystal staff stowed on back) looking at Tauren Druid healer on the right, in cute 2.5-head chibi SD style on a pure #FFFFFF background. Tauren Druid (single leafy wooden staff stowed on back) smiles innocently holding up six fingers across both hands (five on one hand, one on the other) beside her wide-open oversized brown leather backpack resting on a minimal stone floor patch, leaving open pure #FFFFFF space around her head.",
+      "tail_target": "right",
+      "bubble_side": "right",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 3,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "스카이본 마법사",
+        "타우렌 드루이드"
+      ],
+      "speaker": "스카이본 마법사",
+      "dialogue": "Do I look like a vending machine?!\nWho orders SIX CASES of water?!",
+      "wordless": false,
+      "visual_prompt": "Dutch-tilt diagonal outburst shot in cute 2.5-head chibi SD style on a pure #FFFFFF background with a minimal stone floor patch. On the left, furious Skyborne Mage (sky-blue high side-ponytail, tilted blue wizard hat with cloud-wing badge, single blue crystal staff stowed on back) stomps with fiery comic anger veins while waving a corked medieval glass blue water flask wildly. On the right, startled Tauren Druid healer (single leafy wooden staff stowed on back) flinches backward hugging her leather backpack.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 4,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "스카이본 마법사"
+      ],
+      "speaker": null,
+      "dialogue": null,
+      "wordless": true,
+      "visual_prompt": "Centered extreme big bust-up close-up filling 80 percent of frame height in cute 2.5-head chibi SD style on a pure #FFFFFF background. Drained Skyborne Mage (tilted blue wizard hat with cloud-wing badge, single blue crystal staff stowed on back) sits completely out of mana behind a towering mountain of medieval corked glass blue water flasks, with hollow blank white shock eyes, dizzy swirls, and a tiny chibi ghost soul floating out of her head (zero text or letters).",
+      "tail_target": "center",
+      "bubble_side": null,
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 5,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "드워프 사냥꾼",
+        "스카이본 마법사"
+      ],
+      "speaker": "드워프 사냥꾼",
+      "dialogue": "For six stacks, just go buy it\nfrom the innkeeper already!",
+      "wordless": false,
+      "visual_prompt": "Side-profile comedic shot in cute 2.5-head chibi SD style on a pure #FFFFFF background with minimal stone ground touch. On the left, Dwarf Hunter (single blunderbuss rifle stowed on back) laughs heartily pointing with one hand on her hip while her cute 2.5-head chibi SD round chubby brown baby bear wearing a green scarf giggles playfully beside her feet. On the right, exhausted Skyborne Mage (single blue crystal staff stowed on back) slumps face-down across a wooden crate of corked medieval glass blue water flasks.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 6,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "타우렌 드루이드",
+        "드워프 사냥꾼"
+      ],
+      "speaker": "타우렌 드루이드",
+      "dialogue": "Okay, but one stack is too tiny...\ngive me at least two...",
+      "wordless": false,
+      "visual_prompt": "High-angle comic finale in cute 2.5-head chibi SD style on a pure #FFFFFF background with minimal dungeon flagstones. On the left, sheepish Tauren Druid healer (single leafy wooden staff stowed on back) sits slumped on the floor sipping from an uncorked glass blue water flask (cork clearly removed beside her) while holding up two hesitant fingers. On the right, Dwarf Hunter (blunderbuss rifle stowed on back) and her cute 2.5-head chibi SD round chubby brown baby bear in a green scarf both shoot her matching deadpan side-eyes with tiny sweat drops.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    }
+  ]
+}

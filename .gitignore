@@ -18,6 +18,7 @@ venv/
 
 # Generated raw cuts, local caches, local X upload packs, logs & editor artifacts
 data/raw_cuts/
+data/en/_clean_cuts/
 data/cache/
 data/x_kit/
 data/logs/

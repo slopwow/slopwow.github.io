@@ -1,0 +1,21 @@
+{
+  "episode_id": "en012",
+  "episode_number": 12,
+  "title": "Newbie Tank Pep Talk",
+  "subtitle": "A veteran Warrior cheers up a nervous first-time tank and accidentally roasts every DPS nearby.",
+  "created_at": "2026-12-04T17:00:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Undead Paladin",
+    "Orc Warrior",
+    "Dwarf Hunter"
+  ],
+  "full_image_rel": "data/en/episodes/en012/episode_full.jpg",
+  "thumb_image_rel": "data/en/episodes/en012/thumb.jpg",
+  "page_images_rel": [
+    "data/en/episodes/en012/page_1.png",
+    "data/en/episodes/en012/page_2.png",
+    "data/en/episodes/en012/page_3.png"
+  ],
+  "x_hook": "Veteran tank giving a wholesome pep talk to a nervous sprout tank... then casually obliterating every DPS standing in earshot."
+}

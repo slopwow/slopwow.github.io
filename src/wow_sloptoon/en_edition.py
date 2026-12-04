@@ -129,10 +129,10 @@ EN_CAST_PROFILES: dict[str, EnCastProfile] = {
         faction_label="Alliance",
         role_tag="Chaos gremlin rogue",
         personality=(
-            "Fast-talking prankster armed with buff macros, sketchy lockbox offers, "
-            "and a hair-trigger Vanish key."
+            "Fast-talking prankster who ducks into roadside tents to dodge Stitches, "
+            "yoinks quest chests mid-pull, and hits Vanish the second aggro turns."
         ),
-        tags=("Stealth", "Vanish", "Lockpicking"),
+        tags=("Stealth", "Vanish", "Quest Yoink"),
     ),
     "dwarf_hunter": EnCastProfile(
         id="dwarf_hunter",
@@ -157,10 +157,10 @@ EN_CAST_PROFILES: dict[str, EnCastProfile] = {
         faction_label="Horde",
         role_tag="Loud play-by-play",
         personality=(
-            "High-energy chatterbox who narrates every dungeon mistake and gets hooked "
-            "on flight-path minigame addons."
+            "High-energy chatterbox who narrates every dungeon mistake and bursts out laughing "
+            "the second a cocky damage meter backfires."
         ),
-        tags=("Totems", "Addons", "Loud"),
+        tags=("Totems", "Meters", "Loud"),
     ),
     "tauren_druid": EnCastProfile(
         id="tauren_druid",
@@ -170,8 +170,8 @@ EN_CAST_PROFILES: dict[str, EnCastProfile] = {
         faction_label="Horde",
         role_tag="Soft-hearted healer",
         personality=(
-            "Trusting healer who falls for free-lockpicking trades and burns every mana bar "
-            "saving reckless party members."
+            "Trusting healer who asks Mages for six stacks of water, rolls Greed on green loot, "
+            "and barely survives six-hour Blackrock Depths runs."
         ),
         tags=("Resto", "OOM", "Loot Dice"),
     ),
@@ -2053,7 +2053,7 @@ def _render_en_index(
     hero_dice_rel: str,
     hero_pala_rel: str,
     hero_mage_rel: str,
-    hero_orc_rel: str,
+    hero_warlock_rel: str,
     og_rel_from_site: str,
     en_css_qs: str,
     en_js_qs: str,
@@ -2061,6 +2061,11 @@ def _render_en_index(
     newest_first = list(reversed(en_episodes))
     latest = newest_first[0] if newest_first else None
     latest_href = f"episodes/{html.escape(latest['episode_id'])}.html" if latest else "index.html"
+    ep_ids = {ep["episode_id"] for ep in en_episodes}
+    dice_href = "episodes/en007.html" if "en007" in ep_ids else latest_href
+    pala_href = "episodes/en012.html" if "en012" in ep_ids else latest_href
+    mage_href = "episodes/en010.html" if "en010" in ep_ids else latest_href
+    warlock_href = "episodes/en011.html" if "en011" in ep_ids else latest_href
 
     page_title = f"{EN_SITE_NAME}: {EN_SITE_TAGLINE}"
     social_meta = _en_social_meta(
@@ -2124,17 +2129,17 @@ def _render_en_index(
           </div>
         </div>
         <div class="hero-manga-spread">
-          <a class="manga-panel manga-panel--tall" href="{latest_href}" aria-label="Read Tank Tax on Green Loot">
+          <a class="manga-panel manga-panel--tall" href="{dice_href}" aria-label="Read Tank Tax on Green Loot">
             <img src="{html.escape(hero_dice_rel)}" alt="Tauren Druid lifting a golden loot dice over a green loot pouch" width="760" height="620" loading="eager" decoding="async" fetchpriority="high">
           </a>
-          <a class="manga-panel manga-panel--wide" href="cast.html#undead_paladin" aria-label="Meet the Undead Paladin cast member">
+          <a class="manga-panel manga-panel--wide" href="{pala_href}" aria-label="Read Newbie Tank Pep Talk">
             <img src="{html.escape(hero_pala_rel)}" alt="Smiling Undead Paladin chibi portrait with golden sparkles" width="900" height="500" loading="eager" decoding="async">
           </a>
-          <a class="manga-panel manga-panel--bust manga-panel--mobile-hide" href="episodes/en001.html" aria-label="Read Morning Buff Ambush">
-            <img src="{html.escape(hero_mage_rel)}" alt="Brain-frozen Skyborne Mage reaction panel" width="460" height="440" loading="eager" decoding="async">
+          <a class="manga-panel manga-panel--bust manga-panel--mobile-hide" href="{mage_href}" aria-label="Read Six Stacks of Mage Water">
+            <img src="{html.escape(hero_mage_rel)}" alt="Out-of-mana Skyborne Mage buried behind conjured water flasks" width="460" height="440" loading="eager" decoding="async">
           </a>
-          <a class="manga-panel manga-panel--bust manga-panel--mobile-hide" href="episodes/en002.html" aria-label="Read Line of Sight, Please">
-            <img src="{html.escape(hero_orc_rel)}" alt="Angry Orc Warrior tank reaction panel" width="460" height="440" loading="eager" decoding="async">
+          <a class="manga-panel manga-panel--bust manga-panel--mobile-hide" href="{warlock_href}" aria-label="Read Reset Your Damage Meter">
+            <img src="{html.escape(hero_warlock_rel)}" alt="Ghost-pale Human Warlock and sweating Voidwalker reaction panel" width="460" height="440" loading="eager" decoding="async">
           </a>
         </div>
       </div>
@@ -2553,13 +2558,13 @@ def build_en_static_site(
     hero_dice_rel = ""
     hero_pala_rel = ""
     hero_mage_rel = ""
-    hero_orc_rel = ""
+    hero_warlock_rel = ""
 
     for src_candidates, dst_name, attr_slot in (
         ((x_branding_src / "showcase_dice.jpg", assets_dir / "style_master_ep025.jpg"), "hero_dice.jpg", "dice"),
         ((x_branding_src / "showcase_paladin.jpg", assets_dir / "style_master_ep077.jpg"), "hero_paladin.jpg", "pala"),
         ((x_branding_src / "showcase_mage.png",), "hero_mage.png", "mage"),
-        ((x_branding_src / "showcase_orc.png",), "hero_orc.png", "orc"),
+        ((x_branding_src / "showcase_warlock.png",), "hero_warlock.png", "warlock"),
     ):
         chosen = next((p for p in src_candidates if p.exists()), None)
         if chosen is not None:
@@ -2572,8 +2577,10 @@ def build_en_static_site(
                 hero_pala_rel = rel_val
             elif attr_slot == "mage":
                 hero_mage_rel = rel_val
-            elif attr_slot == "orc":
-                hero_orc_rel = rel_val
+            elif attr_slot == "warlock":
+                hero_warlock_rel = rel_val
+
+    (en_showcase_dir / "hero_orc.png").unlink(missing_ok=True)
 
     # Sync public-safe branding assets (header banner, avatars, OG card)
     og_rel_from_site = "assets/cast/cast_sheet_c.jpg"
@@ -2672,8 +2679,8 @@ def build_en_static_site(
         hero_pala_rel = en_site_episodes[-1]["thumb_image"]
     if not hero_mage_rel:
         hero_mage_rel = hero_pala_rel
-    if not hero_orc_rel:
-        hero_orc_rel = hero_dice_rel
+    if not hero_warlock_rel:
+        hero_warlock_rel = hero_dice_rel
 
     cast_payload: list[dict[str, Any]] = []
     for member in CAST_BIBLE:
@@ -2716,7 +2723,7 @@ def build_en_static_site(
             hero_dice_rel=hero_dice_rel,
             hero_pala_rel=hero_pala_rel,
             hero_mage_rel=hero_mage_rel,
-            hero_orc_rel=hero_orc_rel,
+            hero_warlock_rel=hero_warlock_rel,
             og_rel_from_site=og_rel_from_site,
             en_css_qs=en_css_qs,
             en_js_qs=en_js_qs,

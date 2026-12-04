@@ -1,0 +1,104 @@
+{
+  "episode_number": 11,
+  "source_post_no": "en011",
+  "source_title": "Reset Your Damage Meter",
+  "source_url": "",
+  "subtitle": "A boastful Warlock flames the Hunter's DPS until someone points out the unreset meter.",
+  "cuts": [
+    {
+      "cut_index": 1,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "인간 흑마법사",
+        "드워프 사냥꾼"
+      ],
+      "speaker": "인간 흑마법사",
+      "dialogue": "Hey Hunter, why is your DPS dead last?\nExpecting a free carry?!",
+      "wordless": false,
+      "visual_prompt": "Low-angle boastful dungeon shot in cute 2.5-head chibi SD style on a pure #FFFFFF background with minimal stone floor touch and zero text, numbers, or speech bubbles. On the left, cocky Human Warlock (spellbook stowed) shoves a glowing fantasy crystal damage-meter tablet forward displaying simple colored horizontal gauge bars only (a long purple bar on top and a tiny short green bar at bottom) with a smug sneer while her cute 2.5-head chibi SD round squishy floating purple Voidwalker (starry belly, gold bracers) puffs its chest smugly beside her. On the right, chill Dwarf Hunter (single blunderbuss rifle stowed on back) leans in squinting calmly at the bars while her cute 2.5-head chibi SD round chubby brown baby bear wearing a green scarf tilts his head curiously beside her.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 2,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "인간 흑마법사",
+        "드워프 사냥꾼"
+      ],
+      "speaker": "드워프 사냥꾼",
+      "dialogue": "Uh... that's still adding damage\nfrom your previous dungeon run.",
+      "wordless": false,
+      "visual_prompt": "Over-the-shoulder shot from behind Human Warlock (dark-purple hood and cute 2.5-head chibi SD round squishy floating purple Voidwalker with starry belly and gold bracers in lower-left foreground) looking at Dwarf Hunter on the right, in cute 2.5-head chibi SD style on a pure #FFFFFF background (zero text, numbers, or speech bubbles). On the right, unbothered Dwarf Hunter (single blunderbuss rifle stowed on back) taps a pointing finger calmly toward the unreset crystal meter tablet with a relaxed knowing half-smile while her cute 2.5-head chibi SD round chubby brown baby bear wearing a green scarf nods matter-of-factly beside her.",
+      "tail_target": "right",
+      "bubble_side": "right",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 3,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "인간 흑마법사",
+        "트롤 주술사"
+      ],
+      "speaker": "인간 흑마법사",
+      "dialogue": "Hmph, I'm #1 even after a reset!\nWatch me click it now... wait.",
+      "wordless": false,
+      "visual_prompt": "High-angle comedic reveal shot in cute 2.5-head chibi SD style on a pure #FFFFFF background with minimal dungeon stone floor touch and zero text, numbers, or speech bubbles. On the left, cocky Human Warlock (spellbook stowed) pokes a glowing cyan reset crystal on the floating damage-meter tablet, freezing mid-smirk as the simple colored horizontal gauge bars instantly reshuffle so a long green bar surges to the top and a tiny stubby purple bar drops to dead last, while her cute 2.5-head chibi SD round squishy floating purple Voidwalker (starry belly, gold bracers) widens its eyes in alarm. On the right, Troll Shaman (single wooden totem staff stowed on back) leans in peering closely at the flipped colored bars with amazed widening eyes.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 4,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "인간 흑마법사"
+      ],
+      "speaker": null,
+      "dialogue": null,
+      "wordless": true,
+      "visual_prompt": "Centered Dutch-tilt extreme big bust-up close-up filling 82 percent of frame height in cute 2.5-head chibi SD style on a pure #FFFFFF background with pale vertical shock gloom lines and zero text or speech bubbles. Human Warlock (dark-purple hooded robe, black twin pigtails with purple tips, empty trembling hands) turns ghost-pale in sheer busted horror with tiny blank pinpoint eyes and pouring cold sweat while her cute 2.5-head chibi SD round squishy floating purple Voidwalker (starry belly, gold bracers) shrinks back sweating nervously beside her cheek.",
+      "tail_target": "center",
+      "bubble_side": null,
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 5,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "드워프 사냥꾼",
+        "인간 흑마법사"
+      ],
+      "speaker": "드워프 사냥꾼",
+      "dialogue": "Oh look, reset put YOU dead last.\nEnjoying the free carry?",
+      "wordless": false,
+      "visual_prompt": "Side-profile comedic roast shot in cute 2.5-head chibi SD style on a pure #FFFFFF background with minimal stone floor touch and zero text or speech bubbles. On the left, chill Dwarf Hunter (single blunderbuss rifle stowed on back) gives an innocent deadpan grin gesturing gently with empty hands while her cute 2.5-head chibi SD round chubby brown baby bear wearing a green scarf smugly crosses his stubby arms beside her. On the right, bright-red mortified Human Warlock (spellbook stowed) yanks her dark-purple hood down over her eyes trembling in shame as her cute 2.5-head chibi SD round squishy floating purple Voidwalker (starry belly, gold bracers) covers its eyes with its tiny gold-bracered hands.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 6,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "트롤 주술사",
+        "인간 흑마법사"
+      ],
+      "speaker": "트롤 주술사",
+      "dialogue": "Hahaha! Left party without a word!\nTalked trash and sprinted out!",
+      "wordless": false,
+      "visual_prompt": "Back-view wide slapstick comic finale in cute 2.5-head chibi SD style on a pure #FFFFFF background with minimal dungeon stone floor touch and zero text or speech bubbles. On the left, Troll Shaman (single wooden totem staff stowed on back) doubles over clutching her stomach laughing uproariously with joyful tears pointing toward the exit. On the right, mortified Human Warlock (spellbook stowed) sprints silently away at full speed in a frantic comic dust cloud leaving the dungeon while her cute 2.5-head chibi SD round squishy floating purple Voidwalker (starry belly, gold bracers) scrambles desperately behind her.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    }
+  ]
+}

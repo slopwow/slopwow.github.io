@@ -3,7 +3,8 @@
 Follows anti-slop editorial design discipline (tasteskill 2.5):
 - Pure `#FFFFFF` manga paper + `#141414` crisp ink panel frames (zero cyan polka-dots, zero cheap gradients)
 - Showcases actual iconic high-expression comic cuts already in the archive (`style_master_ep077.jpg`,
-  `style_master_ep025.jpg`, `ep121` brain-freeze Mage, `ep119` raging Warrior) instead of stiff A-poses
+  `style_master_ep025.jpg`, `ep033` OOM Mage behind water flasks, `ep045` panicked Warlock + Voidwalker)
+  instead of stiff A-poses
 - Clean monochrome editorial typography with safe spacing around X's bottom-left circular avatar crop
 """
 
@@ -108,7 +109,25 @@ def _place_cut_in_panel(
         with Image.open(img_path) as raw:
             art = _crop_art_tight(raw, pad_ratio=0.02 if mode == "contain" else 0.0)
 
-        if mode == "cover_bust":
+        if mode == "cover_fill":
+            # Fill square/near-square reaction panels cleanly by height (up to slight horizontal trim
+            # of outer margin lines) so bust close-ups never leave awkward empty space at the top.
+            target_h = max(16, ph - pad_px)
+            scale = target_h / max(1, art.height)
+            # Cap slight overflow at 1.06x panel width so main character + pet stay cleanly framed
+            if art.width * scale > pw * 1.06:
+                scale = (pw * 1.06) / max(1, art.width)
+            nw = max(1, int(round(art.width * scale)))
+            nh = max(1, int(round(art.height * scale)))
+            resized = clean_white_bg(art.resize((nw, nh), Image.Resampling.LANCZOS))
+            if nw > pw:
+                left = (nw - pw) // 2
+                resized = resized.crop((left, 0, left + pw, nh))
+                nw = pw
+            px = (pw - nw) // 2
+            py = (ph - nh) if bottom_anchor else (ph - nh) // 2
+            panel.paste(resized, (px, py))
+        elif mode == "cover_bust":
             # Fill panel height edge-to-edge for bust cuts (matches native manga close-up framing)
             scale = ph / max(1, art.height)
             if art.width * scale > pw - 8:
@@ -216,8 +235,29 @@ def generate_x_header_and_og(
 
     p_ep077 = assets_dir / "style_master_ep077.jpg"
     p_ep025 = assets_dir / "style_master_ep025.jpg"
-    p_mage = clean_cuts_dir / "ep121" / "cut_04.png"
-    p_orc = clean_cuts_dir / "ep119" / "cut_04.png"
+    p_mage = clean_cuts_dir / "ep033" / "cut_04.png"
+    p_warlock = clean_cuts_dir / "ep045" / "cut_04.png"
+
+    # Also refresh committed tight-cropped showcase files for `/en/` hero spread consistency
+    if p_ep025.exists():
+        with Image.open(p_ep025) as raw:
+            _crop_art_tight(raw, pad_ratio=0.02).save(out_dir / "showcase_dice.jpg", format="JPEG", quality=94)
+    if p_ep077.exists():
+        with Image.open(p_ep077) as raw:
+            _crop_art_tight(raw, pad_ratio=0.0).save(out_dir / "showcase_paladin.jpg", format="JPEG", quality=94)
+    if p_mage.exists():
+        with Image.open(p_mage) as raw:
+            _crop_art_tight(raw, pad_ratio=0.01).save(out_dir / "showcase_mage.png", format="PNG", optimize=True)
+    if p_warlock.exists():
+        with Image.open(p_warlock) as raw:
+            cropped = _crop_art_tight(raw, pad_ratio=0.0)
+            # Trim only outer faint vertical gloom lines (10% left, 5% right) so both Warlock and Voidwalker stay 100% unclipped
+            trim_l = int(round(cropped.width * 0.10))
+            trim_r = int(round(cropped.width * 0.05))
+            if cropped.width - trim_l - trim_r > 120:
+                cropped = cropped.crop((trim_l, 0, cropped.width - trim_r, cropped.height))
+            cropped.save(out_dir / "showcase_warlock.png", format="PNG", optimize=True)
+    (out_dir / "showcase_orc.png").unlink(missing_ok=True)
 
     # =========================================================================
     # 1. X Header Banner (1500 x 500) — Editorial Manga Triptych on Pure #FFFFFF
@@ -274,22 +314,24 @@ def generate_x_header_and_og(
         bottom_anchor=True,
         border_px=3.0,
     )
-    # Bottom-right 2 crisp reaction panels side-by-side (`ep121` brain-freeze Mage + `ep119` raging Orc)
+    # Bottom-right 2 crisp reaction panels side-by-side (`ep033` OOM Mage + `ep045` panicked Warlock & Voidwalker)
     sub_x0 = 1020 + gap
     sub_w = (1474 - sub_x0 - gap) // 2
     _place_cut_in_panel(
         hdr,
         (sub_x0, 250 + gap, sub_x0 + sub_w, 474),
-        p_mage,
-        mode="cover_bust",
+        out_dir / "showcase_mage.png" if (out_dir / "showcase_mage.png").exists() else p_mage,
+        mode="cover_fill",
+        pad_px=6,
         bottom_anchor=True,
         border_px=3.0,
     )
     _place_cut_in_panel(
         hdr,
         (sub_x0 + sub_w + gap, 250 + gap, 1474, 474),
-        p_orc,
-        mode="cover_bust",
+        out_dir / "showcase_warlock.png" if (out_dir / "showcase_warlock.png").exists() else p_warlock,
+        mode="cover_fill",
+        pad_px=6,
         bottom_anchor=True,
         border_px=3.0,
     )
@@ -439,7 +481,12 @@ def build_x_launch_kit(
     x_kit_dir.mkdir(parents=True, exist_ok=True)
     assets_dir = project_root / "assets"
     posts_root = x_kit_dir / "posts"
+    if posts_root.exists():
+        shutil.rmtree(posts_root)
     posts_root.mkdir(parents=True, exist_ok=True)
+    ordered_desc = sorted(en_records, key=lambda r: r.episode_number, reverse=True)
+    top_ep_id = ordered_desc[0].episode_id if ordered_desc else "en001"
+    ep_count = len(ordered_desc)
 
     guide_lines = [
         "# SlopWowToon (`@slopwowtoon`) X (Twitter) Launch & Upload Kit",
@@ -461,21 +508,21 @@ def build_x_launch_kit(
         "```text",
         "SlopWowToon: original six-panel fantasy MMO comedy strips.",
         "",
-        "Nine chibi adventurers, pure white panels, zero filler. Read all eight strips free in your browser:",
+        f"Nine chibi adventurers, pure white panels, zero filler. Read all {ep_count} strips free in your browser:",
         "https://slopwow.github.io/en/",
         "",
-        "#WorldOfWarcraft #WoWClassic #WoWForever #Webcomic",
+        "#WorldOfWarcraft #WoWClassic #Webcomic #MMORPG",
         "```",
         "",
-        "*(Attach `assets/x_branding/og_card_1200x630.png` or `data/x_kit/posts/en001/1_page_1.png`~`4_follow_cta.png`)*",
+        f"*(Attach `assets/x_branding/og_card_1200x630.png` or `data/x_kit/posts/{top_ep_id}/1_page_1.png`~`4_follow_cta.png`)*",
         "",
-        "## 3. Ready-to-Post Episode Packs (4-Image Swipeable X Posts)",
+        "## 3. Ready-to-Post Episode Packs (Recommended Launch Order: Strongest First)",
         "",
         "Attach all 4 PNGs in each folder in numeric order (`1_page_1.png` -> `4_follow_cta.png`).",
         "",
     ]
 
-    for ep in sorted(en_records, key=lambda r: r.episode_number):
+    for ep in ordered_desc:
         ep_pack_dir = posts_root / ep.episode_id
         ep_pack_dir.mkdir(parents=True, exist_ok=True)
         for idx, p_rel in enumerate(ep.page_images_rel[:3], start=1):
@@ -487,12 +534,12 @@ def build_x_launch_kit(
         hook = ep.x_hook or f"EP.{ep.episode_number}: {ep.title}"
         ep_url = f"https://slopwow.github.io/en/episodes/{ep.episode_id}.html"
         guide_lines.extend([
-            f"### EP.{ep.episode_number} — {ep.title} (`data/x_kit/posts/{ep.episode_id}/`)",
+            f"### EP.{ep.episode_number:02d} — {ep.title} (`data/x_kit/posts/{ep.episode_id}/`)",
             "```text",
             hook,
             "",
             f"Read full strip: {ep_url}",
-            "#WorldOfWarcraft #WoWClassic #WoWForever #Webcomic",
+            "#WorldOfWarcraft #WoWClassic #Webcomic #MMORPG",
             "```",
             "",
         ])

@@ -1,12 +1,13 @@
 {
   "episode_id": "en001",
   "episode_number": 1,
-  "title": "Morning Buff Ambush",
-  "subtitle": "A heart-spamming buff macro freezes a Mage in Ironforge for three full seconds.",
-  "created_at": "2026-12-04T09:00:00Z",
+  "title": "Free Summons End Today",
+  "subtitle": "A Warlock burns four Soul Shards summoning the group and gets kicked right before pull.",
+  "created_at": "2026-12-04T06:00:00Z",
   "cut_count": 6,
   "cast_used": [
-    "Skyborne Mage",
+    "Orc Warrior",
+    "Human Warlock",
     "Gnome Rogue"
   ],
   "full_image_rel": "data/en/episodes/en001/episode_full.jpg",
@@ -16,5 +17,5 @@
     "data/en/episodes/en001/page_2.png",
     "data/en/episodes/en001/page_3.png"
   ],
-  "x_hook": "That 3-second brain freeze when a Rogue ambushes you in Ironforge with a custom %t heart-spam buff macro..."
+  "x_hook": "Burn 4 Soul Shards summoning the entire party to the entrance, get kicked 2 seconds later for another DPS. Warlock pain is eternal."
 }

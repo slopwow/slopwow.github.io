@@ -1,14 +1,14 @@
 {
   "episode_id": "en002",
   "episode_number": 2,
-  "title": "Line of Sight, Please",
-  "subtitle": "A new tank calls a clean corner pull, then watches the Hunter send the bear straight in.",
-  "created_at": "2026-12-04T10:00:00Z",
+  "title": "Six Hours in Blackrock Depths",
+  "subtitle": "A cheerful first-time healer loves dungeons until a full Blackrock Depths run breaks her.",
+  "created_at": "2026-12-04T07:00:00Z",
   "cut_count": 6,
   "cast_used": [
-    "Orc Warrior",
-    "Night Elf Priest",
-    "Dwarf Hunter"
+    "Tauren Druid",
+    "Gnome Rogue",
+    "Human Warlock"
   ],
   "full_image_rel": "data/en/episodes/en002/episode_full.jpg",
   "thumb_image_rel": "data/en/episodes/en002/thumb.jpg",
@@ -17,5 +17,5 @@
     "data/en/episodes/en002/page_2.png",
     "data/en/episodes/en002/page_3.png"
   ],
-  "x_hook": "Every sprout tank's canon event: setting up a textbook Line-of-Sight pull and watching the Hunter immediately send the pet in."
+  "x_hook": "'Dungeons are so fun! How long could Blackrock Depths take?' Famous last words before a 6-hour labyrinth run."
 }

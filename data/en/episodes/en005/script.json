@@ -1,21 +1,22 @@
 {
   "episode_number": 5,
   "source_post_no": "en005",
-  "source_title": "Stormwind's Finest Roof",
+  "source_title": "Wrong Bubble, Good Luck",
   "source_url": "",
-  "subtitle": "When the grand marble Stormwind Auction House fails a basic drizzle test",
+  "subtitle": "Under a sudden Horde ambush, a Paladin mixes up Blessing of Protection with Divine Shield.",
   "cuts": [
     {
       "cut_index": 1,
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "스카이본 마법사"
+        "스카이본 마법사",
+        "언데드 성기사"
       ],
       "speaker": "스카이본 마법사",
-      "dialogue": "Ah, Stormwind's grand marble hall!\nNothing beats staying dry indoors!",
+      "dialogue": "Clean Shadowfang Keep clear!\nLet's catch our breath outside.",
       "wordless": false,
-      "visual_prompt": "Low-angle full-body head-to-boots (66 percent frame height) proud sheltered-indoors boast shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white open space for bubble (ONLY a tiny self-contained polished white-marble tile floor oval directly under boots; NEVER full-width floors, walls, ceilings, columns, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left-to-center, standing proudly with puffed chest as the clearly tallest silhouette in the left half, smugly delighted Skyborne Mage (fair peach skin, sky-blue high side-ponytail, pointed elf ears, sparkling smug proud cyan star-pupil SD eyes, wide pleased grin, tilted blue wizard hat with gold band and smiling white cloud-wing badge, fluffy white-edged blue cloud capelet, blue-and-white gold-trimmed wizard tunic with NO sailor collar and NO sailor outfit, dark belt with fluffy white Polymorph Sheep plush charm at hip, white knee socks, blue boots, ONE blue crystal staff stowed neatly on her back, clean empty hands planted confidently on her hips) basks in Stormwind's architectural glory ringed by two compact golden pride sparkles.",
+      "visual_prompt": "High-angle establishing shot outside a medieval stone keep archway in cute 2.5-head chibi SD style on a pure #FFFFFF background with a minimal cobblestone ground patch. On the left, cheerful Skyborne Mage (sky-blue high side-ponytail, tilted blue wizard hat with smiling cloud-wing badge, cloud capelet, single blue crystal staff stowed on back) stretches both empty arms happily after clearing the dungeon. On the right, relaxed Undead Paladin (round white skull cap, silver bob, white-gold cape, compact one-handed mace and sturdy gold kite shield stowed neatly on back) nods tiredly beside her.",
       "tail_target": "left",
       "bubble_side": "left",
       "item_tooltip": null
@@ -25,48 +26,49 @@
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "스카이본 마법사"
+        "스카이본 마법사",
+        "오크 전사"
       ],
       "speaker": "스카이본 마법사",
-      "dialogue": "Wait... did rain just hit my hat?\nWhy is it POURING inside the roof?!",
+      "dialogue": "Ack! Skull-level Horde ambush!\nPaladin, Blessing of Protection, NOW!!",
       "wordless": false,
-      "visual_prompt": "Side-profile dynamic indoor-raindrop shock full-body head-to-boots (62 percent frame height) leaking-ceiling-surprise shot placed left-to-center well inside generous pure #FFFFFF margins on ALL 4 edges leaving the ENTIRE top-right corner completely open pure #FFFFFF for the tooltip card (STRICTLY pure #FFFFFF background on ALL 4 edges — NEVER gray sky wash, NEVER full-width rain sheets, NEVER walls or ceilings; convey the indoor leak ONLY via 5 to 6 tiny crisp self-contained pastel light-blue raindrops plopping directly onto her wizard hat and a tiny glistening puddle oval directly under her boots) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left-to-center, tilting her head sharply upward in side-profile as the clearly tallest silhouette in the left half, baffled startled Skyborne Mage (fair peach skin, sky-blue high side-ponytail, pointed elf ears, wide shocked blinking cyan star-pupil SD eyes, tilted blue wizard hat with gold band and smiling white cloud-wing badge with a tiny light-blue raindrop splashing right off the brim, fluffy white-edged blue cloud capelet, blue-and-white gold-trimmed wizard tunic with NO sailor collar and NO sailor outfit, dark belt with fluffy white Polymorph Sheep plush charm at hip, white knee socks, blue boots, ONE blue crystal staff stowed neatly on her back) holds one clean empty palm face-up catching two glistening light-blue raindrops in utter bewilderment while strictly leaving the entire top-right quadrant open pure #FFFFFF.",
+      "visual_prompt": "Low-angle ambush action shot in cute 2.5-head chibi SD style on a pure #FFFFFF background with minimal dusty cobblestone ground touch. On the left, terrified Skyborne Mage (sky-blue high side-ponytail, tilted blue wizard hat with smiling cloud-wing badge, single blue crystal staff stowed on back) scrambles backward clutching her hat with empty hands in panic. On the right, fierce high-level Orc Warrior ambusher (green plush orc hood with horns and fangs, crimson eyes, spiked red pauldrons) lunges forward grinning wickedly while swinging her battle axe (zero text or letters).",
       "tail_target": "left",
       "bubble_side": "left",
-      "item_tooltip": {
-        "image_path": null,
-        "item_name": "Stormwind Auction House",
-        "wowhead_item_id": null,
-        "quality": "rare",
-        "slot_left": "Capital Architecture",
-        "slot_right": "Waterproof: F",
-        "lines": [
-          "Looks: Grand marble vaulted ceiling",
-          "Reality: Rain passes straight through"
-        ],
-        "equip_effects": [
-          "Lore Note: Still paying the price for stiffing the Stonemasons Guild."
-        ],
-        "icon_name": "inv_misc_coin_02",
-        "preferred_corner": "bottom_right",
-        "target_width": 292
-      }
+      "item_tooltip": null
     },
     {
       "cut_index": 3,
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "인간 흑마법사",
+        "언데드 성기사",
         "스카이본 마법사"
       ],
-      "speaker": "인간 흑마법사",
-      "dialogue": "Oh, it always rains indoors here...\nI'm soaked just checking herb prices.",
+      "speaker": "언데드 성기사",
+      "dialogue": "Wait, where's BoP on my bar?!\nForget it, SELF BUBBLE AND RUN!!",
       "wordless": false,
-      "visual_prompt": "High-angle dynamic soaked-shoppers full-body head-to-boots (64 percent frame height) indoor-downpour-acceptance shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white open space for bubble (STRICTLY pure #FFFFFF background on ALL 4 edges — NEVER gray backdrop, NEVER walls or ceilings; ONLY tiny self-contained pale-blue puddle ovals under boots and compact light-blue raindrop streaks tucked closely above the characters) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, standing tallest as the clearly highest silhouette in the left half, hilariously resigned soaked Human Warlock (fair peach skin, dark-purple Warlock hood UP dripping tiny light-blue water droplets off its peak, damp black twin pigtails with purple tips, weary deadpan half-lidded bright violet SD eyes, dark-purple gothic hooded robe dress and black boots, small purple spellbook tucked at her waist) calmly inspects a tiny glowing golden auction-rune crystal in one hand while holding a broad leafy cloth hood fold over her head, as EXACTLY ONE cute round squishy floating purple Voidwalker companion (0.45x height, starry belly, cute unbothered blinking glowing eyes, gold bracers) hovers beside her sporting a tiny round water droplet perched adorably on top of its head. On the right, getting steadily wetter in pure disbelief, horrified Skyborne Mage (fair peach skin, damp sky-blue high side-ponytail, pointed elf ears, wide flabbergasted cyan star-pupil SD eyes, tilted blue wizard hat drooping slightly with water drops, fluffy white-edged blue cloud capelet, blue-and-white gold-trimmed wizard tunic with NO sailor collar and NO sailor outfit, dark belt with fluffy white Polymorph Sheep plush charm at hip, white knee socks, blue boots, ONE blue crystal staff stowed neatly on her back, clean empty hands raised helplessly) stares skyward through the invisible leaky roof.",
+      "visual_prompt": "Side-profile high-speed sprinting shot in cute 2.5-head chibi SD style on a pure #FFFFFF background with minimal ground dust puffs and open pure white upper-right space. On the left, wide-eyed panicked Undead Paladin (compact one-handed mace and sturdy gold kite shield stowed on back so empty hands pump wildly) sprints furiously leftward wrapped inside a glowing translucent golden Divine Shield bubble aura. On the lower-right, abandoned Skyborne Mage (single blue crystal staff stowed on back) reaches out in shocked betrayal with trembling hands (zero text or letters).",
       "tail_target": "left",
       "bubble_side": "left",
-      "item_tooltip": null
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "Divine Shield",
+        "wowhead_item_id": null,
+        "quality": "common",
+        "slot_left": "Paladin Spell",
+        "slot_right": "Holy",
+        "lines": [
+          "Instant cast",
+          "5 min cooldown"
+        ],
+        "equip_effects": [
+          "Protects the paladin from all attacks and spells for 12 sec. (Self only!)"
+        ],
+        "icon_name": "spell_holy_divineshield",
+        "preferred_corner": "top_right",
+        "target_width": 290
+      }
     },
     {
       "cut_index": 4,
@@ -78,7 +80,7 @@
       "speaker": null,
       "dialogue": null,
       "wordless": true,
-      "visual_prompt": "SINGLE SOLO CHARACTER ONLY — NEVER a turnaround sheet or multiple copies; centered Dutch-tilt big bust-up extreme close-up (76 percent frame height) drenched-betrayal freeze-frame well inside generous pure #FFFFFF margins on ALL 4 edges (STRICTLY pure #FFFFFF background on ALL 4 edges — NEVER gray sky wash, NO ground strips, NO walls, NO edge-touching streaks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) with zero panel borders, text, letters, digits, SFX, or speech bubbles. Thoroughly drenched soul-drained solo Skyborne Mage (fair peach skin with pale-blue gloom shadow across her upper forehead, wet drooping sky-blue bangs and side-ponytail dripping tiny clear water droplets, pointed elf ears, huge hollow deadpan blank white-ringed cyan star-pupil SD eyes, tiny quivering defeated mouth, soggy drooping blue wizard hat with gold band and smiling white cloud-wing badge dripping one big comical water drop off its tip, fluffy white-edged blue cloud capelet collar, blue-and-white gold-trimmed wizard tunic with NO sailor collar and NO sailor outfit, top crystal tip of her ONE blue crystal staff peeking neatly behind her shoulder) freezes dead-center framed tightly by compact falling light-blue raindrop dots and pale-blue vertical gloom lines tightly encircling only her head well inside generous pure #FFFFFF margins.",
+      "visual_prompt": "Centered Dutch-tilt extreme big bust-up close-up filling 80 percent of frame height in cute 2.5-head chibi SD style on a pure #FFFFFF background. Skyborne Mage (sky-blue high side-ponytail, tilted blue wizard hat with smiling cloud-wing badge slightly askew, cloud capelet) freezes completely soul-drained with hollow white blank shock eyes, jaw dropped wide open, and giant cold sweat drops in utter disbelief (zero text, letters, or speech bubbles).",
       "tail_target": "center",
       "bubble_side": null,
       "item_tooltip": null
@@ -89,12 +91,12 @@
       "layout_slot": "top",
       "characters": [
         "스카이본 마법사",
-        "인간 흑마법사"
+        "오크 전사"
       ],
       "speaker": "스카이본 마법사",
-      "dialogue": "This is the royal capital!\nDid the builders skip waterproofing?!",
+      "dialogue": "I asked for BoP, not self-bubble!\nYou really ditched me to die?!",
       "wordless": false,
-      "visual_prompt": "Over-the-shoulder dynamic indignant-rant full-body head-to-boots (64 percent frame height) defias-stonemason-contractor outrage shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white open space for bubble (ONLY tiny self-contained pale-blue puddle ovals under boots and compact falling light-blue raindrops tightly over their heads; NEVER full-width puddles, walls, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, stamping her boot splashing tiny water droplets tallest as the clearly highest silhouette in the left half, hilariously outraged soggy Skyborne Mage (fair peach skin, damp sky-blue high side-ponytail, pointed elf ears, fiery exasperated cyan star-pupil SD eyes with a tiny red comic anger puff near her wet hat, tilted blue wizard hat with gold band and smiling white cloud-wing badge, fluffy white-edged blue cloud capelet, blue-and-white gold-trimmed wizard tunic with NO sailor collar and NO sailor outfit, dark belt with fluffy white Polymorph Sheep plush charm at hip, white knee socks, blue boots, ONE blue crystal staff stowed neatly on her back, clean empty fist shaking indignantly at the leaky roof) demands answers from Stormwind's architects. On the right, nodding wryly agreeing with the historic lore logic, amused soaked Human Warlock (fair peach skin, dark-purple Warlock hood UP dripping lightly, black twin pigtails with purple tips, amused half-lidded knowing bright violet SD eyes, dark-purple gothic hooded robe dress and black boots, small purple spellbook tucked at her waist, clean empty hands holding a cozy folded wooden-and-cloth medieval umbrella) chuckles quietly while EXACTLY ONE cute round squishy floating purple Voidwalker companion (0.45x height, starry belly, cute giggling curved glowing eyes, gold bracers) bounces happily splashing one tiny puddle drop.",
+      "visual_prompt": "Over-the-shoulder shot from behind Orc Warrior (green plush orc hood in right foreground, battle axe resting casually on shoulder while blinking confusedly into the distance) looking down at defeated Skyborne Mage on the left, in cute 2.5-head chibi SD style on a pure #FFFFFF background with minimal cobblestone ground touch. On the left, Skyborne Mage (blue wizard hat crooked, single blue crystal staff dropped beside her) lies sprawled face-down pounding the stones with tiny fists and swirling dizzy stars in furious disbelief.",
       "tail_target": "left",
       "bubble_side": "left",
       "item_tooltip": null
@@ -104,15 +106,15 @@
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "인간 흑마법사",
-        "스카이본 마법사"
+        "스카이본 마법사",
+        "언데드 성기사"
       ],
-      "speaker": "인간 흑마법사",
-      "dialogue": "Just bring an umbrella to bid...\nClassic Defias Brotherhood work.",
+      "speaker": "언데드 성기사",
+      "dialogue": "They were right next to each other...\nI'll rez you when she leaves.",
       "wordless": false,
-      "visual_prompt": "Back-view three-quarter shared-umbrella finale full-body head-to-boots (64 percent frame height) indoor-umbrella-bidding punchline shot well inside generous pure #FFFFFF margins on ALL 4 edges with generous pure #FFFFFF bubble space at top-left (ONLY tiny self-contained pale-blue marble puddle ovals directly under boots and compact light-blue raindrops bouncing off the medieval cloth umbrella; NEVER full-width floors, walls, ceilings, or edge-touching props) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, standing tallest holding a charming medieval dark-purple-and-gold wood-ribbed cloth umbrella overhead as the clearly highest silhouette in the left half, wryly chuckling Human Warlock (fair peach skin, dark-purple Warlock hood UP, black twin pigtails with purple tips, amused smiling bright violet SD eyes, dark-purple gothic hooded robe dress and black boots, small purple spellbook tucked at her waist) shares the cozy umbrella calmly glancing sideways at Mage while EXACTLY ONE cute round squishy floating purple Voidwalker companion (0.45x height, starry belly, snug cozy glowing eyes, gold bracers) floats happily tucked right underneath the umbrella canopy beside them. Standing snug on the right under the same umbrella peering forward at a tiny glowing golden auction-rune crystal, pouting grumpily Skyborne Mage (fair peach skin, slightly damp sky-blue high side-ponytail, pointed elf ears, sulking annoyed half-lidded cyan star-pupil SD eyes with rosy pouty cheeks, tilted blue wizard hat with gold band and smiling white cloud-wing badge, fluffy white-edged blue cloud capelet, blue-and-white gold-trimmed wizard tunic with NO sailor collar and NO sailor outfit, dark belt with fluffy white Polymorph Sheep plush charm at hip, white knee socks, blue boots, ONE blue crystal staff stowed neatly on her back, clean empty hands grumpily tapping the auction rune) resignedly shops indoors under an umbrella.",
-      "tail_target": "left",
-      "bubble_side": "left",
+      "visual_prompt": "Back-view three-quarter wide comic finale in cute 2.5-head chibi SD style on a pure #FFFFFF background with minimal cobblestone ground touch. On the lower-left, defeated Skyborne Mage (tilted blue wizard hat crooked, single blue crystal staff lying beside her) stays sprawled face-down motionless under a tiny gloomy sigh cloud. On the right, sheepish Undead Paladin (compact one-handed mace and sturdy gold kite shield stowed on back, faint fading golden bubble sparkles around her) looks back over her shoulder waving an awkward empty hand with guilty golden eyes and cold sweat drops.",
+      "tail_target": "right",
+      "bubble_side": "right",
       "item_tooltip": null
     }
   ]

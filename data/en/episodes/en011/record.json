@@ -1,0 +1,21 @@
+{
+  "episode_id": "en011",
+  "episode_number": 11,
+  "title": "Reset Your Damage Meter",
+  "subtitle": "A boastful Warlock flames the Hunter's DPS until someone points out the unreset meter.",
+  "created_at": "2026-12-04T16:00:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Human Warlock",
+    "Dwarf Hunter",
+    "Troll Shaman"
+  ],
+  "full_image_rel": "data/en/episodes/en011/episode_full.jpg",
+  "thumb_image_rel": "data/en/episodes/en011/thumb.jpg",
+  "page_images_rel": [
+    "data/en/episodes/en011/page_1.png",
+    "data/en/episodes/en011/page_2.png",
+    "data/en/episodes/en011/page_3.png"
+  ],
+  "x_hook": "Cocky Warlock flames Hunter's DPS -> 'Uh, you forgot to reset your meter from last dungeon.' -> clicks reset -> drops to dead last and sprints out."
+}

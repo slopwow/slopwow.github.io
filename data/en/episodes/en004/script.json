@@ -1,22 +1,21 @@
 {
   "episode_number": 4,
   "source_post_no": "en004",
-  "source_title": "Hot Take: Delay the Raid",
+  "source_title": "Thanks for Clearing the Mob",
   "source_url": "",
-  "subtitle": "A dead-serious soapbox manifesto for the good of the realm — backed by honest logic",
+  "subtitle": "A Druid fights a Gnoll guarding a quest chest only for a stealthed Rogue to stroll off with it.",
   "cuts": [
     {
       "cut_index": 1,
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "언데드 성기사",
-        "오크 전사"
+        "타우렌 드루이드"
       ],
-      "speaker": "언데드 성기사",
-      "dialogue": "Gather round, everyone.\nI have an urgent hot take to share.",
+      "speaker": "타우렌 드루이드",
+      "dialogue": "Whew... finish off this Gnoll\nand that shiny quest chest is mine!",
       "wordless": false,
-      "visual_prompt": "Low-angle grand podium full-body head-to-boots (66 percent frame height) solemn soapbox-speech opening shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white open space for bubble (ONLY tiny self-contained stone plaza floor ovals under boots and a compact wooden crate podium; NEVER full-width ground strips, walls, buildings, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, perched proudly atop a small knee-high wooden crate as the clearly tallest silhouette in the left half, dead-serious stately Undead Paladin (fair peach skin, round white skull cap with black skull eye sockets, silver bob, solemn noble gleaming golden SD eyes, dignified composed expression, white-and-gold paladin cape with neck bow fluttering heroically, white-gold tunic and boots, ONE golden warhammer stowed neatly on her back, clean empty hand raised eloquently like a statesman) prepares to deliver a historic proclamation. Lower on the right, looking up respectfully intrigued, attentive Orc Warrior (fair peach skin, green plush orc hood with ivory horns and tiny fangs, high black ponytail with red hairband, wide curious impressed crimson SD eyes, spiked red pauldrons, silver breastplate, red pleated skirt and red cape, STRICTLY ZERO tail, ONE two-handed battleaxe stowed neatly on her back, clean empty hands resting attentively at her sides) stops everything to listen seriously.",
+      "visual_prompt": "Low-angle dynamic field-combat full-body head-to-boots (64 percent frame height) hard-fought quest-mob clearing shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white open space for bubble (ONLY tiny self-contained grass-and-dirt floor ovals under boots, the mob, and a small glowing quest chest; NEVER full-width ground strips, trees, hills, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, leaning energetically into battle as the clearly tallest silhouette in the left half, hardworking sweating Tauren Druid (fair peach skin, brown plush cow hood with ivory horns and gold plush hood nose ring on the hood muzzle, STRICTLY ZERO human nose ring on her own nose, brown bangs, determined panting warm brown SD eyes with exertion sweat drops, leafy-green shoulder mantle, suede tunic, herb pouch and boots, STRICTLY ZERO cow tail) swings her simple single-shaft leafy wooden staff casting bright green nature-wrath sparkles at a grumpy plump adorable 2.5-head chibi SD brown gnoll scout mob (cute chibi proportions, tiny wooden club, ruffled fur — STRICTLY 2D thin-ink anime SD chibi style, NEVER realistic) right in front of her, while just beyond the mob on a tiny separate grass oval sits a gleaming golden-sparkling wooden quest supply crate waiting to be looted.",
       "tail_target": "left",
       "bubble_side": "left",
       "item_tooltip": null
@@ -26,32 +25,32 @@
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "언데드 성기사",
-        "오크 전사"
+        "노움 도적",
+        "타우렌 드루이드"
       ],
-      "speaker": "언데드 성기사",
-      "dialogue": "We seriously need to delay\nthis raid launch. Hear me out.",
+      "speaker": "노움 도적",
+      "dialogue": "Ooh, you pulled the guard for me?\nDon't mind if I grab that!",
       "wordless": false,
-      "visual_prompt": "Side-profile dignified proclamation full-body head-to-boots (62 percent frame height) raid-delay-petition speech shot placed left-to-center well inside generous pure #FFFFFF margins on ALL 4 edges leaving the ENTIRE top-right corner completely open pure #FFFFFF for the tooltip card (ONLY tiny self-contained stone floor ovals under boots and crate; NEVER full-width ground strips, walls, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, standing tall atop her small wooden crate in noble side-profile as the clearly highest silhouette in the left half, earnest eloquent Undead Paladin (fair peach skin, round white skull cap with black skull eye sockets, silver bob, deeply grave principled golden SD eyes, white-and-gold paladin cape with neck bow, white-gold tunic and boots, ONE golden warhammer stowed neatly on her back) holds up an unrolled blank official petition parchment scroll (strictly zero text, letters, or digits) in one hand while pressing her other clean hand solemnly to her chest framed softly by tiny noble golden light glints. In the center (strictly keeping the entire top-right quadrant completely empty pure #FFFFFF), nodding deeply intrigued, Orc Warrior (fair peach skin, green plush orc hood with ivory horns and tiny fangs, high black ponytail with red hairband, serious thoughtful crimson SD eyes, spiked red pauldrons, silver breastplate, red pleated skirt and red cape, STRICTLY ZERO tail, ONE two-handed battleaxe stowed neatly on her back, clean empty hand stroking her chin thoughtfully) assumes a major server-wide balance issue is coming.",
+      "visual_prompt": "Side-profile sneaky-poaching action full-body head-to-boots (62 percent frame height) shameless quest-item-snatch shot placed left-to-center well inside generous pure #FFFFFF margins on ALL 4 edges leaving the ENTIRE top-right corner completely open pure #FFFFFF for the tooltip card (ONLY tiny self-contained grass-and-dirt ovals directly under boots and the quest crate; NEVER full-width ground strips, walls, trees, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, crouching slyly forward in side-profile as the clearly tallest silhouette in the left half, wickedly grinning Gnome Rogue (fair peach skin, round human ears, bare unadorned blonde twin pigtails with pink and blue tips and STRICTLY ZERO hairpins, green forehead goggles, sly twinkling mischievous bright blue SD eyes, black chin mask pulled below a shameless impish smirk, dark hooded rogue cloak trailing a tiny faint translucent lavender stealth shimmer puff, brown leather tunic, green poison-vial belt, brown boots, EXACTLY TWO green daggers sheathed neatly at her waist) tiptoes smoothly past the distracted combat and scoops the sparkling golden quest supply crate right up into her clean hands. Slightly lower in the center (strictly keeping the entire top-right quadrant completely empty pure #FFFFFF), busy finishing off the grumpy chibi gnoll mob with her back half-turned, hardworking Tauren Druid (fair peach skin, brown plush cow hood with ivory horns and gold plush hood nose ring on the hood muzzle, STRICTLY ZERO human nose ring on her own nose, brown bangs, focused straining warm brown SD eyes, leafy-green shoulder mantle, suede tunic, herb pouch and boots, STRICTLY ZERO cow tail, wielding her leafy wooden staff) has not yet noticed the theft.",
       "tail_target": "left",
       "bubble_side": "left",
       "item_tooltip": {
         "image_path": null,
-        "item_name": "Raid Launch Countdown",
+        "item_name": "Quest Chest Yoink",
         "wowhead_item_id": null,
-        "quality": "epic",
-        "slot_left": "Realm Event",
-        "slot_right": "Level 60 Entry",
+        "quality": "uncommon",
+        "slot_left": "Open-World Crime",
+        "slot_right": "0 sec cooldown",
         "lines": [
-          "Sweats: Already full Pre-BiS",
-          "Casuals: Still questing in Stranglethorn"
+          "Loots quest crates while others fight",
+          "Forces victim to wait 5 min for respawn"
         ],
         "equip_effects": [
-          "Real Reason: The speaker is nowhere near level 60 yet."
+          "Side effect: Inflicts permanent trust issues on the player tanking the mob."
         ],
-        "icon_name": "inv_misc_pocketwatch_01",
+        "icon_name": "ability_stealth",
         "preferred_corner": "top_right",
-        "target_width": 292
+        "target_width": 288
       }
     },
     {
@@ -59,13 +58,13 @@
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "오크 전사",
-        "언데드 성기사"
+        "타우렌 드루이드",
+        "노움 도적"
       ],
-      "speaker": "오크 전사",
-      "dialogue": "Whoa, class balance or a raid bug?\nHit me with the real reason!",
+      "speaker": "타우렌 드루이드",
+      "dialogue": "Hey! I fought that mob for the chest!\nYou're really taking it in front of me?!",
       "wordless": false,
-      "visual_prompt": "High-angle eager-audience full-body head-to-boots (64 percent frame height) anticipating-profound-reason shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white open space for bubble (ONLY tiny self-contained stone floor ovals under boots and crate; NEVER full-width ground strips, walls, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, leaning eagerly forward tallest as the clearly highest silhouette in the left half, fully invested Orc Warrior (fair peach skin, green plush orc hood with ivory horns and tiny fangs, high black ponytail with red hairband, sparkling eager attentive crimson SD eyes, spiked red pauldrons, silver breastplate, red pleated skirt and red cape, STRICTLY ZERO tail, ONE two-handed battleaxe stowed neatly on her back, clean empty hands cupped forward eagerly) leans in ready to hear an insightful game-design argument. On the right atop her little crate, taking a dramatic slow deep breath with eyes closed calmly before dropping the truth, composed Undead Paladin (fair peach skin, round white skull cap with black skull eye sockets, silver bob, serene shut golden eyes with majestic poise, white-and-gold paladin cape with neck bow, white-gold tunic and boots, ONE golden warhammer stowed neatly on her back, clean empty hands resting calmly behind her back) savors the suspense.",
+      "visual_prompt": "High-angle dynamic caught-in-the-act full-body head-to-boots (64 percent frame height) stolen-quest-crate outrage shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white open space for bubble (ONLY tiny self-contained grass-and-dirt ovals under boots; NEVER full-width ground strips, trees, walls, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, spinning around tallest as the clearly highest silhouette in the left half, utterly outraged sweating Tauren Druid (fair peach skin, brown plush cow hood with ivory horns and gold plush hood nose ring on the hood muzzle, STRICTLY ZERO human nose ring on her own nose, brown bangs, huge stunned indignant warm brown SD eyes with flying panic sweat drops, leafy-green shoulder mantle, suede tunic, herb pouch and boots, STRICTLY ZERO cow tail, ONE simple single-shaft leafy wooden staff stowed neatly on her back, clean empty hands pointing wildly) points in sheer disbelief at the empty twinkling patch of grass where the quest crate just vanished. On the right, already spinning off mid-stride hugging the sparkling golden wooden quest crate smugly to her chest, shameless Gnome Rogue (fair peach skin, round human ears, bare unadorned blonde twin pigtails with pink and blue tips bouncing and STRICTLY ZERO hairpins, green forehead goggles, carefree winking bright blue SD eyes, black chin mask pulled below a cheeky grin, dark hooded rogue cloak, brown leather tunic, green poison-vial belt, brown boots, EXACTLY TWO green daggers sheathed neatly at her waist) kicks off into a sprint.",
       "tail_target": "left",
       "bubble_side": "left",
       "item_tooltip": null
@@ -75,12 +74,12 @@
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "언데드 성기사"
+        "타우렌 드루이드"
       ],
       "speaker": null,
       "dialogue": null,
       "wordless": true,
-      "visual_prompt": "SINGLE SOLO CHARACTER ONLY — NEVER a turnaround sheet or multiple copies; centered Dutch-tilt big bust-up extreme close-up (76 percent frame height) absurdly-majestic-honesty freeze-frame well inside generous pure #FFFFFF margins on ALL 4 edges (NO ground strips, NO walls, NO edge-touching rays) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. Radiating hilariously misplaced historic-statesman gravitas, utterly shameless dignified solo Undead Paladin (fair peach skin, round white skull cap with black skull eye sockets, silver bob softly fluttering, HUGE crystal-clear brutally honest gleaming golden SD eyes shimmering with righteous anime starlight highlights, completely serene composed deadpan dignified mouth, white-and-gold paladin cape collar with neck bow, top head of her ONE golden warhammer peeking neatly behind her shoulder) gazes dead-center framed tightly by compact radiant golden halo-sparkle glints and majestic speech-climax starburst sparks encircling only her head well inside generous pure #FFFFFF margins.",
+      "visual_prompt": "SINGLE SOLO CHARACTER ONLY — NEVER a turnaround sheet or multiple copies; centered Dutch-tilt big bust-up extreme close-up (76 percent frame height) pure-disillusioned-misanthropy freeze-frame well inside generous pure #FFFFFF margins on ALL 4 edges (NO ground strips, NO walls, NO edge-touching effects) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. Utterly disillusioned sweet-turned-hollow solo Tauren Druid (fair peach skin with deep icy-blue comic gloom shadow cast across her upper forehead and cheeks, brown plush cow hood with ivory horns and gold plush hood nose ring on the hood muzzle, STRICTLY ZERO human nose ring on her own nose, brown bangs, huge lifeless glassy deadpan warm brown SD eyes drained completely of hope, tiny trembling stunned mouth, leafy-green shoulder mantle, suede tunic collar, STRICTLY ZERO cow tail, top leafy tip of her ONE wooden staff peeking neatly behind her shoulder) freezes dead-center framed tightly by compact dark-blue vertical despair lines and one tiny translucent comic soul wisp rising above her horns well inside generous pure #FFFFFF margins.",
       "tail_target": "center",
       "bubble_side": null,
       "item_tooltip": null
@@ -90,13 +89,13 @@
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "언데드 성기사",
-        "오크 전사"
+        "노움 도적",
+        "타우렌 드루이드"
       ],
-      "speaker": "언데드 성기사",
-      "dialogue": "Because I still haven't hit\nlevel 60 yet. Thank you for listening.",
+      "speaker": "노움 도적",
+      "dialogue": "Finders keepers!\nThanks for clearing the mob, bye!",
       "wordless": false,
-      "visual_prompt": "Over-the-shoulder deadpan-mic-drop full-body head-to-boots (64 percent frame height) brutally-honest-punchline reveal shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white open space for bubble (ONLY tiny self-contained stone floor ovals under boots and crate; NEVER full-width ground strips, walls, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, stepping neatly off her crate with a polite parting bow as the clearly tallest silhouette in the left half, refreshingly shameless Undead Paladin (fair peach skin, round white skull cap with black skull eye sockets, silver bob, calm smiling polite golden SD eyes with zero guilt, white-and-gold paladin cape with neck bow, white-gold tunic and boots, ONE golden warhammer stowed neatly on her back, clean empty hand giving a gracious courteous salute) wraps up her speech cleanly. On the right, tumbling dramatically backward off balance in comic pratfall shock, utterly floored Orc Warrior (fair peach skin, green plush orc hood with ivory horns and tiny fangs, high black ponytail with red hairband, blown-wide dumbfounded blank crimson SD eyes with huge flying comic sweat drops, spiked red pauldrons, silver breastplate, red pleated skirt and red cape, STRICTLY ZERO tail, ONE two-handed battleaxe stowed neatly on her back, clean empty arms flailing backward) nearly falls over from the anticlimax.",
+      "visual_prompt": "Over-the-shoulder dynamic sprint-getaway full-body head-to-boots (64 percent frame height) cheeky-sprint-escape shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white open space for bubble (ONLY tiny self-contained grass-and-dirt ovals under boots; NEVER full-width ground strips, walls, trees, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, dashing rapidly forward while glancing cheekily back over her shoulder tallest as the clearly highest silhouette in the left half, gleeful shameless Gnome Rogue (fair peach skin, round human ears, bare unadorned blonde twin pigtails with pink and blue tips flying back and STRICTLY ZERO hairpins, green forehead goggles, teasing laughing curved bright blue SD eyes, black chin mask pulled below a huge cheeky tongue-out grin, dark hooded rogue cloak fluttering wildly, brown leather tunic, green poison-vial belt, brown boots, EXACTLY TWO green daggers sheathed neatly at her waist) hugs the glowing golden quest supply crate in one arm while flashing a breezy mocking wave with her other clean hand kicking up compact white Sprint dust puffs and tiny speed-sparkles. Lower on the right in the background, left stranded with both fists trembling indignantly, fuming Tauren Druid (fair peach skin, brown plush cow hood with ivory horns and gold plush hood nose ring on the hood muzzle, STRICTLY ZERO human nose ring on her own nose, brown bangs, teary outraged warm brown SD eyes with a small red comic anger puff, leafy-green shoulder mantle, suede tunic, herb pouch and boots, STRICTLY ZERO cow tail, ONE simple single-shaft leafy wooden staff stowed neatly on her back, clean empty hands clenched) shouts uselessly after the speed-boosted thief.",
       "tail_target": "left",
       "bubble_side": "left",
       "item_tooltip": null
@@ -106,13 +105,12 @@
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "오크 전사",
-        "언데드 성기사"
+        "타우렌 드루이드"
       ],
-      "speaker": "오크 전사",
-      "dialogue": "Brutally honest, I'll give you that!!\nAll that drama just to say you're 47!",
+      "speaker": "타우렌 드루이드",
+      "dialogue": "Five-minute respawn timer...\nand the Gnoll is already back.",
       "wordless": false,
-      "visual_prompt": "Back-view three-quarter cracking-up finale full-body head-to-boots (64 percent frame height) brutally-honest-walk-off punchline shot well inside generous pure #FFFFFF margins on ALL 4 edges with generous pure #FFFFFF bubble space at top-left (ONLY tiny self-contained stone plaza floor ovals under boots; NEVER full-width ground strips, walls, or edge-touching props) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, doubled over laughing slapping her knee as the clearly tallest silhouette in the left half, cracking-up Orc Warrior (fair peach skin, green plush orc hood with ivory horns and tiny fangs, high black ponytail with red hairband, joyful squeezed-shut laughing crimson SD eyes with happy tears and wide laughing grin, spiked red pauldrons, silver breastplate, red pleated skirt and red cape, STRICTLY ZERO tail, ONE two-handed battleaxe stowed neatly on her back, clean empty hand pointing helplessly at Paladin) bursts out laughing at the pure audacity. On the right, casually strolling away in calm back-view toward the low-level questing road with zero embarrassment, unbothered Undead Paladin (fair peach skin, round white skull cap with black skull eye sockets, silver bob, serene half-glancing golden SD eye over her shoulder, white-and-gold paladin cape with neck bow, white-gold tunic and boots, ONE golden warhammer stowed neatly on her back, clean empty hand giving a tiny relaxed farewell wave) heads straight back to grinding XP ringed by tiny cheerful pastel sparkles.",
+      "visual_prompt": "Back-view three-quarter gloomy-respawn-wait finale full-body head-to-boots (62 percent frame height) slumped-waiting-for-respawn punchline shot well inside generous pure #FFFFFF margins on ALL 4 edges with generous pure #FFFFFF bubble space at top-left (ONLY a tiny self-contained grass-and-dirt floor oval directly under Druid and one tiny empty dirt patch with a minuscule wooden signless stake; NEVER full-width ground strips, trees, walls, or edge-touching props) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left-to-center, sitting slumped miserably hugging her knees tallest as the clearly highest silhouette in the left half, thoroughly defeated sighing Tauren Druid (fair peach skin, brown plush cow hood drooping sadly with ivory horns and gold plush hood nose ring on the hood muzzle, STRICTLY ZERO human nose ring on her own nose, brown bangs, weary heavy-lidded gloomy warm brown SD eyes, leafy-green shoulder mantle, suede tunic, herb pouch and boots, STRICTLY ZERO cow tail, ONE simple single-shaft leafy wooden staff stowed neatly on her back) stares blankly at the empty respawn spot beside a small medieval brass sand hourglass (no digits or markings) as one tiny pale-blue comic gloom cloud floats compactly above her hood while a brand-new grumpy chibi 2.5-head brown gnoll scout mob pops up happily right behind her ready to make her fight all over again.",
       "tail_target": "left",
       "bubble_side": "left",
       "item_tooltip": null

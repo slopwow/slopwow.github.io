@@ -1,22 +1,22 @@
 {
   "episode_number": 6,
   "source_post_no": "en006",
-  "source_title": "Authentic Rogue Roleplay",
+  "source_title": "The Infinite Bread Glitch",
   "source_url": "",
-  "subtitle": "\"Free lockpicking!\" — why you always read the fine print before trading ten boxes",
+  "subtitle": "A brand-new Mage tries to fund her mount by auctioning free conjured food and water.",
   "cuts": [
     {
       "cut_index": 1,
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "노움 도적",
-        "타우렌 드루이드"
+        "스카이본 마법사",
+        "드워프 사냥꾼"
       ],
-      "speaker": "노움 도적",
-      "dialogue": "Hey! Want your lockboxes picked\nfor free? Hand 'em all over!",
+      "speaker": "스카이본 마법사",
+      "dialogue": "Wait... Mages can conjure infinite\nfree food and water?!",
       "wordless": false,
-      "visual_prompt": "Low-angle full-body head-to-boots (66 percent frame height) overly-sweet lockpicking offer shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white open space for bubble (ONLY tiny self-contained neutral wooden-dock floor ovals under boots; NEVER full-width ground strips, walls, buildings, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, leaning forward cheerfully tallest as the clearly highest silhouette in the left half, deceptively helpful Gnome Rogue (fair peach skin, round human ears, bare unadorned blonde twin pigtails with pink and blue tips and STRICTLY ZERO hairpins, green forehead goggles, sparkling overly friendly bright blue SD eyes hiding a tiny mischievous glint, black chin mask pulled below an angelic sales grin, dark hooded rogue cloak, brown leather tunic, green poison-vial belt, brown boots, EXACTLY TWO green daggers sheathed neatly at her waist) twirls a tiny shiny silver lockpick hook in one hand while beckoning sweetly with her other clean hand. On the right, naive starry-eyed Tauren Druid (fair peach skin, brown plush cow hood with ivory horns and gold plush hood nose ring on the hood muzzle, STRICTLY ZERO human nose ring on her own nose, brown bangs, big trusting warm brown SD eyes, leafy-green shoulder mantle, suede tunic, herb pouch and boots, STRICTLY ZERO cow tail, ONE simple single-shaft leafy wooden staff stowed neatly on her back) beams gratefully clutching a rattling stack of iron-bound wooden lockboxes.",
+      "visual_prompt": "Low-angle full-body head-to-boots (66 percent frame height) innocent newbie discovery shot well inside generous pure #FFFFFF margins on ALL 4 edges (ONLY tiny self-contained stone floor ovals under boots; NEVER full-width ground strips, walls, doorways, or edge-touching rocks) in delicate thin-ink 2-to-2.5 head Korean anime SD chibi style on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, beaming innocent newbie Skyborne Mage (fair peach skin, sky-blue high side-ponytail, pointed elf ears, sparkling starry eyes, tilted blue wizard hat with smiling cloud-wing badge, sky-blue cloud capelet, blue-white tunic, prominent waist Polymorph Sheep charm, ONE brown-wood single blue-crystal staff with single blue crystal at top stowed neatly on her back) excitedly holds up a glowing cyan corked glass water flask in one hand and a warm round golden loaf of conjured bread in the other surrounded by tiny blue magic sparkles. On the right, veteran young ginger-haired female anime Ranger girl (fair peach skin, clean bare smooth girly anime face and rosy cheeks, green fur-trimmed ranger hood, two thick orange braids strictly over shoulders, wooden clasp below open bare neck, amber eyes, brown fur-trimmed leather coat and boots, ONE wooden blunderbuss rifle stowed neatly on her back, clean empty hands) blinks curiously alongside EXACTLY ONE cute chubby brown baby bear cub (cream belly and muzzle, cute smile, forest-green kerchief scarf) sitting beside her boots.",
       "tail_target": "left",
       "bubble_side": "left",
       "item_tooltip": null
@@ -26,61 +26,60 @@
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "타우렌 드루이드",
-        "노움 도적"
+        "스카이본 마법사",
+        "드워프 사냥꾼"
       ],
-      "speaker": "타우렌 드루이드",
-      "dialogue": "Aww, how sweet! Thank you!\nHere's all 10 I saved in my bank!",
+      "speaker": "스카이본 마법사",
+      "dialogue": "List it all on the Auction House\nand I'll be rich by tonight!",
       "wordless": false,
-      "visual_prompt": "Side-profile dynamic generous-handover full-body head-to-boots (62 percent frame height) ten-lockbox trust shot placed left-to-center well inside generous pure #FFFFFF margins on ALL 4 edges leaving the ENTIRE top-right corner completely open pure #FFFFFF for the tooltip card (ONLY tiny self-contained wooden-dock floor ovals under boots; NEVER full-width ground strips, walls, or edge-touching props) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, leaning happily forward in side-profile as the clearly tallest silhouette in the left half, pure-hearted Tauren Druid (fair peach skin, brown plush cow hood with ivory horns and gold plush hood nose ring on the hood muzzle, STRICTLY ZERO human nose ring on her own nose, brown bangs, joyful squeezed-curved trusting warm brown SD eyes with rosy cheeks, leafy-green shoulder mantle, suede tunic, herb pouch and boots, STRICTLY ZERO cow tail, ONE simple single-shaft leafy wooden staff stowed neatly on her back) happily hands over a towering clumsy pyramid of small brass-and-iron bound medieval wooden lockboxes sparkling lightly. In the center (strictly keeping the entire top-right quadrant completely empty pure #FFFFFF), eagerly catching the pile with sly twinkling eyes, Gnome Rogue (fair peach skin, round human ears, bare unadorned blonde twin pigtails with pink and blue tips and STRICTLY ZERO hairpins, green forehead goggles, gleaming greedy bright blue SD eyes, black chin mask pulled below a sneaky grin, dark hooded rogue cloak, brown leather tunic, green poison-vial belt, brown boots, EXACTLY TWO green daggers sheathed neatly at her waist) embraces the whole stack of lockboxes eagerly.",
+      "visual_prompt": "Side-profile full-body head-to-boots (66 percent frame height) Stormwind Auction House get-rich-quick scheme shot well inside generous pure #FFFFFF margins on ALL 4 edges (ONLY tiny self-contained stone floor ovals under boots; NEVER full-width ground strips, walls, doorways, or edge-touching rocks) in delicate thin-ink 2-to-2.5 head Korean anime SD chibi style on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, starry-eyed newbie Skyborne Mage (fair peach skin, sky-blue high side-ponytail, pointed elf ears, tilted blue wizard hat with smiling cloud-wing badge, sky-blue cloud capelet, blue-white tunic, prominent waist Polymorph Sheep charm, ONE brown-wood single blue-crystal staff with single blue crystal at top stowed neatly on her back) bounces eagerly in side-profile toward a tiny cute wooden medieval Stormwind auction lectern while hugging a teetering armful of glowing cyan corked glass water flasks and round golden loaves, tiny sparkling gold coins floating in a bright daydream puff above her hat. On the right, young ginger-haired female anime Ranger girl (fair peach skin, clean bare smooth girly anime face and rosy cheeks, green fur-trimmed ranger hood, two thick orange braids strictly over shoulders, wooden clasp below open bare neck, amber eyes, brown fur-trimmed leather coat and boots, ONE wooden blunderbuss rifle stowed neatly on her back, clean empty hands) watches skeptically with one raised eyebrow while EXACTLY ONE cute chubby brown baby bear cub (cream belly and muzzle, forest-green kerchief scarf) beside her boots tilts its head with a tiny sweat drop.",
       "tail_target": "left",
       "bubble_side": "left",
-      "item_tooltip": {
-        "image_path": null,
-        "item_name": "Heavy Locked Box",
-        "wowhead_item_id": null,
-        "quality": "uncommon",
-        "slot_left": "Requires Lockpicking",
-        "slot_right": "Stack of 10",
-        "lines": [
-          "Opened by a 'friendly' Rogue",
-          "Contains green gear, gems, and coins"
-        ],
-        "equip_effects": [
-          "Warning: Returning only vendor copper is NOT a fair trade."
-        ],
-        "icon_name": "inv_box_01",
-        "preferred_corner": "top_right",
-        "target_width": 292
-      }
+      "item_tooltip": null
     },
     {
       "cut_index": 3,
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "노움 도적",
-        "타우렌 드루이드"
+        "스카이본 마법사"
       ],
-      "speaker": "노움 도적",
-      "dialogue": "Here's the vendor copper for 'em~\nI'll just keep everything inside!",
+      "speaker": "스카이본 마법사",
+      "dialogue": "Huh? Why can't I list it?!\nWait, it VANISHES when I log out?!",
       "wordless": false,
-      "visual_prompt": "High-angle dynamic shameless-swindle full-body head-to-boots (64 percent frame height) loot-pocketing brazen-robbery shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white open space for bubble (ONLY tiny self-contained wooden-dock floor ovals directly under boots and popped-open empty wooden lockboxes; NEVER full-width ground strips, walls, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, standing tallest as the clearly highest silhouette in the left half, brazenly smiling Gnome Rogue (fair peach skin, round human ears, bare unadorned blonde twin pigtails with pink and blue tips and STRICTLY ZERO hairpins, green forehead goggles, carefree cheeky bright blue SD eyes, black chin mask pulled below a shameless business grin, dark hooded rogue cloak, brown leather tunic, green poison-vial belt, brown boots, EXACTLY TWO green daggers sheathed neatly at her waist) hugs a bulging loot bag overflowing with sparkling gems, gleaming green-glowing gear, and shiny blank round gold coins with one arm while casually dropping just three minuscule dull silver coins into Druid's waiting palm with her other hand amid popped-open empty lockbox shells. On the right, frozen in total system-crash bewilderment, Tauren Druid (fair peach skin, brown plush cow hood with ivory horns and gold plush hood nose ring on the hood muzzle, STRICTLY ZERO human nose ring on her own nose, brown bangs, huge blank wide-open stunned warm brown SD eyes with a cold sweat drop, leafy-green shoulder mantle, suede tunic, herb pouch and boots, STRICTLY ZERO cow tail, ONE simple single-shaft leafy wooden staff stowed neatly on her back) stares helplessly down at the three tiny silver coins sitting in her open palm.",
+      "visual_prompt": "SINGLE SOLO CHARACTER — NEVER a turnaround sheet or multiple copies; high-angle full-body head-to-boots (64 percent frame height) auction-rejection panic shot placed left-center well inside generous pure #FFFFFF margins on ALL 4 edges leaving open pure #FFFFFF top-right corner for tooltip (ONLY one tiny self-contained stone oval under boots; NEVER full-width ground strips, walls, or edge-touching props) in delicate thin-ink 2-to-2.5 head Korean anime SD chibi style on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. Panicked newbie Skyborne Mage (fair peach skin, sky-blue high side-ponytail, pointed elf ears, shrunk startled star-pupil eyes, tilted blue wizard hat with smiling cloud-wing badge, sky-blue cloud capelet, blue-white tunic, prominent waist Polymorph Sheep charm, ONE brown-wood single blue-crystal staff with single blue crystal at top stowed neatly on her back) flinches backward in sudden shock as a glowing crimson magical X-cross error sparkle pops cleanly above the glowing cyan corked glass water flask and round golden bread loaf in her hands (pure glowing red X shape, strictly zero text, zero letters, zero digits).",
       "tail_target": "left",
       "bubble_side": "left",
-      "item_tooltip": null
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "Conjured Crystal Water",
+        "wowhead_item_id": null,
+        "quality": "common",
+        "slot_left": "Conjured Item",
+        "slot_right": "Drink",
+        "lines": [
+          "Cannot be auctioned",
+          "Disappears on logout"
+        ],
+        "equip_effects": [
+          "Use: Restores 4200 mana over 30 sec."
+        ],
+        "icon_name": "inv_drink_18",
+        "preferred_corner": "top_right",
+        "target_width": 288
+      }
     },
     {
       "cut_index": 4,
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "타우렌 드루이드"
+        "스카이본 마법사"
       ],
       "speaker": null,
       "dialogue": null,
       "wordless": true,
-      "visual_prompt": "SINGLE SOLO CHARACTER ONLY — NEVER a turnaround sheet or multiple copies; centered Dutch-tilt big bust-up extreme close-up (76 percent frame height) dumbfounded-newbie betrayal freeze-frame well inside generous pure #FFFFFF margins on ALL 4 edges (NO ground strips, NO walls, NO edge-touching effects) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. Utterly mind-broken solo Tauren Druid (fair peach skin with pale-blue comic disbelief shadow across her upper forehead, brown plush cow hood with ivory horns and gold plush hood nose ring on the hood muzzle, STRICTLY ZERO human nose ring on her own nose, brown bangs, giant hollow white-ringed shocked warm brown SD eyes quivering with glassy confused tears, tiny round frozen open mouth, leafy-green shoulder mantle, suede tunic collar, STRICTLY ZERO cow tail, top leafy tip of her ONE wooden staff peeking neatly behind her shoulder) holds up her open palm displaying just three tiny dull silver coins dead-center as compact pale-blue vertical gloom lines, flying sweat drops, and a tiny translucent comic soul wisp tightly frame only her head well inside generous pure #FFFFFF margins.",
+      "visual_prompt": "SINGLE SOLO CHARACTER — NEVER a turnaround sheet or multiple copies; centered Dutch-tilt full-body head-to-boots (70 percent frame height) shattered-dream shock freeze-frame well inside generous pure #FFFFFF margins on ALL 4 edges (ONLY one tiny self-contained stone oval under boots; NEVER full-width ground strips, walls, or edge-touching props) in delicate thin-ink 2-to-2.5 head Korean anime SD chibi style on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. Utterly frozen crestfallen newbie Skyborne Mage (fair peach skin, sky-blue high side-ponytail, pointed elf ears, tilted blue wizard hat with smiling cloud-wing badge, sky-blue cloud capelet, blue-white tunic, prominent waist Polymorph Sheep charm, ONE brown-wood single blue-crystal staff with single blue crystal at top stowed neatly on her back) stands rigid in pale disbelief cradling two glowing cyan corked glass water flasks and a round loaf of bread with wide blank white shock circles for eyes, tiny dropped-open mouth, and a giant cold sweat drop; keep all shock lines strictly compact around her head well inside pure #FFFFFF margins.",
       "tail_target": "center",
       "bubble_side": null,
       "item_tooltip": null
@@ -90,15 +89,15 @@
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "타우렌 드루이드",
-        "노움 도적"
+        "스카이본 마법사",
+        "드워프 사냥꾼"
       ],
-      "speaker": "타우렌 드루이드",
-      "dialogue": "WAIT! Where's the loot from my\n10 boxes?! That's straight-up theft!!",
+      "speaker": "드워프 사냥꾼",
+      "dialogue": "If that actually worked,\nMages would own Stormwind by now.",
       "wordless": false,
-      "visual_prompt": "Over-the-shoulder dynamic belated-outrage full-body head-to-boots (64 percent frame height) wait-a-second-that-is-theft protest shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white open space for bubble (ONLY tiny self-contained wooden-dock floor ovals under boots; NEVER full-width ground strips, walls, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, lunging forward tallest as the clearly highest silhouette in the left half, furiously flustered Tauren Druid (fair peach skin, brown plush cow hood with ivory horns and gold plush hood nose ring on the hood muzzle, STRICTLY ZERO human nose ring on her own nose, brown bangs, blazing tear-brimmed outraged warm brown SD eyes with a red comic anger vein puff near her cow hood, leafy-green shoulder mantle, suede tunic, herb pouch and boots, STRICTLY ZERO cow tail, ONE simple single-shaft leafy wooden staff stowed neatly on her back) waves the three tiny silver coins furiously in one hand while pointing accusingly at Rogue's bulging treasure sack with her other clean hand. On the right, already spinning playfully on one heel hugging the overflowing gem-and-gold loot sack close to her chest, shameless Gnome Rogue (fair peach skin, round human ears, bare unadorned blonde twin pigtails with pink and blue tips and STRICTLY ZERO hairpins, green forehead goggles, sly teasing winking bright blue SD eyes, black chin mask pulled below a cheeky smirk, dark hooded rogue cloak, brown leather tunic, green poison-vial belt, brown boots, EXACTLY TWO green daggers sheathed neatly at her waist) readies a quick vanish puff with zero guilt.",
-      "tail_target": "left",
-      "bubble_side": "left",
+      "visual_prompt": "Three-quarter comedic contrast full-body head-to-boots (66 percent frame height) deadpan reality-check shot well inside generous pure #FFFFFF margins on ALL 4 edges (ONLY tiny self-contained stone floor ovals under boots; NEVER full-width ground strips, walls, doorways, or edge-touching rocks) in delicate thin-ink 2-to-2.5 head Korean anime SD chibi style on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, heartbroken newbie Skyborne Mage (fair peach skin, sky-blue high side-ponytail, pointed elf ears, tilted blue wizard hat with smiling cloud-wing badge, sky-blue cloud capelet, blue-white tunic, prominent waist Polymorph Sheep charm, ONE brown-wood single blue-crystal staff with single blue crystal at top stowed neatly on her back) is kneeling slumped beside her pile of glowing cyan corked glass water flasks and round golden loaves sobbing comical streams of tears. On the right, veteran young ginger-haired female anime Ranger girl (fair peach skin, clean bare smooth girly anime face and rosy cheeks, green fur-trimmed ranger hood, two thick orange braids strictly over shoulders, wooden clasp below open bare neck, deadpan half-lidded amber eyes, brown fur-trimmed leather coat and boots, ONE wooden blunderbuss rifle stowed neatly on her back, clean empty hands resting on her hips) delivers a dry unimpressed stare while EXACTLY ONE cute chubby brown baby bear cub (cream belly and muzzle, forest-green kerchief scarf) beside her boots crosses its stubby paws with the exact same deadpan expression.",
+      "tail_target": "right",
+      "bubble_side": "right",
       "item_tooltip": null
     },
     {
@@ -106,13 +105,13 @@
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "노움 도적",
-        "타우렌 드루이드"
+        "스카이본 마법사",
+        "드워프 사냥꾼"
       ],
-      "speaker": "노움 도적",
-      "dialogue": "I paid vendor value, we're even~\nHey, it's authentic Rogue roleplay!",
+      "speaker": "스카이본 마법사",
+      "dialogue": "Fine, 1 gold tip then!\nAnyone want two stacks of water?!",
       "wordless": false,
-      "visual_prompt": "Back-view three-quarter smoke-vanish getaway finale full-body head-to-boots (64 percent frame height) classic-rogue-vanish punchline shot well inside generous pure #FFFFFF margins on ALL 4 edges with generous pure #FFFFFF bubble space at top-left (ONLY tiny self-contained wooden-dock floor ovals under boots; NEVER full-width ground strips, walls, or edge-touching props) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, leaping swiftly away glancing saucily back over her shoulder as the clearly tallest silhouette in the left half, mischievous Gnome Rogue (fair peach skin, round human ears, bare unadorned blonde twin pigtails with pink and blue tips fluttering wildly and STRICTLY ZERO hairpins, green forehead goggles, laughing mischievous bright blue SD eyes, black chin mask pulled below a cheeky triumphant grin, dark hooded rogue cloak billowing, brown leather tunic, green poison-vial belt, brown boots, EXACTLY TWO green daggers sheathed neatly at her waist) pops a crisp swirling white-and-lavender Vanish smoke-bomb puff right beside her boots while dashing off clutching the glittering stolen lockbox treasure sack. On the right, slumped to her knees reaching out desperately amid ten empty open wooden lockboxes, weeping Tauren Druid (fair peach skin, brown plush cow hood with ivory horns and gold plush hood nose ring on the hood muzzle, STRICTLY ZERO human nose ring on her own nose, brown bangs, comical cascading anime crying warm brown SD eyes, leafy-green shoulder mantle, suede tunic, herb pouch and boots, STRICTLY ZERO cow tail, ONE simple single-shaft leafy wooden staff stowed neatly on her back, clean empty hands reaching out weakly) cries out in disbelief at the brazen heist.",
+      "visual_prompt": "Back-view dynamic comedic walk-off full-body head-to-boots (66 percent frame height) street-peddler finale well inside generous pure #FFFFFF margins on ALL 4 edges (ONLY tiny self-contained stone floor ovals under boots; NEVER full-width ground strips, walls, doorways, or edge-touching rocks) in delicate thin-ink 2-to-2.5 head Korean anime SD chibi style on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, scrappy teary-eyed newbie Skyborne Mage (fair peach skin, sky-blue high side-ponytail, pointed elf ears, tilted blue wizard hat with smiling cloud-wing badge, sky-blue cloud capelet, blue-white tunic, prominent waist Polymorph Sheep charm, ONE brown-wood single blue-crystal staff with single blue crystal at top stowed neatly on her back) leans forward desperately thrusting out two glowing cyan corked glass water flasks and a round golden bread loaf with pleading puppy eyes. On the right, veteran young ginger-haired female anime Ranger girl seen three-quarters from behind (fair peach skin, clean bare smooth girly anime face and rosy cheeks, green fur-trimmed ranger hood, two thick orange braids strictly over shoulders, wooden clasp below open bare neck, brown fur-trimmed leather coat and boots, ONE wooden blunderbuss rifle stowed neatly on her back) strolls casually away waving one dismissive empty hand over her shoulder while EXACTLY ONE cute chubby brown baby bear cub (cream belly and muzzle, forest-green kerchief scarf) waddles cheerfully behind her happily munching a free round golden bread roll.",
       "tail_target": "left",
       "bubble_side": "left",
       "item_tooltip": null

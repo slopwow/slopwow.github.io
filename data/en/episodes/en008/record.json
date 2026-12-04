@@ -1,13 +1,14 @@
 {
   "episode_id": "en008",
   "episode_number": 8,
-  "title": "10-Minute Flight Path Trap",
-  "subtitle": "A flight-path minigame addon cures boredom so well the Shaman refuses to dismount.",
-  "created_at": "2026-12-04T16:00:00Z",
+  "title": "Level 30 Mage Reality Check",
+  "subtitle": "Two wild boars humble a cocky sprout Mage right before Frostbolt Rank 5 and her first dungeon.",
+  "created_at": "2026-12-04T13:00:00Z",
   "cut_count": 6,
   "cast_used": [
-    "Troll Shaman",
-    "Human Warlock"
+    "Skyborne Mage",
+    "Orc Warrior",
+    "Night Elf Priest"
   ],
   "full_image_rel": "data/en/episodes/en008/episode_full.jpg",
   "thumb_image_rel": "data/en/episodes/en008/thumb.jpg",
@@ -16,5 +17,5 @@
     "data/en/episodes/en008/page_2.png",
     "data/en/episodes/en008/page_3.png"
   ],
-  "x_hook": "Installed a retro pixel-shooter addon for 10-minute flight paths. Now the Shaman refuses to dismount because she's at the final boss."
+  "x_hook": "Dying to two same-level boars -> hitting Level 30 expecting an epic new spell -> getting Frostbolt Rank 5 -> falling in love with your first dungeon."
 }

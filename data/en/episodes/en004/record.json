@@ -1,13 +1,13 @@
 {
   "episode_id": "en004",
   "episode_number": 4,
-  "title": "Hot Take: Delay the Raid",
-  "subtitle": "A Paladin delivers a serious soapbox speech to postpone raid launch for one personal reason.",
-  "created_at": "2026-12-04T12:00:00Z",
+  "title": "Thanks for Clearing the Mob",
+  "subtitle": "A Druid fights a Gnoll guarding a quest chest only for a stealthed Rogue to stroll off with it.",
+  "created_at": "2026-12-04T09:00:00Z",
   "cut_count": 6,
   "cast_used": [
-    "Undead Paladin",
-    "Orc Warrior"
+    "Tauren Druid",
+    "Gnome Rogue"
   ],
   "full_image_rel": "data/en/episodes/en004/episode_full.jpg",
   "thumb_image_rel": "data/en/episodes/en004/thumb.jpg",
@@ -16,5 +16,5 @@
     "data/en/episodes/en004/page_2.png",
     "data/en/episodes/en004/page_3.png"
   ],
-  "x_hook": "When someone climbs on a crate in town with a dead-serious manifesto on why the raid launch MUST be delayed..."
+  "x_hook": "Sweating through a Gnoll guarding a quest chest while a stealthed Rogue casually walks up, loots it, waves thanks, and Sprints away."
 }

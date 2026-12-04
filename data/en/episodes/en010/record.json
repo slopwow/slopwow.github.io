@@ -1,0 +1,21 @@
+{
+  "episode_id": "en010",
+  "episode_number": 10,
+  "title": "Six Stacks of Mage Water",
+  "subtitle": "A friendly Mage offers free dungeon water and gets hit with a wholesale order from the healer.",
+  "created_at": "2026-12-04T15:00:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Skyborne Mage",
+    "Tauren Druid",
+    "Dwarf Hunter"
+  ],
+  "full_image_rel": "data/en/episodes/en010/episode_full.jpg",
+  "thumb_image_rel": "data/en/episodes/en010/thumb.jpg",
+  "page_images_rel": [
+    "data/en/episodes/en010/page_1.png",
+    "data/en/episodes/en010/page_2.png",
+    "data/en/episodes/en010/page_3.png"
+  ],
+  "x_hook": "'Need water before we pull?' -> Healer holds up 6 fingers: 'Just 6 stacks please, 120 bottles!' Mage's soul instantly leaves her body."
+}

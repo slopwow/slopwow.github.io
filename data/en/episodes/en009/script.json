@@ -1,23 +1,24 @@
 {
   "episode_number": 9,
   "source_post_no": "en009",
-  "source_title": "Tank Tax on Green Loot",
+  "source_title": "If I Can Equip It, I Roll Need",
   "source_url": "",
-  "subtitle": "A healer rolls Greed on a random green drop and learns about a brand-new dungeon rule.",
+  "subtitle": "A Protection Paladin rolls Need on melee, healing, and cloth gear in one Scarlet Monastery run.",
   "cuts": [
     {
       "cut_index": 1,
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "타우렌 드루이드"
+        "나이트엘프 사제",
+        "언데드 성기사"
       ],
-      "speaker": "타우렌 드루이드",
-      "dialogue": "Ooh, a green drop!\nEasy Greed roll.",
+      "speaker": "나이트엘프 사제",
+      "dialogue": "Cathedral cleared! Mograine's Might\nand Hand of Righteousness dropped!",
       "wordless": false,
-      "visual_prompt": "High-angle medium shot in cute 2.5-head chibi SD comic style on a pure #FFFFFF background. On the left, Tauren Druid (she/her, leafy wooden staff neatly strapped to her back) happily holds up a chunky 6-sided white-and-gold cube die with round dot pips only (no digits) above a small glowing green loot pouch on a minimal dungeon stone floor patch.",
-      "tail_target": "right",
-      "bubble_side": "right",
+      "visual_prompt": "Low-angle full-body head-to-boots Scarlet Monastery Cathedral loot drop shot framed inside generous pure #FFFFFF margins on all 4 edges (ONLY tiny self-contained stone tile floor ovals under boots and chest; NEVER full-width ground strips, walls, doorways, or edge-touching columns) in cute 2.5-head chibi SD style on a pure #FFFFFF background with zero panel borders, text, letters, SFX, or speech bubbles. On the left, beaming Night Elf Priest (lavender half-up hair, gold crescent tiara, elf ears, big lively lavender-silver SD eyes, short purple pleated skirt, white stockings, purple boots, waist mini Holy Book and gold Rosary, zero angel halo or wings, ONE single straight diagonal gold sun-ring cross staff with ONLY ONE bottom tip (never forked or X-shaped) stowed neatly on her back) clasps both empty hands happily over a compact freestanding glowing loot chest displaying both a spiked melee mace and a radiant golden healer hammer. On the right, deadpan Undead Paladin protection tank (prominently wearing round white skull cap with black skull eye sockets, never bare head or beret, silver bob, bright golden tired eyes, white-gold paladin cape with neck bow, tunic and boots, ONLY ONE 1H mace and ONE sturdy gold shield stowed neatly on her back) leans in intently eyeing both weapons.",
+      "tail_target": "left",
+      "bubble_side": "left",
       "item_tooltip": null
     },
     {
@@ -25,29 +26,46 @@
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "오크 전사",
-        "타우렌 드루이드"
+        "나이트엘프 사제",
+        "언데드 성기사"
       ],
-      "speaker": "오크 전사",
-      "dialogue": "Hey! All dungeon greens go\nto the tank—why'd you roll?!",
+      "speaker": "언데드 성기사",
+      "dialogue": "I'm tanking, so I'll Need both.\nOh, neat. Won both rolls.",
       "wordless": false,
-      "visual_prompt": "Dynamic low-angle side-profile confrontation shot in cute 2.5-head chibi SD comic style on a pure #FFFFFF background with a minimal stone floor patch. On the left, Orc Warrior tank (she/her, steel shield strapped to her left arm and one-handed axe cleanly sheathed at her waist) leans forward aggressively, pointing an accusing finger with her free right hand at Tauren Druid (she/her) on the right, who flinches back in startled confusion with tiny sweatdrops and her leafy wooden staff stowed on her back.",
-      "tail_target": "left",
-      "bubble_side": "left",
-      "item_tooltip": null
+      "visual_prompt": "Side-profile full-body head-to-boots double-need loot sweep shot framed inside generous pure #FFFFFF margins on all 4 edges (ONLY tiny self-contained stone tile floor ovals under boots; wide open pure #FFFFFF upper-left space for tooltip overlay; NEVER full-width ground strips, walls, doorways, or edge-touching props) in cute 2.5-head chibi SD style on a pure #FFFFFF background with zero panel borders, text, letters, SFX, or speech bubbles. Toward the lower-left (keeping the upper-left completely open pure #FFFFFF), stunned Night Elf Priest (short purple pleated skirt, white stockings, purple boots, waist mini Holy Book and gold Rosary, zero angel halo or wings, ONE single straight diagonal gold sun-ring cross staff with ONLY ONE bottom tip (never forked or X-shaped) stowed neatly on her back) freezes with wide shocked lavender-silver eyes and raised trembling empty hands. On the right, totally nonchalant Undead Paladin protection tank (prominently wearing round white skull cap with black skull eye sockets, never bare head or beret, silver bob, bright golden tired eyes, white-gold paladin cape with neck bow, tunic and boots, her tank 1H mace and sturdy gold shield stowed neatly on her back) casually scoops up BOTH the spiked melee mace and golden healer hammer as two chunky 6-sided white-and-gold loot die cubes with round dot pips only (zero digits) tumble near her boots.",
+      "tail_target": "right",
+      "bubble_side": "right",
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "Hand of Righteousness",
+        "wowhead_item_id": null,
+        "quality": "rare",
+        "slot_left": "One-Hand Mace",
+        "slot_right": "Healing",
+        "lines": [
+          "Binds when picked up",
+          "+8 Intellect · +7 Spirit"
+        ],
+        "equip_effects": [
+          "Equip: Increases healing done by spells by up to 20."
+        ],
+        "icon_name": "inv_hammer_07",
+        "preferred_corner": "top_left",
+        "target_width": 288
+      }
     },
     {
       "cut_index": 3,
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "타우렌 드루이드",
-        "오크 전사"
+        "스카이본 마법사",
+        "나이트엘프 사제"
       ],
-      "speaker": "타우렌 드루이드",
-      "dialogue": "Tank tax on random green trash?\nForget this, I'm out.",
+      "speaker": "스카이본 마법사",
+      "dialogue": "You rolled Need on my spellpower\ncloth too! You only lost the roll!",
       "wordless": false,
-      "visual_prompt": "Over-the-shoulder shot from behind Orc Warrior tank (she/her, steel shield and one-handed axe on her back) in the right foreground looking at Tauren Druid (she/her) on the left, in cute 2.5-head chibi SD comic style on a pure #FFFFFF background. Tauren Druid throws both hands up in frustrated disbelief as she turns toward the exit, her leafy wooden staff safely stowed on her back.",
+      "visual_prompt": "High-angle full-body head-to-boots outraged caster rant shot framed inside generous pure #FFFFFF margins on all 4 edges (ONLY tiny self-contained stone tile floor ovals under boots; NEVER full-width ground strips, walls, doorways, or edge-touching props) in cute 2.5-head chibi SD style on a pure #FFFFFF background with zero panel borders, text, letters, SFX, or speech bubbles. On the left, furious Skyborne Mage (sky-blue high side-ponytail, elf ears, star-pupil eyes, tilted blue wizard hat with smiling cloud-wing hat badge, cloud capelet, blue-white tunic, waist Polymorph Sheep charm, ONE single straight diagonal blue crystal staff with ONLY ONE bottom tip (never forked or X-shaped) stowed neatly on her back) points an accusing empty finger toward a floating daydream puff showing a glowing blue cloth caster robe beside a chunky 6-sided white-and-gold loot die cube with round dot pips only (zero digits). On the right, horrified Night Elf Priest (short purple pleated skirt, white stockings, purple boots, waist mini Holy Book and gold Rosary, zero angel halo or wings, ONE single straight diagonal gold sun-ring cross staff with ONLY ONE bottom tip (never forked or X-shaped) stowed neatly on her back) clutches her cheeks with empty hands in pure disbelief.",
       "tail_target": "left",
       "bubble_side": "left",
       "item_tooltip": null
@@ -57,12 +75,12 @@
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "타우렌 드루이드"
+        "나이트엘프 사제"
       ],
       "speaker": null,
       "dialogue": null,
       "wordless": true,
-      "visual_prompt": "Extreme big bust-up close-up filling 80 percent of the frame height in cute 2.5-head chibi SD comic style on a pure #FFFFFF background. Centered Tauren Druid (she/her) is frozen in utter comical shock with huge blank white wide eyes, jaw dropped open, a tiny chibi ghost soul floating out from her head, and a comical red impact starburst with blue kick-teleport sparkles erupting behind her (zero text or letters).",
+      "visual_prompt": "Centered Dutch-tilt extreme big bust-up close-up filling 83 percent of frame height in cute 2.5-head chibi SD style on a pure #FFFFFF background with zero panel borders, text, letters, SFX, or speech bubbles. Utterly stunned Night Elf Priest (lavender half-up hair, gold crescent tiara, elf ears, short purple pleated skirt, white stockings, purple boots, waist mini Holy Book and gold Rosary, zero angel halo or wings, ONE single straight diagonal gold sun-ring cross staff with ONLY ONE bottom tip (never forked or X-shaped) angled behind her back, both hands empty) stares dead ahead with huge hollow pale lavender-silver eyes, a tiny frozen open mouth, cold sweat drops, and jagged pale shock lines radiating behind her.",
       "tail_target": "center",
       "bubble_side": null,
       "item_tooltip": null
@@ -72,15 +90,15 @@
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "노움 도적",
-        "오크 전사"
+        "나이트엘프 사제",
+        "언데드 성기사"
       ],
-      "speaker": "노움 도적",
-      "dialogue": "Wait... you actually kicked a\nrare healer who was already leaving?",
+      "speaker": "언데드 성기사",
+      "dialogue": "Paladins can wear all armor types.\nIf I can equip it, I roll Need.",
       "wordless": false,
-      "visual_prompt": "Three-quarter shot on a minimal dungeon floor patch in cute 2.5-head chibi SD comic style on a pure #FFFFFF background. On the right, Orc Warrior tank (she/her) stands smugly with arms crossed and her one-handed axe and steel shield strapped cleanly to her back; on the left, Gnome Rogue (she/her, bare unadorned blonde twin pigtails with zero hairpins, daggers sheathed at waist) gives her a flat deadpan stare while pointing a thumb toward an empty dungeon doorway.",
-      "tail_target": "left",
-      "bubble_side": "left",
+      "visual_prompt": "Over-the-shoulder three-quarter full-body head-to-boots deadpan excuse shot framed inside generous pure #FFFFFF margins on all 4 edges (ONLY tiny self-contained stone tile floor ovals under boots; NEVER full-width ground strips, walls, doorways, or edge-touching props) seen past stunned Night Elf Priest on the left (short purple pleated skirt, white stockings, purple boots, waist mini Holy Book and gold Rosary, zero angel halo or wings, ONE single straight diagonal gold sun-ring cross staff with ONLY ONE bottom tip (never forked or X-shaped) stowed neatly on her back, empty hands frozen in disbelief) looking at Undead Paladin on the right, in cute 2.5-head chibi SD style on a pure #FFFFFF background with zero panel borders, text, letters, SFX, or speech bubbles. On the right, shamelessly deadpan Undead Paladin protection tank (prominently wearing round white skull cap with black skull eye sockets, never bare head or beret, silver bob, bright golden tired eyes, white-gold paladin cape with neck bow, tunic and boots, ONLY ONE 1H mace and ONE sturdy gold shield stowed neatly on her back) shrugs both empty hands lazily as bright loot sparkles glint around her bulging brown loot bag.",
+      "tail_target": "right",
+      "bubble_side": "right",
       "item_tooltip": null
     },
     {
@@ -88,13 +106,14 @@
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "타우렌 드루이드"
+        "나이트엘프 사제",
+        "스카이본 마법사"
       ],
-      "speaker": "타우렌 드루이드",
-      "dialogue": "Insta-kicked for rolling Greed...\nTank tax on greens is a new low.",
+      "speaker": "스카이본 마법사",
+      "dialogue": "New rule for every cloth group:\nNever invite a Paladin again.",
       "wordless": false,
-      "visual_prompt": "High-angle wide finale shot in cute 2.5-head chibi SD comic style on a pure #FFFFFF background. Centered on a minimal stone floor patch outside a small cute swirling blue dungeon portal, Tauren Druid (she/her) sits slumped alone on the ground with her leafy wooden staff resting neatly beside her, dizzy swirl lines over her head and an utterly exhausted deadpan expression.",
-      "tail_target": "center",
+      "visual_prompt": "Back-view full-body head-to-boots cloth-caster pact finale framed inside generous pure #FFFFFF margins on all 4 edges (ONLY tiny self-contained stone tile floor ovals under boots; NEVER full-width ground strips, walls, doorways, or edge-touching props) in cute 2.5-head chibi SD style on a pure #FFFFFF background with zero panel borders, text, letters, SFX, or speech bubbles. On the left, grimly nodding Night Elf Priest (short purple pleated skirt, white stockings, purple boots, waist mini Holy Book and gold Rosary, zero angel halo or wings, ONE single straight diagonal gold sun-ring cross staff with ONLY ONE bottom tip (never forked or X-shaped) stowed neatly on her back) scribbles firmly onto a small medieval parchment party-roster note with a feather quill. On the right, resolute Skyborne Mage (sky-blue high side-ponytail, elf ears, star-pupil eyes, tilted blue wizard hat with smiling cloud-wing hat badge, cloud capelet, blue-white tunic, waist Polymorph Sheep charm, ONE single straight diagonal blue crystal staff with ONLY ONE bottom tip (never forked or X-shaped) stowed neatly on her back) glances back over her shoulder with stern narrowed star-pupil eyes thumping an empty clenched fist into her open palm in solemn vow.",
+      "tail_target": "right",
       "bubble_side": "right",
       "item_tooltip": null
     }
