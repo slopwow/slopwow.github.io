@@ -1,0 +1,464 @@
+[
+  {
+    "episode_id": "en001",
+    "episode_number": 1,
+    "title": "Free Summons End Today",
+    "subtitle": "A Warlock burns four Soul Shards summoning the group and gets kicked right before pull.",
+    "created_at": "2026-12-04T06:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "Orc Warrior",
+      "Human Warlock",
+      "Gnome Rogue"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "Orc Warrior",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "human_warlock",
+        "name": "Human Warlock",
+        "color": "#6A1B9A"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "Gnome Rogue",
+        "color": "#FFC107"
+      }
+    ],
+    "full_image": "assets/episodes/en001/episode_full.jpg?v=784abf8e",
+    "thumb_image": "assets/episodes/en001/thumb.jpg?v=8265fac5",
+    "page_images": [
+      "assets/episodes/en001/page_1.png?v=ffa8f96a",
+      "assets/episodes/en001/page_2.png?v=9bafea1b",
+      "assets/episodes/en001/page_3.png?v=289d574a"
+    ],
+    "x_hook": "Burn 4 Soul Shards summoning the entire party to the entrance, get kicked 2 seconds later for another DPS. Warlock pain is eternal.",
+    "canonical_url": "https://slopwow.github.io/en/episodes/en001.html"
+  },
+  {
+    "episode_id": "en002",
+    "episode_number": 2,
+    "title": "Six Hours in Blackrock Depths",
+    "subtitle": "A cheerful first-time healer loves dungeons until a full Blackrock Depths run breaks her.",
+    "created_at": "2026-12-04T07:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "Tauren Druid",
+      "Gnome Rogue",
+      "Human Warlock"
+    ],
+    "cast_chips": [
+      {
+        "id": "tauren_druid",
+        "name": "Tauren Druid",
+        "color": "#8D6E63"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "Gnome Rogue",
+        "color": "#FFC107"
+      },
+      {
+        "id": "human_warlock",
+        "name": "Human Warlock",
+        "color": "#6A1B9A"
+      }
+    ],
+    "full_image": "assets/episodes/en002/episode_full.jpg?v=e94b3010",
+    "thumb_image": "assets/episodes/en002/thumb.jpg?v=aa911ae1",
+    "page_images": [
+      "assets/episodes/en002/page_1.png?v=c039255d",
+      "assets/episodes/en002/page_2.png?v=d2931871",
+      "assets/episodes/en002/page_3.png?v=134fddc8"
+    ],
+    "x_hook": "'Dungeons are so fun! How long could Blackrock Depths take?' Famous last words before a 6-hour labyrinth run.",
+    "canonical_url": "https://slopwow.github.io/en/episodes/en002.html"
+  },
+  {
+    "episode_id": "en003",
+    "episode_number": 3,
+    "title": "Two Mice in Duskwood",
+    "subtitle": "A Rogue ducks into a roadside tent to hide from Stitches and finds company already inside.",
+    "created_at": "2026-12-04T08:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "Gnome Rogue",
+      "Dwarf Hunter"
+    ],
+    "cast_chips": [
+      {
+        "id": "gnome_rogue",
+        "name": "Gnome Rogue",
+        "color": "#FFC107"
+      },
+      {
+        "id": "dwarf_hunter",
+        "name": "Dwarf Hunter",
+        "color": "#2E7D32"
+      }
+    ],
+    "full_image": "assets/episodes/en003/episode_full.jpg?v=04f720bf",
+    "thumb_image": "assets/episodes/en003/thumb.jpg?v=003fe7fa",
+    "page_images": [
+      "assets/episodes/en003/page_1.png?v=b2000e85",
+      "assets/episodes/en003/page_2.png?v=cd2484c2",
+      "assets/episodes/en003/page_3.png?v=7d801e56"
+    ],
+    "x_hook": "Ducking into a tiny Duskwood tent to hide from roaming Stitches, only to lock eyes with the Hunter already hiding inside.",
+    "canonical_url": "https://slopwow.github.io/en/episodes/en003.html"
+  },
+  {
+    "episode_id": "en004",
+    "episode_number": 4,
+    "title": "Thanks for Clearing the Mob",
+    "subtitle": "A Druid fights a Gnoll guarding a quest chest only for a stealthed Rogue to stroll off with it.",
+    "created_at": "2026-12-04T09:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "Tauren Druid",
+      "Gnome Rogue"
+    ],
+    "cast_chips": [
+      {
+        "id": "tauren_druid",
+        "name": "Tauren Druid",
+        "color": "#8D6E63"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "Gnome Rogue",
+        "color": "#FFC107"
+      }
+    ],
+    "full_image": "assets/episodes/en004/episode_full.jpg?v=7d02ba0a",
+    "thumb_image": "assets/episodes/en004/thumb.jpg?v=54eb434b",
+    "page_images": [
+      "assets/episodes/en004/page_1.png?v=7bf39a36",
+      "assets/episodes/en004/page_2.png?v=156cd78b",
+      "assets/episodes/en004/page_3.png?v=6d6341de"
+    ],
+    "x_hook": "Sweating through a Gnoll guarding a quest chest while a stealthed Rogue casually walks up, loots it, waves thanks, and Sprints away.",
+    "canonical_url": "https://slopwow.github.io/en/episodes/en004.html"
+  },
+  {
+    "episode_id": "en005",
+    "episode_number": 5,
+    "title": "Wrong Bubble, Good Luck",
+    "subtitle": "Under a sudden Horde ambush, a Paladin mixes up Blessing of Protection with Divine Shield.",
+    "created_at": "2026-12-04T10:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "Skyborne Mage",
+      "Undead Paladin",
+      "Orc Warrior"
+    ],
+    "cast_chips": [
+      {
+        "id": "skyborne_mage",
+        "name": "Skyborne Mage",
+        "color": "#29B6F6"
+      },
+      {
+        "id": "undead_paladin",
+        "name": "Undead Paladin",
+        "color": "#9E9E9E"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "Orc Warrior",
+        "color": "#4CAF50"
+      }
+    ],
+    "full_image": "assets/episodes/en005/episode_full.jpg?v=c5e5a906",
+    "thumb_image": "assets/episodes/en005/thumb.jpg?v=2db4999c",
+    "page_images": [
+      "assets/episodes/en005/page_1.png?v=26c7cdcb",
+      "assets/episodes/en005/page_2.png?v=13754b98",
+      "assets/episodes/en005/page_3.png?v=28a5f90a"
+    ],
+    "x_hook": "'Horde gank! Blessing of Protection, hurry!' -> Paladin panics, hits Divine Shield on HERSELF, and sprints away.",
+    "canonical_url": "https://slopwow.github.io/en/episodes/en005.html"
+  },
+  {
+    "episode_id": "en006",
+    "episode_number": 6,
+    "title": "The Infinite Bread Glitch",
+    "subtitle": "A brand-new Mage tries to fund her mount by auctioning free conjured food and water.",
+    "created_at": "2026-12-04T11:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "Skyborne Mage",
+      "Dwarf Hunter"
+    ],
+    "cast_chips": [
+      {
+        "id": "skyborne_mage",
+        "name": "Skyborne Mage",
+        "color": "#29B6F6"
+      },
+      {
+        "id": "dwarf_hunter",
+        "name": "Dwarf Hunter",
+        "color": "#2E7D32"
+      }
+    ],
+    "full_image": "assets/episodes/en006/episode_full.jpg?v=0f892826",
+    "thumb_image": "assets/episodes/en006/thumb.jpg?v=061021ab",
+    "page_images": [
+      "assets/episodes/en006/page_1.png?v=ea445d2d",
+      "assets/episodes/en006/page_2.png?v=f5bcc264",
+      "assets/episodes/en006/page_3.png?v=028317e8"
+    ],
+    "x_hook": "Every brand-new Mage's first business plan: conjure infinite free bread and water, auction it all, buy Stormwind.",
+    "canonical_url": "https://slopwow.github.io/en/episodes/en006.html"
+  },
+  {
+    "episode_id": "en007",
+    "episode_number": 7,
+    "title": "Tank Tax on Green Loot",
+    "subtitle": "A healer rolls Greed on a random green drop and learns about a brand-new dungeon rule.",
+    "created_at": "2026-12-04T12:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "Tauren Druid",
+      "Orc Warrior",
+      "Gnome Rogue"
+    ],
+    "cast_chips": [
+      {
+        "id": "tauren_druid",
+        "name": "Tauren Druid",
+        "color": "#8D6E63"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "Orc Warrior",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "Gnome Rogue",
+        "color": "#FFC107"
+      }
+    ],
+    "full_image": "assets/episodes/en007/episode_full.jpg?v=8014b431",
+    "thumb_image": "assets/episodes/en007/thumb.jpg?v=16dc044c",
+    "page_images": [
+      "assets/episodes/en007/page_1.png?v=13dc4994",
+      "assets/episodes/en007/page_2.png?v=2177c6f5",
+      "assets/episodes/en007/page_3.png?v=e474bfd8"
+    ],
+    "x_hook": "Rolled Greed on a random green drop. Tank yelled 'ALL GREENS ARE TANK TAX' and insta-kicked the healer who was already leaving.",
+    "canonical_url": "https://slopwow.github.io/en/episodes/en007.html"
+  },
+  {
+    "episode_id": "en008",
+    "episode_number": 8,
+    "title": "Level 30 Mage Reality Check",
+    "subtitle": "Two wild boars humble a cocky sprout Mage right before Frostbolt Rank 5 and her first dungeon.",
+    "created_at": "2026-12-04T13:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "Skyborne Mage",
+      "Orc Warrior",
+      "Night Elf Priest"
+    ],
+    "cast_chips": [
+      {
+        "id": "skyborne_mage",
+        "name": "Skyborne Mage",
+        "color": "#29B6F6"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "Orc Warrior",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Night Elf Priest",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/en008/episode_full.jpg?v=cd69eb0c",
+    "thumb_image": "assets/episodes/en008/thumb.jpg?v=e660c416",
+    "page_images": [
+      "assets/episodes/en008/page_1.png?v=fa08e752",
+      "assets/episodes/en008/page_2.png?v=5bf9b076",
+      "assets/episodes/en008/page_3.png?v=00de50c0"
+    ],
+    "x_hook": "Dying to two same-level boars -> hitting Level 30 expecting an epic new spell -> getting Frostbolt Rank 5 -> falling in love with your first dungeon.",
+    "canonical_url": "https://slopwow.github.io/en/episodes/en008.html"
+  },
+  {
+    "episode_id": "en009",
+    "episode_number": 9,
+    "title": "If I Can Equip It, I Roll Need",
+    "subtitle": "A Protection Paladin rolls Need on melee, healing, and cloth gear in one Scarlet Monastery run.",
+    "created_at": "2026-12-04T14:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "Night Elf Priest",
+      "Undead Paladin",
+      "Skyborne Mage"
+    ],
+    "cast_chips": [
+      {
+        "id": "nightelf_priest",
+        "name": "Night Elf Priest",
+        "color": "#7E57C2"
+      },
+      {
+        "id": "undead_paladin",
+        "name": "Undead Paladin",
+        "color": "#9E9E9E"
+      },
+      {
+        "id": "skyborne_mage",
+        "name": "Skyborne Mage",
+        "color": "#29B6F6"
+      }
+    ],
+    "full_image": "assets/episodes/en009/episode_full.jpg?v=7cb5892e",
+    "thumb_image": "assets/episodes/en009/thumb.jpg?v=ee0ebe6b",
+    "page_images": [
+      "assets/episodes/en009/page_1.png?v=809d27cd",
+      "assets/episodes/en009/page_2.png?v=56976e35",
+      "assets/episodes/en009/page_3.png?v=52cf7f4f"
+    ],
+    "x_hook": "Tank Paladin rolls Need on the melee mace, the healer hammer, AND the caster cloth earlier. 'If I can equip it, I roll Need.'",
+    "canonical_url": "https://slopwow.github.io/en/episodes/en009.html"
+  },
+  {
+    "episode_id": "en010",
+    "episode_number": 10,
+    "title": "Six Stacks of Mage Water",
+    "subtitle": "A friendly Mage offers free dungeon water and gets hit with a wholesale order from the healer.",
+    "created_at": "2026-12-04T15:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "Skyborne Mage",
+      "Tauren Druid",
+      "Dwarf Hunter"
+    ],
+    "cast_chips": [
+      {
+        "id": "skyborne_mage",
+        "name": "Skyborne Mage",
+        "color": "#29B6F6"
+      },
+      {
+        "id": "tauren_druid",
+        "name": "Tauren Druid",
+        "color": "#8D6E63"
+      },
+      {
+        "id": "dwarf_hunter",
+        "name": "Dwarf Hunter",
+        "color": "#2E7D32"
+      }
+    ],
+    "full_image": "assets/episodes/en010/episode_full.jpg?v=24124227",
+    "thumb_image": "assets/episodes/en010/thumb.jpg?v=55d3836a",
+    "page_images": [
+      "assets/episodes/en010/page_1.png?v=5aa7fc44",
+      "assets/episodes/en010/page_2.png?v=da1435ce",
+      "assets/episodes/en010/page_3.png?v=2f565e9f"
+    ],
+    "x_hook": "'Need water before we pull?' -> Healer holds up 6 fingers: 'Just 6 stacks please, 120 bottles!' Mage's soul instantly leaves her body.",
+    "canonical_url": "https://slopwow.github.io/en/episodes/en010.html"
+  },
+  {
+    "episode_id": "en011",
+    "episode_number": 11,
+    "title": "Reset Your Damage Meter",
+    "subtitle": "A boastful Warlock flames the Hunter's DPS until someone points out the unreset meter.",
+    "created_at": "2026-12-04T16:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "Human Warlock",
+      "Dwarf Hunter",
+      "Troll Shaman"
+    ],
+    "cast_chips": [
+      {
+        "id": "human_warlock",
+        "name": "Human Warlock",
+        "color": "#6A1B9A"
+      },
+      {
+        "id": "dwarf_hunter",
+        "name": "Dwarf Hunter",
+        "color": "#2E7D32"
+      },
+      {
+        "id": "troll_shaman",
+        "name": "Troll Shaman",
+        "color": "#00ACC1"
+      }
+    ],
+    "full_image": "assets/episodes/en011/episode_full.jpg?v=3407c0fb",
+    "thumb_image": "assets/episodes/en011/thumb.jpg?v=d4315725",
+    "page_images": [
+      "assets/episodes/en011/page_1.png?v=aba45dd1",
+      "assets/episodes/en011/page_2.png?v=f85e26c3",
+      "assets/episodes/en011/page_3.png?v=3f493ad0"
+    ],
+    "x_hook": "Cocky Warlock flames Hunter's DPS -> 'Uh, you forgot to reset your meter from last dungeon.' -> clicks reset -> drops to dead last and sprints out.",
+    "canonical_url": "https://slopwow.github.io/en/episodes/en011.html"
+  },
+  {
+    "episode_id": "en012",
+    "episode_number": 12,
+    "title": "Newbie Tank Pep Talk",
+    "subtitle": "A veteran Warrior cheers up a nervous first-time tank and accidentally roasts every DPS nearby.",
+    "created_at": "2026-12-04T17:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "Undead Paladin",
+      "Orc Warrior",
+      "Dwarf Hunter"
+    ],
+    "cast_chips": [
+      {
+        "id": "undead_paladin",
+        "name": "Undead Paladin",
+        "color": "#9E9E9E"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "Orc Warrior",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "dwarf_hunter",
+        "name": "Dwarf Hunter",
+        "color": "#2E7D32"
+      }
+    ],
+    "full_image": "assets/episodes/en012/episode_full.jpg?v=4286014d",
+    "thumb_image": "assets/episodes/en012/thumb.jpg?v=24effbbd",
+    "page_images": [
+      "assets/episodes/en012/page_1.png?v=936edea4",
+      "assets/episodes/en012/page_2.png?v=93713ac7",
+      "assets/episodes/en012/page_3.png?v=18456cec"
+    ],
+    "x_hook": "Veteran tank giving a wholesome pep talk to a nervous sprout tank... then casually obliterating every DPS standing in earshot.",
+    "canonical_url": "https://slopwow.github.io/en/episodes/en012.html"
+  }
+]
