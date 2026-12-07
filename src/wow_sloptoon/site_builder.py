@@ -20,6 +20,7 @@ from wow_sloptoon.cast import CAST_BIBLE, CAST_BY_NAME, CastMember, resolve_cast
 from wow_sloptoon.composer import clean_white_bg, extract_art_bbox
 from wow_sloptoon.config import DEFAULT_ARCHIVE_BASE_URL, DEFAULT_GALLERY_ID
 from wow_sloptoon.en_edition import build_en_static_site
+from wow_sloptoon.global_editions import build_all_secondary_locale_sites
 from wow_sloptoon.models import EpisodeRecord
 
 SITE_NAME = "와우 포에버 슬롭툰"
@@ -581,7 +582,8 @@ def _render_nav(active: str, root_prefix: str = "", *, has_en: bool = False) -> 
         return 'class="nav-link"'
 
     en_link = (
-        f'\n          <a class="nav-link" href="{root_prefix}en/index.html" title="English Original Comics">EN</a>'
+        f'\n          <a class="nav-link" href="{root_prefix}reddit/index.html" title="북미·유럽 레딧 실화 역수출관">레딧 역수출</a>'
+        f'\n          <a class="nav-link" href="{root_prefix}en/index.html" title="Global Editions (EN · DE · FR · ES · ZH)">Global</a>'
         if has_en
         else ""
     )
@@ -4230,7 +4232,7 @@ def build_static_site(
         json.dumps(site_episodes, ensure_ascii=False, indent=2),
         encoding="utf-8",
     )
-    # 4.5 Build standalone English Global Edition (`/en/`) when `data/en/episodes.json` exists
+    # 4.5 Build standalone Global Editions (`/en/`, `/de/`, `/fr/`, `/es/`, `/zh/`, `/reddit/`) when `data/en/episodes.json` exists
     en_episodes_json = episodes_json.parent / "en" / "episodes.json"
     en_sitemap_urls: list[str] = []
     if en_episodes_json.exists():
@@ -4243,6 +4245,16 @@ def build_static_site(
             companion_turnarounds=companion_turnarounds,
             archive_base_url=clean_base,
             main_css_qs=css_suffix,
+        )
+        en_sitemap_urls.extend(
+            build_all_secondary_locale_sites(
+                episodes_json.parent,
+                site_dir,
+                portraits=portraits,
+                turnarounds=turnarounds,
+                companion_turnarounds=companion_turnarounds,
+                archive_base_url=clean_base,
+            )
         )
     has_en = bool(en_sitemap_urls)
 

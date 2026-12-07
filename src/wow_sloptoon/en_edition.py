@@ -79,6 +79,14 @@ class EnEpisodeRecord(BaseModel):
         default="",
         description="Optional short X (Twitter) sharing hook line for the reader Share on X button.",
     )
+    story_key: str = Field(
+        default="",
+        description="Optional shared cross-language story key for instant language switching.",
+    )
+    subreddit: str = Field(
+        default="",
+        description="Optional source community tag (e.g. 'r/classicwow').",
+    )
 
 
 @dataclass(frozen=True)
@@ -1604,7 +1612,16 @@ _EN_APP_JS = r"""(function () {
   "use strict";
 
   var DATA = window.__SLOPWOW_EN__ || { episodes: [], rootPrefix: "", currentEpisodeId: "" };
-  var READ_KEY = "slopwow_en_read_v1";
+  var READ_KEY = DATA.readKey || "slopwow_en_read_v1";
+  var I18N = DATA.i18n || {};
+
+  function fmtMsg(tpl, fallback, vars) {
+    var out = tpl || fallback;
+    Object.keys(vars || {}).forEach(function (k) {
+      out = out.split("{" + k + "}").join(String(vars[k]));
+    });
+    return out;
+  }
 
   function loadReadSet() {
     try {
@@ -1733,7 +1750,7 @@ _EN_APP_JS = r"""(function () {
         grid.appendChild(card);
       });
       if (resultMeta) {
-        resultMeta.textContent = visible + " of " + cards.length + " strips";
+        resultMeta.textContent = fmtMsg(I18N.countFmt, "{v} of {t} strips", { v: visible, t: cards.length });
       }
       if (emptyState) emptyState.hidden = visible > 0;
     }
@@ -1803,8 +1820,8 @@ _EN_APP_JS = r"""(function () {
         var url = btn.getAttribute("data-share-url") || window.location.href;
         var orig = btn.textContent;
         copyText(url).then(function () {
-          showToast("Copied link to clipboard");
-          btn.textContent = "Copied";
+          showToast(I18N.copiedToast || "Copied link to clipboard");
+          btn.textContent = I18N.copied || "Copied";
           clearTimeout(btn._t);
           btn._t = setTimeout(function () { btn.textContent = orig; }, 1800);
         });
@@ -1868,7 +1885,7 @@ _EN_APP_JS = r"""(function () {
         });
         if (castCountMeta) {
           castCountMeta.textContent = faction
-            ? visible + " of " + cards.length + " characters"
+            ? fmtMsg(I18N.castFmt, "{v} of {t} characters", { v: visible, t: cards.length })
             : defaultMeta;
         }
       });
@@ -1904,12 +1921,50 @@ _EN_APP_JS = r"""(function () {
     }
   }
 
+  function initLangSwitcher() {
+    document.querySelectorAll(".lang-switcher").forEach(function (root) {
+      var btn = root.querySelector(".lang-trigger");
+      var menu = root.querySelector(".lang-menu");
+      if (!btn || !menu) return;
+      function closeMenu() {
+        btn.setAttribute("aria-expanded", "false");
+        menu.hidden = true;
+      }
+      function openMenu() {
+        btn.setAttribute("aria-expanded", "true");
+        menu.hidden = false;
+      }
+      btn.addEventListener("click", function (ev) {
+        ev.stopPropagation();
+        if (menu.hidden) openMenu();
+        else closeMenu();
+      });
+      menu.querySelectorAll("a[data-locale]").forEach(function (link) {
+        link.addEventListener("click", function () {
+          try {
+            window.localStorage.setItem("slopwow_pref_lang_v1", link.getAttribute("data-locale") || "");
+          } catch (e) {}
+        });
+      });
+      document.addEventListener("click", function (ev) {
+        if (!menu.hidden && !root.contains(ev.target)) closeMenu();
+      });
+      document.addEventListener("keydown", function (ev) {
+        if (ev.key === "Escape" && !menu.hidden) {
+          closeMenu();
+          btn.focus();
+        }
+      });
+    });
+  }
+
   document.addEventListener("DOMContentLoaded", function () {
     var page = document.body.getAttribute("data-page");
     if (page === "home") initHomePage();
     if (page === "episode") initEpisodePage();
     if (page === "cast") initCastPage();
     initRandomButtons();
+    initLangSwitcher();
   });
 })();
 """
@@ -1937,7 +1992,11 @@ def _en_social_meta(
     image_rel_from_site_root: str,
     base_url: str,
     root_to_site: str,
+    page_kind: str = "index",
+    sibling_episode_urls: Mapping[str, str] | None = None,
 ) -> str:
+    from wow_sloptoon.global_editions import render_hreflang_links
+
     clean_base = (base_url or "").strip().rstrip("/")
     page_url = (
         f"{clean_base}/{en_path_from_site_root.lstrip('/')}"
@@ -1965,12 +2024,34 @@ def _en_social_meta(
     ]
     if clean_base:
         lines.append(f'  <link rel="canonical" href="{html.escape(page_url)}">')
+    hreflangs = render_hreflang_links(
+        base_url,
+        page_kind=page_kind,
+        sibling_episode_urls=sibling_episode_urls,
+    )
+    if hreflangs:
+        lines.append(hreflangs)
     return "\n".join(lines)
 
 
-def _en_nav(active: str, root_to_en: str = "") -> str:
+def _en_nav(
+    active: str,
+    root_to_en: str = "",
+    *,
+    root_to_site: str = "../",
+    sibling_episode_urls: Mapping[str, str] | None = None,
+) -> str:
+    from wow_sloptoon.global_editions import render_lang_switcher_html
+
     home_curr = ' aria-current="page"' if active == "home" else ""
     cast_curr = ' aria-current="page"' if active == "cast" else ""
+    switcher = render_lang_switcher_html(
+        "en",
+        root_to_site,
+        page_kind=("episode" if active == "episode" else ("cast" if active == "cast" else "index")),
+        sibling_episode_urls=sibling_episode_urls,
+        aria_label="Select language",
+    )
     return f"""
     <header class="en-nav">
       <div class="wrap en-nav-inner">
@@ -1980,6 +2061,7 @@ def _en_nav(active: str, root_to_en: str = "") -> str:
           <a class="en-nav-link" href="{root_to_en}index.html"{home_curr}>Strips</a>
           <a class="en-nav-link" href="{root_to_en}cast.html"{cast_curr}>Cast</a>
           <button type="button" class="en-nav-link en-nav-random js-random-ep">Random</button>
+          {switcher}
           <a class="btn btn-primary" href="{X_PROFILE_URL}" target="_blank" rel="noopener noreferrer">Follow on X</a>
         </nav>
       </div>
@@ -1987,7 +2069,23 @@ def _en_nav(active: str, root_to_en: str = "") -> str:
     """.strip()
 
 
-def _en_footer(total_episodes: int, root_to_en: str = "") -> str:
+def _en_footer(
+    total_episodes: int,
+    root_to_en: str = "",
+    *,
+    root_to_site: str = "../",
+    page_kind: str = "index",
+    sibling_episode_urls: Mapping[str, str] | None = None,
+) -> str:
+    from wow_sloptoon.global_editions import render_footer_lang_bar_html
+
+    lang_bar = render_footer_lang_bar_html(
+        "en",
+        root_to_site,
+        label="Languages",
+        page_kind=page_kind,
+        sibling_episode_urls=sibling_episode_urls,
+    )
     return f"""
     <footer class="en-footer">
       <div class="wrap">
@@ -2005,6 +2103,7 @@ def _en_footer(total_episodes: int, root_to_en: str = "") -> str:
             <a href="{X_PROFILE_URL}" target="_blank" rel="noopener noreferrer">X ({X_HANDLE})</a>
           </div>
         </div>
+        {lang_bar}
         <div class="footer-legal">
           <p>{EN_LEGAL_NOTICE}</p>
         </div>
@@ -2185,7 +2284,7 @@ def _render_en_index(
     </section>
   </main>
 
-  {_en_footer(len(en_episodes), "")}
+  {_en_footer(len(en_episodes), "", root_to_site="../", page_kind="index")}
 
   <script>window.__SLOPWOW_EN__ = {embedded};</script>
   <script src="assets/en_app.js{en_js_qs}"></script>
@@ -2204,6 +2303,7 @@ def _render_en_episode_reader(
     og_fallback_from_site: str,
     en_css_qs: str,
     en_js_qs: str,
+    sibling_episode_urls: Mapping[str, str] | None = None,
 ) -> str:
     if not current_ep:
         return ""
@@ -2237,6 +2337,8 @@ def _render_en_episode_reader(
         image_rel_from_site_root=og_img_from_site or og_fallback_from_site,
         base_url=base_url,
         root_to_site=root_to_site,
+        page_kind="episode",
+        sibling_episode_urls=sibling_episode_urls,
     )
 
     cast_links_html = "".join(
@@ -2303,7 +2405,7 @@ def _render_en_episode_reader(
 </head>
 <body data-page="episode">
   <div class="read-progress" aria-hidden="true"><div class="read-progress-bar" id="readProgressBar"></div></div>
-  {_en_nav("episode", root_to_en)}
+  {_en_nav("episode", root_to_en, root_to_site=root_to_site, sibling_episode_urls=sibling_episode_urls)}
 
   <main id="main-content" class="en-main">
     <div class="reader-wrap">
@@ -2366,7 +2468,7 @@ def _render_en_episode_reader(
     </div>
   </main>
 
-  {_en_footer(len(en_episodes), root_to_en)}
+  {_en_footer(len(en_episodes), root_to_en, root_to_site=root_to_site, page_kind="episode", sibling_episode_urls=sibling_episode_urls)}
 
   <script>window.__SLOPWOW_EN__ = {embedded};</script>
   <script src="{root_to_en}assets/en_app.js{en_js_qs}"></script>
@@ -2393,6 +2495,7 @@ def _render_en_cast(
         image_rel_from_site_root=og_rel_from_site,
         base_url=base_url,
         root_to_site="../",
+        page_kind="cast",
     )
 
     cards: list[str] = []
@@ -2508,7 +2611,7 @@ def _render_en_cast(
     </div>
   </div>
 
-  {_en_footer(len(en_episodes), "")}
+  {_en_footer(len(en_episodes), "", root_to_site="../", page_kind="cast")}
 
   <script>window.__SLOPWOW_EN__ = {embedded};</script>
   <script src="assets/en_app.js{en_js_qs}"></script>
@@ -2667,6 +2770,8 @@ def build_en_static_site(
         en_site_episodes.append({
             "episode_id": rec.episode_id,
             "episode_number": rec.episode_number,
+            "story_key": rec.story_key,
+            "subreddit": rec.subreddit,
             "title": rec.title,
             "subtitle": rec.subtitle,
             "created_at": rec.created_at,
@@ -2711,9 +2816,13 @@ def build_en_static_site(
             "episode_count": ep_counts.get(prof.name, 0),
         })
 
+    from wow_sloptoon.global_editions import LANG_SWITCHER_CSS, build_story_key_map
+
+    story_key_map = build_story_key_map(en_episodes_json.parents[1])
+
     en_css_path = en_assets_dir / "en_style.css"
     en_js_path = en_assets_dir / "en_app.js"
-    en_css_path.write_text(_EN_STYLE_CSS, encoding="utf-8")
+    en_css_path.write_text(_EN_STYLE_CSS + "\n" + LANG_SWITCHER_CSS, encoding="utf-8")
     en_js_path.write_text(_EN_APP_JS, encoding="utf-8")
     en_css_qs = _hash_qs(en_css_path)
     en_js_qs = _hash_qs(en_js_path)
@@ -2770,6 +2879,7 @@ def build_en_static_site(
                 og_fallback_from_site=og_rel_from_site,
                 en_css_qs=en_css_qs,
                 en_js_qs=en_js_qs,
+                sibling_episode_urls=story_key_map.get(ep.get("story_key", ""), {}),
             ),
             encoding="utf-8",
         )

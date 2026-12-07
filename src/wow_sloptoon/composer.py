@@ -15,6 +15,7 @@ Classic 2-tier Sloptoon composer supporting 4~7 cuts (recommended 5~6 cuts) with
 
 from __future__ import annotations
 
+from contextvars import ContextVar
 import json
 import os
 import re
@@ -68,6 +69,69 @@ EN_WATERMARK_BADGE_TEXT = "SLOPWOWTOON  |  ORIGINAL AZEROTH CHIBI COMICS"
 EN_WATERMARK_CTA_PREFIX = "READ MORE STRIPS"
 EN_WATERMARK_SUBTEXT = "Follow @slopwowtoon on X · Original fantasy MMO comedy strips"
 
+LOCALE_COMPOSER_PRESETS: dict[str, dict[str, str]] = {
+    "en": {
+        "header_badge": EN_HEADER_BADGE_TEXT,
+        "series_title": EN_SERIES_TITLE_TEXT,
+        "default_url": EN_DEFAULT_WATERMARK_URL,
+        "wm_badge": EN_WATERMARK_BADGE_TEXT,
+        "wm_cta": EN_WATERMARK_CTA_PREFIX,
+        "wm_sub": EN_WATERMARK_SUBTEXT,
+        "title_fs": "48",
+        "omit_post_no": "1",
+    },
+    "de": {
+        "header_badge": "SLOPWOWTOON DE  ·  AZEROTH COMIC-STRIPS",
+        "series_title": "SLOPWOWTOON DE",
+        "default_url": "slopwow.github.io/de",
+        "wm_badge": "SLOPWOWTOON DE  |  ORIGINALE FANTASY-MMO-COMICS",
+        "wm_cta": "ALLE STRIPS LESEN",
+        "wm_sub": "Folge @slopwowtoon_de auf X · Sechs-Panel-MMO-Comedy",
+        "title_fs": "46",
+        "omit_post_no": "1",
+    },
+    "fr": {
+        "header_badge": "SLOPWOWTOON FR  ·  BD FANTASY MMO",
+        "series_title": "SLOPWOWTOON FR",
+        "default_url": "slopwow.github.io/fr",
+        "wm_badge": "SLOPWOWTOON FR  |  BD HUMORISTIQUES MMO",
+        "wm_cta": "LIRE TOUTES LES BD",
+        "wm_sub": "Suivez @slopwowtoon_fr sur X · Strips originaux en six cases",
+        "title_fs": "46",
+        "omit_post_no": "1",
+    },
+    "es": {
+        "header_badge": "SLOPWOWTOON ES  ·  CÓMICS MMO ORIGINALES",
+        "series_title": "SLOPWOWTOON ES",
+        "default_url": "slopwow.github.io/es",
+        "wm_badge": "SLOPWOWTOON ES  |  TIRAS CÓMICAS MMO",
+        "wm_cta": "LEER MÁS TIRAS",
+        "wm_sub": "Sigue a @slopwowtoon_es en X · Tiras cómicas originales de seis viñetas",
+        "title_fs": "46",
+        "omit_post_no": "1",
+    },
+    "zh": {
+        "header_badge": "SLOPWOWTOON ZH  ·  艾澤拉斯六格原創漫畫",
+        "series_title": "SLOPWOWTOON 繁中版",
+        "default_url": "slopwow.github.io/zh",
+        "wm_badge": "SLOPWOWTOON 繁中版  |  艾澤拉斯六格奇幻漫畫",
+        "wm_cta": "瀏覽全部集數",
+        "wm_sub": "追蹤 X @slopwowtoon_zh · 免費線上閱讀原創六格魔獸漫畫",
+        "title_fs": "44",
+        "omit_post_no": "1",
+    },
+    "ko_reddit": {
+        "header_badge": "REDDIT WOW SLOPTOON  ·  북미·유럽 실화 역수출",
+        "series_title": "레딧 와우 슬롭툰",
+        "default_url": "slopwow.github.io/reddit",
+        "wm_badge": "레딧 와우 슬롭툰  |  북미·유럽 레딧 실화 역수출관",
+        "wm_cta": "역수출 전편 보기",
+        "wm_sub": "북미·유럽 레딧 와우 실화를 6컷 순백 SD 웹툰으로 역수출",
+        "title_fs": "50",
+        "omit_post_no": "1",
+    },
+}
+
 _TRAILING_PAREN_RE = re.compile(r"^(.*?)(\s*\([^()]{2,34}\))\s*$")
 
 
@@ -83,8 +147,8 @@ class ComposeResult:
     audit_path: Path | None = None
 
 
-def _candidate_font_paths(weight: str) -> list[str]:
-    """Build prioritized cross-platform Korean font search paths."""
+def _candidate_font_paths(weight: str, lang: str = "ko") -> list[str]:
+    """Build prioritized cross-platform CJK/Latin font search paths."""
     is_heavy = weight.lower() in {"bold", "black", "extrabold", "semibold"}
     local_app_data = os.environ.get("LOCALAPPDATA", "")
 
@@ -92,6 +156,14 @@ def _candidate_font_paths(weight: str) -> list[str]:
     env_font = os.environ.get("SLOPTOON_FONT_PATH", "").strip()
     if env_font:
         candidates.append(env_font)
+
+    if lang.lower().startswith("zh"):
+        zh_paths = (
+            ["C:/Windows/Fonts/msjhbd.ttc", "C:/Windows/Fonts/msyhbd.ttc", "C:/Windows/Fonts/msjh.ttc"]
+            if is_heavy
+            else ["C:/Windows/Fonts/msjh.ttc", "C:/Windows/Fonts/msyh.ttc", "C:/Windows/Fonts/msjhbd.ttc"]
+        )
+        candidates.extend(zh_paths)
 
     # 1. Windows NotoSansKR Variable Font (supports Black / Bold / Medium / Regular)
     candidates.append("C:/Windows/Fonts/NotoSansKR-VF.ttf")
@@ -155,11 +227,15 @@ def _candidate_font_paths(weight: str) -> list[str]:
     return candidates
 
 
+_ACTIVE_FONT_LANG: ContextVar[str] = ContextVar("sloptoon_active_font_lang", default="ko")
+
+
 @lru_cache(maxsize=256)
-def load_font(size: int, weight: str = "Bold") -> ImageFont.FreeTypeFont | ImageFont.ImageFont:
-    """Load the best available Korean-capable font across Windows, Linux, and macOS."""
+def load_font(size: int, weight: str = "Bold", lang: str | None = None) -> ImageFont.FreeTypeFont | ImageFont.ImageFont:
+    """Load the best available CJK/Latin font across Windows, Linux, and macOS."""
     safe_size = max(8, int(round(size)))
-    for path in _candidate_font_paths(weight):
+    eff_lang = (lang if lang is not None else _ACTIVE_FONT_LANG.get()) or "ko"
+    for path in _candidate_font_paths(weight, lang=eff_lang):
         if path and os.path.exists(path):
             try:
                 font = ImageFont.truetype(path, safe_size)
@@ -2667,12 +2743,22 @@ def _compose_bottom_box_panel(
 
 def build_header(script: EpisodeScript, *, lang: str = "ko") -> Image.Image:
     """Build the 900x244 pure `#FFFFFF` minimal modern Sloptoon episode header."""
+    tok = _ACTIVE_FONT_LANG.set(lang)
+    try:
+        return _build_header_impl(script, lang=lang)
+    finally:
+        _ACTIVE_FONT_LANG.reset(tok)
+
+
+def _build_header_impl(script: EpisodeScript, *, lang: str = "ko") -> Image.Image:
     canvas = Image.new("RGB", (PAGE_W, HEADER_H), PURE_WHITE)
     cx = PAGE_W / 2.0
-    is_en = lang.lower() == "en"
+    preset = LOCALE_COMPOSER_PRESETS.get(lang.lower())
 
-    badge_text = EN_HEADER_BADGE_TEXT if is_en else HEADER_BADGE_TEXT
-    series_title = EN_SERIES_TITLE_TEXT if is_en else SERIES_TITLE_TEXT
+    badge_text = preset["header_badge"] if preset else HEADER_BADGE_TEXT
+    series_title = preset["series_title"] if preset else SERIES_TITLE_TEXT
+    title_fs = int(preset["title_fs"]) if preset else 50
+    omit_post_no = bool(preset and preset.get("omit_post_no") == "1")
 
     draw_minimal_pill(
         canvas,
@@ -2688,7 +2774,7 @@ def build_header(script: EpisodeScript, *, lang: str = "ko") -> Image.Image:
     )
 
     d = ImageDraw.Draw(canvas)
-    f_title = load_font(48 if is_en else 50, weight="Black")
+    f_title = load_font(title_fs, weight="Black", lang=lang)
     tbb = d.textbbox((0, 0), series_title, font=f_title)
     tw = float(d.textlength(series_title, font=f_title))
     d.text(
@@ -2698,7 +2784,7 @@ def build_header(script: EpisodeScript, *, lang: str = "ko") -> Image.Image:
         fill=INK_BLACK,
     )
 
-    if is_en:
+    if omit_post_no:
         ep_badge = f"EP.{script.episode_number}  {script.source_title}"
     else:
         ep_badge = f"EP.{script.episode_number} {script.source_title} (#{script.source_post_no})"
@@ -2845,14 +2931,27 @@ def render_watermark_footer(
     lang: str = "ko",
 ) -> Image.Image:
     """Render a crisp pure-`#FFFFFF` Sloptoon bottom watermark CTA banner (900x132)."""
+    tok = _ACTIVE_FONT_LANG.set(lang)
+    try:
+        return _render_watermark_footer_impl(width=width, site_url=site_url, lang=lang)
+    finally:
+        _ACTIVE_FONT_LANG.reset(tok)
+
+
+def _render_watermark_footer_impl(
+    width: int = PAGE_W,
+    site_url: str = DEFAULT_WATERMARK_URL,
+    *,
+    lang: str = "ko",
+) -> Image.Image:
     w = max(320, int(round(width)))
     h = WATERMARK_FOOTER_H
-    is_en = lang.lower() == "en"
-    default_url = EN_DEFAULT_WATERMARK_URL if is_en else DEFAULT_WATERMARK_URL
+    preset = LOCALE_COMPOSER_PRESETS.get(lang.lower())
+    default_url = preset["default_url"] if preset else DEFAULT_WATERMARK_URL
     display_url = _normalize_watermark_site_url(site_url) or default_url
-    wm_badge_text = EN_WATERMARK_BADGE_TEXT if is_en else WATERMARK_BADGE_TEXT
-    wm_cta_prefix = EN_WATERMARK_CTA_PREFIX if is_en else WATERMARK_CTA_PREFIX
-    wm_subtext = EN_WATERMARK_SUBTEXT if is_en else WATERMARK_SUBTEXT
+    wm_badge_text = preset["wm_badge"] if preset else WATERMARK_BADGE_TEXT
+    wm_cta_prefix = preset["wm_cta"] if preset else WATERMARK_CTA_PREFIX
+    wm_subtext = preset["wm_sub"] if preset else WATERMARK_SUBTEXT
 
     canvas = Image.new("RGB", (w, h), PURE_WHITE)
     cx = w / 2.0
@@ -3011,6 +3110,28 @@ def retrofit_episode_watermark(
 
 
 def compose_episode(
+    script: EpisodeScript,
+    raw_cut_paths: Mapping[int, Path | str],
+    output_dir: Path,
+    watermark_url: str | None = DEFAULT_WATERMARK_URL,
+    *,
+    lang: str = "ko",
+) -> ComposeResult:
+    """Compose a complete Sloptoon episode into header, pages, stitched JPG, thumb, and audit.json."""
+    tok = _ACTIVE_FONT_LANG.set(lang)
+    try:
+        return _compose_episode_impl(
+            script,
+            raw_cut_paths,
+            output_dir,
+            watermark_url=watermark_url,
+            lang=lang,
+        )
+    finally:
+        _ACTIVE_FONT_LANG.reset(tok)
+
+
+def _compose_episode_impl(
     script: EpisodeScript,
     raw_cut_paths: Mapping[int, Path | str],
     output_dir: Path,

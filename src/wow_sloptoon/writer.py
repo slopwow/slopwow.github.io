@@ -30,6 +30,10 @@ from wow_sloptoon.config import (
     load_settings,
     require_paid_api_opt_in,
 )
+from wow_sloptoon.global_culture import (
+    audit_global_script,
+    build_global_story_prompt,
+)
 from wow_sloptoon.models import ComicCut, EpisodeScript, GalleryPost
 from wow_sloptoon.wow_lore import (
     ALLIANCE_ZONES,
@@ -38,45 +42,28 @@ from wow_sloptoon.wow_lore import (
     find_modern_slang_violations,
 )
 
-WRITER_SYSTEM_RULES = """당신은 디시인사이드 '와우 포에버 마이너 갤러리(wowforever)' 개념글을 **5~6컷(허용 4~7컷) 2~2.5등신 동글동글 귀염뽀짝 SD 개그 웹툰(《와우 포에버 슬롭툰》)** 대본으로 각색하는 시나리오 작가입니다.
+WRITER_SYSTEM_RULES = """당신은 디시인사이드 '와우 포에버 마이너 갤러리(wowforever)' 개념글을 **4~7컷(권장 5~6컷) 2~2.5등신 귀염뽀짝 SD 개그 웹툰(《와우 포에버 슬롭툰》)**으로 각색하는 작가입니다.
+불필요한 제약 대신 **이야기 힘과 시각 연출**에 집중하세요.
 
-[핵심 원칙]
-1. **념글을 안 읽고도 100% 이해되는 완결 서사 (최우선!)**:
-   - 독자는 원본 게시글 제목·본문을 전혀 보지 않고 만화만 처음 읽는다고 가정하세요.
-   - 반드시 **① 상황 설정**(어디 던전/필드인지, 어떤 파티·룰인지) → **② 사건 발단**(무슨 템·요구·행동이 터졌는지) → **③ 갈등·황당 포인트**(왜 어이없고 웃긴지 인과) → **④ 무언 대왕 클로즈업 충격 정지 컷(`wordless=True`)** → **⑤ 여파·펀치라인**이 자급자족으로 이어지게 쓰세요.
-   - 원글 본문·첨부 스샷의 실제 대화·아이템 팩트를 충실히 살리되, 원글에 없는 억지 전투 씬, 불필요한 캐릭터 끼워팔기, 메타 댓글 반응("개념글 갔네~"), 타 커뮤니티(인벤 등) 언급을 금지합니다.
+[핵심 창작 원칙]
+1. **념글을 안 읽고도 100% 이해되는 완결 갓스토리 (원조 슬롭툰 수미상관 구조)**:
+   - 독자는 원글을 전혀 안 보고 만화만 읽습니다. **① 가벼운 도입/허세 → ② 황당 발단·시각 은유 → ③ 급반전(톤 드롭/배신/현타) → ④ 무언 대왕 클로즈업 정지 컷(`wordless=True`) → ⑤ 1컷과 맞물리는 부메랑 펀치라인 & 쿨데드팬 한마디**로 깔끔하게 완결하세요.
+   - 원글·스샷 팩트를 살리되 억지 필러, 메타 댓글 반응("개념글 갔네"), 타 커뮤니티(인벤) 언급, 실명·닉네임·길드명은 빼고 직업 호칭만 쓰세요.
+   - `source_title`은 원글 제목 그대로 유지하세요.
 
-2. **분량 및 2단 페이지 슬롯 (권장 5~6컷, 허용 4~7컷)**:
-   - 원글 밀도에 맞춰 정확히 **4~7컷(권장 5~6컷)**으로 구성하세요.
-   - 홀수 컷(1, 3, 5): `layout_slot="top"`, `aspect_ratio="4:3"` (단, 전체 컷 수가 홀수인 5/7컷일 때 마지막 컷은 단독 피날레 박스이므로 `layout_slot="bottom"`, `aspect_ratio="16:9"`).
-   - 짝수 컷(2, 4, 6): `layout_slot="bottom"`, `aspect_ratio="16:9"`.
+2. **말풍선 없이도 바로 읽히는 시각 컷 & 샷 스케일 변주 (`visual_prompt`, 영문 2~3문장)**:
+   - 게임 규칙·참사를 설명 대사로 때우지 말고 **눈으로 바로 웃기는 시각 은유·표정·시선·소품**으로 연출하세요.
+   - 컷마다 샷 스케일을 자연스럽게 섞으세요(원경 개그, 바스트업, OTS, 로우/하이앵글, 뒷모습 — 뻣뻣한 정면 나란히 서기 금지).
+   - 2~2.5등신 SD 화풍·순백 `#FFFFFF` 배경·Clean Hand(물건 들 때 무기 수납)·탱커 방패·모든 몹/NPC SD 통일만 지키고, 의상 체크리스트는 레퍼런스에 맡기세요.
 
-3. **말풍선 리듬 혁신 — 진짜 와우 유저 채팅 구어체 (어색한 AI 대본투·벽돌 절대 금지!)**:
-   - **말풍선당 1~2줄 (총 16~30자, 줄당 10~15자, `\\n` 줄바꿈)**으로 짧고 찰지게 쓰세요!
-   - **3줄 말풍선은 1화 최대 1컷(36자 이하)**만 허용하며, **40자 이상 벽돌 텍스트는 절대 금지**입니다.
-   - **진짜 한국 와우 유저 말투로 쓰세요 (AI 번역투·연극 독백투·교훈 요약투 금지!)**:
-     - 실제 파티창·길드챗·디코에서 2초 만에 칠 법한 자연스러운 어순과 구어체(`아니`, `근데`, `걍`, `진짜`, `뭐임?`, `님`, `아`)를 쓰세요.
-     - **혼잣말·속마음에 존댓말 절대 금지**: 혼자 중얼거릴 땐 `"15분째 잡고 있네요..."`(X) 대신 `"수사 솔플 개느리네… 15분째 한 마리씩"(O)처럼 무조건 자연스러운 반말로 쓰세요. 존댓말은 상대에게 직접 말 걸 때만 허용(1화 최대 1~2명).
-     - **자기 행동 중계 & 억지 교훈 요약 금지**: `"정배 걸고 절벽으로 꺾기!"`, `"교훈 하나 기억해 둬"`, `"어이없어서 파탈도 까먹었네!"` 같은 정리충·연극투 대사를 버리고, **현타·황당함·깐족·직설 팩폭**으로 끝내세요.
-   - 고정 애교 유행어(`옴뇸뇸~`, `으, 으엣?!`, `후훗…`, `~해야징~♪`, `~♡` 도배) 복붙 0건, 거친 욕설 금지.
-   - **괄호 다중 화자 편법 절대 금지**: 1말풍선 1화자(`(도적: ...)` 금지). `tail_target`은 화자 위치(`left`/`right`/`center`).
-   - 현실 현대어(`119`, `구급차`, `경찰`, `카톡`, `편의점`, `택시`) 대신 와우 어휘(`무덤 이동`, `영혼의 치유사`, `경비병`, `귓말/파티창`, `여관 주인`, `와이번/그리핀`)만 사용하세요.
-   - 100% 익명화: 실제 아이디·닉네임·길드명(패러디 포함) 금지, 직업·역할 호칭(`도적`, `징기`, `보기`, `전탱`, `흑마`, `사제`, `파장님`)만 사용하세요.
+3. **찰진 1~2줄 진짜 와우 유저 구어체 & 툴팁 분리**:
+   - **말풍선당 1~2줄(16~30자, 최대 3줄 1컷/38자 미만)**, 1말풍선 1화자(**괄호 다중 화자 편법 절대 금지**).
+   - 2초 만에 칠 파티창 구어체와 성격 충돌(열혈/허당 vs 쿨데드팬)로 살리고, AI 해설체·자기 행동 중계·애교 복붙·거친 욕설·현대어(`119`, `카톡`, `편의점`, `택시`)는 금지합니다.
+   - 생소한 아이템이나 **직업 특성·스킬**(예: `고독한 늑대`)은 대사로 길게 설명하지 말고 원조 슬롭툰 설명 박스처럼 모서리 `item_tooltip` 카드로 깔끔히 분리하세요.
 
-4. **캐스트 집중 · 고정 동행 펫 · 무언 대왕 클로즈업 컷**:
-   - 컷당 공식 9인 캐스트 **1~2명**, 한 화 전체 주연은 **핵심 1~4명** 이내.
-   - **고정 동행 펫**: `드워프 사냥꾼` 등장 시 동글동글 **아기 곰**, `인간 흑마법사` 등장 시 동글동글 보라 **공허방랑자**가 곁에서 함께 리액션하도록 `visual_prompt`에 자연스럽게 포함하세요(컷당 1~2명 주연 제한 미산입). **빨간 임프 인형은 절대 언급 금지!**
-   - 최소 1컷(권장: 절정 하단 `bottom` / `16:9`)은 **`wordless=True`, `speaker=null`, `dialogue=null`**로 설정하고 화면 높이 75~85%를 꽉 채우는 **대왕 바스트업/클로즈업 과장 표정 개그 컷**으로 연출하세요.
-
-5. **자연스럽고 간결한 영문 시각 연출 (`visual_prompt`, 2~3문장)**:
-   - 의상·화풍은 듀얼 스타일 마스터(`style_master_ep077.jpg` + `style_master_ep025.jpg`)와 2.5등신 턴어라운드가 자연스럽게 고정하므로 금지어를 길게 도배하지 말고 장면의 생동감에 집중하세요.
-   - **2~2.5등신 동글동글 귀염뽀짝 SD 웹툰**을 전제로 **① 카메라 구도**(OTS, 로우앵글, 하이앵글, 클로즈업, 측면, 뒷모습 — 정면 나란히 서기 최대 1컷) **② 행동·표정·위치(left/right/center)** **③ 핵심 소품·발밑 바닥 터치**만 영문 2~3문장으로 자연스럽게 적으세요.
-   - **원래 색감·감각 유지 팁**: 눈색·피부색을 덮어버리는 과격한 색채 수식어(예: 시안 눈에 `fiery`, 피부에 `crimson-pink`)와 평면/경직 어휘(`flat`, `stiff`)만 피하면 본래 맑은 파스텔 셀 감각이 그대로 살아납니다.
-   - **모든 엑스트라·몹·보스·NPC·탈것·동물도 `cute 2.5-head chibi SD`로 자연스럽게 통일**하세요. Clean Hand Rule(물건 들 땐 기본 무기 수납), 탱커(전탱/보기)는 한손 무기+방패, 사슬=링메일, 음료=유리병/나무잔, 주사위=점 눈금만, 순백 `#FFFFFF` 배경.
-
-6. **원본 제목 100% 유지 (`source_title`) & 아이템·특성/스킬 `item_tooltip` 적극 활용**:
-   - `source_title`은 원본 개념글 제목(`post.title`)을 토씨 하나 바꾸지 말고 그대로 적으세요.
-   - 핵심 와우 아이템뿐 아니라, **생소한 직업 특성·스킬·던전 규칙(특히 와우 포에버 신규 요소, 예: 사격 사냥꾼 `고독한 늑대`)**이 웃음 포인트의 핵심이라면 해당 컷에 `item_tooltip` 카드를 붙이세요(`preferred_corner`는 `tail_target` 반대쪽 모서리, `item_name`에는 직업 별명 대신 실제 아이템·스킬·규칙명 표기, 포에버 실스탯/실효과 고증 우선).
+4. **최소 규격 (캐스트 · 펫 · 2단 슬롯)**:
+   - 컷당 1~2명, 한 화 **핵심 1~4명**. `드워프 사냥꾼`은 **아기 곰**, `인간 흑마법사`는 보라 **공허방랑자**가 동행합니다(**빨간 임프 인형은 절대 언급 금지**).
+   - 홀수 컷 `top`/`4:3`(전체가 홀수일 때 마지막 컷만 `bottom`/`16:9`), 짝수 컷 `bottom`/`16:9`. 최소 1컷은 `wordless=True` 무언 클로즈업.
 """
 
 
@@ -659,6 +646,101 @@ def generate_episode_script(
 
     raise ValueError(
         f"Generated script failed audit_script_quality after {total_attempts} attempt(s): "
+        + "; ".join(last_errors)
+    )
+
+
+def generate_global_episode_script(
+    post: Any,
+    episode_number: int,
+    *,
+    target_lang: str = "en",
+    client: Any | None = None,
+    settings: Settings | None = None,
+    model: str | None = None,
+    max_retries: int = 2,
+    forbidden_names: Sequence[str] | None = None,
+) -> EpisodeScript:
+    """Generate, locale-audit, and auto-retry a global 4~7 cut `EpisodeScript` from a `GlobalCommunityPost`."""
+    cfg = settings or load_settings()
+    target_model = model or cfg.text_model or DEFAULT_TEXT_MODEL
+
+    if client is None:
+        require_paid_api_opt_in("writer.generate_global_episode_script")
+        if not cfg.gemini_api_key:
+            raise RuntimeError(
+                "GEMINI_API_KEY is not set. Configure GEMINI_API_KEY in .env or environment."
+            )
+        client = genai.Client(api_key=cfg.gemini_api_key)
+
+    base_prompt = build_global_story_prompt(
+        title=str(getattr(post, "title", "")),
+        body=str(getattr(post, "body", "")),
+        community=str(getattr(post, "community", "global")),
+        source_lang=str(getattr(post, "source_lang", "en")),
+        comments=list(getattr(post, "comments", ()) or ()),
+        episode_number=episode_number,
+        source_id=str(getattr(post, "source_id", f"global{episode_number:03d}")),
+        source_url=str(getattr(post, "url", "")),
+        target_lang=target_lang,
+    )
+    retry_feedback: list[str] = []
+    last_errors: list[str] = []
+    total_attempts = max(1, int(max_retries) + 1)
+
+    for attempt in range(total_attempts):
+        if retry_feedback:
+            feedback_block = "\n".join(f"- {err}" for err in retry_feedback)
+            prompt = (
+                f"{base_prompt}\n\n"
+                f"=== [Previous draft failed global audit (retry {attempt}/{max_retries}) — fix every item below] ===\n"
+                f"{feedback_block}"
+            )
+        else:
+            prompt = base_prompt
+
+        interaction = client.interactions.create(
+            model=target_model,
+            input=prompt,
+            response_format={
+                "type": "text",
+                "mime_type": "application/json",
+                "schema": EpisodeScript.model_json_schema(),
+            },
+        )
+
+        raw_json = _strip_markdown_fences(_extract_interaction_text(interaction))
+        try:
+            script = EpisodeScript.model_validate_json(raw_json)
+        except (ValidationError, ValueError) as exc:
+            last_errors = [f"Schema validation error: {exc}"]
+            retry_feedback = last_errors
+            continue
+
+        normalized_cuts = [
+            _normalize_cut(cut, cut_index=idx) for idx, cut in enumerate(script.cuts, start=1)
+        ]
+        normalized = script.model_copy(
+            update={
+                "episode_number": episode_number,
+                "source_post_no": str(getattr(post, "source_id", script.source_post_no)),
+                "source_url": str(getattr(post, "url", script.source_url)),
+                "cuts": normalized_cuts,
+            }
+        )
+        audit = audit_global_script(
+            normalized,
+            locale_code=target_lang,
+            forbidden_names=forbidden_names,
+        )
+        if audit["passed"]:
+            return normalized
+
+        last_errors = list(audit["errors"])
+        retry_feedback = list(audit["errors"]) + [f"(Warning) {w}" for w in audit["warnings"][:2]]
+
+    raise ValueError(
+        f"Generated global [{target_lang}] script failed audit_global_script after {total_attempts} attempt(s): "
         + "; ".join(last_errors)
     )
 

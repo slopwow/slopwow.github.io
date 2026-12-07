@@ -2,7 +2,16 @@
   "use strict";
 
   var DATA = window.__SLOPWOW_EN__ || { episodes: [], rootPrefix: "", currentEpisodeId: "" };
-  var READ_KEY = "slopwow_en_read_v1";
+  var READ_KEY = DATA.readKey || "slopwow_en_read_v1";
+  var I18N = DATA.i18n || {};
+
+  function fmtMsg(tpl, fallback, vars) {
+    var out = tpl || fallback;
+    Object.keys(vars || {}).forEach(function (k) {
+      out = out.split("{" + k + "}").join(String(vars[k]));
+    });
+    return out;
+  }
 
   function loadReadSet() {
     try {
@@ -131,7 +140,7 @@
         grid.appendChild(card);
       });
       if (resultMeta) {
-        resultMeta.textContent = visible + " of " + cards.length + " strips";
+        resultMeta.textContent = fmtMsg(I18N.countFmt, "{v} of {t} strips", { v: visible, t: cards.length });
       }
       if (emptyState) emptyState.hidden = visible > 0;
     }
@@ -201,8 +210,8 @@
         var url = btn.getAttribute("data-share-url") || window.location.href;
         var orig = btn.textContent;
         copyText(url).then(function () {
-          showToast("Copied link to clipboard");
-          btn.textContent = "Copied";
+          showToast(I18N.copiedToast || "Copied link to clipboard");
+          btn.textContent = I18N.copied || "Copied";
           clearTimeout(btn._t);
           btn._t = setTimeout(function () { btn.textContent = orig; }, 1800);
         });
@@ -266,7 +275,7 @@
         });
         if (castCountMeta) {
           castCountMeta.textContent = faction
-            ? visible + " of " + cards.length + " characters"
+            ? fmtMsg(I18N.castFmt, "{v} of {t} characters", { v: visible, t: cards.length })
             : defaultMeta;
         }
       });
@@ -302,11 +311,49 @@
     }
   }
 
+  function initLangSwitcher() {
+    document.querySelectorAll(".lang-switcher").forEach(function (root) {
+      var btn = root.querySelector(".lang-trigger");
+      var menu = root.querySelector(".lang-menu");
+      if (!btn || !menu) return;
+      function closeMenu() {
+        btn.setAttribute("aria-expanded", "false");
+        menu.hidden = true;
+      }
+      function openMenu() {
+        btn.setAttribute("aria-expanded", "true");
+        menu.hidden = false;
+      }
+      btn.addEventListener("click", function (ev) {
+        ev.stopPropagation();
+        if (menu.hidden) openMenu();
+        else closeMenu();
+      });
+      menu.querySelectorAll("a[data-locale]").forEach(function (link) {
+        link.addEventListener("click", function () {
+          try {
+            window.localStorage.setItem("slopwow_pref_lang_v1", link.getAttribute("data-locale") || "");
+          } catch (e) {}
+        });
+      });
+      document.addEventListener("click", function (ev) {
+        if (!menu.hidden && !root.contains(ev.target)) closeMenu();
+      });
+      document.addEventListener("keydown", function (ev) {
+        if (ev.key === "Escape" && !menu.hidden) {
+          closeMenu();
+          btn.focus();
+        }
+      });
+    });
+  }
+
   document.addEventListener("DOMContentLoaded", function () {
     var page = document.body.getAttribute("data-page");
     if (page === "home") initHomePage();
     if (page === "episode") initEpisodePage();
     if (page === "cast") initCastPage();
     initRandomButtons();
+    initLangSwitcher();
   });
 })();

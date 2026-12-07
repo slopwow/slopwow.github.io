@@ -1072,3 +1072,200 @@ a.manga-panel:hover img {
     width: 100%;
   }
 }
+
+
+/* ---------- Editorial Language Switcher (tasteskill 2.5.1 Sheet & Ink) ---------- */
+.lang-switcher {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.lang-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 0 12px;
+  border: 1px solid rgba(20, 20, 20, 0.22);
+  border-radius: var(--r-ctrl, 4px);
+  background: #ffffff;
+  color: var(--ink, #141414);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+}
+
+.lang-trigger:hover {
+  background: var(--surface, #f5f5f3);
+  border-color: var(--ink, #141414);
+}
+
+.lang-trigger:active {
+  transform: translateY(1px);
+}
+
+.lang-trigger[aria-expanded="true"] {
+  border-color: var(--ink, #141414);
+  background: var(--surface, #f5f5f3);
+}
+
+.lang-chevron {
+  transition: transform 0.16s ease;
+}
+
+.lang-trigger[aria-expanded="true"] .lang-chevron {
+  transform: rotate(180deg);
+}
+
+.lang-menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  min-width: 210px;
+  background: #ffffff;
+  border: 1.5px solid var(--ink, #141414);
+  border-radius: var(--r-ctrl, 4px);
+  box-shadow: 0 12px 28px rgba(20, 20, 20, 0.08);
+  padding: 6px;
+  z-index: 60;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.lang-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 44px;
+  padding: 0 12px;
+  border-radius: 3px;
+  color: var(--ink, #141414);
+  text-decoration: none;
+  font-family: var(--font-body, sans-serif);
+  font-size: 14px;
+  font-weight: 500;
+  transition: background-color 0.14s ease;
+}
+
+.lang-option:hover {
+  background: var(--surface, #f5f5f3);
+}
+
+.lang-option[aria-current="true"] {
+  background: var(--ink, #141414);
+  color: #ffffff;
+}
+
+.lang-opt-left {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.lang-opt-code {
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  opacity: 0.72;
+  min-width: 22px;
+}
+
+.lang-option[aria-current="true"] .lang-opt-code {
+  opacity: 0.9;
+}
+
+.lang-opt-region {
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 11px;
+  color: var(--muted, #5c5f66);
+}
+
+.lang-option[aria-current="true"] .lang-opt-region {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.footer-lang-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  padding-top: 20px;
+  margin-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  font-size: 13px;
+}
+
+.footer-lang-label {
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.56);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.footer-lang-link {
+  color: rgba(255, 255, 255, 0.78);
+  padding: 6px 2px;
+  transition: color 0.14s ease;
+}
+
+.footer-lang-link:hover,
+.footer-lang-link[aria-current="true"] {
+  color: #ffffff;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.coming-soon-panel {
+  border: 1.5px solid var(--ink, #141414);
+  border-radius: var(--r-panel, 2px);
+  background: var(--surface, #f5f5f3);
+  padding: 40px 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: 720px;
+}
+
+.coming-soon-panel h3 {
+  margin: 0;
+  font-family: var(--font-display, sans-serif);
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  color: var(--ink, #141414);
+}
+
+.coming-soon-panel p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--muted, #5c5f66);
+}
+
+.sub-badge {
+  display: inline-block;
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 12px;
+  color: var(--accent, #1a4be0);
+  margin-left: 8px;
+}
+
+@media (max-width: 680px) {
+  .lang-trigger {
+    min-height: 36px;
+    padding: 0 9px;
+    font-size: 12px;
+  }
+  .coming-soon-panel {
+    padding: 26px 20px;
+  }
+}

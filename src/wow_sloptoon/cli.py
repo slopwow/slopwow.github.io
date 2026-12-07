@@ -185,9 +185,18 @@ def _persist_episode_metadata(
     return record
 
 
-def _check_script_quality_gate(script: EpisodeScript) -> dict[str, object]:
-    """Run `audit_script_quality` and surface warnings/errors before image generation."""
-    audit = audit_script_quality(script)
+def _check_script_quality_gate(
+    script: EpisodeScript,
+    *,
+    locale_code: str | None = None,
+) -> dict[str, object]:
+    """Run locale-aware `audit_global_script` (when `locale_code` set) or `audit_script_quality`."""
+    if locale_code:
+        from wow_sloptoon.global_culture import audit_global_script
+
+        audit = audit_global_script(script, locale_code=locale_code)
+    else:
+        audit = audit_script_quality(script)
     for warn in audit.get("warnings", []):
         print(f"  [SCRIPT WARN] {warn}", file=sys.stderr)
     if not audit.get("passed", False):
@@ -372,6 +381,58 @@ def _run_deploy_pages_script(settings: Settings) -> int:
     return int(proc.returncode)
 
 
+def cmd_scout_global(args: argparse.Namespace, settings: Settings) -> int:
+    from wow_sloptoon.global_scout import (
+        GlobalCommunityScout,
+        GlobalScoutReport,
+        load_posts_from_json,
+        rank_global_stories,
+    )
+
+    if args.from_json:
+        json_path = Path(args.from_json).expanduser().resolve()
+        if not json_path.exists():
+            print(f"[ERROR] JSON input not found: {json_path}", file=sys.stderr)
+            return 1
+        posts = load_posts_from_json(json_path)
+        ranked = rank_global_stories(posts, include_skipped=args.include_skipped)[: max(1, args.limit)]
+        report = GlobalScoutReport(candidates=ranked, scanned_sources=[str(json_path.name)])
+    else:
+        cultures = [c.strip() for c in args.cultures.split(",") if c.strip()] if args.cultures else None
+        source_ids = [s.strip() for s in args.sources.split(",") if s.strip()] if args.sources else None
+        scout = GlobalCommunityScout()
+        report = scout.scout_sources(
+            cultures=cultures,
+            source_ids=source_ids,
+            limit_total=args.limit,
+            enrich_top_per_source=0 if args.no_body else 5,
+            include_skipped=args.include_skipped,
+        )
+
+    if args.json:
+        print(json.dumps(report.model_dump(mode="json"), ensure_ascii=False, indent=2))
+        return 0
+
+    print(
+        f"Global WoW Story Scout: {len(report.candidates)} candidate(s) from "
+        f"{len(report.scanned_sources)} source(s)"
+        + (f" ({len(report.blocked_sources)} blocked/skipped)" if report.blocked_sources else "")
+    )
+    if report.blocked_sources:
+        for sid, reason in report.blocked_sources.items():
+            print(f"  [SKIP-BLOCKED] {sid}: {reason}")
+    for rank, cand in enumerate(report.candidates, start=1):
+        p = cand.post
+        ev = cand.evaluation
+        themes = ",".join(ev.universal_themes) or "-"
+        print(
+            f"  {rank:2d}. [{ev.verdict:9s} {ev.total_score:5.1f}] [{p.culture_code}] "
+            f"({p.community}) {p.title}"
+        )
+        print(f"      themes={themes} | likes={p.likes} replies={p.comments_count} | {p.url}")
+    return 0
+
+
 def cmd_scout(args: argparse.Namespace, settings: Settings) -> int:
     existing = {r.source_post_no for r in load_episode_records(settings.episodes_json)}
     scout = GalleryScout(gallery_id=settings.gallery_id)
@@ -413,7 +474,7 @@ def cmd_generate(args: argparse.Namespace, settings: Settings) -> int:
         script = EpisodeScript.model_validate_json(script_path.read_text(encoding="utf-8"))
         if args.episode_number is not None:
             script = script.model_copy(update={"episode_number": args.episode_number})
-        audit = _check_script_quality_gate(script)
+        audit = _check_script_quality_gate(script, locale_code=getattr(args, "locale", None))
         if args.dry_run:
             print(
                 f"[DRY-RUN] Loaded script from {script_path} "
@@ -685,6 +746,30 @@ def build_parser() -> argparse.ArgumentParser:
 
     subparsers = parser.add_subparsers(dest="command", required=True)
 
+    # scout-global
+    p_gscout = subparsers.add_parser(
+        "scout-global",
+        help="Scout and score cross-cultural WoW stories across EN/DE/FR/ES/ZH/KR public communities.",
+    )
+    p_gscout.add_argument(
+        "--cultures",
+        type=str,
+        default=None,
+        help="Comma-separated culture codes to scan (e.g. en,de,fr,es,zh,ko_reddit).",
+    )
+    p_gscout.add_argument(
+        "--sources",
+        type=str,
+        default=None,
+        help="Optional comma-separated source IDs (e.g. blizz_eu_de,ptt_wow_zh).",
+    )
+    p_gscout.add_argument("--limit", type=int, default=15, help="Maximum ranked candidates to return.")
+    p_gscout.add_argument("--no-body", action="store_true", help="Rank from list metadata without fetching topic bodies.")
+    p_gscout.add_argument("--include-skipped", action="store_true", help="Include SKIP-verdict posts in output.")
+    p_gscout.add_argument("--from-json", type=Path, default=None, help="Evaluate an offline JSON export or Reddit listing file.")
+    p_gscout.add_argument("--json", action="store_true", help="Output structured JSON report.")
+    p_gscout.set_defaults(func=cmd_scout_global)
+
     # scout
     p_scout = subparsers.add_parser(
         "scout",
@@ -706,6 +791,13 @@ def build_parser() -> argparse.ArgumentParser:
     target_group.add_argument("--auto", action="store_true", help="Automatically select the top unproduced recommend post.")
     target_group.add_argument("--from-script", type=Path, help="Render and compose from an existing script.json file.")
     p_gen.add_argument("--dry-run", action="store_true", help="Build/validate preview script without calling Gemini API or modifying data/episodes.json.")
+    p_gen.add_argument(
+        "--locale",
+        type=str,
+        default=None,
+        choices=["en", "de", "fr", "es", "zh", "ko_reddit"],
+        help="Audit `--from-script` against a global edition locale via `audit_global_script`.",
+    )
     p_gen.add_argument("--text-model", type=str, default=None, help=f"Override Gemini text model (default: {DEFAULT_TEXT_MODEL}).")
     p_gen.add_argument(
         "--model",

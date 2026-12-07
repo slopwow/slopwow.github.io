@@ -500,7 +500,7 @@ VISUAL_ANTI_HALLUCINATION_RULES: tuple[AntiHallucinationRule, ...] = (
         key="mail_armor",
         title="사슬 방어구 (Mail Armor = 링메일 갑옷)",
         korean_triggers=("사슬", "속박의 사슬", "허리띠", "갑옷", "쇠사슬"),
-        english_triggers=("chain", "mail", "waist belt", "belt", "hauberk", "binding"),
+        english_triggers=("chainmail", "chain mail", "mail armor", "mail-armor", "mail", "waist belt", "belt", "belts", "hauberk", "binding"),
         writer_note=(
             "와우 '사슬(Mail)' 장비(예: 속박의 사슬)는 중세 링메일 갑옷입니다. "
             "영문 `visual_prompt`에 'silver interlocking ring-mesh mail-armor belt/tunic'으로 묘사하세요."
@@ -511,7 +511,7 @@ VISUAL_ANTI_HALLUCINATION_RULES: tuple[AntiHallucinationRule, ...] = (
         key="fantasy_drinks",
         title="판타지 음료·물약 (코르크 유리병·나무잔)",
         korean_triggers=("멜론 주스", "주스", "물빵", "물약", "마나 물", "음료", "마나물약", "치유물약", "물 좀"),
-        english_triggers=("juice", "melon", "drink", "potion", "flask", "water", "beverage", "mug", "vial"),
+        english_triggers=("juice", "melon", "drink", "drinks", "potion", "potions", "flask", "flasks", "water", "beverage", "mug", "mugs", "vial", "vials"),
         writer_note=(
             "'상큼한 멜론 주스', 마나 물, 물약 등 모든 음료는 중세 판타지 코르크 마개 유리 물약병"
             "(corked glass flask) 또는 나무 머그잔(wooden tavern mug)으로 묘사하세요."
@@ -522,7 +522,7 @@ VISUAL_ANTI_HALLUCINATION_RULES: tuple[AntiHallucinationRule, ...] = (
         key="tank_shield",
         title="전탱·보기 탱커 방패 필수",
         korean_triggers=("전탱", "방전", "보기", "탱커", "탱킹", "방패", "보호 성기사", "방어 전사"),
-        english_triggers=("tank", "tanking", "protection", "shield", "kite shield", "tower shield", "bulwark"),
+        english_triggers=("tank", "tanks", "tanking", "protection", "shield", "shields", "kite shield", "tower shield", "bulwark"),
         writer_note=(
             "오크 전사(전탱/방전)나 언데드 성기사(보기)가 탱커 역할이면 반드시 한손 무기 + 튼튼한 방패를 착용하세요."
         ),
@@ -532,7 +532,7 @@ VISUAL_ANTI_HALLUCINATION_RULES: tuple[AntiHallucinationRule, ...] = (
         key="weapon_scale_clean_hands",
         title="한손 무기 크기 & Clean Hand Rule",
         korean_triggers=("한손", "단검", "장트라제", "상트라제", "필살의 비수", "필비", "비수", "한손검", "입찰", "전리품", "드랍"),
-        english_triggers=("one-handed", "1h", "dagger", "shortblade", "broadsword", "sword", "loot", "weapon", "blade"),
+        english_triggers=("one-handed", "1h", "dagger", "daggers", "shortblade", "broadsword", "sword", "swords", "loot", "weapon", "weapons", "blade", "blades"),
         writer_note=(
             "한손검·단검은 2.5등신 SD 한 손에 맞는 아담한 크기로 묘사하고, 전리품·주사위를 들 땐 기본 무기를 등·허리에 수납하세요."
         ),
@@ -542,7 +542,7 @@ VISUAL_ANTI_HALLUCINATION_RULES: tuple[AntiHallucinationRule, ...] = (
         key="loot_die",
         title="입찰 주사위 (점 눈금만)",
         korean_triggers=("주사위", "입찰", "차비", "굴림", "굴렸", "올굴림", "닌자"),
-        english_triggers=("dice", "die", "roll", "need roll", "greed roll", "cube"),
+        english_triggers=("dice", "die", "roll", "rolls", "rolled", "rolling", "need roll", "greed roll", "cube"),
         writer_note=(
             "주사위는 'chunky 6-sided white-and-gold cube with round dot pips only (no digits)'로 묘사하세요."
         ),
@@ -552,7 +552,7 @@ VISUAL_ANTI_HALLUCINATION_RULES: tuple[AntiHallucinationRule, ...] = (
         key="hearthstone",
         title="귀환석 (파란 소용돌이 룬석)",
         korean_triggers=("귀환석", "귀환", "무적귀환", "여관"),
-        english_triggers=("hearthstone", "teleport", "recall", "swirl"),
+        english_triggers=("hearthstone", "hearthstones", "teleport", "recall", "swirl"),
         writer_note=(
             "귀환석은 푸른 소용돌이 룬이 빛나는 매끄러운 타원형 돌로 묘사하고, 반드시 캐릭터 진영 마을만 사용하세요."
         ),
@@ -562,7 +562,7 @@ VISUAL_ANTI_HALLUCINATION_RULES: tuple[AntiHallucinationRule, ...] = (
         key="gold_pouch",
         title="골드 (가죽 주머니 + 금화)",
         korean_triggers=("골드", "분배금", "골팟", "수리비", "10골", "20골", "100골", "돈"),
-        english_triggers=("gold", "coin", "pouch", "purse", "money"),
+        english_triggers=("gold", "coin", "coins", "pouch", "pouches", "purse", "money"),
         writer_note="골드는 끈으로 묶은 갈색 가죽 주머니와 둥근 금화로 묘사하세요.",
         artist_note="Gold = tied brown leather pouch with round gold coins.",
     ),
@@ -570,7 +570,7 @@ VISUAL_ANTI_HALLUCINATION_RULES: tuple[AntiHallucinationRule, ...] = (
         key="sleeping_bag",
         title="침낭퀘 (중세 양모 침낭)",
         korean_triggers=("침낭", "침낭퀘", "야영", "휴식"),
-        english_triggers=("sleeping bag", "bedroll", "camping", "camp"),
+        english_triggers=("sleeping bag", "bedroll", "camping", "camp", "campsite"),
         writer_note="침낭은 가죽 끈이 달린 따뜻한 베이지·갈색 중세 누빔 양모 침낭으로 묘사하세요.",
         artist_note="Sleeping bag = warm quilted medieval wool bedroll with leather straps.",
     ),
@@ -578,7 +578,7 @@ VISUAL_ANTI_HALLUCINATION_RULES: tuple[AntiHallucinationRule, ...] = (
         key="wow_forever_tooltips",
         title="와우 포에버 커스텀 아이템 툴팁 우선 원칙",
         korean_triggers=("툴팁", "모드레쉬", "속박의 사슬", "두목의 고리", "주문력", "치유량", "옵션", "스탯"),
-        english_triggers=("tooltip", "custom", "mordresh", "stats"),
+        english_triggers=("tooltip", "tooltips", "custom", "mordresh", "stats"),
         writer_note="원글 본문·스샷에 나온 포에버 실스탯을 바닐라 DB보다 최우선으로 반영하세요.",
         artist_note="No painted UI tooltip boxes inside raw art.",
     ),
@@ -605,8 +605,25 @@ MODERN_SLANG_FORBIDDEN: tuple[tuple[str, str, str], ...] = (
 # 7. Dynamic Guidance Builders for `writer.py` & `artist.py`
 # ---------------------------------------------------------------------------
 
+_ASCII_TRIGGER_RE = re.compile(r"^[a-z0-9 _'-]+$")
+
+
+def matches_lore_keyword(text_lower: str, keyword: str) -> bool:
+    """Match a Korean/CJK trigger by substring and an ASCII trigger by ASCII word boundaries.
+
+    Prevents false positives such as 'roll' inside 'troll', 'die' inside 'hoodie',
+    'water' inside 'underwater', 'gold' inside 'golden', or 'camp' inside 'campaign'.
+    """
+    kw = keyword.lower().strip()
+    if not kw:
+        return False
+    if _ASCII_TRIGGER_RE.fullmatch(kw):
+        return bool(re.search(rf"(?<![a-z0-9_]){re.escape(kw)}(?![a-z0-9_])", text_lower))
+    return kw in text_lower
+
+
 def _contains_any(text_lower: str, keywords: Iterable[str]) -> bool:
-    return any(kw.lower() in text_lower for kw in keywords)
+    return any(matches_lore_keyword(text_lower, kw) for kw in keywords)
 
 
 def detect_mentioned_dungeons(context_text: str) -> list[DungeonInfo]:

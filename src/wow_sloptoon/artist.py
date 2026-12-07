@@ -24,6 +24,7 @@ from wow_sloptoon.cast import (
     build_character_anchors_block,
     get_companion_turnaround_paths,
     get_turnaround_paths,
+    resolve_cast_member,
 )
 from wow_sloptoon.config import (
     DEFAULT_IMAGE_MODEL,
@@ -33,7 +34,75 @@ from wow_sloptoon.config import (
     require_paid_api_opt_in,
 )
 from wow_sloptoon.models import ComicCut, EpisodeScript
-from wow_sloptoon.wow_lore import build_cut_visual_lore_hints
+from wow_sloptoon.wow_lore import (
+    VISUAL_ANTI_HALLUCINATION_RULES,
+    build_cut_visual_lore_hints,
+    matches_lore_keyword,
+)
+
+
+_LEAN_CAST_GUARDRAILS: dict[str, str] = {
+    "dwarf_hunter": "smooth beardless girl chin (zero beard)",
+    "gnome_rogue": "bare twin pigtails (no hairpins)",
+    "human_warlock": "no imp",
+    "nightelf_priest": "no halo/wings",
+}
+
+
+_LEAN_CAST_NAMES: dict[str, str] = {
+    "nightelf_priest": "Night Elf Priest",
+}
+
+
+def _build_lean_cast_line(characters: list[str]) -> str:
+    """Short Ref-2-first cast summary: lets visual Ref 2 carry outfits while preserving key invariants."""
+    parts: list[str] = []
+    seen: set[str] = set()
+    for raw in characters:
+        member = resolve_cast_member(raw)
+        if member is None:
+            if raw.strip() and raw.strip() not in seen:
+                seen.add(raw.strip())
+                parts.append(raw.strip())
+            continue
+        if member.id in seen:
+            continue
+        seen.add(member.id)
+        label = _LEAN_CAST_NAMES.get(member.id, member.id.replace("_", " ").title())
+        notes: list[str] = []
+        if member.id in _LEAN_CAST_GUARDRAILS:
+            notes.append(_LEAN_CAST_GUARDRAILS[member.id])
+        if member.companion_id == "hunter_bear":
+            notes.append("+ Baby Bear (green scarf)")
+        elif member.companion_id == "warlock_voidwalker":
+            notes.append("+ floating purple Voidwalker (legless/mouthless)")
+        parts.append(f"{label} ({'; '.join(notes)})" if notes else label)
+    return "CAST: " + ", ".join(parts) if parts else ""
+
+
+def _build_targeted_prop_hint(visual_prompt: str, characters: list[str]) -> str:
+    """Emit concise WoW prop clarity notes ONLY when tricky props appear in this cut."""
+    combined = f"{visual_prompt or ''} {' '.join(characters)}".lower()
+    notes: list[str] = []
+    for rule in VISUAL_ANTI_HALLUCINATION_RULES:
+        if rule.key == "wow_forever_tooltips":
+            continue
+        if any(matches_lore_keyword(combined, k) for k in rule.korean_triggers) or any(
+            matches_lore_keyword(combined, k) for k in rule.english_triggers
+        ):
+            notes.append(rule.artist_note)
+            if len(notes) >= 3:
+                break
+    return ("PROPS: " + " ".join(notes)) if notes else ""
+
+
+def _tooltip_clearance_note(cut: ComicCut) -> str:
+    if not cut.item_tooltip:
+        return ""
+    corner = (cut.item_tooltip.preferred_corner or "auto").strip()
+    if corner and corner != "auto":
+        return f" Keep {corner.replace('_', '-')} corner open #FFFFFF for tooltip."
+    return " Keep one open corner pure #FFFFFF for tooltip."
 
 
 def _guess_mime_type(path: Path) -> str:
@@ -92,36 +161,32 @@ def build_cut_image_prompt(
         )
     refs_block = "\n".join(ref_lines)
 
+    tooltip_note = _tooltip_clearance_note(cut)
     if cut.wordless:
         framing_note = (
             "FRAME: Solo silent big bust-up/close-up filling 75-85% canvas height with exaggerated gag face "
-            "on pure #FFFFFF (no bubble space needed)."
+            "on pure #FFFFFF (instant silent comedic impact; no bubble space needed)."
         )
     elif cut.layout_slot == "top":
         framing_note = (
-            "FRAME (4:3 top): Top 30% pure #FFFFFF open for bubble; lower 70% large 2-to-2.5 head SD "
-            f"cast (58-68% height). Speaker: {cut.tail_target}."
+            "FRAME (4:3 top): Match the beat's natural camera scale (wide gag, waist-up, OTS, or action full-body — "
+            f"never stiff standing poses). Keep top 30% pure #FFFFFF open for bubble; speaker: {cut.tail_target}.{tooltip_note}"
         )
     else:
-        tooltip_note = (
-            f" Keep {cut.item_tooltip.preferred_corner.replace('_', '-')} corner clear pure #FFFFFF for tooltip."
-            if cut.item_tooltip
-            else ""
-        )
         framing_note = (
-            "FRAME (16:9): Large 2-to-2.5 head SD cast (62-75% height) with pure #FFFFFF bubble space "
-            f"at top or opposite side. Speaker: {cut.tail_target}.{tooltip_note}"
+            "FRAME (16:9): Match the beat's natural camera scale (wide gag, waist-up, OTS, or action full-body — "
+            f"never stiff standing poses) with clean pure #FFFFFF bubble space near {cut.tail_target}.{tooltip_note}"
         )
 
     return (
-        "Draw 1 Korean anime gag comic cut in cute plump 2-to-2.5 head SD chibi style (Ref 1).\n"
+        "Draw 1 Korean anime gag comic cut in cute plump 2-to-2.5 head SD chibi style (Ref 1) that tells the joke visually at a glance.\n"
         f"REFS:\n{refs_block}\n"
         f"{anchors}\n"
         f"SCENE (#{cut.cut_index}): {cut.visual_prompt.strip()}\n"
         f"{framing_note}\n"
         f"{lore_hints}\n"
         "RULES: All extras, mobs, bosses, NPCs, mounts, animals, or bodies MUST match cute 2-to-2.5 head SD style. "
-        "Pure #FFFFFF bg (optional tiny floor oval/prop under feet; clean margins, no borders). "
+        "Pure #FFFFFF bg (compact props/ground touch only; clean margins, no panel borders). "
         "Zero text, letters, digits, speech bubbles, SFX, watermarks."
     )
 
@@ -135,10 +200,10 @@ def build_builtin_cut_brief(
     settings: Settings | None = None,
     filename_prefix: str | None = None,
 ) -> tuple[str, list[Path]]:
-    """Build a natural, positive-first 3-Ref brief for zero-cost built-in `image-generator` subagents.
+    """Build a lean, visual-storytelling-first 3-Ref brief for zero-cost built-in `image-generator` subagents.
 
-    Two-Stage Dual-Master 3-Ref Lock:
-    - Ref 1: `assets/style_master_ep077.jpg` (fallback `diorama_style_ref.jpg`) — primary line/cel/face charm
+    Two-Stage Dual-Master 3-Ref Lock (lets visual refs carry style & outfits so the prompt focuses on acting):
+    - Ref 1: `assets/style_master_ep077.jpg` (fallback `diorama_style_ref.jpg`) — thin ink, 2-tier cel, lively SD faces
     - Ref 2: workspace-staged combo board (`data/raw_cuts/_new_refs/ref2/...`) — active cast + pets
     - Ref 3: `assets/style_master_ep025.jpg` (Stage 1 `cut_01`) OR approved `cut_01` anchor (Stage 2 `cut_02..N`)
     """
@@ -146,52 +211,54 @@ def build_builtin_cut_brief(
     ref1 = cfg.style_master_path if cfg.style_master_path.exists() else cfg.style_ref_path
     if episode_anchor_path is not None and episode_anchor_path.exists():
         ref3 = episode_anchor_path
-        ref3_note = (
-            "EPISODE CONTINUITY ANCHOR — keep identical thin ink line weight, 2-tier cel palette, "
-            "and character proportions from cut_01."
-        )
+        ref3_note = "EPISODE CONTINUITY ANCHOR — keep the same line weight, cel palette, and proportions as cut_01."
     else:
         ref3 = cfg.style_companion_path if cfg.style_companion_path.exists() else cfg.style_ref_path
         ref3_note = (
-            "COMPANION FULL-BODY STYLE & WHITE-MARGIN ANCHOR ONLY — match clean pure #FFFFFF margins, "
-            "cute 2.5-head proportions, and compact floor oval (do not copy character or speech bubble)."
+            "WHITE-MARGIN & SD PROPORTION ANCHOR ONLY — match clean pure #FFFFFF margins and 2.5-head charm "
+            "(do not copy character, pose, or bubble)."
         )
 
     aspect_ratio = cut.aspect_ratio if cut.aspect_ratio in ("4:3", "16:9") else (
         "4:3" if cut.layout_slot == "top" else "16:9"
     )
     prefix = filename_prefix or f"{episode_id}_cut_{cut.cut_index:02d}_v2"
-    anchors = build_character_anchors_block(cut.characters)
-    lore_hints = build_cut_visual_lore_hints(cut.visual_prompt, cut.characters)
+    cast_line = _build_lean_cast_line(cut.characters)
+    prop_hint = _build_targeted_prop_hint(cut.visual_prompt, cut.characters)
 
+    tip = _tooltip_clearance_note(cut)
     if cut.wordless:
-        framing = "Solo silent big bust-up close-up (75-85% height) centered on pure #FFFFFF margins."
+        framing = "Silent big bust-up close-up (~78% height) on pure #FFFFFF."
     elif cut.layout_slot == "top":
-        framing = f"Full-body (62-66% height), top 30% pure #FFFFFF clear for bubble. Speaker: {cut.tail_target}."
-    else:
-        tip = (
-            f" Leave {cut.item_tooltip.preferred_corner.replace('_', '-')} corner open pure #FFFFFF for tooltip."
-            if cut.item_tooltip
-            else ""
+        framing = (
+            "Use the beat's natural shot scale (wide gag, waist-up, OTS, or action full-body — NEVER copy Ref 2's standing pose); "
+            f"top ~30% open #FFFFFF for bubble ({cut.tail_target}).{tip}"
         )
-        framing = f"Full-body (62-66% height) inside generous pure #FFFFFF margins.{tip} Speaker: {cut.tail_target}."
+    else:
+        framing = (
+            "Use the beat's natural shot scale (wide gag, waist-up, OTS, or action full-body — NEVER copy Ref 2's standing pose) "
+            f"with #FFFFFF bubble room near {cut.tail_target}.{tip}"
+        )
 
-    brief = (
-        f"Generate ONCE only (do not run v2/v3 refinement loops). "
-        f"Save filename prefix: {prefix}. Aspect ratio: {aspect_ratio}.\n"
-        f"Attach these 3 reference images via ImagePaths:\n"
-        f"1) {ref1} (STYLE MASTER ONLY — cute plump 2-to-2.5 head Korean anime SD chibi, thin crisp ink, "
-        f"clean 2-tier cel shading, simple cute anime dot nose, warm soft blush, lively gag faces; do not copy Ref 1's character)\n"
-        f"2) {ref2_combo_path} (EXACT CAST & PET DESIGNS — match outfits, hair, eye colors, and companions naturally)\n"
-        f"3) {ref3} ({ref3_note})\n\n"
-        f"{anchors}\n"
-        f"SCENE (#{cut.cut_index}): {cut.visual_prompt.strip()}\n"
-        f"FRAMING: {framing}\n"
-        f"{lore_hints}\n"
-        "Pure #FFFFFF background (compact floor ovals under boots only; no borders, no text, no letters, no digits, no speech bubbles). "
-        "All NPCs/mobs match the same cute 2-to-2.5 head SD style. Reply ONLY with the saved file path."
+    lines = [
+        f"Generate ONCE only. Prefix: {prefix}. Ratio: {aspect_ratio}.",
+        "ImagePaths (3 refs):",
+        f"1) {ref1} (STYLE ONLY — 2-to-2.5 head cute plump Korean SD chibi, thin ink, 2-tier cel, dot nose, expressive gag faces; don't copy character)",
+        f"2) {ref2_combo_path} (OUTFITS/PETS ONLY — match looks naturally, draw fresh dynamic acting)",
+        f"3) {ref3} ({ref3_note})",
+        "",
+    ]
+    if cast_line:
+        lines.append(cast_line)
+    lines.append(f"SCENE (#{cut.cut_index}): {cut.visual_prompt.strip()}")
+    lines.append(f"FRAMING: {framing}")
+    if prop_hint:
+        lines.append(prop_hint)
+    lines.append(
+        "Pure #FFFFFF bg (compact scene props only; no borders, text, letters, digits, or bubbles). "
+        "Match all NPCs/mobs to 2-to-2.5 head SD. Reply ONLY with saved file path."
     )
-    return brief, [ref1, ref2_combo_path, ref3]
+    return "\n".join(lines), [ref1, ref2_combo_path, ref3]
 
 
 def _extract_image_bytes(interaction: Any) -> bytes:
