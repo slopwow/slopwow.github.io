@@ -412,7 +412,7 @@ GLOBAL_LOCALES: dict[str, GlobalLocaleConfig] = {
         route_dir="de",
         data_dir_name="de",
         ep_prefix="de",
-        site_name="SlopWowToon DE",
+        site_name="SlopWowToon",
         site_tagline="Originale Sechs-Panel-MMO-Comics auf Deutsch",
         site_description=(
             "Sechs-Panel-Fantasy-MMO-Comics auf Deutsch mit neun Chibi-Abenteurerinnen "
@@ -517,7 +517,7 @@ GLOBAL_LOCALES: dict[str, GlobalLocaleConfig] = {
         route_dir="fr",
         data_dir_name="fr",
         ep_prefix="fr",
-        site_name="SlopWowToon FR",
+        site_name="SlopWowToon",
         site_tagline="BD humoristiques MMO originales en six cases",
         site_description=(
             "BD humoristiques fantasy MMO en six cases avec neuf aventurières chibi "
@@ -622,7 +622,7 @@ GLOBAL_LOCALES: dict[str, GlobalLocaleConfig] = {
         route_dir="es",
         data_dir_name="es",
         ep_prefix="es",
-        site_name="SlopWowToon ES",
+        site_name="SlopWowToon",
         site_tagline="Tiras cómicas MMO originales de seis viñetas",
         site_description=(
             "Tiras cómicas originales de fantasía MMO en seis viñetas con nueve aventureras chibi "
@@ -727,7 +727,7 @@ GLOBAL_LOCALES: dict[str, GlobalLocaleConfig] = {
         route_dir="zh",
         data_dir_name="zh",
         ep_prefix="zh",
-        site_name="SlopWowToon 繁中版",
+        site_name="SlopWowToon",
         site_tagline="艾澤拉斯六格原創魔獸喜劇漫畫",
         site_description=(
             "九位二頭身 Q 版冒險者與兩隻超萌寵物的經典魔獸六格喜劇漫畫。"
@@ -831,8 +831,8 @@ GLOBAL_LOCALES: dict[str, GlobalLocaleConfig] = {
         route_dir="reddit",
         data_dir_name="reddit_kr",
         ep_prefix="rd",
-        site_name="레딧 와우 슬롭툰",
-        site_tagline="북미·유럽 레딧 와우 실화 6컷 역수출관",
+        site_name="SlopWowToon",
+        site_tagline="글로벌 와우 실화 6컷 역수출관",
         site_description=(
             "북미·유럽 레딧(r/classicwow, r/wowhardcore) 실화를 2~2.5등신 SD 고정 9인 캐스트로 "
             "제작해 6개국어로 동시 발행하는 역수출 웹툰 아카이브입니다."
@@ -2398,7 +2398,7 @@ def generate_locale_x_branding(
 
     use_cjk = loc.html_lang == "ko" or loc.html_lang.startswith("zh")
     f_mono_sm = _load_editorial_font(15, style="mono")
-    f_wordmark = load_font(48 if loc.html_lang.startswith("zh") else 54, weight="Black", lang=loc.code) if use_cjk else _load_editorial_font(56, style="black")
+    f_wordmark = _load_editorial_font(62, style="black")
     f_sub = load_font(20, weight="Medium", lang=loc.code) if use_cjk else _load_editorial_font(20, style="regular")
     f_meta_b = _load_editorial_font(18, style="bold")
     f_meta_url = _load_editorial_font(17, style="mono")
@@ -2408,10 +2408,7 @@ def generate_locale_x_branding(
     d = ImageDraw.Draw(hdr)
     lx = 56
     d.text((lx, 56), loc.header_kicker, font=f_mono_sm, fill=EDITORIAL_MUTED)
-    if use_cjk:
-        d.text((lx, 90), loc.site_name, font=f_wordmark, fill=EDITORIAL_INK)
-    else:
-        _draw_tracked_text(d, (lx - 2, 92), loc.site_name, f_wordmark, EDITORIAL_INK, tracking=-2.0)
+    _draw_tracked_text(d, (lx - 2, 88), loc.site_name, f_wordmark, EDITORIAL_INK, tracking=-2.2)
     d.line([(lx, 178), (lx + 72, 178)], fill=EDITORIAL_INK, width=3)
     d.text((lx, 200), loc.header_line1, font=f_sub, fill=EDITORIAL_INK)
     d.text((lx, 234), loc.header_line2, font=f_sub, fill=EDITORIAL_MUTED)
@@ -2439,10 +2436,7 @@ def generate_locale_x_branding(
     od = ImageDraw.Draw(og)
     olx = 56
     od.text((olx, 82), loc.header_kicker, font=f_mono_sm, fill=EDITORIAL_MUTED)
-    if use_cjk:
-        od.text((olx, 120), loc.site_name, font=f_wordmark, fill=EDITORIAL_INK)
-    else:
-        _draw_tracked_text(od, (olx - 2, 120), loc.site_name, f_wordmark, EDITORIAL_INK, tracking=-2.0)
+    _draw_tracked_text(od, (olx - 2, 118), loc.site_name, f_wordmark, EDITORIAL_INK, tracking=-2.2)
     od.line([(olx, 210), (olx + 72, 210)], fill=EDITORIAL_INK, width=3)
     od.text((olx, 238), loc.header_line1, font=f_sub, fill=EDITORIAL_INK)
     od.text((olx, 274), loc.header_line2, font=f_sub, fill=EDITORIAL_MUTED)
@@ -2533,7 +2527,7 @@ def build_locale_x_launch_kit(
         cx = 450.0
         draw_4x_rect_border(cta_card, (36, 36, 864, 1284), stroke_px=3.0, color=EDITORIAL_INK)
         f_mono = _load_editorial_font(18, style="mono")
-        f_logo = load_font(52 if loc.html_lang.startswith("zh") else 58, weight="Black", lang=loc.code) if use_cjk else _load_editorial_font(60, style="black")
+        f_logo = _load_editorial_font(66, style="black")
         f_sub = load_font(22, weight="Medium", lang=loc.code) if use_cjk else _load_editorial_font(22, style="regular")
         f_cta = load_font(24, weight="Bold", lang=loc.code) if use_cjk else _load_editorial_font(25, style="bold")
         f_url = _load_editorial_font(23, style="mono")
@@ -2550,12 +2544,8 @@ def build_locale_x_launch_kit(
             bottom_anchor=(ep.episode_number % 2 == 1),
             border_px=3.0,
         )
-        if use_cjk:
-            lw = float(d.textlength(loc.site_name, font=f_logo))
-            d.text((round(cx - lw / 2), 704), loc.site_name, font=f_logo, fill=EDITORIAL_INK)
-        else:
-            lw = sum(float(d.textlength(ch, font=f_logo)) for ch in loc.site_name) - 2.0 * (len(loc.site_name) - 1)
-            _draw_tracked_text(d, (cx - lw / 2, 704), loc.site_name, f_logo, EDITORIAL_INK, tracking=-2.0)
+        lw = sum(float(d.textlength(ch, font=f_logo)) for ch in loc.site_name) - 2.2 * (len(loc.site_name) - 1)
+        _draw_tracked_text(d, (cx - lw / 2, 704), loc.site_name, f_logo, EDITORIAL_INK, tracking=-2.2)
 
         d.line([(cx - 48, 804), (cx + 48, 804)], fill=EDITORIAL_INK, width=3)
         sub_txt = loc.ui.get("cta_card_sub", loc.site_tagline)

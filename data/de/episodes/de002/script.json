@@ -1,0 +1,119 @@
+{
+  "episode_number": 2,
+  "source_post_no": "en014",
+  "source_title": "Mit Level 52 ertrunken (als Hexenmeisterin)",
+  "source_url": "",
+  "subtitle": "Eine Hardcore-Hexenmeisterin überlebt 52 Level und vergisst genau einen Zauber im Zauberbuch.",
+  "cuts": [
+    {
+      "cut_index": 1,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "인간 흑마법사"
+      ],
+      "speaker": "인간 흑마법사",
+      "dialogue": "Level 52 Hardcore, null Tode!\nNur noch diese Unterwassertruhe!",
+      "wordless": false,
+      "visual_prompt": "Heroic low-angle full-body shoreline shot on a tiny sandy pebble oval well inside generous pure #FFFFFF margins. Centered slightly left, overly confident Human Warlock (dark purple hood UP, black twin pigtails with purple highlights, bright violet eyes, purple gothic robe) pumps one fist excitedly while hugging her spellbook under her other arm, grinning boldly beside a small shimmering blue puddle edge. Right beside her, her round squishy floating purple Voidwalker companion (starry belly, glowing golden eyes, gold bracers, no mouth/legs) cheers happily waving both stubby arms.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 2,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "인간 흑마법사"
+      ],
+      "speaker": "인간 흑마법사",
+      "dialogue": "Oh, ein grüner Drop! Moment,\nnur noch eine Sekunde looten...",
+      "wordless": false,
+      "visual_prompt": "Dynamic underwater-feel comedic full-body shot placed left-to-center inside generous pure #FFFFFF margins leaving the entire top-right corner completely open pure #FFFFFF for the tooltip card (NO full-frame blue background—just cute translucent pastel-aqua water bubbles and a tiny sandy seabed oval under the chest). Human Warlock crouches eagerly prying open a wooden sunken treasure chest with sparkling eyes while her cheeks are puffed out holding her breath turning faintly blue, tiny air bubbles rising above her hood. Right beside her, her panicked round purple Voidwalker companion (starry belly, gold bracers) frantically tugs her purple cloak pointing upward toward the surface.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "Unendlicher Atem",
+        "wowhead_item_id": null,
+        "quality": "common",
+        "slot_left": "Hexenmeister-Zauber",
+        "slot_right": "Gebrechen",
+        "lines": [
+          "Sofort · 10 Min. Dauer",
+          "Ermöglicht Atmen unter Wasser"
+        ],
+        "equip_effects": [
+          "Status: Mit Level 16 gelernt. Liegt in keiner Aktionsleiste."
+        ],
+        "icon_name": "spell_shadow_demonbreath",
+        "preferred_corner": "top_right",
+        "target_width": 288
+      }
+    },
+    {
+      "cut_index": 3,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "드워프 사냥꾼",
+        "인간 흑마법사"
+      ],
+      "speaker": "드워프 사냥꾼",
+      "dialogue": "MOMENT... die Level-52-Hexerin\nist im Hardcore ERTRUNKEN?!",
+      "wordless": false,
+      "visual_prompt": "Three-quarter comedic full-body beach shot on tiny sand ovals inside pure #FFFFFF margins. On the left, smooth-chinned beardless Dwarf Hunter (green fur-trimmed hood, ginger braided pigtails, amber eyes, blunderbuss rifle stowed neatly on her back) holds up a blank cream parchment alert scroll in both hands with jaw dropped wide open in disbelief while her round brown Baby Bear wearing a green scarf stands beside her boots blinking in shock. On the right, soggy drenched Human Warlock stands dripping tiny water droplets with a strand of green seaweed flopped across her purple hood and empty dizzy eyes, her Voidwalker hovering sheepishly beside her holding a small white towel.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 4,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "인간 흑마법사"
+      ],
+      "speaker": null,
+      "dialogue": null,
+      "wordless": true,
+      "visual_prompt": "SINGLE SOLO CHARACTER big bust-up extreme close-up filling 80 percent of frame height centered on pure #FFFFFF margins (no companion pet). Soggy humiliated Human Warlock (dark purple hood UP with one tiny drooping green seaweed leaf, black twin pigtails with purple tips, huge hollow blank shocked violet anime eyes, quivering mouth) holds her open purple spellbook up right in front of her face glowing with a tiny bright blue water-bubble icon (ZERO text/letters) as a tiny translucent chibi ghost soul drifts out from the top of her head with compact vertical gloom lines tightly framing only her hood.",
+      "tail_target": "center",
+      "bubble_side": null,
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 5,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "드워프 사냥꾼",
+        "인간 흑마법사"
+      ],
+      "speaker": "드워프 사냥꾼",
+      "dialogue": "Du bist HEXENMEISTERIN! Du hast\nUnendlicher Atem im Zauberbuch!",
+      "wordless": false,
+      "visual_prompt": "Side-profile exasperated full-body comedy shot on tiny sand ovals inside generous pure #FFFFFF margins. On the left, smooth-chinned beardless Dwarf Hunter (blunderbuss rifle stowed on back) leans forward pointing incredulously with one open hand while her round brown Baby Bear wearing a green scarf mimics her facepalming beside her boots. On the right, deeply mortified soggy Human Warlock curls her shoulders shrinking slightly with flushed embarrassed cheeks and watery eyes while her floating purple Voidwalker awkwardly looks away whistling.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 6,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "인간 흑마법사",
+        "드워프 사냥꾼"
+      ],
+      "speaker": "인간 흑마법사",
+      "dialogue": "Lag nicht in der Aktionsleiste, okay?!\nKlappe zu, we go agane...",
+      "wordless": false,
+      "visual_prompt": "High-angle comic finale full-body shot on tiny dirt ovals inside generous pure #FFFFFF margins. On the left, pouting Human Warlock trudges stubbornly forward hugging a tiny humble level-1 tattered starter cloth tunic and a plain wooden novice wand with grumpy flushed cheeks and tiny comic anger puffs, while her round purple Voidwalker hovers loyally beside her patting her purple hood gently. On the right, smooth-chinned beardless Dwarf Hunter and her green-scarf Baby Bear wave a sympathetic cheeky farewell behind her.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    }
+  ]
+}

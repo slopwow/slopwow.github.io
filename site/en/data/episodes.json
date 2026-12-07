@@ -484,5 +484,161 @@
     ],
     "x_hook": "Veteran tank giving a wholesome pep talk to a nervous sprout tank... then casually obliterating every DPS standing in earshot.",
     "canonical_url": "https://slopwow.github.io/en/episodes/en012.html"
+  },
+  {
+    "episode_id": "en013",
+    "episode_number": 13,
+    "story_key": "reddit_wall_skip",
+    "subreddit": "r/classicwow",
+    "title": "Turn Around, I Can't Jump If You Watch",
+    "subtitle": "A proud Orc tank halts the whole dungeon group before a tiny wall skip for a deeply relatable reason.",
+    "created_at": "2026-12-07T08:00:00Z",
+    "date_short": "2026-12-07",
+    "cut_count": 6,
+    "cast_used": [
+      "Orc Warrior",
+      "Night Elf Priest",
+      "Gnome Rogue"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "Orc Warrior",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Night Elf Priest",
+        "color": "#7E57C2"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "Gnome Rogue",
+        "color": "#FFC107"
+      }
+    ],
+    "full_image": "assets/episodes/en013/episode_full.jpg?v=1572c1d0",
+    "thumb_image": "assets/episodes/en013/thumb.jpg?v=c9cc612c",
+    "page_images": [
+      "assets/episodes/en013/page_1.png?v=a8673bbb",
+      "assets/episodes/en013/page_2.png?v=631e4cab",
+      "assets/episodes/en013/page_3.png?v=aaaedefe"
+    ],
+    "x_hook": "Tank before a dungeon skip: 'Everyone turn around. I literally cannot make this jump if people are watching.' *20 seconds of awkward hopping noises* 'Okay, you can look now.'",
+    "canonical_url": "https://slopwow.github.io/en/episodes/en013.html"
+  },
+  {
+    "episode_id": "en014",
+    "episode_number": 14,
+    "story_key": "reddit_warlock_drown",
+    "subreddit": "r/wowhardcore",
+    "title": "Drowned at Level 52 (As a Warlock)",
+    "subtitle": "A Hardcore Warlock conquers fifty-two levels of Azeroth only to forget one spell in her spellbook.",
+    "created_at": "2026-12-07T08:20:00Z",
+    "date_short": "2026-12-07",
+    "cut_count": 6,
+    "cast_used": [
+      "Human Warlock",
+      "Dwarf Hunter"
+    ],
+    "cast_chips": [
+      {
+        "id": "human_warlock",
+        "name": "Human Warlock",
+        "color": "#6A1B9A"
+      },
+      {
+        "id": "dwarf_hunter",
+        "name": "Dwarf Hunter",
+        "color": "#2E7D32"
+      }
+    ],
+    "full_image": "assets/episodes/en014/episode_full.jpg?v=50dbf322",
+    "thumb_image": "assets/episodes/en014/thumb.jpg?v=807d37a4",
+    "page_images": [
+      "assets/episodes/en014/page_1.png?v=7ff5fa86",
+      "assets/episodes/en014/page_2.png?v=a00f25c7",
+      "assets/episodes/en014/page_3.png?v=7181208e"
+    ],
+    "x_hook": "Survived 52 levels of WoW Hardcore. Beat dungeons, elites, and world bosses. Died by drowning—while playing a Warlock with Unending Breath sitting in her spellbook. We go agane.",
+    "canonical_url": "https://slopwow.github.io/en/episodes/en014.html"
+  },
+  {
+    "episode_id": "en015",
+    "episode_number": 15,
+    "story_key": "reddit_uc_elevator",
+    "subreddit": "r/wowhardcore",
+    "title": "The Undercity Elevator Boss",
+    "subtitle": "A cocky Troll Shaman mocks Hardcore elevator victims—right before stepping onto the ledge for a screenshot.",
+    "created_at": "2026-12-07T08:40:00Z",
+    "date_short": "2026-12-07",
+    "cut_count": 6,
+    "cast_used": [
+      "Troll Shaman",
+      "Undead Paladin",
+      "Orc Warrior"
+    ],
+    "cast_chips": [
+      {
+        "id": "troll_shaman",
+        "name": "Troll Shaman",
+        "color": "#00ACC1"
+      },
+      {
+        "id": "undead_paladin",
+        "name": "Undead Paladin",
+        "color": "#9E9E9E"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "Orc Warrior",
+        "color": "#4CAF50"
+      }
+    ],
+    "full_image": "assets/episodes/en015/episode_full.jpg?v=af9511e7",
+    "thumb_image": "assets/episodes/en015/thumb.jpg?v=c258ab23",
+    "page_images": [
+      "assets/episodes/en015/page_1.png?v=c1abdfd1",
+      "assets/episodes/en015/page_2.png?v=0aa8a6d4",
+      "assets/episodes/en015/page_3.png?v=75899544"
+    ],
+    "x_hook": "Mocked people dying to the Undercity Elevator Boss. Stepped onto the ledge to screenshot a corpse for guild chat. Clipped the closing door and plummeted. 'Did it hurt?' '...Just my soul.'",
+    "canonical_url": "https://slopwow.github.io/en/episodes/en015.html"
+  },
+  {
+    "episode_id": "en016",
+    "episode_number": 16,
+    "story_key": "de_roll_need_everything",
+    "subreddit": "Blizzard EU-DE Forums",
+    "title": "Every Weapon Is a Hunter Weapon",
+    "subtitle": "A polite Hunter swears she only rolls Need on real upgrades—until a +22 Healing staff drops.",
+    "created_at": "2026-12-07T11:00:00Z",
+    "date_short": "2026-12-07",
+    "cut_count": 6,
+    "cast_used": [
+      "Dwarf Hunter",
+      "Night Elf Priest"
+    ],
+    "cast_chips": [
+      {
+        "id": "dwarf_hunter",
+        "name": "Dwarf Hunter",
+        "color": "#2E7D32"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Night Elf Priest",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/en016/episode_full.jpg?v=7b084aef",
+    "thumb_image": "assets/episodes/en016/thumb.jpg?v=20235017",
+    "page_images": [
+      "assets/episodes/en016/page_1.png?v=940d6aba",
+      "assets/episodes/en016/page_2.png?v=cd129432",
+      "assets/episodes/en016/page_3.png?v=c625d99f"
+    ],
+    "x_hook": "Hunter before boss: 'I only roll Need on real Hunter upgrades.' *+22 Healing staff drops* Hunter rolls 99 Need: 'Best-in-slot for my Mend Pet set!'",
+    "canonical_url": "https://slopwow.github.io/en/episodes/en016.html"
   }
 ]

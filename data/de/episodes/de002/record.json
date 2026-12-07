@@ -1,0 +1,22 @@
+{
+  "episode_id": "de002",
+  "episode_number": 2,
+  "story_key": "reddit_warlock_drown",
+  "subreddit": "r/wowhardcore",
+  "title": "Mit Level 52 ertrunken (als Hexenmeisterin)",
+  "subtitle": "Eine Hardcore-Hexenmeisterin überlebt 52 Level und vergisst genau einen Zauber im Zauberbuch.",
+  "created_at": "2026-12-07T08:20:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Menschen-Hexenmeisterin",
+    "Zwergen-Jägerin"
+  ],
+  "full_image_rel": "data/de/episodes/de002/episode_full.jpg",
+  "thumb_image_rel": "data/de/episodes/de002/thumb.jpg",
+  "page_images_rel": [
+    "data/de/episodes/de002/page_1.jpg",
+    "data/de/episodes/de002/page_2.jpg",
+    "data/de/episodes/de002/page_3.jpg"
+  ],
+  "x_hook": "52 Level WoW Hardcore überlebt. Dungeons und Elites besiegt. Am Ende ertrunken — als Hexenmeisterin mit 'Unendlicher Atem' im Zauberbuch. We go agane."
+}

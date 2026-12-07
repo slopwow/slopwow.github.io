@@ -1,1 +1,158 @@
-[]
+[
+  {
+    "episode_id": "zh001",
+    "episode_number": 1,
+    "story_key": "reddit_wall_skip",
+    "subreddit": "r/classicwow",
+    "title": "大家先轉過去，被看我就跳不上去！",
+    "subtitle": "自尊心超強的獸人坦克在副本跳牆捷徑前，突然要求全隊通通背對她。",
+    "created_at": "2026-12-07T08:00:00Z",
+    "date_short": "2026-12-07",
+    "cut_count": 6,
+    "cast_used": [
+      "獸人戰士",
+      "夜精靈牧師",
+      "地精盜賊"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "獸人戰士",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "夜精靈牧師",
+        "color": "#7E57C2"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "地精盜賊",
+        "color": "#FFC107"
+      }
+    ],
+    "full_image": "assets/episodes/zh001/episode_full.jpg?v=72757b2d",
+    "thumb_image": "assets/episodes/zh001/thumb.jpg?v=88d01401",
+    "page_images": [
+      "assets/episodes/zh001/page_1.jpg?v=7d11e1a2",
+      "assets/episodes/zh001/page_2.jpg?v=96c34c10",
+      "assets/episodes/zh001/page_3.jpg?v=f305bbf7"
+    ],
+    "x_hook": "副本跳牆捷徑前坦克突然喊停：「大家先轉過去，有人看我根本跳不上去！」（尷尬連跳 20 秒後）「好了，可以回頭了。」",
+    "canonical_url": "https://slopwow.github.io/zh/episodes/zh001.html"
+  },
+  {
+    "episode_id": "zh002",
+    "episode_number": 2,
+    "story_key": "reddit_warlock_drown",
+    "subreddit": "r/wowhardcore",
+    "title": "專家模式 52 級術士竟然淹死了",
+    "subtitle": "撐過 52 級無數副本與精英的專家模式術士，最後忘了技能書裡某個招牌法術。",
+    "created_at": "2026-12-07T08:20:00Z",
+    "date_short": "2026-12-07",
+    "cut_count": 6,
+    "cast_used": [
+      "人類術士",
+      "矮人獵人"
+    ],
+    "cast_chips": [
+      {
+        "id": "human_warlock",
+        "name": "人類術士",
+        "color": "#6A1B9A"
+      },
+      {
+        "id": "dwarf_hunter",
+        "name": "矮人獵人",
+        "color": "#2E7D32"
+      }
+    ],
+    "full_image": "assets/episodes/zh002/episode_full.jpg?v=3a17f6cf",
+    "thumb_image": "assets/episodes/zh002/thumb.jpg?v=396f86d1",
+    "page_images": [
+      "assets/episodes/zh002/page_1.jpg?v=4ddeebb5",
+      "assets/episodes/zh002/page_2.jpg?v=4c326186",
+      "assets/episodes/zh002/page_3.jpg?v=a7a469e9"
+    ],
+    "x_hook": "撐過魔獸專家模式 52 級、打過無數副本與精英，結果淹死在水裡——而且她是技能書裡躺著「魔息術」的術士。1 級重練吧。",
+    "canonical_url": "https://slopwow.github.io/zh/episodes/zh002.html"
+  },
+  {
+    "episode_id": "zh003",
+    "episode_number": 3,
+    "story_key": "reddit_uc_elevator",
+    "subreddit": "r/wowhardcore",
+    "title": "幽暗城電梯魔王",
+    "subtitle": "大笑別人在幽暗城電梯摔死的食人妖薩滿，下一秒就為了截圖站上門邊。",
+    "created_at": "2026-12-07T08:40:00Z",
+    "date_short": "2026-12-07",
+    "cut_count": 6,
+    "cast_used": [
+      "食人妖薩滿",
+      "不死族聖騎士",
+      "獸人戰士"
+    ],
+    "cast_chips": [
+      {
+        "id": "troll_shaman",
+        "name": "食人妖薩滿",
+        "color": "#00ACC1"
+      },
+      {
+        "id": "undead_paladin",
+        "name": "不死族聖騎士",
+        "color": "#9E9E9E"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "獸人戰士",
+        "color": "#4CAF50"
+      }
+    ],
+    "full_image": "assets/episodes/zh003/episode_full.jpg?v=2056ac06",
+    "thumb_image": "assets/episodes/zh003/thumb.jpg?v=3fce51e7",
+    "page_images": [
+      "assets/episodes/zh003/page_1.jpg?v=f7cdc8c7",
+      "assets/episodes/zh003/page_2.jpg?v=5be1d1cd",
+      "assets/episodes/zh003/page_3.jpg?v=0d8bce54"
+    ],
+    "x_hook": "才剛嘲笑別人在幽暗城電梯摔死，走去門邊想幫公會拍屍體截圖，結果被關門擠下去。「痛嗎？」「…只有靈魂在痛。」",
+    "canonical_url": "https://slopwow.github.io/zh/episodes/zh003.html"
+  },
+  {
+    "episode_id": "zh004",
+    "episode_number": 4,
+    "story_key": "de_roll_need_everything",
+    "subreddit": "Blizzard EU-DE Forums",
+    "title": "全需獵人：所有武器都是獵人武器！",
+    "subtitle": "保證絕不亂骰需求的獵人，看到 +22 治療法杖掉落的那一刻秒按需求。",
+    "created_at": "2026-12-07T11:00:00Z",
+    "date_short": "2026-12-07",
+    "cut_count": 6,
+    "cast_used": [
+      "矮人獵人",
+      "夜精靈牧師"
+    ],
+    "cast_chips": [
+      {
+        "id": "dwarf_hunter",
+        "name": "矮人獵人",
+        "color": "#2E7D32"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "夜精靈牧師",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/zh004/episode_full.jpg?v=c8874d6d",
+    "thumb_image": "assets/episodes/zh004/thumb.jpg?v=57ca7d80",
+    "page_images": [
+      "assets/episodes/zh004/page_1.jpg?v=b4bd7423",
+      "assets/episodes/zh004/page_2.jpg?v=fc22b431",
+      "assets/episodes/zh004/page_3.jpg?v=e1cbe3f8"
+    ],
+    "x_hook": "開王前獵人拍胸保證：「我只骰獵人畢業裝！」結果噴了 +22 治療法杖秒骰 99 需求：「這是治療寵物神裝啊！」",
+    "canonical_url": "https://slopwow.github.io/zh/episodes/zh004.html"
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "episode_id": "de001",
+  "episode_number": 1,
+  "story_key": "reddit_wall_skip",
+  "subreddit": "r/classicwow",
+  "title": "Dreht euch um, ich kann nicht springen!",
+  "subtitle": "Eine stolze Ork-Tank stoppt die ganze Dungeon-Gruppe vor einem winzigen Mauer-Skip.",
+  "created_at": "2026-12-07T08:00:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Ork-Kriegerin",
+    "Nachtelf-Priesterin",
+    "Gnom-Schurkin"
+  ],
+  "full_image_rel": "data/de/episodes/de001/episode_full.jpg",
+  "thumb_image_rel": "data/de/episodes/de001/thumb.jpg",
+  "page_images_rel": [
+    "data/de/episodes/de001/page_1.jpg",
+    "data/de/episodes/de001/page_2.jpg",
+    "data/de/episodes/de001/page_3.jpg"
+  ],
+  "x_hook": "Tank vor einem Dungeon-Skip: 'Bitte alle umdrehen. Ich schaffe den Sprung nicht, wenn mir Leute zuschauen.' *20 Sekunden Hüpfgeräusche* 'Okay, ihr dürft wieder gucken.'"
+}

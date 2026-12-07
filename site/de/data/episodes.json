@@ -1,1 +1,158 @@
-[]
+[
+  {
+    "episode_id": "de001",
+    "episode_number": 1,
+    "story_key": "reddit_wall_skip",
+    "subreddit": "r/classicwow",
+    "title": "Dreht euch um, ich kann nicht springen!",
+    "subtitle": "Eine stolze Ork-Tank stoppt die ganze Dungeon-Gruppe vor einem winzigen Mauer-Skip.",
+    "created_at": "2026-12-07T08:00:00Z",
+    "date_short": "2026-12-07",
+    "cut_count": 6,
+    "cast_used": [
+      "Ork-Kriegerin",
+      "Nachtelf-Priesterin",
+      "Gnom-Schurkin"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "Ork-Kriegerin",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Nachtelf-Priesterin",
+        "color": "#7E57C2"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "Gnom-Schurkin",
+        "color": "#FFC107"
+      }
+    ],
+    "full_image": "assets/episodes/de001/episode_full.jpg?v=5c28a958",
+    "thumb_image": "assets/episodes/de001/thumb.jpg?v=8ddb4b51",
+    "page_images": [
+      "assets/episodes/de001/page_1.jpg?v=367b2256",
+      "assets/episodes/de001/page_2.jpg?v=cccd1bfe",
+      "assets/episodes/de001/page_3.jpg?v=d8c6c048"
+    ],
+    "x_hook": "Tank vor einem Dungeon-Skip: 'Bitte alle umdrehen. Ich schaffe den Sprung nicht, wenn mir Leute zuschauen.' *20 Sekunden Hüpfgeräusche* 'Okay, ihr dürft wieder gucken.'",
+    "canonical_url": "https://slopwow.github.io/de/episodes/de001.html"
+  },
+  {
+    "episode_id": "de002",
+    "episode_number": 2,
+    "story_key": "reddit_warlock_drown",
+    "subreddit": "r/wowhardcore",
+    "title": "Mit Level 52 ertrunken (als Hexenmeisterin)",
+    "subtitle": "Eine Hardcore-Hexenmeisterin überlebt 52 Level und vergisst genau einen Zauber im Zauberbuch.",
+    "created_at": "2026-12-07T08:20:00Z",
+    "date_short": "2026-12-07",
+    "cut_count": 6,
+    "cast_used": [
+      "Menschen-Hexenmeisterin",
+      "Zwergen-Jägerin"
+    ],
+    "cast_chips": [
+      {
+        "id": "human_warlock",
+        "name": "Menschen-Hexenmeisterin",
+        "color": "#6A1B9A"
+      },
+      {
+        "id": "dwarf_hunter",
+        "name": "Zwergen-Jägerin",
+        "color": "#2E7D32"
+      }
+    ],
+    "full_image": "assets/episodes/de002/episode_full.jpg?v=02f0e490",
+    "thumb_image": "assets/episodes/de002/thumb.jpg?v=eef5de56",
+    "page_images": [
+      "assets/episodes/de002/page_1.jpg?v=b498690d",
+      "assets/episodes/de002/page_2.jpg?v=b82e2c4f",
+      "assets/episodes/de002/page_3.jpg?v=40ee2d73"
+    ],
+    "x_hook": "52 Level WoW Hardcore überlebt. Dungeons und Elites besiegt. Am Ende ertrunken — als Hexenmeisterin mit 'Unendlicher Atem' im Zauberbuch. We go agane.",
+    "canonical_url": "https://slopwow.github.io/de/episodes/de002.html"
+  },
+  {
+    "episode_id": "de003",
+    "episode_number": 3,
+    "story_key": "reddit_uc_elevator",
+    "subreddit": "r/wowhardcore",
+    "title": "Der Unterstadt-Aufzugsboss",
+    "subtitle": "Eine vorlaute Troll-Schamanin lacht über Aufzugsopfer — kurz vor ihrem eigenen Screenshot.",
+    "created_at": "2026-12-07T08:40:00Z",
+    "date_short": "2026-12-07",
+    "cut_count": 6,
+    "cast_used": [
+      "Troll-Schamanin",
+      "Untote Paladina",
+      "Ork-Kriegerin"
+    ],
+    "cast_chips": [
+      {
+        "id": "troll_shaman",
+        "name": "Troll-Schamanin",
+        "color": "#00ACC1"
+      },
+      {
+        "id": "undead_paladin",
+        "name": "Untote Paladina",
+        "color": "#9E9E9E"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "Ork-Kriegerin",
+        "color": "#4CAF50"
+      }
+    ],
+    "full_image": "assets/episodes/de003/episode_full.jpg?v=a0a72304",
+    "thumb_image": "assets/episodes/de003/thumb.jpg?v=bef8e070",
+    "page_images": [
+      "assets/episodes/de003/page_1.jpg?v=718b8db2",
+      "assets/episodes/de003/page_2.jpg?v=72d6a78a",
+      "assets/episodes/de003/page_3.jpg?v=aac3332c"
+    ],
+    "x_hook": "Machte sich über Tote am Unterstadt-Aufzug lustig. Ging für einen Screenshot an die Kante. Tür klappte zu. 'Hat es wehgetan?' '...Nur meiner Seele.'",
+    "canonical_url": "https://slopwow.github.io/de/episodes/de003.html"
+  },
+  {
+    "episode_id": "de004",
+    "episode_number": 4,
+    "story_key": "de_roll_need_everything",
+    "subreddit": "Blizzard EU-DE Forums",
+    "title": "Ich würfel auf alles (Jägerwaffe!)",
+    "subtitle": "Eine Jägerin schwört, nur auf echte Upgrades zu würfeln – bis der +22-Heilstab droppt.",
+    "created_at": "2026-12-07T11:00:00Z",
+    "date_short": "2026-12-07",
+    "cut_count": 6,
+    "cast_used": [
+      "Zwergen-Jägerin",
+      "Nachtelf-Priesterin"
+    ],
+    "cast_chips": [
+      {
+        "id": "dwarf_hunter",
+        "name": "Zwergen-Jägerin",
+        "color": "#2E7D32"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Nachtelf-Priesterin",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/de004/episode_full.jpg?v=07e37fa2",
+    "thumb_image": "assets/episodes/de004/thumb.jpg?v=97e916a0",
+    "page_images": [
+      "assets/episodes/de004/page_1.jpg?v=674a0580",
+      "assets/episodes/de004/page_2.jpg?v=c01daba2",
+      "assets/episodes/de004/page_3.jpg?v=99f9cc34"
+    ],
+    "x_hook": "Jäger vor dem Boss: 'Ich mach nur Bedarf auf echte Jäger-Upgrades.' *+22 Heilstab droppt* Jäger würfelt 99 Bedarf: 'BiS für Tier heilen!'",
+    "canonical_url": "https://slopwow.github.io/de/episodes/de004.html"
+  }
+]

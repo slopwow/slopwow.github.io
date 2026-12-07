@@ -1,0 +1,23 @@
+{
+  "episode_id": "es001",
+  "episode_number": 1,
+  "story_key": "reddit_wall_skip",
+  "subreddit": "r/classicwow",
+  "title": "¡Daos la vuelta, no puedo saltar si miráis!",
+  "subtitle": "Una orgullosa tanque orca frena a todo el grupo antes de un pequeño salto de mazmorra.",
+  "created_at": "2026-12-07T08:00:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Guerrera orca",
+    "Sacerdotisa elfa de la noche",
+    "Pícara gnoma"
+  ],
+  "full_image_rel": "data/es/episodes/es001/episode_full.jpg",
+  "thumb_image_rel": "data/es/episodes/es001/thumb.jpg",
+  "page_images_rel": [
+    "data/es/episodes/es001/page_1.jpg",
+    "data/es/episodes/es001/page_2.jpg",
+    "data/es/episodes/es001/page_3.jpg"
+  ],
+  "x_hook": "El tanque antes de un atajo: 'Todos de espaldas. Literalmente no puedo saltar si me miran.' *20 segundos de saltitos* 'Listo, ya podéis mirar.'"
+}

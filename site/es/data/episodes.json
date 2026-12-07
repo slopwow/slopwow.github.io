@@ -1,1 +1,158 @@
-[]
+[
+  {
+    "episode_id": "es001",
+    "episode_number": 1,
+    "story_key": "reddit_wall_skip",
+    "subreddit": "r/classicwow",
+    "title": "¡Daos la vuelta, no puedo saltar si miráis!",
+    "subtitle": "Una orgullosa tanque orca frena a todo el grupo antes de un pequeño salto de mazmorra.",
+    "created_at": "2026-12-07T08:00:00Z",
+    "date_short": "2026-12-07",
+    "cut_count": 6,
+    "cast_used": [
+      "Guerrera orca",
+      "Sacerdotisa elfa de la noche",
+      "Pícara gnoma"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "Guerrera orca",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Sacerdotisa elfa de la noche",
+        "color": "#7E57C2"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "Pícara gnoma",
+        "color": "#FFC107"
+      }
+    ],
+    "full_image": "assets/episodes/es001/episode_full.jpg?v=8e3ddd08",
+    "thumb_image": "assets/episodes/es001/thumb.jpg?v=8ddb4b51",
+    "page_images": [
+      "assets/episodes/es001/page_1.jpg?v=652a26c5",
+      "assets/episodes/es001/page_2.jpg?v=ee99ee8c",
+      "assets/episodes/es001/page_3.jpg?v=0c12db25"
+    ],
+    "x_hook": "El tanque antes de un atajo: 'Todos de espaldas. Literalmente no puedo saltar si me miran.' *20 segundos de saltitos* 'Listo, ya podéis mirar.'",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es001.html"
+  },
+  {
+    "episode_id": "es002",
+    "episode_number": 2,
+    "story_key": "reddit_warlock_drown",
+    "subreddit": "r/wowhardcore",
+    "title": "Ahogada a nivel 52 (siendo Bruja)",
+    "subtitle": "Una Bruja Hardcore sobrevive 52 niveles y olvida exactamente un hechizo de su libro.",
+    "created_at": "2026-12-07T08:20:00Z",
+    "date_short": "2026-12-07",
+    "cut_count": 6,
+    "cast_used": [
+      "Bruja humana",
+      "Cazadora enana"
+    ],
+    "cast_chips": [
+      {
+        "id": "human_warlock",
+        "name": "Bruja humana",
+        "color": "#6A1B9A"
+      },
+      {
+        "id": "dwarf_hunter",
+        "name": "Cazadora enana",
+        "color": "#2E7D32"
+      }
+    ],
+    "full_image": "assets/episodes/es002/episode_full.jpg?v=6e6afe61",
+    "thumb_image": "assets/episodes/es002/thumb.jpg?v=eef5de56",
+    "page_images": [
+      "assets/episodes/es002/page_1.jpg?v=0f79c281",
+      "assets/episodes/es002/page_2.jpg?v=699d4d15",
+      "assets/episodes/es002/page_3.jpg?v=7a06dde9"
+    ],
+    "x_hook": "Sobrevivió 52 niveles en WoW Hardcore. Venció mazmorras y élites. Murió ahogada... jugando Bruja con Aliento inagotable en el libro. We go agane.",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es002.html"
+  },
+  {
+    "episode_id": "es003",
+    "episode_number": 3,
+    "story_key": "reddit_uc_elevator",
+    "subreddit": "r/wowhardcore",
+    "title": "El Jefe Ascensor de Entrañas",
+    "subtitle": "Una Chamana trol se burla de las víctimas del ascensor justo antes de sacar una captura.",
+    "created_at": "2026-12-07T08:40:00Z",
+    "date_short": "2026-12-07",
+    "cut_count": 6,
+    "cast_used": [
+      "Chamana trol",
+      "Paladina no-muerta",
+      "Guerrera orca"
+    ],
+    "cast_chips": [
+      {
+        "id": "troll_shaman",
+        "name": "Chamana trol",
+        "color": "#00ACC1"
+      },
+      {
+        "id": "undead_paladin",
+        "name": "Paladina no-muerta",
+        "color": "#9E9E9E"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "Guerrera orca",
+        "color": "#4CAF50"
+      }
+    ],
+    "full_image": "assets/episodes/es003/episode_full.jpg?v=99979cd7",
+    "thumb_image": "assets/episodes/es003/thumb.jpg?v=bef8e070",
+    "page_images": [
+      "assets/episodes/es003/page_1.jpg?v=0e182d59",
+      "assets/episodes/es003/page_2.jpg?v=ddecf35e",
+      "assets/episodes/es003/page_3.jpg?v=23d6191c"
+    ],
+    "x_hook": "Se burló de los caídos en el ascensor de Entrañas. Se asomó para sacar captura. Le cerró la puerta. '¿Dolió?' '...Solo en el alma.'",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es003.html"
+  },
+  {
+    "episode_id": "es004",
+    "episode_number": 4,
+    "story_key": "de_roll_need_everything",
+    "subreddit": "Blizzard EU-DE Forums",
+    "title": "¡Toda arma es arma de Cazador!",
+    "subtitle": "Una Cazadora jura tirar Necesidad solo a sus mejoras reales… hasta que cae el bastón +22 Sanación.",
+    "created_at": "2026-12-07T11:00:00Z",
+    "date_short": "2026-12-07",
+    "cut_count": 6,
+    "cast_used": [
+      "Cazadora enana",
+      "Sacerdotisa elfa de la noche"
+    ],
+    "cast_chips": [
+      {
+        "id": "dwarf_hunter",
+        "name": "Cazadora enana",
+        "color": "#2E7D32"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Sacerdotisa elfa de la noche",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/es004/episode_full.jpg?v=8f72808f",
+    "thumb_image": "assets/episodes/es004/thumb.jpg?v=97e916a0",
+    "page_images": [
+      "assets/episodes/es004/page_1.jpg?v=c98c0fdb",
+      "assets/episodes/es004/page_2.jpg?v=a3dfd3bc",
+      "assets/episodes/es004/page_3.jpg?v=2f5906fa"
+    ],
+    "x_hook": "Cazadora antes del jefe: 'Solo tiro Necesidad a mejoras reales.' *Cae bastón +22 Sanación* Tira 99 Necesidad: '¡Es BiS para Aliviar mascota!'",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es004.html"
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "episode_id": "zh003",
+  "episode_number": 3,
+  "story_key": "reddit_uc_elevator",
+  "subreddit": "r/wowhardcore",
+  "title": "幽暗城電梯魔王",
+  "subtitle": "大笑別人在幽暗城電梯摔死的食人妖薩滿，下一秒就為了截圖站上門邊。",
+  "created_at": "2026-12-07T08:40:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "食人妖薩滿",
+    "不死族聖騎士",
+    "獸人戰士"
+  ],
+  "full_image_rel": "data/zh/episodes/zh003/episode_full.jpg",
+  "thumb_image_rel": "data/zh/episodes/zh003/thumb.jpg",
+  "page_images_rel": [
+    "data/zh/episodes/zh003/page_1.jpg",
+    "data/zh/episodes/zh003/page_2.jpg",
+    "data/zh/episodes/zh003/page_3.jpg"
+  ],
+  "x_hook": "才剛嘲笑別人在幽暗城電梯摔死，走去門邊想幫公會拍屍體截圖，結果被關門擠下去。「痛嗎？」「…只有靈魂在痛。」"
+}

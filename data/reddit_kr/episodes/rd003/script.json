@@ -1,0 +1,120 @@
+{
+  "episode_number": 3,
+  "source_post_no": "en015",
+  "source_title": "언더시티 엘리베이터 시체 스샷 찍으려다 같이 간 썰",
+  "source_url": "",
+  "subtitle": "엘리베이터 사망자를 비웃으며 스샷 찍으려다 문에 껴 추락한 하드코어 레딧 실화.",
+  "cuts": [
+    {
+      "cut_index": 1,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "트롤 주술사",
+        "언데드 성기사"
+      ],
+      "speaker": "트롤 주술사",
+      "dialogue": "푸하하 또 언더시티 엘리베이터사?\n도대체 누가 닫히는 문에 뛰어드냐!",
+      "wordless": false,
+      "visual_prompt": "High-angle full-body comedy setup on compact stone floor patches inside generous pure #FFFFFF margins. On the left, loud cocky Troll Shaman (sky-blue plush troll hood with dark eye-holes and red mohawk crest, mint bob hair, long-sleeved sky-blue hoodie, mini totem at waist, zero tail) leans forward laughing hysterically pointing down toward a tiny comic dungeon ledge edge with one hand on her knee. On the right, deadpan exhausted Undead Paladin (round white skull cap with black eye sockets, silver bob, golden tired eyes, white-gold paladin cape with neck bow, mace and shield stowed neatly) watches her with flat unimpressed half-lidded eyes.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 2,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "언데드 성기사",
+        "트롤 주술사"
+      ],
+      "speaker": "언데드 성기사",
+      "dialogue": "방정 떨지 마. 정상인처럼 그냥\n냄새나는 하수구 통로로 걸어가.",
+      "wordless": false,
+      "visual_prompt": "Side-profile full-body warning shot placed left-to-center on tiny stone floor ovals inside generous pure #FFFFFF margins leaving the entire top-right corner completely open pure #FFFFFF for the tooltip card. On the left, deadpan Undead Paladin holds up one warning finger gesturing calmly away from a small ominous wrought-iron stone elevator gate prop beside their feet, solemn tired golden eyes. On the right, carefree Troll Shaman waves her hand dismissively with an overconfident grin and sparkles, completely ignoring the warning.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "언더시티 엘리베이터 보스",
+        "wowhead_item_id": null,
+        "quality": "epic",
+        "slot_left": "월드 레이드 보스",
+        "slot_right": "무패 신화",
+        "lines": [
+          "누적 킬: 하드코어 영웅 428,901명+",
+          "철칙: 문 열려 있을 때만 탑승"
+        ],
+        "equip_effects": [
+          "오라: 남의 해골을 비웃는 자를 즉시 수직 낙하로 응징합니다."
+        ],
+        "icon_name": "inv_misc_bone_humanskull_01",
+        "preferred_corner": "top_right",
+        "target_width": 288
+      }
+    },
+    {
+      "cut_index": 3,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "트롤 주술사"
+      ],
+      "speaker": "트롤 주술사",
+      "dialogue": "걱정 마! 길드 채팅에 올릴 시체\n스샷 한 장만 딱 찍고 빠질—",
+      "wordless": false,
+      "visual_prompt": "Dynamic three-quarter full-body perilous ledge shot on a compact broken stone cliff-ledge prop inside pure #FFFFFF margins. Solo Troll Shaman leans precariously tiptoeing right on the very lip of the stone elevator shaft ledge, happily framing a cute hand-gesture 'camera rectangle' with both fingers smiling smugly down below—completely oblivious as a dark wrought-iron elevator bar nudges her heel from behind with a tiny comic slip puff.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 4,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "트롤 주술사"
+      ],
+      "speaker": null,
+      "dialogue": null,
+      "wordless": true,
+      "visual_prompt": "SINGLE SOLO CHARACTER Dutch-tilt extreme big bust-up close-up filling 80 percent of frame height centered on pure #FFFFFF margins. Troll Shaman plummeting straight downward in utter comical terror—sky-blue troll hood and red mohawk blown wildly upward by falling wind, huge wide spiral anime shock eyes, mouth frozen open in a silent shriek, both stubby arms flailing desperately upward, with compact vertical pale-blue wind speedlines tightly around only her head well inside pure #FFFFFF margins.",
+      "tail_target": "center",
+      "bubble_side": null,
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 5,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "언데드 성기사",
+        "트롤 주술사"
+      ],
+      "speaker": "언데드 성기사",
+      "dialogue": "아팠어?",
+      "wordless": false,
+      "visual_prompt": "High-angle comedic contrast full-body shot on compact stone floor patches inside pure #FFFFFF margins. On the left, utterly deadpan Undead Paladin stands calmly leaning slightly over a small stone ledge peering down with emotionless tired golden eyes and hands tucked neatly behind her white-gold cape. On the right on a lower stone oval, Troll Shaman lies dramatically face-down splatted flat as a pancake with a tiny glowing pastel-blue chibi ghost soul floating lazily above her red mohawk and dizzy comic stars.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 6,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "트롤 주술사",
+        "오크 전사"
+      ],
+      "speaker": "트롤 주술사",
+      "dialogue": "…영혼만 좀 아파.\n길드에 1렙 다시 키운다고 전해줘.",
+      "wordless": false,
+      "visual_prompt": "Wide comedic finale full-body shot on tiny stone floor patches inside generous pure #FFFFFF margins. On the left, defeated pale-blue translucent ghost-tint Troll Shaman sits slumped cross-legged on the stone floor holding up one weak shaky thumbs-up with hollow spiral eyes and tiny tears. On the right, smart Orc Warrior briskly jogs past in the opposite direction pinching her nose with one hand (taking the smelly safe sewer path instead of the elevator) shooting a knowing amused side-glance back.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    }
+  ]
+}

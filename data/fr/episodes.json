@@ -1,0 +1,92 @@
+[
+  {
+    "episode_id": "fr001",
+    "episode_number": 1,
+    "story_key": "reddit_wall_skip",
+    "subreddit": "r/classicwow",
+    "title": "Tournez-vous, je rate le saut sinon !",
+    "subtitle": "Une tank orque arrête tout le groupe devant un petit muret pour une raison bien connue.",
+    "created_at": "2026-12-07T08:00:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Guerrière orque",
+      "Prêtresse elfe de la nuit",
+      "Voleuse gnome"
+    ],
+    "full_image_rel": "data/fr/episodes/fr001/episode_full.jpg",
+    "thumb_image_rel": "data/fr/episodes/fr001/thumb.jpg",
+    "page_images_rel": [
+      "data/fr/episodes/fr001/page_1.jpg",
+      "data/fr/episodes/fr001/page_2.jpg",
+      "data/fr/episodes/fr001/page_3.jpg"
+    ],
+    "x_hook": "Le tank avant un skip de donjon : 'Tournez-vous tous. J'arrive littéralement pas à sauter si on me regarde.' *20 secondes de petits sauts* 'C'est bon, vous pouvez regarder.'"
+  },
+  {
+    "episode_id": "fr002",
+    "episode_number": 2,
+    "story_key": "reddit_warlock_drown",
+    "subreddit": "r/wowhardcore",
+    "title": "Noyée niveau 52 (en jouant Démoniste)",
+    "subtitle": "Une Démoniste Hardcore survit jusqu'au niveau 52 avant d'oublier un sort de son grimoire.",
+    "created_at": "2026-12-07T08:20:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Démoniste humaine",
+      "Chasseresse naine"
+    ],
+    "full_image_rel": "data/fr/episodes/fr002/episode_full.jpg",
+    "thumb_image_rel": "data/fr/episodes/fr002/thumb.jpg",
+    "page_images_rel": [
+      "data/fr/episodes/fr002/page_1.jpg",
+      "data/fr/episodes/fr002/page_2.jpg",
+      "data/fr/episodes/fr002/page_3.jpg"
+    ],
+    "x_hook": "52 niveaux survécus en WoW Hardcore. Donjons et élites validés. Morte noyée... en Démoniste avec Respiration interminable dans son grimoire. We go agane."
+  },
+  {
+    "episode_id": "fr003",
+    "episode_number": 3,
+    "story_key": "reddit_uc_elevator",
+    "subreddit": "r/wowhardcore",
+    "title": "Le Boss Ascenseur de Fossoyeuse",
+    "subtitle": "Une Chamane trolle se moque des victimes de l'ascenseur juste avant de prendre une capture d'écran.",
+    "created_at": "2026-12-07T08:40:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Chamane trolle",
+      "Paladine mort-vivante",
+      "Guerrière orque"
+    ],
+    "full_image_rel": "data/fr/episodes/fr003/episode_full.jpg",
+    "thumb_image_rel": "data/fr/episodes/fr003/thumb.jpg",
+    "page_images_rel": [
+      "data/fr/episodes/fr003/page_1.jpg",
+      "data/fr/episodes/fr003/page_2.jpg",
+      "data/fr/episodes/fr003/page_3.jpg"
+    ],
+    "x_hook": "S'est moquée des morts de l'ascenseur de Fossoyeuse. S'est avancée pour un screenshot. A pris la porte. 'Ça a fait mal ?' '...Juste à mon âme.'"
+  },
+  {
+    "episode_id": "fr004",
+    "episode_number": 4,
+    "story_key": "de_roll_need_everything",
+    "subreddit": "Blizzard EU-DE Forums",
+    "title": "Tout est une arme de Chasseur !",
+    "subtitle": "Une Chasseuse jure de ne faire Besoin que sur ses vrais upgrades… jusqu'au bâton +22 Soins.",
+    "created_at": "2026-12-07T11:00:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Chasseresse naine",
+      "Prêtresse elfe de la nuit"
+    ],
+    "full_image_rel": "data/fr/episodes/fr004/episode_full.jpg",
+    "thumb_image_rel": "data/fr/episodes/fr004/thumb.jpg",
+    "page_images_rel": [
+      "data/fr/episodes/fr004/page_1.jpg",
+      "data/fr/episodes/fr004/page_2.jpg",
+      "data/fr/episodes/fr004/page_3.jpg"
+    ],
+    "x_hook": "Chasseuse avant le boss : 'Je fais Besoin que sur mes vrais upgrades.' *Un bâton +22 Soins tombe* Besoin 99 : 'C'est BiS pour Guérison du familier !'"
+  }
+]

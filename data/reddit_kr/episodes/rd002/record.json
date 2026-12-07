@@ -1,0 +1,22 @@
+{
+  "episode_id": "rd002",
+  "episode_number": 2,
+  "story_key": "reddit_warlock_drown",
+  "subreddit": "r/wowhardcore",
+  "title": "52렙 하드코어 흑마가 익사한 레전드 썰",
+  "subtitle": "온갖 인던과 정예를 다 뚫고 52렙을 찍은 흑마법사가 마법책 속 스킬 하나를 까먹은 최후.",
+  "created_at": "2026-12-07T08:20:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "인간 흑마법사",
+    "드워프 사냥꾼"
+  ],
+  "full_image_rel": "data/reddit_kr/episodes/rd002/episode_full.jpg",
+  "thumb_image_rel": "data/reddit_kr/episodes/rd002/thumb.jpg",
+  "page_images_rel": [
+    "data/reddit_kr/episodes/rd002/page_1.jpg",
+    "data/reddit_kr/episodes/rd002/page_2.jpg",
+    "data/reddit_kr/episodes/rd002/page_3.jpg"
+  ],
+  "x_hook": "북미 레딧 하드코어 실화) 52렙까지 무사히 키워놓고 물속 상자 까다 익사... 정작 직업이 '영원한 숨결' 있는 흑마법사. 1렙부터 다시 갑니다."
+}

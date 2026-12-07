@@ -1,0 +1,23 @@
+{
+  "episode_id": "rd001",
+  "episode_number": 1,
+  "story_key": "reddit_wall_skip",
+  "subreddit": "r/classicwow",
+  "title": "님들 잠깐 뒤돌아 계세요, 쳐다보면 점프 못 함",
+  "subtitle": "던전 벽점프 스킵 앞에서 파티원 전원에게 뒤돌아 서 달라고 부탁한 북미 레딧 탱커 실화.",
+  "created_at": "2026-12-07T08:00:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "오크 전사",
+    "나이트엘프 사제",
+    "노움 도적"
+  ],
+  "full_image_rel": "data/reddit_kr/episodes/rd001/episode_full.jpg",
+  "thumb_image_rel": "data/reddit_kr/episodes/rd001/thumb.jpg",
+  "page_images_rel": [
+    "data/reddit_kr/episodes/rd001/page_1.jpg",
+    "data/reddit_kr/episodes/rd001/page_2.jpg",
+    "data/reddit_kr/episodes/rd001/page_3.jpg"
+  ],
+  "x_hook": "북미 레딧 실화) 던전 스킵 앞에서 탱커가 갑자기 '님들 전원 뒤돌아 계세요, 쳐다보면 점프 못 함' -> 20초간 낑낑대는 소리 -> '자 이제 보셔도 됩니다.'"
+}

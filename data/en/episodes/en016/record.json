@@ -1,0 +1,22 @@
+{
+  "episode_id": "en016",
+  "episode_number": 16,
+  "story_key": "de_roll_need_everything",
+  "subreddit": "Blizzard EU-DE Forums",
+  "title": "Every Weapon Is a Hunter Weapon",
+  "subtitle": "A polite Hunter swears she only rolls Need on real upgrades—until a +22 Healing staff drops.",
+  "created_at": "2026-12-07T11:00:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Dwarf Hunter",
+    "Night Elf Priest"
+  ],
+  "full_image_rel": "data/en/episodes/en016/episode_full.jpg",
+  "thumb_image_rel": "data/en/episodes/en016/thumb.jpg",
+  "page_images_rel": [
+    "data/en/episodes/en016/page_1.png",
+    "data/en/episodes/en016/page_2.png",
+    "data/en/episodes/en016/page_3.png"
+  ],
+  "x_hook": "Hunter before boss: 'I only roll Need on real Hunter upgrades.' *+22 Healing staff drops* Hunter rolls 99 Need: 'Best-in-slot for my Mend Pet set!'"
+}

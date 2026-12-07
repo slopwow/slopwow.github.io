@@ -1,0 +1,23 @@
+{
+  "episode_id": "zh001",
+  "episode_number": 1,
+  "story_key": "reddit_wall_skip",
+  "subreddit": "r/classicwow",
+  "title": "大家先轉過去，被看我就跳不上去！",
+  "subtitle": "自尊心超強的獸人坦克在副本跳牆捷徑前，突然要求全隊通通背對她。",
+  "created_at": "2026-12-07T08:00:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "獸人戰士",
+    "夜精靈牧師",
+    "地精盜賊"
+  ],
+  "full_image_rel": "data/zh/episodes/zh001/episode_full.jpg",
+  "thumb_image_rel": "data/zh/episodes/zh001/thumb.jpg",
+  "page_images_rel": [
+    "data/zh/episodes/zh001/page_1.jpg",
+    "data/zh/episodes/zh001/page_2.jpg",
+    "data/zh/episodes/zh001/page_3.jpg"
+  ],
+  "x_hook": "副本跳牆捷徑前坦克突然喊停：「大家先轉過去，有人看我根本跳不上去！」（尷尬連跳 20 秒後）「好了，可以回頭了。」"
+}

@@ -1,0 +1,23 @@
+{
+  "episode_id": "fr001",
+  "episode_number": 1,
+  "story_key": "reddit_wall_skip",
+  "subreddit": "r/classicwow",
+  "title": "Tournez-vous, je rate le saut sinon !",
+  "subtitle": "Une tank orque arrête tout le groupe devant un petit muret pour une raison bien connue.",
+  "created_at": "2026-12-07T08:00:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Guerrière orque",
+    "Prêtresse elfe de la nuit",
+    "Voleuse gnome"
+  ],
+  "full_image_rel": "data/fr/episodes/fr001/episode_full.jpg",
+  "thumb_image_rel": "data/fr/episodes/fr001/thumb.jpg",
+  "page_images_rel": [
+    "data/fr/episodes/fr001/page_1.jpg",
+    "data/fr/episodes/fr001/page_2.jpg",
+    "data/fr/episodes/fr001/page_3.jpg"
+  ],
+  "x_hook": "Le tank avant un skip de donjon : 'Tournez-vous tous. J'arrive littéralement pas à sauter si on me regarde.' *20 secondes de petits sauts* 'C'est bon, vous pouvez regarder.'"
+}

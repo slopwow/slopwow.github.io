@@ -377,6 +377,10 @@ def _load_tooltip_font(size: int, weight: str = "Bold") -> ImageFont.FreeTypeFon
     return load_font(size, weight=weight)
 
 
+_HAN_CHAR_RE = re.compile(r"[\u3400-\u4dbf\u4e00-\u9fff]")
+_CJK_NO_LINE_START = set("，。！？：；、）】》」』.,!?:;%)")
+
+
 def _wrap_pixel_line(
     draw: ImageDraw.ImageDraw,
     text: str,
@@ -389,8 +393,42 @@ def _wrap_pixel_line(
     if float(draw.textlength(cleaned, font=font)) <= max_w:
         return [cleaned]
 
+    # CJK Han text (e.g. Traditional Chinese) has few spaces; tokenize into ASCII/digit
+    # runs and individual Han/punctuation units so lines fill naturally without stub breaks.
+    if _HAN_CHAR_RE.search(cleaned):
+        tokens = re.findall(r"[A-Za-z0-9+.,:%/\-]+|\s+|.", cleaned)
+        lines: list[str] = []
+        cur = ""
+        for tok in tokens:
+            if not cur and tok.isspace():
+                continue
+            cand = cur + tok
+            if float(draw.textlength(cand.rstrip(), font=font)) <= max_w:
+                cur = cand
+                continue
+            if cur:
+                # Avoid starting the next line with CJK closing/sentence punctuation if possible
+                if len(tok) == 1 and tok in _CJK_NO_LINE_START and float(draw.textlength(cur + tok, font=font)) <= max_w + 14:
+                    lines.append((cur + tok).strip())
+                    cur = ""
+                    continue
+                lines.append(cur.strip())
+                cur = "" if tok.isspace() else tok
+            else:
+                buf = ""
+                for ch in tok:
+                    if buf and float(draw.textlength(buf + ch, font=font)) > max_w:
+                        lines.append(buf)
+                        buf = ch
+                    else:
+                        buf += ch
+                cur = buf
+        if cur.strip():
+            lines.append(cur.strip())
+        return lines
+
     words = cleaned.split(" ")
-    lines: list[str] = []
+    lines = []
     cur = ""
     for word in words:
         cand = f"{cur} {word}".strip() if cur else word

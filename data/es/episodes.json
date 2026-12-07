@@ -1,0 +1,92 @@
+[
+  {
+    "episode_id": "es001",
+    "episode_number": 1,
+    "story_key": "reddit_wall_skip",
+    "subreddit": "r/classicwow",
+    "title": "¡Daos la vuelta, no puedo saltar si miráis!",
+    "subtitle": "Una orgullosa tanque orca frena a todo el grupo antes de un pequeño salto de mazmorra.",
+    "created_at": "2026-12-07T08:00:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Guerrera orca",
+      "Sacerdotisa elfa de la noche",
+      "Pícara gnoma"
+    ],
+    "full_image_rel": "data/es/episodes/es001/episode_full.jpg",
+    "thumb_image_rel": "data/es/episodes/es001/thumb.jpg",
+    "page_images_rel": [
+      "data/es/episodes/es001/page_1.jpg",
+      "data/es/episodes/es001/page_2.jpg",
+      "data/es/episodes/es001/page_3.jpg"
+    ],
+    "x_hook": "El tanque antes de un atajo: 'Todos de espaldas. Literalmente no puedo saltar si me miran.' *20 segundos de saltitos* 'Listo, ya podéis mirar.'"
+  },
+  {
+    "episode_id": "es002",
+    "episode_number": 2,
+    "story_key": "reddit_warlock_drown",
+    "subreddit": "r/wowhardcore",
+    "title": "Ahogada a nivel 52 (siendo Bruja)",
+    "subtitle": "Una Bruja Hardcore sobrevive 52 niveles y olvida exactamente un hechizo de su libro.",
+    "created_at": "2026-12-07T08:20:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Bruja humana",
+      "Cazadora enana"
+    ],
+    "full_image_rel": "data/es/episodes/es002/episode_full.jpg",
+    "thumb_image_rel": "data/es/episodes/es002/thumb.jpg",
+    "page_images_rel": [
+      "data/es/episodes/es002/page_1.jpg",
+      "data/es/episodes/es002/page_2.jpg",
+      "data/es/episodes/es002/page_3.jpg"
+    ],
+    "x_hook": "Sobrevivió 52 niveles en WoW Hardcore. Venció mazmorras y élites. Murió ahogada... jugando Bruja con Aliento inagotable en el libro. We go agane."
+  },
+  {
+    "episode_id": "es003",
+    "episode_number": 3,
+    "story_key": "reddit_uc_elevator",
+    "subreddit": "r/wowhardcore",
+    "title": "El Jefe Ascensor de Entrañas",
+    "subtitle": "Una Chamana trol se burla de las víctimas del ascensor justo antes de sacar una captura.",
+    "created_at": "2026-12-07T08:40:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Chamana trol",
+      "Paladina no-muerta",
+      "Guerrera orca"
+    ],
+    "full_image_rel": "data/es/episodes/es003/episode_full.jpg",
+    "thumb_image_rel": "data/es/episodes/es003/thumb.jpg",
+    "page_images_rel": [
+      "data/es/episodes/es003/page_1.jpg",
+      "data/es/episodes/es003/page_2.jpg",
+      "data/es/episodes/es003/page_3.jpg"
+    ],
+    "x_hook": "Se burló de los caídos en el ascensor de Entrañas. Se asomó para sacar captura. Le cerró la puerta. '¿Dolió?' '...Solo en el alma.'"
+  },
+  {
+    "episode_id": "es004",
+    "episode_number": 4,
+    "story_key": "de_roll_need_everything",
+    "subreddit": "Blizzard EU-DE Forums",
+    "title": "¡Toda arma es arma de Cazador!",
+    "subtitle": "Una Cazadora jura tirar Necesidad solo a sus mejoras reales… hasta que cae el bastón +22 Sanación.",
+    "created_at": "2026-12-07T11:00:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Cazadora enana",
+      "Sacerdotisa elfa de la noche"
+    ],
+    "full_image_rel": "data/es/episodes/es004/episode_full.jpg",
+    "thumb_image_rel": "data/es/episodes/es004/thumb.jpg",
+    "page_images_rel": [
+      "data/es/episodes/es004/page_1.jpg",
+      "data/es/episodes/es004/page_2.jpg",
+      "data/es/episodes/es004/page_3.jpg"
+    ],
+    "x_hook": "Cazadora antes del jefe: 'Solo tiro Necesidad a mejoras reales.' *Cae bastón +22 Sanación* Tira 99 Necesidad: '¡Es BiS para Aliviar mascota!'"
+  }
+]

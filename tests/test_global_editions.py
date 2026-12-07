@@ -158,3 +158,37 @@ def test_compose_multilingual_episode_single_draw_six_languages_zero_overlap(tmp
         assert audit["passed"] is True
         assert audit["total_overlap_px"] == 0
         assert audit["total_tooltip_overlap_px"] == 0
+
+
+def test_load_font_respects_active_font_lang_without_stale_lru_cache() -> None:
+    """Switching _ACTIVE_FONT_LANG from en -> zh must not serve the en font cached under lang=None."""
+    from wow_sloptoon.composer import _ACTIVE_FONT_LANG, load_font
+
+    load_font.cache_clear()
+    tok_en = _ACTIVE_FONT_LANG.set("en")
+    try:
+        f_en = load_font(13, weight="Medium")
+    finally:
+        _ACTIVE_FONT_LANG.reset(tok_en)
+
+    tok_zh = _ACTIVE_FONT_LANG.set("zh")
+    try:
+        f_zh = load_font(13, weight="Medium")
+    finally:
+        _ACTIVE_FONT_LANG.reset(tok_zh)
+
+    # On Windows where msjh.ttc exists, zh must resolve to msjh/msyh rather than stale NotoSansKR
+    zh_path = str(getattr(f_zh, "path", "")).lower()
+    en_path = str(getattr(f_en, "path", "")).lower()
+    if Path("C:/Windows/Fonts/msjh.ttc").exists():
+        assert "msjh" in zh_path or "msyh" in zh_path, f"Expected ZH font, got {zh_path} (en={en_path})"
+        assert zh_path != en_path
+
+
+def test_unified_slopwowtoon_brand_lock_across_all_locales() -> None:
+    """Brand wordmark must stay strictly SlopWowToon across all 6 global editions."""
+    from wow_sloptoon.composer import LOCALE_COMPOSER_PRESETS
+
+    for code in GLOBAL_LOCALE_ORDER:
+        assert GLOBAL_LOCALES[code].site_name == "SlopWowToon"
+        assert LOCALE_COMPOSER_PRESETS[code]["series_title"] == "SLOPWOWTOON"

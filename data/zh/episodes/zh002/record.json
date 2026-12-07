@@ -1,0 +1,22 @@
+{
+  "episode_id": "zh002",
+  "episode_number": 2,
+  "story_key": "reddit_warlock_drown",
+  "subreddit": "r/wowhardcore",
+  "title": "專家模式 52 級術士竟然淹死了",
+  "subtitle": "撐過 52 級無數副本與精英的專家模式術士，最後忘了技能書裡某個招牌法術。",
+  "created_at": "2026-12-07T08:20:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "人類術士",
+    "矮人獵人"
+  ],
+  "full_image_rel": "data/zh/episodes/zh002/episode_full.jpg",
+  "thumb_image_rel": "data/zh/episodes/zh002/thumb.jpg",
+  "page_images_rel": [
+    "data/zh/episodes/zh002/page_1.jpg",
+    "data/zh/episodes/zh002/page_2.jpg",
+    "data/zh/episodes/zh002/page_3.jpg"
+  ],
+  "x_hook": "撐過魔獸專家模式 52 級、打過無數副本與精英，結果淹死在水裡——而且她是技能書裡躺著「魔息術」的術士。1 級重練吧。"
+}

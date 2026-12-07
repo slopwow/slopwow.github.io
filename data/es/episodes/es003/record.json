@@ -1,0 +1,23 @@
+{
+  "episode_id": "es003",
+  "episode_number": 3,
+  "story_key": "reddit_uc_elevator",
+  "subreddit": "r/wowhardcore",
+  "title": "El Jefe Ascensor de Entrañas",
+  "subtitle": "Una Chamana trol se burla de las víctimas del ascensor justo antes de sacar una captura.",
+  "created_at": "2026-12-07T08:40:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Chamana trol",
+    "Paladina no-muerta",
+    "Guerrera orca"
+  ],
+  "full_image_rel": "data/es/episodes/es003/episode_full.jpg",
+  "thumb_image_rel": "data/es/episodes/es003/thumb.jpg",
+  "page_images_rel": [
+    "data/es/episodes/es003/page_1.jpg",
+    "data/es/episodes/es003/page_2.jpg",
+    "data/es/episodes/es003/page_3.jpg"
+  ],
+  "x_hook": "Se burló de los caídos en el ascensor de Entrañas. Se asomó para sacar captura. Le cerró la puerta. '¿Dolió?' '...Solo en el alma.'"
+}

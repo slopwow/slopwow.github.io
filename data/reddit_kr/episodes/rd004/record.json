@@ -1,0 +1,22 @@
+{
+  "episode_id": "rd004",
+  "episode_number": 4,
+  "story_key": "de_roll_need_everything",
+  "subreddit": "Blizzard EU-DE Forums",
+  "title": "모든 무기는 냥꾼 무기다 (+22 치증 지팡이 입찰 썰)",
+  "subtitle": "진짜 냥꾼 업글만 입찰한다던 사냥꾼이 치증 +22 힐러 지팡이에 99 주사위를 굴렸다.",
+  "created_at": "2026-12-07T11:00:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "드워프 사냥꾼",
+    "나이트엘프 사제"
+  ],
+  "full_image_rel": "data/reddit_kr/episodes/rd004/episode_full.jpg",
+  "thumb_image_rel": "data/reddit_kr/episodes/rd004/thumb.jpg",
+  "page_images_rel": [
+    "data/reddit_kr/episodes/rd004/page_1.jpg",
+    "data/reddit_kr/episodes/rd004/page_2.jpg",
+    "data/reddit_kr/episodes/rd004/page_3.jpg"
+  ],
+  "x_hook": "보스 전 냥꾼: '걱정 마세요, 전 진짜 냥꾼 템만 입찰해요!' -> +22 치증 힐러 지팡이 드랍 -> 주사위 99 입찰: '야수 치료 종결템이거든요!'"
+}

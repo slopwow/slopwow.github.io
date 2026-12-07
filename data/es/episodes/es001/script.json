@@ -1,0 +1,120 @@
+{
+  "episode_number": 1,
+  "source_post_no": "en013",
+  "source_title": "¡Daos la vuelta, no puedo saltar si miráis!",
+  "source_url": "",
+  "subtitle": "Una orgullosa tanque orca frena a todo el grupo antes de un pequeño salto de mazmorra.",
+  "cuts": [
+    {
+      "cut_index": 1,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "오크 전사",
+        "나이트엘프 사제"
+      ],
+      "speaker": "오크 전사",
+      "dialogue": "¡Alto! Antes de saltar este muro,\ndaos todos la vuelta un segundo.",
+      "wordless": false,
+      "visual_prompt": "Low-angle full-body dungeon corridor skip setup on tiny stone floor ovals well inside generous pure #FFFFFF margins. On the left, Orc Warrior tank stands beside a knee-high carved dungeon stone wall ledge, raising one empty open palm in an urgent 'stop' gesture with a tense, flustered expression and tiny sweat drops, her battle axe and round steel shield stowed neatly on her back. On the right, Night Elf Priest stops mid-step tilting her head curiously with a gentle perplexed blink, her golden cross staff stowed neatly on her back and clean empty hands.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 2,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "나이트엘프 사제",
+        "노움 도적"
+      ],
+      "speaker": "나이트엘프 사제",
+      "dialogue": "¿Oh, es una mecánica secreta de agro?\n¡Nos giramos ahora mismo!",
+      "wordless": false,
+      "visual_prompt": "Side-angle full-body comedy shot on tiny stone floor ovals inside generous pure #FFFFFF margins. On the left, earnest Night Elf Priest with sparkling amazed eyes obediently pivots 180 degrees to face away toward the far left, nodding solemnly as if respecting sacred raid tactics, staff stowed on her back. On the right, Gnome Rogue (bare unadorned blonde twin pigtails with pink-purple ombre tips, zero hairpins, daggers sheathed at waist) briskly spins around to face away too, giving a cheeky thumbs-up over her shoulder.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 3,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "오크 전사"
+      ],
+      "speaker": "오크 전사",
+      "dialogue": "No... ¡es que si me miráis,\nno consigo dar este salto!",
+      "wordless": false,
+      "visual_prompt": "Three-quarter full-body confession shot positioned left-to-center on a tiny stone floor oval, leaving the entire top-right corner completely empty pure #FFFFFF for the tooltip card. Solo Orc Warrior tank stands next to the modest knee-high stone wall ledge, covering her blushing face shyly with one hand while pointing nervously at the ledge with her other empty hand, bright embarrassed blush and wavy comic sweat drops, weapons stowed neatly on her back.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "Atajo del muro de mazmorra",
+        "wowhead_item_id": null,
+        "quality": "uncommon",
+        "slot_left": "Truco speedrun",
+        "slot_right": "Murete bajo",
+        "lines": [
+          "Éxito a solas: 100%",
+          "Con 4 testigos: 0,4%"
+        ],
+        "equip_effects": [
+          "Pasiva: La presión escénica añade 20 segundos a cada salto."
+        ],
+        "icon_name": "ability_rogue_sprint",
+        "preferred_corner": "top_right",
+        "target_width": 288
+      }
+    },
+    {
+      "cut_index": 4,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "오크 전사"
+      ],
+      "speaker": null,
+      "dialogue": null,
+      "wordless": true,
+      "visual_prompt": "SINGLE SOLO CHARACTER big bust-up extreme close-up filling 80 percent of frame height centered on pure #FFFFFF margins. Beet-red flustered Orc Warrior tank mid-awkward desperate hop with scrunched determined eyes, clenched teeth, puffing cheeks, tiny flailing empty hands, and comical sweat droplets flying around her green plush orc hood while the very top stone edge of the tiny wall stubbornly stays just out of reach below her chin; compact comic motion puffs tightly around her head.",
+      "tail_target": "center",
+      "bubble_side": null,
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 5,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "노움 도적",
+        "나이트엘프 사제"
+      ],
+      "speaker": "노움 도적",
+      "dialogue": "Ya va por el intento siete...\n¿Deberíamos ir a ayudarla?",
+      "wordless": false,
+      "visual_prompt": "Back-three-quarter full-body comedic waiting shot on tiny stone floor ovals inside pure #FFFFFF margins. On the left, Gnome Rogue (bare blonde twin pigtails with pink-purple ombre tips, zero hairpins, daggers sheathed) stands politely facing away to the left with hands clasped behind her back, glancing sideways with a wry half-lidded smirk and sweatdrop. On the right, Night Elf Priest stands obediently facing away too with polite folded hands and an awkward sympathetic smile as tiny distant comic dust puffs appear near the far right floor edge (no third character, no text).",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 6,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "오크 전사",
+        "나이트엘프 사제"
+      ],
+      "speaker": "오크 전사",
+      "dialogue": "Ejem. Listo, ya podéis mirar.\nSeguid mi atajo profesional.",
+      "wordless": false,
+      "visual_prompt": "Low-angle full-body triumphant finale on tiny stone floor patches inside generous pure #FFFFFF margins. On the left, Orc Warrior tank stands perched proudly atop the knee-high stone wall ledge with hands planted boldly on her hips, pretending nothing happened with a super smug heroic grin and tiny sparkle stars around her horns (still slightly out of breath with one faint sweat drop). On the right, Night Elf Priest finally turns around looking up at her with an amused deadpan smile and gentle polite clapping.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    }
+  ]
+}

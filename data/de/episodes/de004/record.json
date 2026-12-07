@@ -1,0 +1,22 @@
+{
+  "episode_id": "de004",
+  "episode_number": 4,
+  "story_key": "de_roll_need_everything",
+  "subreddit": "Blizzard EU-DE Forums",
+  "title": "Ich würfel auf alles (Jägerwaffe!)",
+  "subtitle": "Eine Jägerin schwört, nur auf echte Upgrades zu würfeln – bis der +22-Heilstab droppt.",
+  "created_at": "2026-12-07T11:00:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Zwergen-Jägerin",
+    "Nachtelf-Priesterin"
+  ],
+  "full_image_rel": "data/de/episodes/de004/episode_full.jpg",
+  "thumb_image_rel": "data/de/episodes/de004/thumb.jpg",
+  "page_images_rel": [
+    "data/de/episodes/de004/page_1.jpg",
+    "data/de/episodes/de004/page_2.jpg",
+    "data/de/episodes/de004/page_3.jpg"
+  ],
+  "x_hook": "Jäger vor dem Boss: 'Ich mach nur Bedarf auf echte Jäger-Upgrades.' *+22 Heilstab droppt* Jäger würfelt 99 Bedarf: 'BiS für Tier heilen!'"
+}

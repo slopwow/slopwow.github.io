@@ -1,1 +1,158 @@
-[]
+[
+  {
+    "episode_id": "rd001",
+    "episode_number": 1,
+    "story_key": "reddit_wall_skip",
+    "subreddit": "r/classicwow",
+    "title": "님들 잠깐 뒤돌아 계세요, 쳐다보면 점프 못 함",
+    "subtitle": "던전 벽점프 스킵 앞에서 파티원 전원에게 뒤돌아 서 달라고 부탁한 북미 레딧 탱커 실화.",
+    "created_at": "2026-12-07T08:00:00Z",
+    "date_short": "2026-12-07",
+    "cut_count": 6,
+    "cast_used": [
+      "오크 전사",
+      "나이트엘프 사제",
+      "노움 도적"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "오크 전사",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "나이트엘프 사제",
+        "color": "#7E57C2"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "노움 도적",
+        "color": "#FFC107"
+      }
+    ],
+    "full_image": "assets/episodes/rd001/episode_full.jpg?v=73a6f104",
+    "thumb_image": "assets/episodes/rd001/thumb.jpg?v=8ddb4b51",
+    "page_images": [
+      "assets/episodes/rd001/page_1.jpg?v=9c28e06c",
+      "assets/episodes/rd001/page_2.jpg?v=6878dc6f",
+      "assets/episodes/rd001/page_3.jpg?v=3a59b7e5"
+    ],
+    "x_hook": "북미 레딧 실화) 던전 스킵 앞에서 탱커가 갑자기 '님들 전원 뒤돌아 계세요, 쳐다보면 점프 못 함' -> 20초간 낑낑대는 소리 -> '자 이제 보셔도 됩니다.'",
+    "canonical_url": "https://slopwow.github.io/reddit/episodes/rd001.html"
+  },
+  {
+    "episode_id": "rd002",
+    "episode_number": 2,
+    "story_key": "reddit_warlock_drown",
+    "subreddit": "r/wowhardcore",
+    "title": "52렙 하드코어 흑마가 익사한 레전드 썰",
+    "subtitle": "온갖 인던과 정예를 다 뚫고 52렙을 찍은 흑마법사가 마법책 속 스킬 하나를 까먹은 최후.",
+    "created_at": "2026-12-07T08:20:00Z",
+    "date_short": "2026-12-07",
+    "cut_count": 6,
+    "cast_used": [
+      "인간 흑마법사",
+      "드워프 사냥꾼"
+    ],
+    "cast_chips": [
+      {
+        "id": "human_warlock",
+        "name": "인간 흑마법사",
+        "color": "#6A1B9A"
+      },
+      {
+        "id": "dwarf_hunter",
+        "name": "드워프 사냥꾼",
+        "color": "#2E7D32"
+      }
+    ],
+    "full_image": "assets/episodes/rd002/episode_full.jpg?v=0fe76af8",
+    "thumb_image": "assets/episodes/rd002/thumb.jpg?v=eef5de56",
+    "page_images": [
+      "assets/episodes/rd002/page_1.jpg?v=af2e6c01",
+      "assets/episodes/rd002/page_2.jpg?v=c7d9a933",
+      "assets/episodes/rd002/page_3.jpg?v=80095425"
+    ],
+    "x_hook": "북미 레딧 하드코어 실화) 52렙까지 무사히 키워놓고 물속 상자 까다 익사... 정작 직업이 '영원한 숨결' 있는 흑마법사. 1렙부터 다시 갑니다.",
+    "canonical_url": "https://slopwow.github.io/reddit/episodes/rd002.html"
+  },
+  {
+    "episode_id": "rd003",
+    "episode_number": 3,
+    "story_key": "reddit_uc_elevator",
+    "subreddit": "r/wowhardcore",
+    "title": "언더시티 엘리베이터 시체 스샷 찍으려다 같이 간 썰",
+    "subtitle": "엘리베이터 사망자를 비웃으며 스샷 찍으려다 문에 껴 추락한 하드코어 레딧 실화.",
+    "created_at": "2026-12-07T08:40:00Z",
+    "date_short": "2026-12-07",
+    "cut_count": 6,
+    "cast_used": [
+      "트롤 주술사",
+      "언데드 성기사",
+      "오크 전사"
+    ],
+    "cast_chips": [
+      {
+        "id": "troll_shaman",
+        "name": "트롤 주술사",
+        "color": "#00ACC1"
+      },
+      {
+        "id": "undead_paladin",
+        "name": "언데드 성기사",
+        "color": "#9E9E9E"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "오크 전사",
+        "color": "#4CAF50"
+      }
+    ],
+    "full_image": "assets/episodes/rd003/episode_full.jpg?v=34fac9df",
+    "thumb_image": "assets/episodes/rd003/thumb.jpg?v=bef8e070",
+    "page_images": [
+      "assets/episodes/rd003/page_1.jpg?v=11c1dea3",
+      "assets/episodes/rd003/page_2.jpg?v=281d73eb",
+      "assets/episodes/rd003/page_3.jpg?v=1aabc560"
+    ],
+    "x_hook": "북미 레딧 하드코어 실화) 언더시티 엘리베이터 사망자 비웃으며 스샷 찍다 같이 추락 -> '아팠어?' '...영혼만 좀 아파.'",
+    "canonical_url": "https://slopwow.github.io/reddit/episodes/rd003.html"
+  },
+  {
+    "episode_id": "rd004",
+    "episode_number": 4,
+    "story_key": "de_roll_need_everything",
+    "subreddit": "Blizzard EU-DE Forums",
+    "title": "모든 무기는 냥꾼 무기다 (+22 치증 지팡이 입찰 썰)",
+    "subtitle": "진짜 냥꾼 업글만 입찰한다던 사냥꾼이 치증 +22 힐러 지팡이에 99 주사위를 굴렸다.",
+    "created_at": "2026-12-07T11:00:00Z",
+    "date_short": "2026-12-07",
+    "cut_count": 6,
+    "cast_used": [
+      "드워프 사냥꾼",
+      "나이트엘프 사제"
+    ],
+    "cast_chips": [
+      {
+        "id": "dwarf_hunter",
+        "name": "드워프 사냥꾼",
+        "color": "#2E7D32"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "나이트엘프 사제",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/rd004/episode_full.jpg?v=4cbacdb0",
+    "thumb_image": "assets/episodes/rd004/thumb.jpg?v=97e916a0",
+    "page_images": [
+      "assets/episodes/rd004/page_1.jpg?v=b04c42d9",
+      "assets/episodes/rd004/page_2.jpg?v=9d49110b",
+      "assets/episodes/rd004/page_3.jpg?v=a76ac265"
+    ],
+    "x_hook": "보스 전 냥꾼: '걱정 마세요, 전 진짜 냥꾼 템만 입찰해요!' -> +22 치증 힐러 지팡이 드랍 -> 주사위 99 입찰: '야수 치료 종결템이거든요!'",
+    "canonical_url": "https://slopwow.github.io/reddit/episodes/rd004.html"
+  }
+]

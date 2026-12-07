@@ -81,53 +81,53 @@ LOCALE_COMPOSER_PRESETS: dict[str, dict[str, str]] = {
         "omit_post_no": "1",
     },
     "de": {
-        "header_badge": "SLOPWOWTOON DE  ·  AZEROTH COMIC-STRIPS",
-        "series_title": "SLOPWOWTOON DE",
+        "header_badge": "SLOPWOWTOON  ·  DEUTSCHE EDITION",
+        "series_title": "SLOPWOWTOON",
         "default_url": "slopwow.github.io/de",
-        "wm_badge": "SLOPWOWTOON DE  |  ORIGINALE FANTASY-MMO-COMICS",
+        "wm_badge": "SLOPWOWTOON  |  ORIGINALE FANTASY-MMO-COMICS",
         "wm_cta": "ALLE STRIPS LESEN",
         "wm_sub": "Folge @slopwowtoon_de auf X · Sechs-Panel-MMO-Comedy",
-        "title_fs": "46",
+        "title_fs": "48",
         "omit_post_no": "1",
     },
     "fr": {
-        "header_badge": "SLOPWOWTOON FR  ·  BD FANTASY MMO",
-        "series_title": "SLOPWOWTOON FR",
+        "header_badge": "SLOPWOWTOON  ·  ÉDITION FRANÇAISE",
+        "series_title": "SLOPWOWTOON",
         "default_url": "slopwow.github.io/fr",
-        "wm_badge": "SLOPWOWTOON FR  |  BD HUMORISTIQUES MMO",
+        "wm_badge": "SLOPWOWTOON  |  BD HUMORISTIQUES MMO",
         "wm_cta": "LIRE TOUTES LES BD",
         "wm_sub": "Suivez @slopwowtoon_fr sur X · Strips originaux en six cases",
-        "title_fs": "46",
+        "title_fs": "48",
         "omit_post_no": "1",
     },
     "es": {
-        "header_badge": "SLOPWOWTOON ES  ·  CÓMICS MMO ORIGINALES",
-        "series_title": "SLOPWOWTOON ES",
+        "header_badge": "SLOPWOWTOON  ·  EDICIÓN EN ESPAÑOL",
+        "series_title": "SLOPWOWTOON",
         "default_url": "slopwow.github.io/es",
-        "wm_badge": "SLOPWOWTOON ES  |  TIRAS CÓMICAS MMO",
+        "wm_badge": "SLOPWOWTOON  |  TIRAS CÓMICAS MMO",
         "wm_cta": "LEER MÁS TIRAS",
         "wm_sub": "Sigue a @slopwowtoon_es en X · Tiras cómicas originales de seis viñetas",
-        "title_fs": "46",
+        "title_fs": "48",
         "omit_post_no": "1",
     },
     "zh": {
-        "header_badge": "SLOPWOWTOON ZH  ·  艾澤拉斯六格原創漫畫",
-        "series_title": "SLOPWOWTOON 繁中版",
+        "header_badge": "SLOPWOWTOON  ·  繁體中文版",
+        "series_title": "SLOPWOWTOON",
         "default_url": "slopwow.github.io/zh",
-        "wm_badge": "SLOPWOWTOON 繁中版  |  艾澤拉斯六格奇幻漫畫",
+        "wm_badge": "SLOPWOWTOON  |  艾澤拉斯六格奇幻漫畫",
         "wm_cta": "瀏覽全部集數",
         "wm_sub": "追蹤 X @slopwowtoon_zh · 免費線上閱讀原創六格魔獸漫畫",
-        "title_fs": "44",
+        "title_fs": "48",
         "omit_post_no": "1",
     },
     "ko_reddit": {
-        "header_badge": "REDDIT WOW SLOPTOON  ·  북미·유럽 실화 역수출",
-        "series_title": "레딧 와우 슬롭툰",
+        "header_badge": "SLOPWOWTOON  ·  글로벌 실화 역수출",
+        "series_title": "SLOPWOWTOON",
         "default_url": "slopwow.github.io/reddit",
-        "wm_badge": "레딧 와우 슬롭툰  |  북미·유럽 레딧 실화 역수출관",
+        "wm_badge": "SLOPWOWTOON  |  글로벌 와우 실화 6컷 웹툰",
         "wm_cta": "역수출 전편 보기",
-        "wm_sub": "북미·유럽 레딧 와우 실화를 6컷 순백 SD 웹툰으로 역수출",
-        "title_fs": "50",
+        "wm_sub": "북미·유럽·글로벌 와우 실화를 6컷 순백 SD 웹툰으로 역수출",
+        "title_fs": "48",
         "omit_post_no": "1",
     },
 }
@@ -231,10 +231,11 @@ _ACTIVE_FONT_LANG: ContextVar[str] = ContextVar("sloptoon_active_font_lang", def
 
 
 @lru_cache(maxsize=256)
-def load_font(size: int, weight: str = "Bold", lang: str | None = None) -> ImageFont.FreeTypeFont | ImageFont.ImageFont:
-    """Load the best available CJK/Latin font across Windows, Linux, and macOS."""
-    safe_size = max(8, int(round(size)))
-    eff_lang = (lang if lang is not None else _ACTIVE_FONT_LANG.get()) or "ko"
+def _load_font_cached(
+    safe_size: int,
+    weight: str,
+    eff_lang: str,
+) -> ImageFont.FreeTypeFont | ImageFont.ImageFont:
     for path in _candidate_font_paths(weight, lang=eff_lang):
         if path and os.path.exists(path):
             try:
@@ -251,6 +252,20 @@ def load_font(size: int, weight: str = "Bold", lang: str | None = None) -> Image
         return ImageFont.load_default(size=safe_size)
     except TypeError:
         return ImageFont.load_default()
+
+
+def load_font(size: int, weight: str = "Bold", lang: str | None = None) -> ImageFont.FreeTypeFont | ImageFont.ImageFont:
+    """Load the best available CJK/Latin font across Windows, Linux, and macOS.
+
+    Resolves `_ACTIVE_FONT_LANG` BEFORE hitting the LRU cache so switching locales
+    within one process (e.g. `en` -> `zh`) never serves a stale font cached under `lang=None`.
+    """
+    safe_size = max(8, int(round(size)))
+    eff_lang = ((lang if lang is not None else _ACTIVE_FONT_LANG.get()) or "ko").strip().lower()
+    return _load_font_cached(safe_size, weight, eff_lang)
+
+
+load_font.cache_clear = _load_font_cached.cache_clear  # type: ignore[attr-defined]
 
 
 def _flatten_to_white_rgb(im: Image.Image) -> Image.Image:

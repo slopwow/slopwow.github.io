@@ -1,0 +1,22 @@
+{
+  "episode_id": "es002",
+  "episode_number": 2,
+  "story_key": "reddit_warlock_drown",
+  "subreddit": "r/wowhardcore",
+  "title": "Ahogada a nivel 52 (siendo Bruja)",
+  "subtitle": "Una Bruja Hardcore sobrevive 52 niveles y olvida exactamente un hechizo de su libro.",
+  "created_at": "2026-12-07T08:20:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Bruja humana",
+    "Cazadora enana"
+  ],
+  "full_image_rel": "data/es/episodes/es002/episode_full.jpg",
+  "thumb_image_rel": "data/es/episodes/es002/thumb.jpg",
+  "page_images_rel": [
+    "data/es/episodes/es002/page_1.jpg",
+    "data/es/episodes/es002/page_2.jpg",
+    "data/es/episodes/es002/page_3.jpg"
+  ],
+  "x_hook": "Sobrevivió 52 niveles en WoW Hardcore. Venció mazmorras y élites. Murió ahogada... jugando Bruja con Aliento inagotable en el libro. We go agane."
+}

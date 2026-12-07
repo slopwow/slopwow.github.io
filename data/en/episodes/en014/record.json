@@ -1,0 +1,22 @@
+{
+  "episode_id": "en014",
+  "episode_number": 14,
+  "story_key": "reddit_warlock_drown",
+  "subreddit": "r/wowhardcore",
+  "title": "Drowned at Level 52 (As a Warlock)",
+  "subtitle": "A Hardcore Warlock conquers fifty-two levels of Azeroth only to forget one spell in her spellbook.",
+  "created_at": "2026-12-07T08:20:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Human Warlock",
+    "Dwarf Hunter"
+  ],
+  "full_image_rel": "data/en/episodes/en014/episode_full.jpg",
+  "thumb_image_rel": "data/en/episodes/en014/thumb.jpg",
+  "page_images_rel": [
+    "data/en/episodes/en014/page_1.png",
+    "data/en/episodes/en014/page_2.png",
+    "data/en/episodes/en014/page_3.png"
+  ],
+  "x_hook": "Survived 52 levels of WoW Hardcore. Beat dungeons, elites, and world bosses. Died by drowning—while playing a Warlock with Unending Breath sitting in her spellbook. We go agane."
+}
