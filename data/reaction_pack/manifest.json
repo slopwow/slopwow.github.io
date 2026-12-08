@@ -1,0 +1,435 @@
+{
+  "signature": "540931986b71b3c9",
+  "sticker_count": 20,
+  "skipped_ids": [],
+  "locales": [
+    "en",
+    "de",
+    "fr",
+    "es",
+    "zh",
+    "ko"
+  ],
+  "items": [
+    {
+      "order": 1,
+      "id": "oom",
+      "episode_number": 10,
+      "cast_id": "skyborne_mage",
+      "clean_filename": "slopwow_clean_01_oom.png",
+      "captions": {
+        "en": "OOM",
+        "de": "KEIN MANA",
+        "fr": "OOM !!",
+        "es": "SIN MANÁ",
+        "zh": "沒魔了...",
+        "ko": "마나 오링"
+      },
+      "tags": [
+        "oom",
+        "mana",
+        "mage",
+        "water"
+      ]
+    },
+    {
+      "order": 2,
+      "id": "wipe",
+      "episode_number": 18,
+      "cast_id": "orc_warrior",
+      "clean_filename": "slopwow_clean_02_wipe.png",
+      "captions": {
+        "en": "WIPE!!",
+        "de": "WIPE!!",
+        "fr": "WIPE !!",
+        "es": "¡WIPE!",
+        "zh": "滅團啦!!",
+        "ko": "전멸각;;"
+      },
+      "tags": [
+        "wipe",
+        "panic",
+        "tank",
+        "run"
+      ]
+    },
+    {
+      "order": 3,
+      "id": "no_heals",
+      "episode_number": 17,
+      "cast_id": "nightelf_priest",
+      "clean_filename": "slopwow_clean_03_no_heals.png",
+      "captions": {
+        "en": "NO HEALS :)",
+        "de": "KEIN HEAL :)",
+        "fr": "PAS DE HEAL :)",
+        "es": "SIN HEAL :)",
+        "zh": "放生你喔 :)",
+        "ko": "힐 안 줌 :)"
+      },
+      "tags": [
+        "healer",
+        "priest",
+        "smile",
+        "toxic"
+      ]
+    },
+    {
+      "order": 4,
+      "id": "all_good",
+      "episode_number": 12,
+      "cast_id": "undead_paladin",
+      "clean_filename": "slopwow_clean_04_all_good.png",
+      "captions": {
+        "en": "ALL GOOD :)",
+        "de": "PASST SCHON :)",
+        "fr": "TOUT VA BIEN :)",
+        "es": "TODO BIEN :)",
+        "zh": "沒事啦 :)",
+        "ko": "괜찮음 :)"
+      },
+      "tags": [
+        "ok",
+        "chill",
+        "paladin",
+        "tank"
+      ]
+    },
+    {
+      "order": 5,
+      "id": "kicked",
+      "episode_number": 1,
+      "cast_id": "human_warlock",
+      "clean_filename": "slopwow_clean_05_kicked.png",
+      "captions": {
+        "en": "KICKED...",
+        "de": "GEKICKT...",
+        "fr": "KICK...",
+        "es": "EXPULSADO...",
+        "zh": "被踢了...",
+        "ko": "파추당함..."
+      },
+      "tags": [
+        "warlock",
+        "summon",
+        "kicked",
+        "sad"
+      ]
+    },
+    {
+      "order": 6,
+      "id": "need_100",
+      "episode_number": 7,
+      "cast_id": "tauren_druid",
+      "clean_filename": "slopwow_clean_06_need_100.png",
+      "captions": {
+        "en": "NEED 100!",
+        "de": "BEDARF 100!",
+        "fr": "BESOIN 100 !",
+        "es": "¡NECESIDAD!",
+        "zh": "需求 100!",
+        "ko": "주특입 100!"
+      },
+      "tags": [
+        "need",
+        "roll",
+        "loot",
+        "dice"
+      ]
+    },
+    {
+      "order": 7,
+      "id": "who_pulled",
+      "episode_number": 11,
+      "cast_id": "human_warlock",
+      "clean_filename": "slopwow_clean_07_who_pulled.png",
+      "captions": {
+        "en": "WHO PULLED?",
+        "de": "WER HAT GEPULLT?",
+        "fr": "QUI A PULL ?",
+        "es": "¿QUIÉN PULLEÓ?",
+        "zh": "誰引到怪?!",
+        "ko": "누가 애드냄?"
+      },
+      "tags": [
+        "pull",
+        "aggro",
+        "sweat",
+        "warlock"
+      ]
+    },
+    {
+      "order": 8,
+      "id": "excuse_me",
+      "episode_number": 16,
+      "cast_id": "nightelf_priest",
+      "clean_filename": "slopwow_clean_08_excuse_me.png",
+      "captions": {
+        "en": "EXCUSE ME?",
+        "de": "BITTE WAS?",
+        "fr": "PARDON ?",
+        "es": "¿PERDÓN?",
+        "zh": "你再說一次?",
+        "ko": "방금 뭐라고?"
+      },
+      "tags": [
+        "angry",
+        "priest",
+        "ninja",
+        "loot"
+      ]
+    },
+    {
+      "order": 9,
+      "id": "no_water",
+      "episode_number": 22,
+      "cast_id": "skyborne_mage",
+      "clean_filename": "slopwow_clean_09_no_water.png",
+      "captions": {
+        "en": "NO WATER!",
+        "de": "KEIN WASSER!",
+        "fr": "PAS D'EAU !",
+        "es": "¡SIN AGUA!",
+        "zh": "沒水啦!!",
+        "ko": "물빵 없어!!"
+      },
+      "tags": [
+        "mage",
+        "water",
+        "triggered",
+        "mad"
+      ]
+    },
+    {
+      "order": 10,
+      "id": "healer_oom",
+      "episode_number": 14,
+      "cast_id": "nightelf_priest",
+      "clean_filename": "slopwow_clean_10_healer_oom.png",
+      "captions": {
+        "en": "HEALER OOM",
+        "de": "HEILER OOM",
+        "fr": "HEAL OOM",
+        "es": "HEAL SIN MANÁ",
+        "zh": "補師沒魔了",
+        "ko": "힐러 오링"
+      },
+      "tags": [
+        "healer",
+        "oom",
+        "mana",
+        "despair"
+      ]
+    },
+    {
+      "order": 11,
+      "id": "skill_issue",
+      "episode_number": 15,
+      "cast_id": "gnome_rogue",
+      "clean_filename": "slopwow_clean_11_skill_issue.png",
+      "captions": {
+        "en": "SKILL ISSUE",
+        "de": "SKILL-ISSUE",
+        "fr": "SKILL ISSUE",
+        "es": "MANCO...",
+        "zh": "技術問題",
+        "ko": "손가락 이슈"
+      },
+      "tags": [
+        "rogue",
+        "pvp",
+        "dizzy",
+        "ko"
+      ]
+    },
+    {
+      "order": 12,
+      "id": "hunter_loot",
+      "episode_number": 23,
+      "cast_id": "dwarf_hunter",
+      "clean_filename": "slopwow_clean_12_hunter_loot.png",
+      "captions": {
+        "en": "HUNTER LOOT",
+        "de": "JÄGER-ITEM",
+        "fr": "LOOT CHASSEUR",
+        "es": "ARMA DE CAZA",
+        "zh": "獵人武器",
+        "ko": "냥꾼 무기임"
+      },
+      "tags": [
+        "hunter",
+        "bear",
+        "loot",
+        "clueless"
+      ]
+    },
+    {
+      "order": 13,
+      "id": "pull_now",
+      "episode_number": 20,
+      "cast_id": "orc_warrior",
+      "clean_filename": "slopwow_clean_13_pull_now.png",
+      "captions": {
+        "en": "PULL NOW!",
+        "de": "JETZT PULL!",
+        "fr": "ON PULL !",
+        "es": "¡A PULLEAR!",
+        "zh": "開怪啦!!",
+        "ko": "돌진 간다!!"
+      },
+      "tags": [
+        "warrior",
+        "charge",
+        "hype",
+        "pull"
+      ]
+    },
+    {
+      "order": 14,
+      "id": "seriously",
+      "episode_number": 21,
+      "cast_id": "undead_paladin",
+      "clean_filename": "slopwow_clean_14_seriously.png",
+      "captions": {
+        "en": "SERIOUSLY?",
+        "de": "DEIN ERNST?",
+        "fr": "SÉRIEUX ?",
+        "es": "¿EN SERIO?",
+        "zh": "認真的嗎...",
+        "ko": "진심임...?"
+      },
+      "tags": [
+        "deadpan",
+        "paladin",
+        "bruh",
+        "stare"
+      ]
+    },
+    {
+      "order": 15,
+      "id": "wait_what",
+      "episode_number": 25,
+      "cast_id": "orc_warrior",
+      "clean_filename": "slopwow_clean_15_wait_what.png",
+      "captions": {
+        "en": "WAIT WHAT?!",
+        "de": "MOMENT MAL?!",
+        "fr": "QUOI ?!",
+        "es": "¿QUÉ?!",
+        "zh": "等等啥情況?!",
+        "ko": "잠만 뭐임?!"
+      },
+      "tags": [
+        "shock",
+        "wtf",
+        "warrior",
+        "confused"
+      ]
+    },
+    {
+      "order": 16,
+      "id": "stop_pulling",
+      "episode_number": 26,
+      "cast_id": "orc_warrior",
+      "clean_filename": "slopwow_clean_16_stop_pulling.png",
+      "captions": {
+        "en": "STOP PULLING!",
+        "de": "NICHT PULLEN!",
+        "fr": "STOP PULL !",
+        "es": "¡NO PULLEES!",
+        "zh": "別再亂引了!",
+        "ko": "선풀 좀 그만!"
+      },
+      "tags": [
+        "tank",
+        "angry",
+        "pull",
+        "warrior"
+      ]
+    },
+    {
+      "order": 17,
+      "id": "bis_drop",
+      "episode_number": 8,
+      "cast_id": "skyborne_mage",
+      "clean_filename": "slopwow_clean_17_bis_drop.png",
+      "captions": {
+        "en": "BiS DROP!!",
+        "de": "BiS-LOOT!!",
+        "fr": "LOOT BiS !!",
+        "es": "¡CAYÓ BiS!",
+        "zh": "畢業裝!!",
+        "ko": "졸업템 떴다!!"
+      },
+      "tags": [
+        "bis",
+        "loot",
+        "sparkle",
+        "happy"
+      ]
+    },
+    {
+      "order": 18,
+      "id": "gg_tysm",
+      "episode_number": 24,
+      "cast_id": "nightelf_priest",
+      "clean_filename": "slopwow_clean_18_gg_tysm.png",
+      "captions": {
+        "en": "GG! TYSM!",
+        "de": "GG! DANKE!",
+        "fr": "GG ! MERCI !",
+        "es": "¡GG! ¡GRACIAS!",
+        "zh": "GG 感謝團!",
+        "ko": "수고하셨음!"
+      },
+      "tags": [
+        "gg",
+        "thanks",
+        "wholesome",
+        "priest"
+      ]
+    },
+    {
+      "order": 19,
+      "id": "aggro",
+      "episode_number": 5,
+      "cast_id": "skyborne_mage",
+      "clean_filename": "slopwow_clean_19_aggro.png",
+      "captions": {
+        "en": "AGGRO!!",
+        "de": "AGGRO!!",
+        "fr": "AGGRO !!",
+        "es": "¡AGRO!!",
+        "zh": "OT 救命!!",
+        "ko": "어글 튀었다!!"
+      },
+      "tags": [
+        "aggro",
+        "help",
+        "mage",
+        "panic"
+      ]
+    },
+    {
+      "order": 20,
+      "id": "awkward_hide",
+      "episode_number": 3,
+      "cast_id": "gnome_rogue",
+      "clean_filename": "slopwow_clean_20_awkward_hide.png",
+      "captions": {
+        "en": "HIDE...",
+        "de": "VERSTECKEN...",
+        "fr": "CHUT...",
+        "es": "ESCONDIDOS...",
+        "zh": "裝沒看到...",
+        "ko": "못 본 척..."
+      },
+      "tags": [
+        "stealth",
+        "hide",
+        "awkward",
+        "rogue"
+      ]
+    }
+  ]
+}

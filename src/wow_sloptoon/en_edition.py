@@ -49,6 +49,7 @@ from wow_sloptoon.composer import (
 )
 from wow_sloptoon.config import DEFAULT_ARCHIVE_BASE_URL
 from wow_sloptoon.models import EpisodeScript
+from wow_sloptoon.reaction_pack import REACTION_PACK_CSS, STICKERS_UI, render_stickers_page_html
 
 EN_SITE_NAME = "SlopWowToon"
 EN_SITE_TAGLINE = "Original six-panel fantasy MMO comic strips"
@@ -2072,11 +2073,12 @@ def _en_nav(
     from wow_sloptoon.global_editions import render_lang_switcher_html
 
     home_curr = ' aria-current="page"' if active == "home" else ""
+    stickers_curr = ' aria-current="page"' if active == "stickers" else ""
     cast_curr = ' aria-current="page"' if active == "cast" else ""
     switcher = render_lang_switcher_html(
         "en",
         root_to_site,
-        page_kind=(active if active in ("episode", "cast", "about", "privacy") else "index"),
+        page_kind=(active if active in ("episode", "cast", "stickers", "about", "privacy") else "index"),
         sibling_episode_urls=sibling_episode_urls,
         aria_label="Select language",
     )
@@ -2087,6 +2089,7 @@ def _en_nav(
         <a class="en-brand" href="{root_to_en}index.html">{EN_SITE_NAME}</a>
         <nav class="en-nav-links" aria-label="Primary navigation">
           <a class="en-nav-link" href="{root_to_en}index.html"{home_curr}>Strips</a>
+          <a class="en-nav-link" href="{root_to_en}stickers.html"{stickers_curr}>Stickers</a>
           <a class="en-nav-link" href="{root_to_en}cast.html"{cast_curr}>Cast</a>
           <button type="button" class="en-nav-link en-nav-random js-random-ep">Random</button>
           {switcher}
@@ -2123,6 +2126,7 @@ def _en_footer(
           </div>
           <div class="footer-links">
             <a href="{root_to_en}index.html">All strips</a>
+            <a href="{root_to_en}stickers.html">Reaction stickers</a>
             <a href="{root_to_en}cast.html">Meet the cast</a>
             <a href="{root_to_en}about.html">About</a>
             <a href="{root_to_en}privacy.html">Privacy</a>
@@ -2662,6 +2666,7 @@ def build_en_static_site(
     companion_turnarounds: Mapping[str, str],
     archive_base_url: str = DEFAULT_ARCHIVE_BASE_URL,
     main_css_qs: str = "",
+    reaction_pack_data: Mapping[str, Any] | None = None,
 ) -> list[str]:
     """Build the standalone English web archive under `site_dir / 'en'`."""
     en_episodes_json = Path(en_episodes_json)
@@ -2859,7 +2864,10 @@ def build_en_static_site(
 
     en_css_path = en_assets_dir / "en_style.css"
     en_js_path = en_assets_dir / "en_app.js"
-    en_css_path.write_text(_EN_STYLE_CSS + "\n" + LANG_SWITCHER_CSS + "\n" + ADS_AND_POLICY_CSS, encoding="utf-8")
+    en_css_path.write_text(
+        _EN_STYLE_CSS + "\n" + LANG_SWITCHER_CSS + "\n" + ADS_AND_POLICY_CSS + "\n" + REACTION_PACK_CSS,
+        encoding="utf-8",
+    )
     en_js_path.write_text(_EN_APP_JS, encoding="utf-8")
     en_css_qs = _hash_qs(en_css_path)
     en_js_qs = _hash_qs(en_js_path)
@@ -2979,8 +2987,39 @@ def build_en_static_site(
             encoding="utf-8",
         )
 
+    st_ui = STICKERS_UI["en"]
+    st_meta = _en_social_meta(
+        title=f"{st_ui['title']} | {EN_SITE_NAME}",
+        description=st_ui["meta_desc"],
+        og_type="website",
+        en_path_from_site_root="en/stickers.html",
+        image_rel_from_site_root=og_rel_from_site,
+        base_url=clean_base,
+        root_to_site="../",
+        page_kind="stickers",
+    )
+    (en_root / "stickers.html").write_text(
+        render_stickers_page_html(
+            locale_code="en",
+            html_lang="en",
+            site_name=EN_SITE_NAME,
+            ep_prefix="en",
+            available_episode_numbers={int(e["episode_number"]) for e in en_site_episodes},
+            pack_data=reaction_pack_data or {},
+            head_meta_html=st_meta,
+            head_assets_html=_en_head_assets("../", "", en_css_qs, ads_head=ads_head),
+            nav_html=_en_nav("stickers", "", root_to_site="../"),
+            footer_html=_en_footer(len(en_site_episodes), "", root_to_site="../", page_kind="stickers"),
+            en_js_src=f"assets/en_app.js{en_js_qs}",
+            embedded_json=policy_embedded,
+            ad_slot_html=ad_archive_html,
+        ),
+        encoding="utf-8",
+    )
+
     return [
         f"{canonical_base}/en/",
+        f"{canonical_base}/en/stickers.html",
         f"{canonical_base}/en/cast.html",
         f"{canonical_base}/en/about.html",
         f"{canonical_base}/en/privacy.html",

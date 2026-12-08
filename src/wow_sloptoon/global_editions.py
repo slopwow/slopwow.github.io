@@ -49,6 +49,7 @@ from wow_sloptoon.composer import (
 from wow_sloptoon.config import DEFAULT_ARCHIVE_BASE_URL
 from wow_sloptoon.global_culture import audit_global_script
 from wow_sloptoon.models import EpisodeScript
+from wow_sloptoon.reaction_pack import STICKERS_UI, render_stickers_page_html
 
 
 @dataclass(frozen=True)
@@ -1194,7 +1195,7 @@ def render_lang_switcher_html(
         loc = GLOBAL_LOCALES[code]
         if page_kind == "episode" and code in siblings:
             href = f"{root_to_site}{siblings[code]}"
-        elif page_kind in ("cast", "about", "privacy"):
+        elif page_kind in ("cast", "stickers", "about", "privacy"):
             href = f"{root_to_site}{loc.route_dir}/{page_kind}.html"
         else:
             href = f"{root_to_site}{loc.route_dir}/index.html"
@@ -1239,7 +1240,7 @@ def render_footer_lang_bar_html(
         loc = GLOBAL_LOCALES[code]
         if page_kind == "episode" and code in siblings:
             href = f"{root_to_site}{siblings[code]}"
-        elif page_kind in ("cast", "about", "privacy"):
+        elif page_kind in ("cast", "stickers", "about", "privacy"):
             href = f"{root_to_site}{loc.route_dir}/{page_kind}.html"
         else:
             href = f"{root_to_site}{loc.route_dir}/index.html"
@@ -1274,7 +1275,7 @@ def render_hreflang_links(
             if code not in siblings:
                 continue
             rel_path = siblings[code]
-        elif page_kind in ("cast", "about", "privacy"):
+        elif page_kind in ("cast", "stickers", "about", "privacy"):
             rel_path = f"{loc.route_dir}/{page_kind}.html"
         else:
             rel_path = f"{loc.route_dir}/"
@@ -1287,7 +1288,7 @@ def render_hreflang_links(
             lines.append(
                 f'  <link rel="alternate" hreflang="x-default" href="{html.escape(clean_base + "/" + default_rel.lstrip("/"))}">'
             )
-    elif page_kind in ("cast", "about", "privacy"):
+    elif page_kind in ("cast", "stickers", "about", "privacy"):
         lines.append(f'  <link rel="alternate" hreflang="x-default" href="{html.escape(clean_base + "/en/" + page_kind + ".html")}">')
     else:
         lines.append(f'  <link rel="alternate" hreflang="x-default" href="{html.escape(clean_base + "/en/")}">')
@@ -1737,7 +1738,9 @@ def _locale_nav(
     sibling_episode_urls: Mapping[str, str] | None = None,
 ) -> str:
     ui = loc.ui
+    st_ui = STICKERS_UI.get(loc.code, STICKERS_UI["en"])
     home_curr = ' aria-current="page"' if active == "home" else ""
+    stickers_curr = ' aria-current="page"' if active == "stickers" else ""
     cast_curr = ' aria-current="page"' if active == "cast" else ""
     random_btn = (
         f'<button type="button" class="en-nav-link en-nav-random js-random-ep">{html.escape(ui["nav_random"])}</button>'
@@ -1747,7 +1750,7 @@ def _locale_nav(
     switcher = render_lang_switcher_html(
         loc.code,
         root_to_site,
-        page_kind=(active if active in ("episode", "cast", "about", "privacy") else "index"),
+        page_kind=(active if active in ("episode", "cast", "stickers", "about", "privacy") else "index"),
         sibling_episode_urls=sibling_episode_urls,
         aria_label=ui["lang_aria"],
     )
@@ -1758,6 +1761,7 @@ def _locale_nav(
         <a class="en-brand" href="{root_to_loc}index.html">{html.escape(loc.site_name)}</a>
         <nav class="en-nav-links" aria-label="Primary navigation">
           <a class="en-nav-link" href="{root_to_loc}index.html"{home_curr}>{html.escape(ui['nav_strips'])}</a>
+          <a class="en-nav-link" href="{root_to_loc}stickers.html"{stickers_curr}>{html.escape(st_ui['nav_label'])}</a>
           <a class="en-nav-link" href="{root_to_loc}cast.html"{cast_curr}>{html.escape(ui['nav_cast'])}</a>
           {random_btn}
           {switcher}
@@ -1787,6 +1791,7 @@ def _locale_footer(
         sibling_episode_urls=sibling_episode_urls,
     )
     p_copy = POLICY_COPY.get(loc.code, POLICY_COPY["en"])
+    st_ui = STICKERS_UI.get(loc.code, STICKERS_UI["en"])
     return f"""
     <footer class="en-footer">
       <div class="wrap">
@@ -1796,6 +1801,7 @@ def _locale_footer(
           </div>
           <div class="footer-links">
             <a href="{root_to_loc}index.html">{html.escape(ui['footer_all'])}</a>
+            <a href="{root_to_loc}stickers.html">{html.escape(st_ui['footer_label'])}</a>
             <a href="{root_to_loc}cast.html">{html.escape(ui['footer_cast'])}</a>
             <a href="{root_to_loc}about.html">{html.escape(p_copy['about_link'])}</a>
             <a href="{root_to_loc}privacy.html">{html.escape(p_copy['privacy_link'])}</a>
@@ -1862,6 +1868,7 @@ def build_single_locale_site(
     companion_turnarounds: Mapping[str, str],
     story_key_map: Mapping[str, Mapping[str, str]],
     archive_base_url: str = DEFAULT_ARCHIVE_BASE_URL,
+    reaction_pack_data: Mapping[str, Any] | None = None,
 ) -> list[str]:
     """Build one non-EN global static archive (`site/de/`, `site/fr/`, `site/es/`, `site/reddit/`)."""
     loc = GLOBAL_LOCALES[locale_code]
@@ -2470,8 +2477,40 @@ def build_single_locale_site(
             encoding="utf-8",
         )
 
+    st_ui = STICKERS_UI.get(loc.code, STICKERS_UI["en"])
+    st_meta = _locale_social_meta(
+        loc,
+        title=f"{st_ui['title']} | {loc.site_name}",
+        description=st_ui["meta_desc"],
+        og_type="website",
+        path_from_site_root=f"{loc.route_dir}/stickers.html",
+        image_rel_from_site_root=og_rel_from_site,
+        base_url=clean_base,
+        root_to_site="../",
+        page_kind="stickers",
+    )
+    (loc_root / "stickers.html").write_text(
+        render_stickers_page_html(
+            locale_code=loc.code,
+            html_lang=loc.html_lang,
+            site_name=loc.site_name,
+            ep_prefix=loc.ep_prefix,
+            available_episode_numbers={int(e["episode_number"]) for e in site_episodes},
+            pack_data=reaction_pack_data or {},
+            head_meta_html=st_meta,
+            head_assets_html=_locale_head_assets(loc, "../", en_css_qs, ads_head=ads_head),
+            nav_html=_locale_nav(loc, active="stickers", root_to_loc="", root_to_site="../", has_episodes=has_eps),
+            footer_html=_locale_footer(loc, len(site_episodes), "", "../", page_kind="stickers"),
+            en_js_src=f"../en/assets/en_app.js{en_js_qs}",
+            embedded_json=embedded_home,
+            ad_slot_html=ad_archive_html,
+        ),
+        encoding="utf-8",
+    )
+
     return [
         f"{canonical_base}/{loc.route_dir}/",
+        f"{canonical_base}/{loc.route_dir}/stickers.html",
         f"{canonical_base}/{loc.route_dir}/cast.html",
         f"{canonical_base}/{loc.route_dir}/about.html",
         f"{canonical_base}/{loc.route_dir}/privacy.html",
@@ -2487,9 +2526,11 @@ def build_all_secondary_locale_sites(
     turnarounds: Mapping[str, str],
     companion_turnarounds: Mapping[str, str],
     archive_base_url: str = DEFAULT_ARCHIVE_BASE_URL,
+    reaction_packs: Mapping[str, Any] | None = None,
 ) -> list[str]:
     """Build `/de/`, `/fr/`, `/es/`, `/zh/`, and `/ko/` static web archives and return all sitemap URLs."""
     story_key_map = build_story_key_map(data_root)
+    packs_by_locale = (reaction_packs or {}).get("locales", {}) if isinstance(reaction_packs, Mapping) else {}
     urls: list[str] = []
     for code in ("de", "fr", "es", "zh", "ko"):
         urls.extend(
@@ -2502,6 +2543,7 @@ def build_all_secondary_locale_sites(
                 companion_turnarounds=companion_turnarounds,
                 story_key_map=story_key_map,
                 archive_base_url=archive_base_url,
+                reaction_pack_data=packs_by_locale.get(code),
             )
         )
     return urls

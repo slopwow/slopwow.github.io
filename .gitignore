@@ -22,6 +22,8 @@ data/en/_clean_cuts/
 data/cache/
 data/x_kit/*
 !data/x_kit/published_x.json
+data/reaction_pack/*
+!data/reaction_pack/manifest.json
 data/logs/
 .taste-skill/
 *.log

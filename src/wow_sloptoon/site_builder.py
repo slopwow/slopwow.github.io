@@ -27,6 +27,7 @@ from wow_sloptoon.global_editions import (
     build_all_secondary_locale_sites,
 )
 from wow_sloptoon.models import EpisodeRecord
+from wow_sloptoon.reaction_pack import build_reaction_packs
 
 SITE_NAME = "와우 포에버 슬롭툰"
 SITE_TAGLINE = "디시 WOW 포에버 마이너 갤러리 개념글 상황극 아카이브"
@@ -4139,6 +4140,15 @@ def build_static_site(
         ):
             stale_file.unlink(missing_ok=True)
 
+        project_root = episodes_json.parent.parent
+        is_in_repo_site = site_dir.resolve().parent == project_root.resolve()
+        reaction_packs = build_reaction_packs(
+            project_root,
+            site_dir=site_dir,
+            persist_local_pack=is_in_repo_site,
+        )
+        en_pack_data = (reaction_packs.get("locales") or {}).get("en")
+
         global_sitemap_urls = build_en_static_site(
             en_episodes_json,
             site_dir,
@@ -4147,6 +4157,7 @@ def build_static_site(
             turnarounds=turnarounds,
             companion_turnarounds=companion_turnarounds,
             archive_base_url=clean_base,
+            reaction_pack_data=en_pack_data,
         )
         global_sitemap_urls.extend(
             build_all_secondary_locale_sites(
@@ -4156,6 +4167,7 @@ def build_static_site(
                 turnarounds=turnarounds,
                 companion_turnarounds=companion_turnarounds,
                 archive_base_url=clean_base,
+                reaction_packs=reaction_packs,
             )
         )
 

@@ -11,6 +11,11 @@
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://slopwow.github.io/en/stickers.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
     <loc>https://slopwow.github.io/en/cast.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -157,6 +162,11 @@
   </url>
   <url>
     <loc>https://slopwow.github.io/de/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://slopwow.github.io/de/stickers.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -311,6 +321,11 @@
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://slopwow.github.io/fr/stickers.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
     <loc>https://slopwow.github.io/fr/cast.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -457,6 +472,11 @@
   </url>
   <url>
     <loc>https://slopwow.github.io/es/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://slopwow.github.io/es/stickers.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -611,6 +631,11 @@
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://slopwow.github.io/zh/stickers.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
     <loc>https://slopwow.github.io/zh/cast.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -757,6 +782,11 @@
   </url>
   <url>
     <loc>https://slopwow.github.io/ko/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://slopwow.github.io/ko/stickers.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>

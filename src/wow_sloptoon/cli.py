@@ -820,6 +820,27 @@ def cmd_build_site(args: argparse.Namespace, settings: Settings) -> int:
     return 0
 
 
+def cmd_build_stickers(args: argparse.Namespace, settings: Settings) -> int:
+    from wow_sloptoon.reaction_pack import STICKER_LOCALE_ORDER, build_reaction_packs
+
+    locales = tuple(args.locales) if getattr(args, "locales", None) else STICKER_LOCALE_ORDER
+    result = build_reaction_packs(
+        settings.project_root,
+        site_dir=(None if args.local_only else settings.site_dir),
+        locales=locales,
+        persist_local_pack=True,
+        force=bool(getattr(args, "force", False)),
+    )
+    manifest = result["manifest"]
+    print(
+        f"Built reaction sticker pack: {manifest['sticker_count']} stickers × "
+        f"{len(manifest['locales'])} locales + clean (data/reaction_pack/)"
+    )
+    if manifest["skipped_ids"]:
+        print(f"  Skipped missing sources: {', '.join(manifest['skipped_ids'])}", file=sys.stderr)
+    return 0
+
+
 def cmd_watermark(args: argparse.Namespace, settings: Settings) -> int:
     from wow_sloptoon import composer
 
@@ -1089,6 +1110,30 @@ def build_parser() -> argparse.ArgumentParser:
         help="Build the static #FFFFFF webtoon archive into site/.",
     )
     p_site.set_defaults(func=cmd_build_site)
+
+    # build-stickers
+    p_stickers = subparsers.add_parser(
+        "build-stickers",
+        help="Generate 6-language + clean DCCon-style 512x512 reaction sticker packs & ZIP bundles.",
+    )
+    p_stickers.add_argument(
+        "--locales",
+        nargs="+",
+        choices=["en", "de", "fr", "es", "zh", "ko"],
+        default=None,
+        help="Optional subset of locales to render (default: all 6).",
+    )
+    p_stickers.add_argument(
+        "--local-only",
+        action="store_true",
+        help="Write only to data/reaction_pack/ without syncing into site/.",
+    )
+    p_stickers.add_argument(
+        "--force",
+        action="store_true",
+        help="Force re-rendering all stickers even when cached PNGs match the current spec.",
+    )
+    p_stickers.set_defaults(func=cmd_build_stickers)
 
     # watermark (alias: watermark-all)
     p_wm = subparsers.add_parser(
