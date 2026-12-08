@@ -1,0 +1,23 @@
+{
+  "episode_id": "zh013",
+  "episode_number": 13,
+  "story_key": "forever_boat_dance_battle",
+  "subreddit": "",
+  "title": "新手初體驗：離開新手村在藏寶海灣渡輪跟部落尬舞！",
+  "subtitle": "14 級剛走出新手村的萌新把部落誤認成菁英王，結果在渡輪上語言不通直接跳起舞來。",
+  "created_at": "2026-12-08T03:20:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "夜精靈牧師",
+    "地精盜賊",
+    "獸人戰士"
+  ],
+  "full_image_rel": "data/zh/episodes/zh013/episode_full.jpg",
+  "thumb_image_rel": "data/zh/episodes/zh013/thumb.jpg",
+  "page_images_rel": [
+    "data/zh/episodes/zh013/page_1.jpg",
+    "data/zh/episodes/zh013/page_2.jpg",
+    "data/zh/episodes/zh013/page_3.jpg"
+  ],
+  "x_hook": "萌新剛出新手村把部落當菁英怪 -> 在藏寶海灣船上相遇 -> 語言不通直接尬舞，人多的 MMO 就是好玩！"
+}

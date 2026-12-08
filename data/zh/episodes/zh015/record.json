@@ -1,0 +1,23 @@
+{
+  "episode_id": "zh015",
+  "episode_number": 15,
+  "story_key": "forever_hunter_ignores_los",
+  "subreddit": "",
+  "title": "新手坦克卡視角拉怪，獵人站空地直接跟法系怪單挑！",
+  "subtitle": "新手坦克拜託全隊躲柱子後卡視角，獵人卻原地放熊開射還反問「幹嘛生氣？」。",
+  "created_at": "2026-12-08T03:40:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "獸人戰士",
+    "夜精靈牧師",
+    "矮人獵人"
+  ],
+  "full_image_rel": "data/zh/episodes/zh015/episode_full.jpg",
+  "thumb_image_rel": "data/zh/episodes/zh015/thumb.jpg",
+  "page_images_rel": [
+    "data/zh/episodes/zh015/page_1.jpg",
+    "data/zh/episodes/zh015/page_2.jpg",
+    "data/zh/episodes/zh015/page_3.jpg"
+  ],
+  "x_hook": "新手坦：「大家躲牆後卡視角！」獵人站大廳中央：「欸我這射得到！熊上！」->「我跟法怪 1v1 打超順，幹嘛生氣？」"
+}

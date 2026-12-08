@@ -1,0 +1,22 @@
+{
+  "episode_id": "en026",
+  "episode_number": 26,
+  "story_key": "forever_full_demo_warlock",
+  "subreddit": "",
+  "title": "0 Affliction, 0 Destruction, 44 Demonology",
+  "subtitle": "Ask a Warlock if she's Affliction or Destro—and witness the purest 0/44/0 talent tree in Azeroth.",
+  "created_at": "2026-12-08T03:30:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Orc Warrior",
+    "Human Warlock"
+  ],
+  "full_image_rel": "data/en/episodes/en026/episode_full.jpg",
+  "thumb_image_rel": "data/en/episodes/en026/thumb.jpg",
+  "page_images_rel": [
+    "data/en/episodes/en026/page_1.png",
+    "data/en/episodes/en026/page_2.png",
+    "data/en/episodes/en026/page_3.png"
+  ],
+  "x_hook": "'Are you Affliction or Destruction?' Warlock: 'Neither—0/44/0, I clicked EVERY Demonology box from top to bottom.' Warrior: 'I respect the pure chad energy.'"
+}

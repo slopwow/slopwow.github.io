@@ -1,0 +1,23 @@
+{
+  "episode_id": "en021",
+  "episode_number": 21,
+  "story_key": "forever_quit_at_59_ding_60",
+  "subreddit": "",
+  "title": "I'm Quitting WoW Today... (To Reborn at 60)",
+  "subtitle": "A Warrior gravely announces she's quitting the game—right before pulling a Level 60 ding bait.",
+  "created_at": "2026-12-08T02:40:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Orc Warrior",
+    "Troll Shaman",
+    "Tauren Druid"
+  ],
+  "full_image_rel": "data/en/episodes/en021/episode_full.jpg",
+  "thumb_image_rel": "data/en/episodes/en021/thumb.jpg",
+  "page_images_rel": [
+    "data/en/episodes/en021/page_1.png",
+    "data/en/episodes/en021/page_2.png",
+    "data/en/episodes/en021/page_3.png"
+  ],
+  "x_hook": "Warrior: 'I'm quitting this game today.' Friend in tears: 'You're almost 60!' Warrior: 'The weak Level 59 me quits today... and I'm REBORN as Max Level!'"
+}

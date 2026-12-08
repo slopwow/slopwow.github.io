@@ -1,0 +1,23 @@
+{
+  "episode_id": "es013",
+  "episode_number": 13,
+  "story_key": "forever_boat_dance_battle",
+  "subreddit": "",
+  "title": "Novata en el barco: duelo de baile contra la Horda",
+  "subtitle": "Sale de la zona inicial al nivel 14 y acaba en un duelo de /bailar con la Horda en Bahía del Botín.",
+  "created_at": "2026-12-08T03:20:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Sacerdotisa elfa de la noche",
+    "Pícara gnoma",
+    "Guerrera orca"
+  ],
+  "full_image_rel": "data/es/episodes/es013/episode_full.jpg",
+  "thumb_image_rel": "data/es/episodes/es013/thumb.jpg",
+  "page_images_rel": [
+    "data/es/episodes/es013/page_1.jpg",
+    "data/es/episodes/es013/page_2.jpg",
+    "data/es/episodes/es013/page_3.jpg"
+  ],
+  "x_hook": "Una novata confunde a un jugador de la Horda con un jefe -> se lo cruza en el barco -> no comparten idioma, ¡así que duelo de /bailar!"
+}

@@ -1,0 +1,23 @@
+{
+  "episode_id": "zh008",
+  "episode_number": 8,
+  "story_key": "forever_healer_strike",
+  "subreddit": "",
+  "title": "補師要輸出、控魔、滿血還不准骰裝？直接罷工！",
+  "subtitle": "隊友對補師開出一堆神仙要求，最後換來補師原地坐下喝水大罷工。",
+  "created_at": "2026-12-08T02:30:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "夜精靈牧師",
+    "獸人戰士",
+    "天裔法師"
+  ],
+  "full_image_rel": "data/zh/episodes/zh008/episode_full.jpg",
+  "thumb_image_rel": "data/zh/episodes/zh008/thumb.jpg",
+  "page_images_rel": [
+    "data/zh/episodes/zh008/page_1.jpg",
+    "data/zh/episodes/zh008/page_2.jpg",
+    "data/zh/episodes/zh008/page_3.jpg"
+  ],
+  "x_hook": "「補師抽空打傷害、全團維持滿血、自己控魔、法傷裝不准骰！」補師：「乾脆坦跟輸出我也全包了好不好？」"
+}

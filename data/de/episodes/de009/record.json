@@ -1,0 +1,23 @@
+{
+  "episode_id": "de009",
+  "episode_number": 9,
+  "story_key": "forever_quit_at_59_ding_60",
+  "subreddit": "",
+  "title": "Ich hör heute mit WoW auf... (Ding 60!)",
+  "subtitle": "Eine Kriegerin verkündet feierlich ihren Abschied – nur um ihren Freund mit Level 60 zu trollen.",
+  "created_at": "2026-12-08T02:40:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Ork-Kriegerin",
+    "Troll-Schamanin",
+    "Tauren-Druidin"
+  ],
+  "full_image_rel": "data/de/episodes/de009/episode_full.jpg",
+  "thumb_image_rel": "data/de/episodes/de009/thumb.jpg",
+  "page_images_rel": [
+    "data/de/episodes/de009/page_1.jpg",
+    "data/de/episodes/de009/page_2.jpg",
+    "data/de/episodes/de009/page_3.jpg"
+  ],
+  "x_hook": "Kriegerin: 'Ich höre heute auf.' Freundin geschockt: 'Du bist fast 60!' Kriegerin: 'Mein schwaches Lv.59-Ich hört auf – ich bin jetzt MAXLEVEL!'"
+}

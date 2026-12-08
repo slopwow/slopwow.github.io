@@ -360,5 +360,254 @@
       "data/en/episodes/en016/page_3.png"
     ],
     "x_hook": "Hunter before boss: 'I only roll Need on real Hunter upgrades.' *+22 Healing staff drops* Hunter rolls 99 Need: 'Best-in-slot for my Mend Pet set!'"
+  },
+  {
+    "episode_id": "en017",
+    "episode_number": 17,
+    "story_key": "forever_boat_hull_ride",
+    "subreddit": "",
+    "title": "Missed the Boat, Clung to the Hull",
+    "subtitle": "A Rogue jumps after a departing boat as a joke—and somehow rides first-class on the outside hull.",
+    "created_at": "2026-12-08T02:00:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Gnome Rogue",
+      "Dwarf Hunter"
+    ],
+    "full_image_rel": "data/en/episodes/en017/episode_full.jpg",
+    "thumb_image_rel": "data/en/episodes/en017/thumb.jpg",
+    "page_images_rel": [
+      "data/en/episodes/en017/page_1.png",
+      "data/en/episodes/en017/page_2.png",
+      "data/en/episodes/en017/page_3.png"
+    ],
+    "x_hook": "Missed the harbor boat -> jumped in 'for the laughs' -> miraculously landed on a 1-pixel plank on the outside hull. 'First-class ocean view!'"
+  },
+  {
+    "episode_id": "en018",
+    "episode_number": 18,
+    "story_key": "forever_mind_control_cliff",
+    "subreddit": "",
+    "title": "Quit Leveling to Mind-Control People Off Cliffs",
+    "subtitle": "A Priest joined WoW for Mind Control cliff clips—and now works a daily 2-hour gravity shift.",
+    "created_at": "2026-12-08T02:10:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Night Elf Priest",
+      "Orc Warrior",
+      "Dwarf Hunter"
+    ],
+    "full_image_rel": "data/en/episodes/en018/episode_full.jpg",
+    "thumb_image_rel": "data/en/episodes/en018/thumb.jpg",
+    "page_images_rel": [
+      "data/en/episodes/en018/page_1.png",
+      "data/en/episodes/en018/page_2.png",
+      "data/en/episodes/en018/page_3.png"
+    ],
+    "x_hook": "Joined WoW after seeing Mind Control cliff clips -> clocks in 2 hours daily at Thousand Needles, Thandol Span, and the Booty Bay boat. 'I'll level next month!'"
+  },
+  {
+    "episode_id": "en019",
+    "episode_number": 19,
+    "story_key": "forever_veteran_hunter_pull",
+    "subreddit": "",
+    "title": "The 20-Year Veteran Who Multi-Shots 3 Packs",
+    "subtitle": "A '20-year veteran' Hunter sprints ahead of the tank, Multi-Shots 3 rooms, and expects applause.",
+    "created_at": "2026-12-08T02:20:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Orc Warrior",
+      "Tauren Druid",
+      "Dwarf Hunter"
+    ],
+    "full_image_rel": "data/en/episodes/en019/episode_full.jpg",
+    "thumb_image_rel": "data/en/episodes/en019/thumb.jpg",
+    "page_images_rel": [
+      "data/en/episodes/en019/page_1.png",
+      "data/en/episodes/en019/page_2.png",
+      "data/en/episodes/en019/page_3.png"
+    ],
+    "x_hook": "'I've played 20 years, watch!' -> Multi-Shots 3 dungeon packs onto the tank -> 'See? You'd never clear without me!'"
+  },
+  {
+    "episode_id": "en020",
+    "episode_number": 20,
+    "story_key": "forever_healer_strike",
+    "subreddit": "",
+    "title": "DPS, Keep Us 100%, Save Mana, Don't Roll Loot",
+    "subtitle": "A party piles impossible demands on their healer—until she calmly goes on a drinking strike.",
+    "created_at": "2026-12-08T02:30:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Night Elf Priest",
+      "Orc Warrior",
+      "Skyborne Mage"
+    ],
+    "full_image_rel": "data/en/episodes/en020/episode_full.jpg",
+    "thumb_image_rel": "data/en/episodes/en020/thumb.jpg",
+    "page_images_rel": [
+      "data/en/episodes/en020/page_1.png",
+      "data/en/episodes/en020/page_2.png",
+      "data/en/episodes/en020/page_3.png"
+    ],
+    "x_hook": "'Healer, Smite DPS, keep everyone 100%, manage mana, AND never roll spellpower!' Healer: 'Want me to tank and DPS solo too?' *sits down drinking*"
+  },
+  {
+    "episode_id": "en021",
+    "episode_number": 21,
+    "story_key": "forever_quit_at_59_ding_60",
+    "subreddit": "",
+    "title": "I'm Quitting WoW Today... (To Reborn at 60)",
+    "subtitle": "A Warrior gravely announces she's quitting the game—right before pulling a Level 60 ding bait.",
+    "created_at": "2026-12-08T02:40:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Orc Warrior",
+      "Troll Shaman",
+      "Tauren Druid"
+    ],
+    "full_image_rel": "data/en/episodes/en021/episode_full.jpg",
+    "thumb_image_rel": "data/en/episodes/en021/thumb.jpg",
+    "page_images_rel": [
+      "data/en/episodes/en021/page_1.png",
+      "data/en/episodes/en021/page_2.png",
+      "data/en/episodes/en021/page_3.png"
+    ],
+    "x_hook": "Warrior: 'I'm quitting this game today.' Friend in tears: 'You're almost 60!' Warrior: 'The weak Level 59 me quits today... and I'm REBORN as Max Level!'"
+  },
+  {
+    "episode_id": "en022",
+    "episode_number": 22,
+    "story_key": "forever_delay_the_raid",
+    "subreddit": "",
+    "title": "Please Delay the Raid Launch (Serious Reason)",
+    "subtitle": "A solemn Paladin demands Blizzard delay the raid opening—for one brutally honest reason.",
+    "created_at": "2026-12-08T02:50:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Undead Paladin",
+      "Orc Warrior"
+    ],
+    "full_image_rel": "data/en/episodes/en022/episode_full.jpg",
+    "thumb_image_rel": "data/en/episodes/en022/thumb.jpg",
+    "page_images_rel": [
+      "data/en/episodes/en022/page_1.png",
+      "data/en/episodes/en022/page_2.png",
+      "data/en/episodes/en022/page_3.png"
+    ],
+    "x_hook": "'Everyone listen, we MUST delay the raid launch.' 'Balance issue? Bug?' 'No—I'm just not max level yet. Have fun.'"
+  },
+  {
+    "episode_id": "en023",
+    "episode_number": 23,
+    "story_key": "forever_mage_water_rank",
+    "subreddit": "",
+    "title": "How to Enrage Any Mage in 1 Second",
+    "subtitle": "Ask for free water, get handed max-rank Crystal Water—and immediately demand 'the higher-level one.'",
+    "created_at": "2026-12-08T03:00:00Z",
+    "cut_count": 5,
+    "cast_used": [
+      "Gnome Rogue",
+      "Skyborne Mage"
+    ],
+    "full_image_rel": "data/en/episodes/en023/episode_full.jpg",
+    "thumb_image_rel": "data/en/episodes/en023/thumb.jpg",
+    "page_images_rel": [
+      "data/en/episodes/en023/page_1.png",
+      "data/en/episodes/en023/page_2.png",
+      "data/en/episodes/en023/page_3.png"
+    ],
+    "x_hook": "'Mage, got free water?' -> Hands over max-rank Conjured Crystal Water -> 'Nah, gimme the higher-level one.' -> Mage slams a duel flag down."
+  },
+  {
+    "episode_id": "en024",
+    "episode_number": 24,
+    "story_key": "forever_lone_wolf_bear",
+    "subreddit": "",
+    "title": "Needed the Blue Neck to Vendor It... With Lone Wolf + Pet",
+    "subtitle": "A Hunter wins a Need roll just to vendor it—then the party inspects her 'No-Pet' Lone Wolf build.",
+    "created_at": "2026-12-08T03:10:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Dwarf Hunter",
+      "Troll Shaman",
+      "Human Warlock"
+    ],
+    "full_image_rel": "data/en/episodes/en024/episode_full.jpg",
+    "thumb_image_rel": "data/en/episodes/en024/thumb.jpg",
+    "page_images_rel": [
+      "data/en/episodes/en024/page_1.png",
+      "data/en/episodes/en024/page_2.png",
+      "data/en/episodes/en024/page_3.png"
+    ],
+    "x_hook": "Hunter wins Need roll -> vendors the blue neck -> party inspects her talents -> she specced 'Lone Wolf' (+20% dmg WITHOUT a pet) while dragging a bear cub around!"
+  },
+  {
+    "episode_id": "en025",
+    "episode_number": 25,
+    "story_key": "forever_boat_dance_battle",
+    "subreddit": "",
+    "title": "First-Time Player's Boat Dance Battle With the Horde",
+    "subtitle": "A brand-new player escapes the starter zone at Lv.14—and ends up in a silent /dance battle on the Booty Bay boat.",
+    "created_at": "2026-12-08T03:20:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Night Elf Priest",
+      "Gnome Rogue",
+      "Orc Warrior"
+    ],
+    "full_image_rel": "data/en/episodes/en025/episode_full.jpg",
+    "thumb_image_rel": "data/en/episodes/en025/thumb.jpg",
+    "page_images_rel": [
+      "data/en/episodes/en025/page_1.png",
+      "data/en/episodes/en025/page_2.png",
+      "data/en/episodes/en025/page_3.png"
+    ],
+    "x_hook": "Newbie mistakes first Horde player for a raid boss -> meets them on the Booty Bay boat -> no shared language, so they break into a full /dance battle!"
+  },
+  {
+    "episode_id": "en026",
+    "episode_number": 26,
+    "story_key": "forever_full_demo_warlock",
+    "subreddit": "",
+    "title": "0 Affliction, 0 Destruction, 44 Demonology",
+    "subtitle": "Ask a Warlock if she's Affliction or Destro—and witness the purest 0/44/0 talent tree in Azeroth.",
+    "created_at": "2026-12-08T03:30:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Orc Warrior",
+      "Human Warlock"
+    ],
+    "full_image_rel": "data/en/episodes/en026/episode_full.jpg",
+    "thumb_image_rel": "data/en/episodes/en026/thumb.jpg",
+    "page_images_rel": [
+      "data/en/episodes/en026/page_1.png",
+      "data/en/episodes/en026/page_2.png",
+      "data/en/episodes/en026/page_3.png"
+    ],
+    "x_hook": "'Are you Affliction or Destruction?' Warlock: 'Neither—0/44/0, I clicked EVERY Demonology box from top to bottom.' Warrior: 'I respect the pure chad energy.'"
+  },
+  {
+    "episode_id": "en027",
+    "episode_number": 27,
+    "story_key": "forever_hunter_ignores_los",
+    "subreddit": "",
+    "title": "Rookie Tank's LoS Pull vs. One Oblivious Hunter",
+    "subtitle": "The rookie tank begs everyone to hide behind the wall—so the Hunter stands mid-room trading 1v1 shots.",
+    "created_at": "2026-12-08T03:40:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Orc Warrior",
+      "Night Elf Priest",
+      "Dwarf Hunter"
+    ],
+    "full_image_rel": "data/en/episodes/en027/episode_full.jpg",
+    "thumb_image_rel": "data/en/episodes/en027/thumb.jpg",
+    "page_images_rel": [
+      "data/en/episodes/en027/page_1.png",
+      "data/en/episodes/en027/page_2.png",
+      "data/en/episodes/en027/page_3.png"
+    ],
+    "x_hook": "Rookie tank: 'Hide behind the wall for LoS!' Hunter in the open: 'Oh I'm in range! Bear, go!' -> 'Huh? Me and the caster are having a great 1v1, why u mad?'"
   }
 ]

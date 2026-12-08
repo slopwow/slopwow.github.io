@@ -1,0 +1,23 @@
+{
+  "episode_id": "en025",
+  "episode_number": 25,
+  "story_key": "forever_boat_dance_battle",
+  "subreddit": "",
+  "title": "First-Time Player's Boat Dance Battle With the Horde",
+  "subtitle": "A brand-new player escapes the starter zone at Lv.14—and ends up in a silent /dance battle on the Booty Bay boat.",
+  "created_at": "2026-12-08T03:20:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Night Elf Priest",
+    "Gnome Rogue",
+    "Orc Warrior"
+  ],
+  "full_image_rel": "data/en/episodes/en025/episode_full.jpg",
+  "thumb_image_rel": "data/en/episodes/en025/thumb.jpg",
+  "page_images_rel": [
+    "data/en/episodes/en025/page_1.png",
+    "data/en/episodes/en025/page_2.png",
+    "data/en/episodes/en025/page_3.png"
+  ],
+  "x_hook": "Newbie mistakes first Horde player for a raid boss -> meets them on the Booty Bay boat -> no shared language, so they break into a full /dance battle!"
+}

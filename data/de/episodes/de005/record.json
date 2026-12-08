@@ -1,0 +1,22 @@
+{
+  "episode_id": "de005",
+  "episode_number": 5,
+  "story_key": "forever_boat_hull_ride",
+  "subreddit": "",
+  "title": "Schiff verpasst, am Rumpf mitgefahren!",
+  "subtitle": "Eine Schurkin springt aus Spaß hinter dem Schiff her – und klebt plötzlich erste Klasse am Rumpf.",
+  "created_at": "2026-12-08T02:00:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Gnom-Schurkin",
+    "Zwergen-Jägerin"
+  ],
+  "full_image_rel": "data/de/episodes/de005/episode_full.jpg",
+  "thumb_image_rel": "data/de/episodes/de005/thumb.jpg",
+  "page_images_rel": [
+    "data/de/episodes/de005/page_1.jpg",
+    "data/de/episodes/de005/page_2.jpg",
+    "data/de/episodes/de005/page_3.jpg"
+  ],
+  "x_hook": "Schiff verpasst -> zum Spaß ins Wasser gesprungen -> auf einer 1-Pixel-Planke am Außenrumpf gelandet. 'Erste Klasse Meerblick!'"
+}

@@ -1,0 +1,22 @@
+{
+  "episode_id": "de010",
+  "episode_number": 10,
+  "story_key": "forever_delay_the_raid",
+  "subreddit": "",
+  "title": "Bitte verschiebt den Raid-Start! (Wichtiger Grund)",
+  "subtitle": "Eine ernste Paladina fordert eine Raid-Verschiebung – aus einem entwaffnend ehrlichen Grund.",
+  "created_at": "2026-12-08T02:50:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Untote Paladina",
+    "Ork-Kriegerin"
+  ],
+  "full_image_rel": "data/de/episodes/de010/episode_full.jpg",
+  "thumb_image_rel": "data/de/episodes/de010/thumb.jpg",
+  "page_images_rel": [
+    "data/de/episodes/de010/page_1.jpg",
+    "data/de/episodes/de010/page_2.jpg",
+    "data/de/episodes/de010/page_3.jpg"
+  ],
+  "x_hook": "'Der Raid-Start muss verschoben werden!' 'Balancing? Bug?' 'Nein, ich bin selbst noch nicht Level 60. Viel Spaß.'"
+}

@@ -148,5 +148,443 @@
     ],
     "x_hook": "Jäger vor dem Boss: 'Ich mach nur Bedarf auf echte Jäger-Upgrades.' *+22 Heilstab droppt* Jäger würfelt 99 Bedarf: 'BiS für Tier heilen!'",
     "canonical_url": "https://slopwow.github.io/de/episodes/de004.html"
+  },
+  {
+    "episode_id": "de005",
+    "episode_number": 5,
+    "story_key": "forever_boat_hull_ride",
+    "subreddit": "",
+    "title": "Schiff verpasst, am Rumpf mitgefahren!",
+    "subtitle": "Eine Schurkin springt aus Spaß hinter dem Schiff her – und klebt plötzlich erste Klasse am Rumpf.",
+    "created_at": "2026-12-08T02:00:00Z",
+    "date_short": "2026-12-08",
+    "cut_count": 6,
+    "cast_used": [
+      "Gnom-Schurkin",
+      "Zwergen-Jägerin"
+    ],
+    "cast_chips": [
+      {
+        "id": "gnome_rogue",
+        "name": "Gnom-Schurkin",
+        "color": "#FFC107"
+      },
+      {
+        "id": "dwarf_hunter",
+        "name": "Zwergen-Jägerin",
+        "color": "#2E7D32"
+      }
+    ],
+    "full_image": "assets/episodes/de005/episode_full.jpg?v=12045bad",
+    "thumb_image": "assets/episodes/de005/thumb.jpg?v=33a4d66a",
+    "page_images": [
+      "assets/episodes/de005/page_1.jpg?v=2780c7cc",
+      "assets/episodes/de005/page_2.jpg?v=47bfa6a9",
+      "assets/episodes/de005/page_3.jpg?v=8a4503ba"
+    ],
+    "x_hook": "Schiff verpasst -> zum Spaß ins Wasser gesprungen -> auf einer 1-Pixel-Planke am Außenrumpf gelandet. 'Erste Klasse Meerblick!'",
+    "canonical_url": "https://slopwow.github.io/de/episodes/de005.html"
+  },
+  {
+    "episode_id": "de006",
+    "episode_number": 6,
+    "story_key": "forever_mind_control_cliff",
+    "subreddit": "",
+    "title": "Kein Leveln – 2 Stunden täglich Klippen-Dienst",
+    "subtitle": "Eine Priesterin startete wegen Gedankenkontrolle-Clips – und schubst nun im Schichtdienst.",
+    "created_at": "2026-12-08T02:10:00Z",
+    "date_short": "2026-12-08",
+    "cut_count": 6,
+    "cast_used": [
+      "Nachtelf-Priesterin",
+      "Ork-Kriegerin",
+      "Zwergen-Jägerin"
+    ],
+    "cast_chips": [
+      {
+        "id": "nightelf_priest",
+        "name": "Nachtelf-Priesterin",
+        "color": "#7E57C2"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "Ork-Kriegerin",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "dwarf_hunter",
+        "name": "Zwergen-Jägerin",
+        "color": "#2E7D32"
+      }
+    ],
+    "full_image": "assets/episodes/de006/episode_full.jpg?v=f3a7dccc",
+    "thumb_image": "assets/episodes/de006/thumb.jpg?v=7baac00c",
+    "page_images": [
+      "assets/episodes/de006/page_1.jpg?v=de0d6f37",
+      "assets/episodes/de006/page_2.jpg?v=36f3ec58",
+      "assets/episodes/de006/page_3.jpg?v=a187b8c7"
+    ],
+    "x_hook": "Wegen Gedankenkontrolle-Clips angefangen -> 2 Stunden täglich Klippendienst. 'Leveln kann ich nächsten Monat noch!'",
+    "canonical_url": "https://slopwow.github.io/de/episodes/de006.html"
+  },
+  {
+    "episode_id": "de007",
+    "episode_number": 7,
+    "story_key": "forever_veteran_hunter_pull",
+    "subreddit": "",
+    "title": "20-Jahre-Veteran pullt 3 Gruppen mit Mehrfachschuss",
+    "subtitle": "Eine '20-Jahre-Veteranin' rennt dem Tank davon, pullt 3 Gruppen und will noch Applaus.",
+    "created_at": "2026-12-08T02:20:00Z",
+    "date_short": "2026-12-08",
+    "cut_count": 6,
+    "cast_used": [
+      "Ork-Kriegerin",
+      "Tauren-Druidin",
+      "Zwergen-Jägerin"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "Ork-Kriegerin",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "tauren_druid",
+        "name": "Tauren-Druidin",
+        "color": "#8D6E63"
+      },
+      {
+        "id": "dwarf_hunter",
+        "name": "Zwergen-Jägerin",
+        "color": "#2E7D32"
+      }
+    ],
+    "full_image": "assets/episodes/de007/episode_full.jpg?v=3e909ce8",
+    "thumb_image": "assets/episodes/de007/thumb.jpg?v=2e8bdd4d",
+    "page_images": [
+      "assets/episodes/de007/page_1.jpg?v=2dcb6d3f",
+      "assets/episodes/de007/page_2.jpg?v=a68dee22",
+      "assets/episodes/de007/page_3.jpg?v=ac9c4232"
+    ],
+    "x_hook": "'Ich spiel seit 20 Jahren!' -> pullt 3 Gruppen mit Mehrfachschuss -> 'Ohne mich kämt ihr hier nie durch!'",
+    "canonical_url": "https://slopwow.github.io/de/episodes/de007.html"
+  },
+  {
+    "episode_id": "de008",
+    "episode_number": 8,
+    "story_key": "forever_healer_strike",
+    "subreddit": "",
+    "title": "Mach Schaden, halt alle voll, spar Mana, kein Loot!",
+    "subtitle": "Die Gruppe verlangt alles gleichzeitig von der Heilerin – bis sie in den Trink-Streik geht.",
+    "created_at": "2026-12-08T02:30:00Z",
+    "date_short": "2026-12-08",
+    "cut_count": 6,
+    "cast_used": [
+      "Nachtelf-Priesterin",
+      "Ork-Kriegerin",
+      "Himmels-Magierin"
+    ],
+    "cast_chips": [
+      {
+        "id": "nightelf_priest",
+        "name": "Nachtelf-Priesterin",
+        "color": "#7E57C2"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "Ork-Kriegerin",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "skyborne_mage",
+        "name": "Himmels-Magierin",
+        "color": "#29B6F6"
+      }
+    ],
+    "full_image": "assets/episodes/de008/episode_full.jpg?v=3ff456b0",
+    "thumb_image": "assets/episodes/de008/thumb.jpg?v=42c3ee69",
+    "page_images": [
+      "assets/episodes/de008/page_1.jpg?v=054d12e6",
+      "assets/episodes/de008/page_2.jpg?v=4fae5098",
+      "assets/episodes/de008/page_3.jpg?v=0586d268"
+    ],
+    "x_hook": "'Heiler, mach Schaden, halt alle auf 100%, spar Mana und würfel nicht auf Zaubermacht!' Heilerin: 'Soll ich gleich auch noch tanken?'",
+    "canonical_url": "https://slopwow.github.io/de/episodes/de008.html"
+  },
+  {
+    "episode_id": "de009",
+    "episode_number": 9,
+    "story_key": "forever_quit_at_59_ding_60",
+    "subreddit": "",
+    "title": "Ich hör heute mit WoW auf... (Ding 60!)",
+    "subtitle": "Eine Kriegerin verkündet feierlich ihren Abschied – nur um ihren Freund mit Level 60 zu trollen.",
+    "created_at": "2026-12-08T02:40:00Z",
+    "date_short": "2026-12-08",
+    "cut_count": 6,
+    "cast_used": [
+      "Ork-Kriegerin",
+      "Troll-Schamanin",
+      "Tauren-Druidin"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "Ork-Kriegerin",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "troll_shaman",
+        "name": "Troll-Schamanin",
+        "color": "#00ACC1"
+      },
+      {
+        "id": "tauren_druid",
+        "name": "Tauren-Druidin",
+        "color": "#8D6E63"
+      }
+    ],
+    "full_image": "assets/episodes/de009/episode_full.jpg?v=a74ede34",
+    "thumb_image": "assets/episodes/de009/thumb.jpg?v=b825b1a2",
+    "page_images": [
+      "assets/episodes/de009/page_1.jpg?v=0a1d0858",
+      "assets/episodes/de009/page_2.jpg?v=601002a8",
+      "assets/episodes/de009/page_3.jpg?v=5c28d118"
+    ],
+    "x_hook": "Kriegerin: 'Ich höre heute auf.' Freundin geschockt: 'Du bist fast 60!' Kriegerin: 'Mein schwaches Lv.59-Ich hört auf – ich bin jetzt MAXLEVEL!'",
+    "canonical_url": "https://slopwow.github.io/de/episodes/de009.html"
+  },
+  {
+    "episode_id": "de010",
+    "episode_number": 10,
+    "story_key": "forever_delay_the_raid",
+    "subreddit": "",
+    "title": "Bitte verschiebt den Raid-Start! (Wichtiger Grund)",
+    "subtitle": "Eine ernste Paladina fordert eine Raid-Verschiebung – aus einem entwaffnend ehrlichen Grund.",
+    "created_at": "2026-12-08T02:50:00Z",
+    "date_short": "2026-12-08",
+    "cut_count": 6,
+    "cast_used": [
+      "Untote Paladina",
+      "Ork-Kriegerin"
+    ],
+    "cast_chips": [
+      {
+        "id": "undead_paladin",
+        "name": "Untote Paladina",
+        "color": "#9E9E9E"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "Ork-Kriegerin",
+        "color": "#4CAF50"
+      }
+    ],
+    "full_image": "assets/episodes/de010/episode_full.jpg?v=79c2482d",
+    "thumb_image": "assets/episodes/de010/thumb.jpg?v=cf5bbc7f",
+    "page_images": [
+      "assets/episodes/de010/page_1.jpg?v=7e3efa7a",
+      "assets/episodes/de010/page_2.jpg?v=87bd8494",
+      "assets/episodes/de010/page_3.jpg?v=d05b5157"
+    ],
+    "x_hook": "'Der Raid-Start muss verschoben werden!' 'Balancing? Bug?' 'Nein, ich bin selbst noch nicht Level 60. Viel Spaß.'",
+    "canonical_url": "https://slopwow.github.io/de/episodes/de010.html"
+  },
+  {
+    "episode_id": "de011",
+    "episode_number": 11,
+    "story_key": "forever_mage_water_rank",
+    "subreddit": "",
+    "title": "Wie man jeden Magier in 1 Sekunde auf die Palme bringt",
+    "subtitle": "Gratis-Wasser schnorren, Max-Rang Kristallwasser bekommen – und sofort nach 'dem besseren' fragen.",
+    "created_at": "2026-12-08T03:00:00Z",
+    "date_short": "2026-12-08",
+    "cut_count": 5,
+    "cast_used": [
+      "Gnom-Schurkin",
+      "Himmels-Magierin"
+    ],
+    "cast_chips": [
+      {
+        "id": "gnome_rogue",
+        "name": "Gnom-Schurkin",
+        "color": "#FFC107"
+      },
+      {
+        "id": "skyborne_mage",
+        "name": "Himmels-Magierin",
+        "color": "#29B6F6"
+      }
+    ],
+    "full_image": "assets/episodes/de011/episode_full.jpg?v=8e2d5462",
+    "thumb_image": "assets/episodes/de011/thumb.jpg?v=354fea6e",
+    "page_images": [
+      "assets/episodes/de011/page_1.jpg?v=47ca0032",
+      "assets/episodes/de011/page_2.jpg?v=02396d35",
+      "assets/episodes/de011/page_3.jpg?v=bc4d06d4"
+    ],
+    "x_hook": "'Magier, hast du gratis Wasser?' -> Gibt Max-Rang Kristallwasser -> 'Nee, gib mal das für höheres Level.' -> Duellflagge knallt in den Boden.",
+    "canonical_url": "https://slopwow.github.io/de/episodes/de011.html"
+  },
+  {
+    "episode_id": "de012",
+    "episode_number": 12,
+    "story_key": "forever_lone_wolf_bear",
+    "subreddit": "",
+    "title": "Bedarf gewürfelt, verkauft – und Einsamer Wolf MIT Pet",
+    "subtitle": "Erst verkauft die Jägerin die blaue Kette beim Händler – dann prüft die Gruppe ihre Talente.",
+    "created_at": "2026-12-08T03:10:00Z",
+    "date_short": "2026-12-08",
+    "cut_count": 6,
+    "cast_used": [
+      "Zwergen-Jägerin",
+      "Troll-Schamanin",
+      "Menschen-Hexenmeisterin"
+    ],
+    "cast_chips": [
+      {
+        "id": "dwarf_hunter",
+        "name": "Zwergen-Jägerin",
+        "color": "#2E7D32"
+      },
+      {
+        "id": "troll_shaman",
+        "name": "Troll-Schamanin",
+        "color": "#00ACC1"
+      },
+      {
+        "id": "human_warlock",
+        "name": "Menschen-Hexenmeisterin",
+        "color": "#6A1B9A"
+      }
+    ],
+    "full_image": "assets/episodes/de012/episode_full.jpg?v=77003b64",
+    "thumb_image": "assets/episodes/de012/thumb.jpg?v=99d17171",
+    "page_images": [
+      "assets/episodes/de012/page_1.jpg?v=6111821d",
+      "assets/episodes/de012/page_2.jpg?v=9bd51733",
+      "assets/episodes/de012/page_3.jpg?v=b01b0de5"
+    ],
+    "x_hook": "Würfelt Bedarf auf blaue Kette -> verkauft sie beim Händler -> Gruppe prüft Talente -> 'Einsamer Wolf' (+20% ohne Pet) geskillt, aber läuft mit Bär rum!",
+    "canonical_url": "https://slopwow.github.io/de/episodes/de012.html"
+  },
+  {
+    "episode_id": "de013",
+    "episode_number": 13,
+    "story_key": "forever_boat_dance_battle",
+    "subreddit": "",
+    "title": "Neuling-Tagebuch: Tanzduell mit der Horde auf dem Schiff",
+    "subtitle": "Mit Level 14 raus aus dem Startgebiet – und auf dem Beutebucht-Schiff sofort ein /tanzen-Duell mit der Horde.",
+    "created_at": "2026-12-08T03:20:00Z",
+    "date_short": "2026-12-08",
+    "cut_count": 6,
+    "cast_used": [
+      "Nachtelf-Priesterin",
+      "Gnom-Schurkin",
+      "Ork-Kriegerin"
+    ],
+    "cast_chips": [
+      {
+        "id": "nightelf_priest",
+        "name": "Nachtelf-Priesterin",
+        "color": "#7E57C2"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "Gnom-Schurkin",
+        "color": "#FFC107"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "Ork-Kriegerin",
+        "color": "#4CAF50"
+      }
+    ],
+    "full_image": "assets/episodes/de013/episode_full.jpg?v=1707b58d",
+    "thumb_image": "assets/episodes/de013/thumb.jpg?v=147feb55",
+    "page_images": [
+      "assets/episodes/de013/page_1.jpg?v=ad455f86",
+      "assets/episodes/de013/page_2.jpg?v=ced19b13",
+      "assets/episodes/de013/page_3.jpg?v=c7a563f1"
+    ],
+    "x_hook": "Neuling hält ersten Hordler für einen Boss -> trifft ihn auf dem Beutebucht-Schiff -> keine gemeinsame Sprache, also startet ein /tanzen-Duell!",
+    "canonical_url": "https://slopwow.github.io/de/episodes/de013.html"
+  },
+  {
+    "episode_id": "de014",
+    "episode_number": 14,
+    "story_key": "forever_full_demo_warlock",
+    "subreddit": "",
+    "title": "0 Gebrechen, 0 Zerstörung, 44 Dämonologie",
+    "subtitle": "Die Kriegerin fragt nach der Skillung – und entdeckt den kompromisslosesten 0/44/0-Talentbaum.",
+    "created_at": "2026-12-08T03:30:00Z",
+    "date_short": "2026-12-08",
+    "cut_count": 6,
+    "cast_used": [
+      "Ork-Kriegerin",
+      "Menschen-Hexenmeisterin"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "Ork-Kriegerin",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "human_warlock",
+        "name": "Menschen-Hexenmeisterin",
+        "color": "#6A1B9A"
+      }
+    ],
+    "full_image": "assets/episodes/de014/episode_full.jpg?v=82bd06eb",
+    "thumb_image": "assets/episodes/de014/thumb.jpg?v=10148c72",
+    "page_images": [
+      "assets/episodes/de014/page_1.jpg?v=dc2b92ff",
+      "assets/episodes/de014/page_2.jpg?v=8b302d63",
+      "assets/episodes/de014/page_3.jpg?v=ea53e82c"
+    ],
+    "x_hook": "'Bist du Gebrechen oder Zerstörung?' Hexenmeisterin: 'Keins – 0/44/0, ich hab JEDES Dämonologie-Talent geklickt.' Respekt.",
+    "canonical_url": "https://slopwow.github.io/de/episodes/de014.html"
+  },
+  {
+    "episode_id": "de015",
+    "episode_number": 15,
+    "story_key": "forever_hunter_ignores_los",
+    "subreddit": "",
+    "title": "Anfänger-Tank macht LoS-Pull – Jägerin bleibt einfach stehen",
+    "subtitle": "Alle verstecken sich brav hinter der Säule – nur die Jägerin liefert sich mitten im Raum ein 1-gegen-1.",
+    "created_at": "2026-12-08T03:40:00Z",
+    "date_short": "2026-12-08",
+    "cut_count": 6,
+    "cast_used": [
+      "Ork-Kriegerin",
+      "Nachtelf-Priesterin",
+      "Zwergen-Jägerin"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "Ork-Kriegerin",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Nachtelf-Priesterin",
+        "color": "#7E57C2"
+      },
+      {
+        "id": "dwarf_hunter",
+        "name": "Zwergen-Jägerin",
+        "color": "#2E7D32"
+      }
+    ],
+    "full_image": "assets/episodes/de015/episode_full.jpg?v=b0009ad1",
+    "thumb_image": "assets/episodes/de015/thumb.jpg?v=ac00a450",
+    "page_images": [
+      "assets/episodes/de015/page_1.jpg?v=2357ea42",
+      "assets/episodes/de015/page_2.jpg?v=f6375994",
+      "assets/episodes/de015/page_3.jpg?v=c0926852"
+    ],
+    "x_hook": "Tank: 'Alle hinter die Wand für LoS!' Jägerin mitten im Raum: 'Hey, ich hab Reichweite! Bär, los!' -> 'Mein 1v1 läuft super, warum so sauer?'",
+    "canonical_url": "https://slopwow.github.io/de/episodes/de015.html"
   }
 ]

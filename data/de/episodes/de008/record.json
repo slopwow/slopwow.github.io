@@ -1,0 +1,23 @@
+{
+  "episode_id": "de008",
+  "episode_number": 8,
+  "story_key": "forever_healer_strike",
+  "subreddit": "",
+  "title": "Mach Schaden, halt alle voll, spar Mana, kein Loot!",
+  "subtitle": "Die Gruppe verlangt alles gleichzeitig von der Heilerin – bis sie in den Trink-Streik geht.",
+  "created_at": "2026-12-08T02:30:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Nachtelf-Priesterin",
+    "Ork-Kriegerin",
+    "Himmels-Magierin"
+  ],
+  "full_image_rel": "data/de/episodes/de008/episode_full.jpg",
+  "thumb_image_rel": "data/de/episodes/de008/thumb.jpg",
+  "page_images_rel": [
+    "data/de/episodes/de008/page_1.jpg",
+    "data/de/episodes/de008/page_2.jpg",
+    "data/de/episodes/de008/page_3.jpg"
+  ],
+  "x_hook": "'Heiler, mach Schaden, halt alle auf 100%, spar Mana und würfel nicht auf Zaubermacht!' Heilerin: 'Soll ich gleich auch noch tanken?'"
+}

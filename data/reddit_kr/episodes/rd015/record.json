@@ -1,0 +1,23 @@
+{
+  "episode_id": "rd015",
+  "episode_number": 15,
+  "story_key": "forever_hunter_ignores_los",
+  "subreddit": "",
+  "title": "벽 뒤에 숨으랬더니 펫 보내고 맞딜하는 냥꾼에 터진 초보 탱",
+  "subtitle": "시야 꺾기 풀링하려 벽 뒤에 숨으랬더니 허허벌판에서 캐스터와 1대1 맞딜하는 냥꾼.",
+  "created_at": "2026-12-08T03:40:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "오크 전사",
+    "나이트엘프 사제",
+    "드워프 사냥꾼"
+  ],
+  "full_image_rel": "data/reddit_kr/episodes/rd015/episode_full.jpg",
+  "thumb_image_rel": "data/reddit_kr/episodes/rd015/thumb.jpg",
+  "page_images_rel": [
+    "data/reddit_kr/episodes/rd015/page_1.jpg",
+    "data/reddit_kr/episodes/rd015/page_2.jpg",
+    "data/reddit_kr/episodes/rd015/page_3.jpg"
+  ],
+  "x_hook": "초보 탱: '시야 꺾을게요 벽 뒤로!' 냥꾼: '어 난 사거리 나오네~ 곰아 물어!' -> '캐스터랑 1대1 잘 싸우고 있는데 왜 화내?'"
+}

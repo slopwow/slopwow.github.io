@@ -1,0 +1,22 @@
+{
+  "episode_id": "es010",
+  "episode_number": 10,
+  "story_key": "forever_delay_the_raid",
+  "subreddit": "",
+  "title": "Hay que retrasar la banda (motivo serio)",
+  "subtitle": "Una Paladina solemne pide retrasar la apertura de la banda por una razón brutalmente honesta.",
+  "created_at": "2026-12-08T02:50:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Paladina no-muerta",
+    "Guerrera orca"
+  ],
+  "full_image_rel": "data/es/episodes/es010/episode_full.jpg",
+  "thumb_image_rel": "data/es/episodes/es010/thumb.jpg",
+  "page_images_rel": [
+    "data/es/episodes/es010/page_1.jpg",
+    "data/es/episodes/es010/page_2.jpg",
+    "data/es/episodes/es010/page_3.jpg"
+  ],
+  "x_hook": "'Hay que retrasar la apertura de la banda.' '¿Algún bug o balanceo?' 'No, es que todavía no soy nivel 60. Buen juego.'"
+}

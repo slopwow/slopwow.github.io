@@ -1,0 +1,22 @@
+{
+  "episode_id": "en022",
+  "episode_number": 22,
+  "story_key": "forever_delay_the_raid",
+  "subreddit": "",
+  "title": "Please Delay the Raid Launch (Serious Reason)",
+  "subtitle": "A solemn Paladin demands Blizzard delay the raid opening—for one brutally honest reason.",
+  "created_at": "2026-12-08T02:50:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Undead Paladin",
+    "Orc Warrior"
+  ],
+  "full_image_rel": "data/en/episodes/en022/episode_full.jpg",
+  "thumb_image_rel": "data/en/episodes/en022/thumb.jpg",
+  "page_images_rel": [
+    "data/en/episodes/en022/page_1.png",
+    "data/en/episodes/en022/page_2.png",
+    "data/en/episodes/en022/page_3.png"
+  ],
+  "x_hook": "'Everyone listen, we MUST delay the raid launch.' 'Balance issue? Bug?' 'No—I'm just not max level yet. Have fun.'"
+}

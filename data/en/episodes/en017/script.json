@@ -1,0 +1,120 @@
+{
+  "episode_number": 17,
+  "source_post_no": "ep018",
+  "source_title": "Missed the Boat, Clung to the Hull",
+  "source_url": "",
+  "subtitle": "A Rogue jumps after a departing boat as a joke—and somehow rides first-class on the outside hull.",
+  "cuts": [
+    {
+      "cut_index": 1,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "gnome_rogue",
+        "dwarf_hunter"
+      ],
+      "speaker": "gnome_rogue",
+      "dialogue": "Aw, missed the boat again!\nJumping in anyway for the laughs!",
+      "wordless": false,
+      "visual_prompt": "Dynamic harbor comedy leap on a tiny wooden pier edge well inside generous pure #FFFFFF margins. On the left, mischievous Gnome Rogue (green goggles, bare blonde-pink-blue twin pigtails, dark charcoal cloak, compact green daggers at waist) launches herself dramatically mid-air off the wooden dock toward the right with a cheeky winking grin and cartoon leap wind lines. Behind her on the dock, smooth-chinned beardless Dwarf Hunter (green fur-trimmed hood, ginger braided pigtails, blunderbuss on back) and her green-scarf Baby Bear stare in alarmed shock leaning forward.",
+      "tail_target": "right",
+      "bubble_side": "right",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 2,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "dwarf_hunter",
+        "gnome_rogue"
+      ],
+      "speaker": "dwarf_hunter",
+      "dialogue": "WAIT... YOU ACTUALLY LANDED\nON THE SIDE OF THE HULL?!",
+      "wordless": false,
+      "visual_prompt": "Wide comedic maritime shot placed left-to-center inside generous pure #FFFFFF margins, leaving the entire top-right corner completely open pure #FFFFFF for the tooltip card. On a small wooden pier corner on the left, smooth-chinned beardless Dwarf Hunter and her green-scarf Baby Bear point out over tiny pastel-blue water ripples with jaw-dropped shock eyes. In the center, a compact cute wooden fantasy sailing boat hull floats on a tiny blue ripple patch—and Gnome Rogue is miraculously perched perched right on a tiny narrow wooden plank sticking out of the outside hull wall, posing proudly with sparkles!",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "Harbor Boat Hull Ledge",
+        "wowhead_item_id": null,
+        "quality": "uncommon",
+        "slot_left": "Transport Physics",
+        "slot_right": "1-Pixel Footing",
+        "lines": [
+          "Intended Deck: 0%",
+          "Illegal Side-Hull Ride: 100%"
+        ],
+        "equip_effects": [
+          "Passive: Somehow survives continent loading screens."
+        ],
+        "icon_name": "inv_misc_spyglass_02",
+        "preferred_corner": "top_right",
+        "target_width": 288
+      }
+    },
+    {
+      "cut_index": 3,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "gnome_rogue"
+      ],
+      "speaker": "gnome_rogue",
+      "dialogue": "First-class ocean view!\nBreeze feels amazing out here~",
+      "wordless": false,
+      "visual_prompt": "Hilarious side-profile luxury gag on a compact wooden ship-hull rail section well inside generous pure #FFFFFF margins. Solo Gnome Rogue lounges casually with legs crossed and arms folded behind her head on the ridiculously tiny 1-inch wooden ledge on the outside wall of the boat hull, smug peaceful smile, dark cloak fluttering stylishly in the sea breeze with tiny sparkling sea-spray droplets.",
+      "tail_target": "center",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 4,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "dwarf_hunter"
+      ],
+      "speaker": null,
+      "dialogue": null,
+      "wordless": true,
+      "visual_prompt": "SINGLE SOLO CHARACTER extreme big bust-up close-up filling 80 percent of frame height centered on pure #FFFFFF margins (no companion pet). Smooth-chinned beardless Dwarf Hunter (green fur-trimmed hood, ginger braided pigtails, amber eyes, zero beard) squints through a tiny brass spyglass held to one eye with utter deadpan disbelief, one eyebrow raised high and a single huge comic sweatdrop on her temple.",
+      "tail_target": "center",
+      "bubble_side": null,
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 5,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "dwarf_hunter",
+        "gnome_rogue"
+      ],
+      "speaker": "dwarf_hunter",
+      "dialogue": "Aren't you gonna drop straight into\nthe ocean on the loading screen?!",
+      "wordless": false,
+      "visual_prompt": "Comedic deck-to-hull angle shot on a compact curved wooden ship railing prop inside generous pure #FFFFFF margins. On the left leaning over the upper wooden ship railing, worried smooth-chinned beardless Dwarf Hunter calls down waving one hand while her green-scarf Baby Bear peers nervously over the rail beside her. Just below outside the wooden hull ledge on the right, totally unfazed Gnome Rogue balances on one boot giving a breezy smug wink and finger-gun.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 6,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "gnome_rogue",
+        "dwarf_hunter"
+      ],
+      "speaker": "gnome_rogue",
+      "dialogue": "Not a scratch! Free VIP ride\nto the next continent, baby~",
+      "wordless": false,
+      "visual_prompt": "Triumphant comedic arrival finale on a compact wooden destination dock edge inside generous pure #FFFFFF margins. On the left, smug triumphant Gnome Rogue hops cleanly onto the wooden dock with hands on her hips sparkling proudly like a VIP celebrity. On the right, exhausted speechless Dwarf Hunter and her green-scarf Baby Bear step off the boat behind her staring at her with flat deadpan half-lidded eyes and sweatdrops.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "episode_id": "es007",
+  "episode_number": 7,
+  "story_key": "forever_veteran_hunter_pull",
+  "subreddit": "",
+  "title": "La veterana de 20 años que pullea 3 grupos",
+  "subtitle": "Una Cazadora 'de hace 20 años' adelanta al tanque, tira Multidisparo a 3 grupos y pide aplausos.",
+  "created_at": "2026-12-08T02:20:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Guerrera orca",
+    "Druida tauren",
+    "Cazadora enana"
+  ],
+  "full_image_rel": "data/es/episodes/es007/episode_full.jpg",
+  "thumb_image_rel": "data/es/episodes/es007/thumb.jpg",
+  "page_images_rel": [
+    "data/es/episodes/es007/page_1.jpg",
+    "data/es/episodes/es007/page_2.jpg",
+    "data/es/episodes/es007/page_3.jpg"
+  ],
+  "x_hook": "'¡Llevo 20 años jugando!' -> Multidisparo a 3 grupos -> '¡Sin mí no avanzáis nada!'"
+}

@@ -1,0 +1,22 @@
+{
+  "episode_id": "zh011",
+  "episode_number": 11,
+  "story_key": "forever_mage_water_rank",
+  "subreddit": "",
+  "title": "一秒讓法師原地爆炸的究極教學",
+  "subtitle": "伸手要免費水麵包，法師大方遞出滿等造水，對方卻嫌棄「我要高等一點的」。",
+  "created_at": "2026-12-08T03:00:00Z",
+  "cut_count": 5,
+  "cast_used": [
+    "地精盜賊",
+    "天裔法師"
+  ],
+  "full_image_rel": "data/zh/episodes/zh011/episode_full.jpg",
+  "thumb_image_rel": "data/zh/episodes/zh011/thumb.jpg",
+  "page_images_rel": [
+    "data/zh/episodes/zh011/page_1.jpg",
+    "data/zh/episodes/zh011/page_2.jpg",
+    "data/zh/episodes/zh011/page_3.jpg"
+  ],
+  "x_hook": "「法師能給點免費水嗎？」遞上頂級魔法晶水 -> 「不是這個，給我等級高一點的。」法師秒插決鬥旗！"
+}

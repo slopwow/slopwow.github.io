@@ -1,0 +1,22 @@
+{
+  "episode_id": "es005",
+  "episode_number": 5,
+  "story_key": "forever_boat_hull_ride",
+  "subreddit": "",
+  "title": "Perdió el barco… y viajó en el casco",
+  "subtitle": "Una Pícara salta tras el barco de broma y acaba viajando en primera clase pegada al casco.",
+  "created_at": "2026-12-08T02:00:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Pícara gnoma",
+    "Cazadora enana"
+  ],
+  "full_image_rel": "data/es/episodes/es005/episode_full.jpg",
+  "thumb_image_rel": "data/es/episodes/es005/thumb.jpg",
+  "page_images_rel": [
+    "data/es/episodes/es005/page_1.jpg",
+    "data/es/episodes/es005/page_2.jpg",
+    "data/es/episodes/es005/page_3.jpg"
+  ],
+  "x_hook": "Pierde el barco -> salta 'por las risas' -> aterriza en un borde de 1 píxel del casco. '¡Primera clase con vistas al mar!'"
+}

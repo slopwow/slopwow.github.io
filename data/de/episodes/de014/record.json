@@ -1,0 +1,22 @@
+{
+  "episode_id": "de014",
+  "episode_number": 14,
+  "story_key": "forever_full_demo_warlock",
+  "subreddit": "",
+  "title": "0 Gebrechen, 0 Zerstörung, 44 Dämonologie",
+  "subtitle": "Die Kriegerin fragt nach der Skillung – und entdeckt den kompromisslosesten 0/44/0-Talentbaum.",
+  "created_at": "2026-12-08T03:30:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Ork-Kriegerin",
+    "Menschen-Hexenmeisterin"
+  ],
+  "full_image_rel": "data/de/episodes/de014/episode_full.jpg",
+  "thumb_image_rel": "data/de/episodes/de014/thumb.jpg",
+  "page_images_rel": [
+    "data/de/episodes/de014/page_1.jpg",
+    "data/de/episodes/de014/page_2.jpg",
+    "data/de/episodes/de014/page_3.jpg"
+  ],
+  "x_hook": "'Bist du Gebrechen oder Zerstörung?' Hexenmeisterin: 'Keins – 0/44/0, ich hab JEDES Dämonologie-Talent geklickt.' Respekt."
+}

@@ -1,0 +1,22 @@
+{
+  "episode_id": "en017",
+  "episode_number": 17,
+  "story_key": "forever_boat_hull_ride",
+  "subreddit": "",
+  "title": "Missed the Boat, Clung to the Hull",
+  "subtitle": "A Rogue jumps after a departing boat as a joke—and somehow rides first-class on the outside hull.",
+  "created_at": "2026-12-08T02:00:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Gnome Rogue",
+    "Dwarf Hunter"
+  ],
+  "full_image_rel": "data/en/episodes/en017/episode_full.jpg",
+  "thumb_image_rel": "data/en/episodes/en017/thumb.jpg",
+  "page_images_rel": [
+    "data/en/episodes/en017/page_1.png",
+    "data/en/episodes/en017/page_2.png",
+    "data/en/episodes/en017/page_3.png"
+  ],
+  "x_hook": "Missed the harbor boat -> jumped in 'for the laughs' -> miraculously landed on a 1-pixel plank on the outside hull. 'First-class ocean view!'"
+}

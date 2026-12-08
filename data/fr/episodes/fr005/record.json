@@ -1,0 +1,22 @@
+{
+  "episode_id": "fr005",
+  "episode_number": 5,
+  "story_key": "forever_boat_hull_ride",
+  "subreddit": "",
+  "title": "Bateau raté, accrochée à la coque !",
+  "subtitle": "Une voleuse saute après le bateau pour rire… et voyage en première classe sur la coque.",
+  "created_at": "2026-12-08T02:00:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Voleuse gnome",
+    "Chasseresse naine"
+  ],
+  "full_image_rel": "data/fr/episodes/fr005/episode_full.jpg",
+  "thumb_image_rel": "data/fr/episodes/fr005/thumb.jpg",
+  "page_images_rel": [
+    "data/fr/episodes/fr005/page_1.jpg",
+    "data/fr/episodes/fr005/page_2.jpg",
+    "data/fr/episodes/fr005/page_3.jpg"
+  ],
+  "x_hook": "Bateau raté -> saute pour la blague -> atterrit sur un pixel de bois sur la coque. 'Première classe vue sur mer !'"
+}

@@ -1,0 +1,23 @@
+{
+  "episode_id": "es006",
+  "episode_number": 6,
+  "story_key": "forever_mind_control_cliff",
+  "subreddit": "",
+  "title": "Dejó de subir nivel por tirar gente de riscos",
+  "subtitle": "Una Sacerdotisa entró por los clips de Control mental y ahora ficha 2 horas diarias en el risco.",
+  "created_at": "2026-12-08T02:10:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Sacerdotisa elfa de la noche",
+    "Guerrera orca",
+    "Cazadora enana"
+  ],
+  "full_image_rel": "data/es/episodes/es006/episode_full.jpg",
+  "thumb_image_rel": "data/es/episodes/es006/thumb.jpg",
+  "page_images_rel": [
+    "data/es/episodes/es006/page_1.jpg",
+    "data/es/episodes/es006/page_2.jpg",
+    "data/es/episodes/es006/page_3.jpg"
+  ],
+  "x_hook": "Entró por los vídeos de Control mental -> 2 horas diarias tirando gente en Mil Agujas y Bahía del Botín. '¡Subiré de nivel el mes que viene!'"
+}

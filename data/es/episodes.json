@@ -87,5 +87,254 @@
       "data/es/episodes/es004/page_3.jpg"
     ],
     "x_hook": "Cazadora antes del jefe: 'Solo tiro Necesidad a mejoras reales.' *Cae bastón +22 Sanación* Tira 99 Necesidad: '¡Es BiS para Aliviar mascota!'"
+  },
+  {
+    "episode_id": "es005",
+    "episode_number": 5,
+    "story_key": "forever_boat_hull_ride",
+    "subreddit": "",
+    "title": "Perdió el barco… y viajó en el casco",
+    "subtitle": "Una Pícara salta tras el barco de broma y acaba viajando en primera clase pegada al casco.",
+    "created_at": "2026-12-08T02:00:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Pícara gnoma",
+      "Cazadora enana"
+    ],
+    "full_image_rel": "data/es/episodes/es005/episode_full.jpg",
+    "thumb_image_rel": "data/es/episodes/es005/thumb.jpg",
+    "page_images_rel": [
+      "data/es/episodes/es005/page_1.jpg",
+      "data/es/episodes/es005/page_2.jpg",
+      "data/es/episodes/es005/page_3.jpg"
+    ],
+    "x_hook": "Pierde el barco -> salta 'por las risas' -> aterriza en un borde de 1 píxel del casco. '¡Primera clase con vistas al mar!'"
+  },
+  {
+    "episode_id": "es006",
+    "episode_number": 6,
+    "story_key": "forever_mind_control_cliff",
+    "subreddit": "",
+    "title": "Dejó de subir nivel por tirar gente de riscos",
+    "subtitle": "Una Sacerdotisa entró por los clips de Control mental y ahora ficha 2 horas diarias en el risco.",
+    "created_at": "2026-12-08T02:10:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Sacerdotisa elfa de la noche",
+      "Guerrera orca",
+      "Cazadora enana"
+    ],
+    "full_image_rel": "data/es/episodes/es006/episode_full.jpg",
+    "thumb_image_rel": "data/es/episodes/es006/thumb.jpg",
+    "page_images_rel": [
+      "data/es/episodes/es006/page_1.jpg",
+      "data/es/episodes/es006/page_2.jpg",
+      "data/es/episodes/es006/page_3.jpg"
+    ],
+    "x_hook": "Entró por los vídeos de Control mental -> 2 horas diarias tirando gente en Mil Agujas y Bahía del Botín. '¡Subiré de nivel el mes que viene!'"
+  },
+  {
+    "episode_id": "es007",
+    "episode_number": 7,
+    "story_key": "forever_veteran_hunter_pull",
+    "subreddit": "",
+    "title": "La veterana de 20 años que pullea 3 grupos",
+    "subtitle": "Una Cazadora 'de hace 20 años' adelanta al tanque, tira Multidisparo a 3 grupos y pide aplausos.",
+    "created_at": "2026-12-08T02:20:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Guerrera orca",
+      "Druida tauren",
+      "Cazadora enana"
+    ],
+    "full_image_rel": "data/es/episodes/es007/episode_full.jpg",
+    "thumb_image_rel": "data/es/episodes/es007/thumb.jpg",
+    "page_images_rel": [
+      "data/es/episodes/es007/page_1.jpg",
+      "data/es/episodes/es007/page_2.jpg",
+      "data/es/episodes/es007/page_3.jpg"
+    ],
+    "x_hook": "'¡Llevo 20 años jugando!' -> Multidisparo a 3 grupos -> '¡Sin mí no avanzáis nada!'"
+  },
+  {
+    "episode_id": "es008",
+    "episode_number": 8,
+    "story_key": "forever_healer_strike",
+    "subreddit": "",
+    "title": "Haz DPS, vida al 100%, ahorra maná y sin botín",
+    "subtitle": "El grupo exige lo imposible a su sanadora hasta que se planta en huelga de bebida.",
+    "created_at": "2026-12-08T02:30:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Sacerdotisa elfa de la noche",
+      "Guerrera orca",
+      "Maga celeste"
+    ],
+    "full_image_rel": "data/es/episodes/es008/episode_full.jpg",
+    "thumb_image_rel": "data/es/episodes/es008/thumb.jpg",
+    "page_images_rel": [
+      "data/es/episodes/es008/page_1.jpg",
+      "data/es/episodes/es008/page_2.jpg",
+      "data/es/episodes/es008/page_3.jpg"
+    ],
+    "x_hook": "'Healer, haz DPS, vida al 100%, ahorra maná y NO tires a poder con hechizos.' Healer: '¿También tanqueo y hago todo el DPS yo sola?'"
+  },
+  {
+    "episode_id": "es009",
+    "episode_number": 9,
+    "story_key": "forever_quit_at_59_ding_60",
+    "subreddit": "",
+    "title": "Hoy dejo el juego... (para renacer a nivel 60)",
+    "subtitle": "Una Guerrera anuncia muy seria que deja el juego, solo para trolear con su subida a nivel 60.",
+    "created_at": "2026-12-08T02:40:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Guerrera orca",
+      "Chamana trol",
+      "Druida tauren"
+    ],
+    "full_image_rel": "data/es/episodes/es009/episode_full.jpg",
+    "thumb_image_rel": "data/es/episodes/es009/thumb.jpg",
+    "page_images_rel": [
+      "data/es/episodes/es009/page_1.jpg",
+      "data/es/episodes/es009/page_2.jpg",
+      "data/es/episodes/es009/page_3.jpg"
+    ],
+    "x_hook": "Guerrera: 'Hoy dejo este juego.' Amiga: '¡Si casi eres 60!' Guerrera: 'Mi yo débil de nivel 59 lo deja... ¡y renazco a NIVEL MÁXIMO!'"
+  },
+  {
+    "episode_id": "es010",
+    "episode_number": 10,
+    "story_key": "forever_delay_the_raid",
+    "subreddit": "",
+    "title": "Hay que retrasar la banda (motivo serio)",
+    "subtitle": "Una Paladina solemne pide retrasar la apertura de la banda por una razón brutalmente honesta.",
+    "created_at": "2026-12-08T02:50:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Paladina no-muerta",
+      "Guerrera orca"
+    ],
+    "full_image_rel": "data/es/episodes/es010/episode_full.jpg",
+    "thumb_image_rel": "data/es/episodes/es010/thumb.jpg",
+    "page_images_rel": [
+      "data/es/episodes/es010/page_1.jpg",
+      "data/es/episodes/es010/page_2.jpg",
+      "data/es/episodes/es010/page_3.jpg"
+    ],
+    "x_hook": "'Hay que retrasar la apertura de la banda.' '¿Algún bug o balanceo?' 'No, es que todavía no soy nivel 60. Buen juego.'"
+  },
+  {
+    "episode_id": "es011",
+    "episode_number": 11,
+    "story_key": "forever_mage_water_rank",
+    "subreddit": "",
+    "title": "Cómo hacer estallar a un Mago en 1 segundo",
+    "subtitle": "Pedir agua gratis, recibir Agua cristalina de rango máximo… y exigir «la de más nivel».",
+    "created_at": "2026-12-08T03:00:00Z",
+    "cut_count": 5,
+    "cast_used": [
+      "Pícara gnoma",
+      "Maga celeste"
+    ],
+    "full_image_rel": "data/es/episodes/es011/episode_full.jpg",
+    "thumb_image_rel": "data/es/episodes/es011/thumb.jpg",
+    "page_images_rel": [
+      "data/es/episodes/es011/page_1.jpg",
+      "data/es/episodes/es011/page_2.jpg",
+      "data/es/episodes/es011/page_3.jpg"
+    ],
+    "x_hook": "'Mago, ¿me das agua gratis?' -> Le da Agua cristalina de rango máximo -> 'No, dame la de nivel más alto.' -> Bandera de duelo al instante."
+  },
+  {
+    "episode_id": "es012",
+    "episode_number": 12,
+    "story_key": "forever_lone_wolf_bear",
+    "subreddit": "",
+    "title": "Tira Necesidad para venderlo… y Lobo solitario CON mascota",
+    "subtitle": "Una Cazadora vende el collar azul al mercader y luego descubren su talento de 'sin mascota'.",
+    "created_at": "2026-12-08T03:10:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Cazadora enana",
+      "Chamana trol",
+      "Bruja humana"
+    ],
+    "full_image_rel": "data/es/episodes/es012/episode_full.jpg",
+    "thumb_image_rel": "data/es/episodes/es012/thumb.jpg",
+    "page_images_rel": [
+      "data/es/episodes/es012/page_1.jpg",
+      "data/es/episodes/es012/page_2.jpg",
+      "data/es/episodes/es012/page_3.jpg"
+    ],
+    "x_hook": "Gana collar azul con Necesidad -> lo vende al NPC -> le inspeccionan los talentos -> lleva 'Lobo solitario' (+20% SIN mascota) paseando con su oso."
+  },
+  {
+    "episode_id": "es013",
+    "episode_number": 13,
+    "story_key": "forever_boat_dance_battle",
+    "subreddit": "",
+    "title": "Novata en el barco: duelo de baile contra la Horda",
+    "subtitle": "Sale de la zona inicial al nivel 14 y acaba en un duelo de /bailar con la Horda en Bahía del Botín.",
+    "created_at": "2026-12-08T03:20:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Sacerdotisa elfa de la noche",
+      "Pícara gnoma",
+      "Guerrera orca"
+    ],
+    "full_image_rel": "data/es/episodes/es013/episode_full.jpg",
+    "thumb_image_rel": "data/es/episodes/es013/thumb.jpg",
+    "page_images_rel": [
+      "data/es/episodes/es013/page_1.jpg",
+      "data/es/episodes/es013/page_2.jpg",
+      "data/es/episodes/es013/page_3.jpg"
+    ],
+    "x_hook": "Una novata confunde a un jugador de la Horda con un jefe -> se lo cruza en el barco -> no comparten idioma, ¡así que duelo de /bailar!"
+  },
+  {
+    "episode_id": "es014",
+    "episode_number": 14,
+    "story_key": "forever_full_demo_warlock",
+    "subreddit": "",
+    "title": "0 Aflicción, 0 Destrucción, 44 Demonología",
+    "subtitle": "Le pregunta a la Bruja su especialización y descubre el árbol 0/44/0 más puro de todo Azeroth.",
+    "created_at": "2026-12-08T03:30:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Guerrera orca",
+      "Bruja humana"
+    ],
+    "full_image_rel": "data/es/episodes/es014/episode_full.jpg",
+    "thumb_image_rel": "data/es/episodes/es014/thumb.jpg",
+    "page_images_rel": [
+      "data/es/episodes/es014/page_1.jpg",
+      "data/es/episodes/es014/page_2.jpg",
+      "data/es/episodes/es014/page_3.jpg"
+    ],
+    "x_hook": "'¿Eres Aflicción o Destrucción?' Bruja: 'Ninguna: 0/44/0, puse TODOS los puntos en Demonología.' Guerrera: 'Respeto absoluto.'"
+  },
+  {
+    "episode_id": "es015",
+    "episode_number": 15,
+    "story_key": "forever_hunter_ignores_los",
+    "subreddit": "",
+    "title": "Pull con LoS de tanque novata… arruinado por una Cazadora",
+    "subtitle": "La tanque pide esconderse tras el pilar y la Cazadora se queda en medio echando un 1v1.",
+    "created_at": "2026-12-08T03:40:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Guerrera orca",
+      "Sacerdotisa elfa de la noche",
+      "Cazadora enana"
+    ],
+    "full_image_rel": "data/es/episodes/es015/episode_full.jpg",
+    "thumb_image_rel": "data/es/episodes/es015/thumb.jpg",
+    "page_images_rel": [
+      "data/es/episodes/es015/page_1.jpg",
+      "data/es/episodes/es015/page_2.jpg",
+      "data/es/episodes/es015/page_3.jpg"
+    ],
+    "x_hook": "Tanque: '¡Todos detrás del muro para cortar visión!' Cazadora en medio: '¡Desde aquí llego! ¡Oso, ataca!' -> '¿Por qué te enfadas si vamos 1v1 genial?'"
   }
 ]

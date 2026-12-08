@@ -1,0 +1,23 @@
+{
+  "episode_id": "fr006",
+  "episode_number": 6,
+  "story_key": "forever_mind_control_cliff",
+  "subreddit": "",
+  "title": "Zéro pex : 2h par jour de Contrôle mental",
+  "subtitle": "Venue sur WoW pour jeter des gens des falaises, cette Prêtresse a oublié de monter de niveau.",
+  "created_at": "2026-12-08T02:10:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Prêtresse elfe de la nuit",
+    "Guerrière orque",
+    "Chasseresse naine"
+  ],
+  "full_image_rel": "data/fr/episodes/fr006/episode_full.jpg",
+  "thumb_image_rel": "data/fr/episodes/fr006/thumb.jpg",
+  "page_images_rel": [
+    "data/fr/episodes/fr006/page_1.jpg",
+    "data/fr/episodes/fr006/page_2.jpg",
+    "data/fr/episodes/fr006/page_3.jpg"
+  ],
+  "x_hook": "Venue pour les clips de Contrôle mental -> 2h par jour entre Mille pointes, viaduc de Thandol et bateau de Baie-du-Butin. 'Je pexerai le mois prochain !'"
+}

@@ -1,0 +1,22 @@
+{
+  "episode_id": "zh005",
+  "episode_number": 5,
+  "story_key": "forever_boat_hull_ride",
+  "subreddit": "",
+  "title": "錯過船隨手一跳，竟然掛在船身頭等艙！",
+  "subtitle": "錯過港口渡輪的盜賊想搞笑跳海，結果奇蹟似地卡在船身外側免費搭霸王船。",
+  "created_at": "2026-12-08T02:00:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "地精盜賊",
+    "矮人獵人"
+  ],
+  "full_image_rel": "data/zh/episodes/zh005/episode_full.jpg",
+  "thumb_image_rel": "data/zh/episodes/zh005/thumb.jpg",
+  "page_images_rel": [
+    "data/zh/episodes/zh005/page_1.jpg",
+    "data/zh/episodes/zh005/page_2.jpg",
+    "data/zh/episodes/zh005/page_3.jpg"
+  ],
+  "x_hook": "沒趕上船想搞笑跳水，結果穩穩站上船身 1 像素木板：「這裡是頭等海景座欸，風超涼～」"
+}
