@@ -20,7 +20,8 @@ venv/
 data/raw_cuts/
 data/en/_clean_cuts/
 data/cache/
-data/x_kit/
+data/x_kit/*
+!data/x_kit/published_x.json
 data/logs/
 .taste-skill/
 *.log
