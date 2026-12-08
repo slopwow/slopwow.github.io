@@ -1,0 +1,37 @@
+{
+  "handle": "@slopwowtoon",
+  "policy": {
+    "max_replies_per_24h": 3,
+    "max_replies_per_run": 1,
+    "min_hours_per_handle": 24,
+    "max_tweet_age_hours": 18,
+    "image_only_zero_text": true,
+    "zero_urls": true,
+    "zero_hashtags": true,
+    "zero_promo_text": true
+  },
+  "targets": [
+    { "handle": "Warcraft", "locale": "en", "tier": "S" },
+    { "handle": "Wowhead", "locale": "en", "tier": "S" },
+    { "handle": "EsfandTV", "locale": "en", "tier": "S" },
+    { "handle": "MrGMYT", "locale": "en", "tier": "A" },
+    { "handle": "WoWClassicDevs", "locale": "en", "tier": "A" },
+    { "handle": "Xaryu", "locale": "en", "tier": "A" },
+    { "handle": "QuissyTV", "locale": "en", "tier": "B" },
+    { "handle": "Warcraft_DE", "locale": "de", "tier": "S" },
+    { "handle": "Warcraft_FR", "locale": "fr", "tier": "S" },
+    { "handle": "Warcraft_ES", "locale": "es", "tier": "S" }
+  ],
+  "updated_at": "2026-12-08T05:52:06Z",
+  "replies": {
+    "2130044683300577639": {
+      "target_handle": "Warcraft",
+      "locale": "en",
+      "target_url": "https://x.com/Warcraft/status/2130044683300577639",
+      "reply_url": "https://x.com/slopwowtoon/status/2130178583725514783",
+      "sticker_file": "data/reaction_pack/clean/slopwow_clean_14_seriously.png",
+      "text": "",
+      "sent_at": "2026-12-08T05:52:06Z"
+    }
+  }
+}

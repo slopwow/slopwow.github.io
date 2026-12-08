@@ -22,6 +22,7 @@ data/en/_clean_cuts/
 data/cache/
 data/x_kit/*
 !data/x_kit/published_x.json
+!data/x_kit/reply_ledger.json
 data/reaction_pack/*
 !data/reaction_pack/manifest.json
 data/logs/
