@@ -1,22 +1,21 @@
 {
   "episode_number": 8,
-  "source_post_no": "ep068",
-  "source_title": "DPS, full vie, gère ta mana et pas de loot !",
+  "source_post_no": "ep051",
+  "source_title": "Mage niveau 30 : retour sur terre",
   "source_url": "",
-  "subtitle": "Le groupe exige l'impossible de sa soigneuse… qui se met aussitôt en grève de la boisson.",
+  "subtitle": "Deux sangliers calment une jeune Mage trop sûre d'elle… avant que son premier donjon ne la conquière.",
   "cuts": [
     {
       "cut_index": 1,
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "나이트엘프 사제",
-        "오크 전사"
+        "스카이본 마법사"
       ],
-      "speaker": "나이트엘프 사제",
-      "dialogue": "C'est parti ! Tout le monde buffé,\nlaissez-moi gérer tous les soins !",
+      "speaker": "스카이본 마법사",
+      "dialogue": "Je suis vétérane de RPG !\nDeux sangliers ? Facile en solo !",
       "wordless": false,
-      "visual_prompt": "Low-angle cheerful dungeon start shot in cute 2.5-head chibi SD style. Full-body head-to-boots framing inside generous pure #FFFFFF margins on all 4 edges with ONLY tiny self-contained stone floor ovals under boots (never full-width ground strips, walls, doorways, or edge-touching rocks), zero text, letters, digits, SFX, panel borders, or speech bubbles. On the left, bright energetic Night Elf Priest (short purple pleated skirt, white stockings, purple boots, zero angel halo or wings, ONE single straight diagonal gold sun-ring cross staff with ONLY ONE bottom tip, never forked or X-shaped, stowed neatly on her back) raises both empty hands casting soft golden healing sparkles with warm beaming lavender-silver eyes. On the right, confident Orc Warrior protection tank (fair peach skin, never green skin, green plush orc hood with TWO curved ivory horns, jet-black ponytail and bangs, crimson eyes, EXACTLY TWO arms, wielding ONLY ONE 1H sword and ONE sturdy steel kite shield with outer armored face facing forward; strictly zero battle axe and zero second sword) strides eagerly ahead with a ready grin.",
+      "visual_prompt": "Low-angle heroic field-quest shot in cute 2.5-head chibi SD style on a pure #FFFFFF background with minimal grassy dirt floor touch and zero text or speech bubbles. On the left, cocky newbie Skyborne Mage wielding her blue crystal staff strikes a confident heroic stance pointing forward with glittering starry eyes. On the lower-right, two tiny scowling cute 2.5-head chibi SD wild forest boars puff steam getting ready to charge.",
       "tail_target": "left",
       "bubble_side": "left",
       "item_tooltip": null
@@ -26,15 +25,14 @@
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "나이트엘프 사제",
-        "오크 전사"
+        "스카이본 마법사"
       ],
-      "speaker": "오크 전사",
-      "dialogue": "Heal ! Place des Châtiments et\ngarde tout le groupe à 100 % PV !",
+      "speaker": "스카이본 마법사",
+      "dialogue": "Quoi, DEUX sangliers m'ont tuée ?!\nIl est où mon sentiment de puissance ?!",
       "wordless": false,
-      "visual_prompt": "Side-profile demanding combat order shot in cute 2.5-head chibi SD style. Full-body head-to-boots framing inside generous pure #FFFFFF margins on all 4 edges with ONLY tiny self-contained stone floor ovals under boots (never full-width ground strips, walls, doorways, or edge-touching rocks), zero text, letters, digits, SFX, panel borders, or speech bubbles. On the left, overwhelmed sweating Night Elf Priest (short purple pleated skirt, white stockings, purple boots, zero angel halo or wings, ONE single straight diagonal gold sun-ring cross staff with ONLY ONE bottom tip, never forked or X-shaped, stowed neatly on her back) frantically waves both empty hands juggling golden healing light and bright yellow Smite sparks with wide flustered lavender-silver eyes and flying sweat drops. On the right, bossy Orc Warrior protection tank (fair peach skin, never green skin, green plush orc hood with TWO curved ivory horns, jet-black ponytail and bangs, crimson eyes, EXACTLY TWO arms, holding ONLY ONE 1H sword pointing back and ONE sturdy steel kite shield on her other arm; strictly zero battle axe and zero second sword) shouts back loudly over her shoulder with fierce furrowed crimson eyes.",
-      "tail_target": "right",
-      "bubble_side": "right",
+      "visual_prompt": "Side-profile slapstick wipeout shot in cute 2.5-head chibi SD style on a pure #FFFFFF background with minimal grassy dirt floor touch and zero text or speech bubbles. On the left, defeated Skyborne Mage (blue crystal staff dropped beside her, blue wizard hat knocked askew) lies sprawled face-down in a puff of comic stars with dizzy spiral eyes. On the right, two triumphant tiny cute 2.5-head chibi SD wild forest boars stomp proudly with smug grins.",
+      "tail_target": "left",
+      "bubble_side": "left",
       "item_tooltip": null
     },
     {
@@ -42,28 +40,44 @@
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "스카이본 마법사",
-        "나이트엘프 사제"
+        "스카이본 마법사"
       ],
       "speaker": "스카이본 마법사",
-      "dialogue": "Gère ta mana toute seule, et\nNE fais jamais Besoin sur la puissance !",
+      "dialogue": "J'attends le niv. 30 pour un sort…\net c'est Éclair de givre rang 5 ?!",
       "wordless": false,
-      "visual_prompt": "High-angle piling-on lecture shot in cute 2.5-head chibi SD style. Full-body head-to-boots framing inside generous pure #FFFFFF margins on all 4 edges with ONLY tiny self-contained stone floor ovals under boots (never full-width ground strips, walls, doorways, or edge-touching rocks), zero text, letters, digits, SFX, panel borders, or speech bubbles. On the left, haughty Skyborne Mage (sky-blue high side-ponytail, elf ears, tilted blue wizard hat with smiling cloud-wing hat badge, cloud capelet, waist Polymorph Sheep charm, ONE single straight diagonal blue crystal staff with ONLY ONE bottom tip, never forked or X-shaped, stowed neatly on her back) leans smugly forward wagging a lecturing empty finger with one hand while holding a chunky 6-sided white-and-gold loot die cube with round dot pips only (zero digits) in her other hand. On the right, stunned wilting Night Elf Priest (short purple pleated skirt, white stockings, purple boots, zero angel halo or wings, ONE single straight diagonal gold sun-ring cross staff with ONLY ONE bottom tip, never forked or X-shaped, stowed neatly on her back) recoils holding both empty hands up in speechless exhaustion.",
+      "visual_prompt": "Over-the-shoulder shot from behind a bearded cute 2.5-head chibi SD elderly Mage Trainer NPC (wearing blue wizard robes and holding a rolled spell scroll in lower-right foreground) looking at Skyborne Mage on the left, in cute 2.5-head chibi SD style on a pure #FFFFFF background with wide open pure #FFFFFF upper-right space and zero text or speech bubbles. On the left, baffled Skyborne Mage (blue crystal staff stowed on back) holds up a single glowing frosty blue ice bolt spark in one empty hand staring with wide incredulous eyes and a giant sweat drop.",
       "tail_target": "left",
       "bubble_side": "left",
-      "item_tooltip": null
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "Éclair de givre",
+        "wowhead_item_id": null,
+        "quality": "common",
+        "slot_left": "Sort de Mage",
+        "slot_right": "Givre",
+        "lines": [
+          "Incantation 2,6 s",
+          "Rang 4 → Rang 5"
+        ],
+        "equip_effects": [
+          "Lance un éclair de givre qui inflige des dégâts et ralentit la cible."
+        ],
+        "icon_name": "spell_frost_frostbolt02",
+        "preferred_corner": "top_right",
+        "target_width": 288
+      }
     },
     {
       "cut_index": 4,
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "나이트엘프 사제"
+        "스카이본 마법사"
       ],
       "speaker": null,
       "dialogue": null,
       "wordless": true,
-      "visual_prompt": "Centered Dutch-tilt extreme big bust-up close-up filling 83 percent of frame height in cute 2.5-head chibi SD style on a pure #FFFFFF background with generous pure #FFFFFF margins on left and right and zero panel borders, text, letters, digits, SFX, or speech bubbles. Completely soul-drained Night Elf Priest (short purple pleated skirt, white stockings, purple boots, zero angel halo or wings, ONE single straight diagonal gold sun-ring cross staff with ONLY ONE bottom tip, never forked or X-shaped, angled neatly behind her back) stares blankly forward with hollow lifeless empty lavender-silver eyes, heavy gloom shadow over her brow, and dark vertical despair lines behind her while clutching an empty uncorked open-necked translucent blue glass mana flask tilted slightly with a last tiny blue droplet falling toward the removed wooden cork lying visibly on a tiny stone floor touch at the bottom edge.",
+      "visual_prompt": "Centered Dutch-tilt extreme big bust-up close-up filling 83 percent of frame height in cute 2.5-head chibi SD style on a pure #FFFFFF background with zero text or speech bubbles. Skyborne Mage (blue crystal staff stowed away) presses both empty hands to her rosy blushing cheeks in stunned realization, her starry blue eyes glittering uncontrollably with delighted sparkles despite a tiny flustered sweat drop.",
       "tail_target": "center",
       "bubble_side": null,
       "item_tooltip": null
@@ -73,13 +87,13 @@
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "나이트엘프 사제",
+        "오크 전사",
         "스카이본 마법사"
       ],
-      "speaker": "나이트엘프 사제",
-      "dialogue": "Vous voulez aussi que je tanke et\nque je DPS le donjon en solo ?",
+      "speaker": "오크 전사",
+      "dialogue": "Focus la tête de mort d'abord !\nJe tiens toute l'aggro sans bouger !",
       "wordless": false,
-      "visual_prompt": "Over-the-shoulder icy snap-back shot from behind flinching Skyborne Mage on the lower-right looking at smiling Night Elf Priest on the left, in cute 2.5-head chibi SD style. Full-body head-to-boots framing inside generous pure #FFFFFF margins on all 4 edges with ONLY tiny self-contained stone floor ovals under boots (never full-width ground strips, walls, doorways, or edge-touching rocks), zero text, letters, digits, SFX, panel borders, or speech bubbles. On the left, terrifyingly polite Night Elf Priest (short purple pleated skirt, white stockings, purple boots, zero angel halo or wings, ONE single straight diagonal gold sun-ring cross staff with ONLY ONE bottom tip, never forked or X-shaped, stowed neatly on her back) leans forward with a chilling closed-eye smile, dark purple ominous aura wisps rising behind her, and both empty hands clasped sweetly. On the lower-right, startled Skyborne Mage (sky-blue high side-ponytail, elf ears, tilted blue wizard hat with smiling cloud-wing hat badge, cloud capelet, waist Polymorph Sheep charm, ONE single straight diagonal blue crystal staff with ONLY ONE bottom tip, never forked or X-shaped, stowed neatly on her back) jerks backward sweating bullets with wide panicked star eyes.",
+      "visual_prompt": "High-angle energetic dungeon party teamwork shot in cute 2.5-head chibi SD style on a pure #FFFFFF background with minimal dungeon stone floor touch and zero text or speech bubbles. On the left, reliable Orc Warrior protection tank wielding her 1H sword and sturdy steel kite shield lunges forward blocking a charging cute 2.5-head chibi SD dungeon ogre mob marked with a small floating white skull target icon above its head. On the right, thrilled Skyborne Mage leans in channeling a bright frosty blue ice bolt from her blue crystal staff.",
       "tail_target": "left",
       "bubble_side": "left",
       "item_tooltip": null
@@ -89,15 +103,15 @@
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "나이트엘프 사제",
-        "오크 전사"
+        "스카이본 마법사",
+        "나이트엘프 사제"
       ],
-      "speaker": "오크 전사",
-      "dialogue": "On s'excuse tous les deux !!\nTout, sauf la grève du heal !",
+      "speaker": "스카이본 마법사",
+      "dialogue": "Je vais rêver de ce donjon !\nAjoute-moi, ce jeu est incroyable !",
       "wordless": false,
-      "visual_prompt": "Back-view mana-strike panic finale in cute 2.5-head chibi SD style. Full-body head-to-boots framing inside generous pure #FFFFFF margins on all 4 edges with ONLY tiny self-contained stone floor ovals under boots (never full-width ground strips, walls, doorways, or edge-touching rocks), zero text, letters, digits, SFX, panel borders, or speech bubbles. On the left, stubbornly serene Night Elf Priest (short purple pleated skirt, white stockings, purple boots, zero angel halo or wings, ONE single straight diagonal gold sun-ring cross staff with ONLY ONE bottom tip, never forked or X-shaped, stowed neatly on her back) sits cross-legged facing slightly away refusing to budge while calmly sipping from an uncorked open-necked translucent blue glass mana flask with the removed wooden cork visibly lying on the tiny floor oval beside her boots and faint blue mana sparkles floating around her. On the right, frantically panicking Orc Warrior protection tank (fair peach skin, never green skin, green plush orc hood with TWO curved ivory horns, jet-black ponytail and bangs, crimson eyes, EXACTLY TWO arms, ONLY ONE 1H sword and ONE sturdy steel kite shield stowed neatly on her back; strictly zero battle axe and zero second sword) drops to her knees clasping both empty hands in desperate pleading tears.",
-      "tail_target": "right",
-      "bubble_side": "right",
+      "visual_prompt": "Back-view heartwarming dungeon victory celebration in cute 2.5-head chibi SD style on a pure #FFFFFF background with minimal stone floor touch and zero text or speech bubbles. On the left, overjoyed Skyborne Mage (blue crystal staff stowed on back) hops happily raising both empty hands with glittering starry eyes and tiny joyful sparkles. On the right, gentle smiling Night Elf Priest (gold cross staff stowed on back, zero halo or wings) turns back waving warmly with soft golden healing sparkles drifting between them.",
+      "tail_target": "left",
+      "bubble_side": "left",
       "item_tooltip": null
     }
   ]

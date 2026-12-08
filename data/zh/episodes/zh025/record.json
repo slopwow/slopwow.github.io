@@ -1,0 +1,22 @@
+{
+  "episode_id": "zh025",
+  "episode_number": 25,
+  "story_key": "forever_full_demo_warlock",
+  "subreddit": "",
+  "title": "痛苦 0、毀滅 0、惡魔 44！純度 100% 真硬漢術士",
+  "subtitle": "開打前問術士走痛苦還是毀滅，結果對方亮出一張從頭點滿到尾的 0/44/0 天賦樹。",
+  "created_at": "2026-12-08T03:30:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "獸人戰士",
+    "人類術士"
+  ],
+  "full_image_rel": "data/zh/episodes/zh025/episode_full.jpg",
+  "thumb_image_rel": "data/zh/episodes/zh025/thumb.jpg",
+  "page_images_rel": [
+    "data/zh/episodes/zh025/page_1.jpg",
+    "data/zh/episodes/zh025/page_2.jpg",
+    "data/zh/episodes/zh025/page_3.jpg"
+  ],
+  "x_hook": "「術士妳是痛苦還是毀滅？」術士：「都不是！痛苦 0 毀滅 0，惡魔學識 44 點全滿！」戰士：「這純度我服了。」"
+}

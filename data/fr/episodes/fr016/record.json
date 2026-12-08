@@ -1,0 +1,22 @@
+{
+  "episode_id": "fr016",
+  "episode_number": 16,
+  "story_key": "forever_hunter_weapon",
+  "subreddit": "",
+  "title": "Tout est une arme de Chasseur !",
+  "subtitle": "Une Chasseuse jure de ne faire Besoin que sur ses vrais upgrades… jusqu'au bâton +22 Soins.",
+  "created_at": "2026-12-07T11:00:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Chasseresse naine",
+    "Prêtresse elfe de la nuit"
+  ],
+  "full_image_rel": "data/fr/episodes/fr016/episode_full.jpg",
+  "thumb_image_rel": "data/fr/episodes/fr016/thumb.jpg",
+  "page_images_rel": [
+    "data/fr/episodes/fr016/page_1.jpg",
+    "data/fr/episodes/fr016/page_2.jpg",
+    "data/fr/episodes/fr016/page_3.jpg"
+  ],
+  "x_hook": "Chasseuse avant le boss : 'Je fais Besoin que sur mes vrais upgrades.' *Un bâton +22 Soins tombe* Besoin 99 : 'C'est BiS pour Guérison du familier !'"
+}

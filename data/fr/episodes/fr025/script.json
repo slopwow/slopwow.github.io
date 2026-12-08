@@ -1,0 +1,122 @@
+{
+  "episode_number": 25,
+  "source_post_no": "ep118",
+  "source_title": "0 Affliction, 0 Destruction, 44 Démonologie",
+  "source_url": "",
+  "subtitle": "La Guerrière demande sa spé à la Démoniste — et découvre le plus pur arbre 0/44/0 d'Azeroth.",
+  "cuts": [
+    {
+      "cut_index": 1,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "오크 전사",
+        "인간 흑마법사"
+      ],
+      "speaker": "오크 전사",
+      "dialogue": "Petite question avant le pull !\nTu joues Affliction ou Destruction ?",
+      "wordless": false,
+      "visual_prompt": "Low-angle full-body head-to-boots (66 percent frame height) casual pre-dungeon spec-check chat well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white open space for bubble (ONLY tiny self-contained stone dungeon floor ovals directly under boots; NEVER full-width ground strips, walls, doorways, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading, simple cute anime dot nose, ZERO semi-realistic shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, standing tallest as the clearly highest silhouette in the left half, curious friendly Orc Warrior (fair peach skin, green plush orc hood with TWO curved ivory horns and tiny fangs, full black bangs and jet-black high ponytail with red hairband, bright inquisitive crimson SD eyes, spiked red pauldrons, silver breastplate, red pleated skirt and red cape, STRICTLY ZERO tail, ONE 1H steel sword and ONE sturdy steel kite shield neatly strapped on her back, clean empty hands gesturing casually while asking) glances warmly at Warlock. On the right, beaming with innocent pride, Human Warlock (fair peach skin, dark-purple Warlock hood UP, black twin pigtails with purple tips, sparkling proud bright violet SD eyes, short flared dark-purple gothic hooded robe dress and black boots, small purple spellbook tucked at her waist, clean empty hands on her hips) puffs out her chest while EXACTLY ONE cute round squishy legless mouthless floating purple Voidwalker companion (0.45x height, starry belly, happy glowing eyes, gold bracers) hovers cheerfully beside her.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 2,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "인간 흑마법사",
+        "오크 전사"
+      ],
+      "speaker": "인간 흑마법사",
+      "dialogue": "Aucun des deux ! 0 Affli, 0 Destru :\nj'ai mis les 44 points en Démonologie !",
+      "wordless": false,
+      "visual_prompt": "Side-profile proud talent-reveal full-body head-to-boots (62 percent frame height) all-in-demonology boast shot placed left-to-center well inside generous pure #FFFFFF margins on ALL 4 edges leaving the ENTIRE top-right corner completely open pure #FFFFFF for the tooltip card (ONLY tiny self-contained stone floor ovals directly under boots; NEVER full-width ground strips, walls, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading, simple cute anime dot nose, ZERO semi-realistic shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, leaning proudly forward in side-profile as the clearly tallest silhouette in the left half, beaming Human Warlock (fair peach skin, dark-purple Warlock hood UP, black twin pigtails with purple tips, starry proud bright violet SD eyes, wide triumphant grin, short flared dark-purple gothic hooded robe dress and black boots, small purple spellbook tucked at her waist) holds open a small glowing purple magical parchment scroll ringed by tiny violet magic sparkles (strictly zero text, words, or digits on the scroll) while EXACTLY ONE cute round squishy floating purple Voidwalker companion (0.45x height, starry belly, flexing both stubby arms proudly with sparkly glowing eyes, gold bracers) floats right beside her. Slightly lower in the center (strictly keeping the entire top-right quadrant completely empty pure #FFFFFF), leaning in squinting closely in sudden confusion, Orc Warrior (fair peach skin, green plush orc hood with TWO curved ivory horns and tiny fangs, jet-black high ponytail, bewildered blinking crimson SD eyes, spiked red pauldrons, silver breastplate, red skirt and cape, STRICTLY ZERO tail, 1H sword and steel shield stowed neatly on her back, clean empty hands) leans closer to double-check what she just saw.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "Full Démonologie (0 / 44 / 0)",
+        "wowhead_item_id": null,
+        "quality": "epic",
+        "slot_left": "0 Affli · 0 Destru",
+        "slot_right": "44 Démonologie",
+        "lines": [
+          "Affliction : 0 point",
+          "Démonologie : 44 points (TOUT)",
+          "Destruction : 0 point"
+        ],
+        "equip_effects": [
+          "Particularité : N'a sauté aucune case de haut en bas."
+        ],
+        "icon_name": "spell_shadow_summonvoidwalker",
+        "preferred_corner": "top_right",
+        "target_width": 288
+      }
+    },
+    {
+      "cut_index": 3,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "오크 전사",
+        "인간 흑마법사"
+      ],
+      "speaker": "오크 전사",
+      "dialogue": "Attends... t'as coché CHAQUE case\nDémonologie de haut en bas ?!",
+      "wordless": false,
+      "visual_prompt": "High-angle comedic disbelief full-body head-to-boots (64 percent frame height) talent-tree-inspection shock shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white open space for bubble (ONLY tiny self-contained stone floor ovals directly under boots; NEVER full-width ground strips, walls, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading, simple cute anime dot nose, ZERO semi-realistic shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, jolting back tallest as the clearly highest silhouette in the left half, flabbergasted Orc Warrior (fair peach skin, green plush orc hood with TWO curved ivory horns and tiny fangs, jet-black high ponytail flying up, wide stunned crimson SD eyes with flying panic sweat drops, spiked red pauldrons, silver breastplate, red pleated skirt and cape, STRICTLY ZERO tail, 1H sword and steel shield stowed neatly on her back, clean empty hands pointing wildly) points in utter disbelief at the glowing purple talent scroll. On the right, tilting her head innocently with rosy proud cheeks, unbothered Human Warlock (fair peach skin, dark-purple Warlock hood UP, black twin pigtails with purple tips, cheerful blinking bright violet SD eyes, dark-purple gothic hooded robe dress and black boots, small purple spellbook tucked at her waist, holding the blank glowing purple scroll) looks genuinely puzzled why Warrior is shocked, while EXACTLY ONE cute round squishy legless mouthless floating purple Voidwalker companion (0.45x height, starry belly, happy innocent glowing eyes, gold bracers) nods enthusiastically beside her.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 4,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "오크 전사"
+      ],
+      "speaker": null,
+      "dialogue": null,
+      "wordless": true,
+      "visual_prompt": "SINGLE SOLO CHARACTER ONLY — NEVER a turnaround sheet or multiple copies; centered Dutch-tilt extreme big bust-up close-up (78 percent frame height) mind-blown-talent-tree freeze-frame well inside generous pure #FFFFFF margins on ALL 4 edges (NO ground strips, NO walls, NO edge-touching effects) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading, simple cute anime dot nose, ZERO semi-realistic shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. Completely short-circuited stunned solo Orc Warrior (fair peach skin with pale-blue shock shadow across her upper forehead, green plush orc hood with TWO curved ivory horns and tiny fangs, jet-black high ponytail, huge blank wide-open shock-ringed crimson SD eyes, jaw dropped wide open with a big comical sweat drop rolling down her cheek, spiked red pauldrons, silver breastplate collar, top edge of her steel shield peeking neatly behind her shoulder) freezes dead-center framed tightly by compact jagged comic shock bolts and one tiny translucent spirit wisp rising above her horns well inside generous pure #FFFFFF margins.",
+      "tail_target": "center",
+      "bubble_side": null,
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 5,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "인간 흑마법사",
+        "오크 전사"
+      ],
+      "speaker": "인간 흑마법사",
+      "dialogue": "Quand on est Démoniste Démono,\nfaut bien remplir tout l'arbre, non ?",
+      "wordless": false,
+      "visual_prompt": "Over-the-shoulder earnest-logic full-body head-to-boots (64 percent frame height) pure-demonology-conviction shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white open space for bubble (ONLY tiny self-contained stone floor ovals directly under boots; NEVER full-width ground strips, walls, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading, simple cute anime dot nose, ZERO semi-realistic shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, standing proudly with both fists clenched in sparkling sincerity as the clearly tallest silhouette in the left half, fiercely earnest Human Warlock (fair peach skin, dark-purple Warlock hood UP, black twin pigtails with purple tips, blazing determined starry bright violet SD eyes, confident beaming smile, short flared dark-purple gothic hooded robe dress and black boots, small purple spellbook tucked at her waist, clean empty hands raised earnestly) delivers her rock-solid logic ringed by compact bright purple pride sparkles, while EXACTLY ONE cute round squishy floating purple Voidwalker companion (0.45x height, starry belly, shining heroic eyes with tiny golden sparkles, gold bracers) poses heroically right beside her. On the right foreground seen partially from behind in over-the-shoulder view (100% full-body head-to-boots standing cleanly well inside margins), speechless Orc Warrior (fair peach skin, green plush orc hood with TWO curved ivory horns, jet-black ponytail, spiked red pauldrons, silver breastplate, red pleated skirt and cape, STRICTLY ZERO tail, 1H sword and steel shield strapped on her back) stares in quiet awe with a tiny sweat drop.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 6,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "오크 전사",
+        "인간 흑마법사"
+      ],
+      "speaker": "오크 전사",
+      "dialogue": "Zéro compromis, 100 % Démono pur...\nFranchement, respect total à ce build.",
+      "wordless": false,
+      "visual_prompt": "Back-view three-quarter respectful-salute finale full-body head-to-boots (64 percent frame height) defeated-respect punchline shot well inside generous pure #FFFFFF margins on ALL 4 edges with generous pure #FFFFFF bubble space at top-left (ONLY tiny self-contained stone floor ovals directly under boots; NEVER full-width ground strips, walls, or edge-touching props) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading, simple cute anime dot nose, ZERO semi-realistic shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, standing tallest as the clearly highest silhouette in the left half, exhausted-yet-awestruck Orc Warrior (fair peach skin, green plush orc hood with TWO curved ivory horns and tiny fangs, full black bangs and jet-black high ponytail, half-lidded wryly impressed crimson SD eyes with a tiny sweat drop, spiked red pauldrons, silver breastplate, red pleated skirt and cape, STRICTLY ZERO tail, 1H sword and steel shield stowed neatly on her back, raising one clean empty hand in an earnest respectful thumbs-up) concedes total defeat to pure conviction. On the right, marching happily forward into the dungeon in cheerful three-quarter back-view glancing back with a proud wink, triumphant Human Warlock (fair peach skin, dark-purple Warlock hood UP, black twin pigtails with purple tips bouncing, joyful winking bright violet SD eyes, short flared dark-purple gothic hooded robe dress and black boots, small purple spellbook tucked at her waist, clean empty hands swinging happily) leads the way while EXACTLY ONE cute round squishy floating purple Voidwalker companion (0.45x height, starry belly, beaming proud glowing eyes, gold bracers) bounces merrily along at her heel.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    }
+  ]
+}

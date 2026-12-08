@@ -1,15 +1,15 @@
 {
   "episode_id": "zh003",
   "episode_number": 3,
-  "story_key": "forever_pvp_ganker_karma",
+  "story_key": "forever_two_mice_duskwood",
   "subreddit": "",
-  "title": "高十級偷襲反被單殺的野外 PvP 奇觀",
-  "subtitle": "自負盜賊高出十級偷襲正在喝水的天裔法師，結果正面單挑被變羊打到懷疑人生。",
-  "created_at": "2026-12-08T01:00:00Z",
+  "title": "暮色森林大路巧遇縫合怪，帳篷裡擠著兩隻小老鼠",
+  "subtitle": "盜賊想溜進路邊空帳篷躲縫合怪，卻跟早就躲在裡面的獵人四目相交。",
+  "created_at": "2026-12-04T08:00:00Z",
   "cut_count": 6,
   "cast_used": [
     "地精盜賊",
-    "天裔法師"
+    "矮人獵人"
   ],
   "full_image_rel": "data/zh/episodes/zh003/episode_full.jpg",
   "thumb_image_rel": "data/zh/episodes/zh003/thumb.jpg",
@@ -18,5 +18,5 @@
     "data/zh/episodes/zh003/page_2.jpg",
     "data/zh/episodes/zh003/page_3.jpg"
   ],
-  "x_hook": "高 10 級盜賊偷襲滿血法師，結果被變羊反殺，邊逃邊喊：「下次我等你殘血拉三隻怪再偷襲！」"
+  "x_hook": "在暮色森林躲巡邏縫合怪溜進空帳篷 -> 發現獵人早就縮在裡面發抖了！兩隻老鼠一起祈禱牠快走！"
 }

@@ -1,0 +1,121 @@
+{
+  "episode_number": 16,
+  "source_post_no": "de340356",
+  "source_title": "Ich würfel auf alles (Jägerwaffe!)",
+  "source_url": "https://eu.forums.blizzard.com/de/wow/t/ich-w%C3%BCrfel-auf-alles/340356",
+  "subtitle": "Eine Jägerin schwört, nur auf echte Upgrades zu würfeln – bis der +22-Heilstab droppt.",
+  "cuts": [
+    {
+      "cut_index": 1,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "dwarf_hunter",
+        "nightelf_priest"
+      ],
+      "speaker": "dwarf_hunter",
+      "dialogue": "Keine Sorge! Ich mache nur Bedarf\nauf echte Jäger-Upgrades.",
+      "wordless": false,
+      "visual_prompt": "Heroic cheerful dungeon prep shot on compact stone floor patches well inside generous pure #FFFFFF margins. On the left, overly proud smooth-chinned beardless Dwarf Hunter (green fur-trimmed hood, ginger braided pigtails, blunderbuss rifle stowed neatly on her back) puffs out her chest thumping her heart with one fist and grinning earnestly, while her round brown Baby Bear wearing a green scarf nods solemnly beside her boots. On the right, gentle Night Elf Priest (lavender hair, golden cross staff strapped on her back, no halo/wings) smiles warmly clapping her hands in relief.",
+      "tail_target": "left",
+      "bubble_side": null,
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 2,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "nightelf_priest",
+        "dwarf_hunter"
+      ],
+      "speaker": "nightelf_priest",
+      "dialogue": "Ooh! Ein +22-Heilstab!\nEndlich ein Upgrade für—",
+      "wordless": false,
+      "visual_prompt": "Dynamic comedic loot-drop rush shot placed left-to-center on compact stone floor ovals inside generous pure #FFFFFF margins, leaving the entire top-right corner completely open pure #FFFFFF for the tooltip card. On the left, ecstatic Night Elf Priest (lavender hair, purple robe) reaches both hands out with giant sparkling star-shaped eyes toward a small glowing ornate healer staff hovering above an open wooden boss chest. From the center-right, Dwarf Hunter lunges eagerly forward slamming her hand down on a bright glowing green crystal dice icon (ZERO text or digits on the die), while her surprised Baby Bear scrambles beside her.",
+      "tail_target": "left",
+      "bubble_side": null,
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "Stab der Heiligen Besserung",
+        "wowhead_item_id": null,
+        "quality": "rare",
+        "slot_left": "Zweihändig",
+        "slot_right": "Stab",
+        "lines": [
+          "+18 Willenskraft",
+          "+14 Intelligenz"
+        ],
+        "equip_effects": [
+          "Anlegen: Erhöht durch Zauber verursachte Heilung um bis zu 22."
+        ],
+        "icon_name": "inv_staff_30",
+        "preferred_corner": "top_right",
+        "target_width": 288
+      }
+    },
+    {
+      "cut_index": 3,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "dwarf_hunter",
+        "nightelf_priest"
+      ],
+      "speaker": "dwarf_hunter",
+      "dialogue": "BEDARF! Juhu, eine 99!\nMeins!",
+      "wordless": false,
+      "visual_prompt": "High-energy comedic reveal shot on tiny stone floor patches inside pure #FFFFFF margins. On the left, ecstatic Dwarf Hunter (blunderbuss rifle still strapped on her back) triumphantly hugs the gleaming glowing golden healer staff tightly against her cheek surrounded by happy sparkles, while her round brown Baby Bear wearing a green scarf stares up at the healer staff with a nervous sweatdrop. On the right, Night Elf Priest stands frozen stiff mid-step with a twitching eyebrow and blank shocked lavender eyes.",
+      "tail_target": "left",
+      "bubble_side": null,
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 4,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "nightelf_priest"
+      ],
+      "speaker": null,
+      "dialogue": null,
+      "wordless": true,
+      "visual_prompt": "SINGLE SOLO CHARACTER extreme big bust-up close-up filling 80 percent of frame height centered on pure #FFFFFF margins. Night Elf Priest (lavender half-up wavy hair, golden moon circlet, pointed elf ears, purple priest cape collar, no halo/wings) stares straight ahead with completely hollow soul-drained wide eyes, a frozen twitching polite half-smile, a single cold sweatdrop on her cheek, and compact vertical dark gloom lines tightly framing only her head on pure #FFFFFF.",
+      "tail_target": "left",
+      "bubble_side": null,
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 5,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "nightelf_priest",
+        "dwarf_hunter"
+      ],
+      "speaker": "nightelf_priest",
+      "dialogue": "Du hast null Heilzauber.\nWarum machst du Bedarf drauf?!",
+      "wordless": false,
+      "visual_prompt": "Side-profile tense deadpan interrogation shot on tiny stone floor patches inside generous pure #FFFFFF margins. On the left, terrifyingly calm Night Elf Priest leans forward holding out a blank cream parchment loot-roll slip with flat unblinking lavender eyes and a tiny dark aura puff around her shoulders. On the right, completely shameless Dwarf Hunter tilts her head cheerfully pointing one proud finger down at her Baby Bear with sparkling innocent eyes while still hugging the glowing healer staff.",
+      "tail_target": "left",
+      "bubble_side": null,
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 6,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "dwarf_hunter",
+        "nightelf_priest"
+      ],
+      "speaker": "dwarf_hunter",
+      "dialogue": "Best-in-Slot für Tier heilen!\nNur echte Jäger-Upgrades, siehst?",
+      "wordless": false,
+      "visual_prompt": "Wide comedic finale shot on tiny stone floor patches inside generous pure #FFFFFF margins. On the left, smug Dwarf Hunter holds the gleaming golden healer staff aloft like a sacred scepter beaming innocently with sparkles, while her round brown Baby Bear wearing a green scarf sits on the floor burying its whole face in both paws in pure secondhand embarrassment. On the right, deadpan Night Elf Priest stands quietly behind her gripping a glowing green loot die in one hand while staring menacingly at the blunderbuss rifle strapped on the Hunter's back.",
+      "tail_target": "left",
+      "bubble_side": null,
+      "item_tooltip": null
+    }
+  ]
+}

@@ -1306,12 +1306,23 @@ def load_global_episodes(episodes_json: Path) -> list[GlobalEpisodeRecord]:
 
 
 def save_global_episodes(episodes_json: Path, records: Sequence[GlobalEpisodeRecord]) -> None:
+    import time
+
     ordered = sorted(records, key=lambda r: (r.episode_number, r.episode_id))
+    episodes_json = Path(episodes_json)
     episodes_json.parent.mkdir(parents=True, exist_ok=True)
-    episodes_json.write_text(
-        json.dumps([r.model_dump(mode="json") for r in ordered], ensure_ascii=False, indent=2) + "\n",
-        encoding="utf-8",
-    )
+    payload = json.dumps([r.model_dump(mode="json") for r in ordered], ensure_ascii=False, indent=2) + "\n"
+    tmp_path = episodes_json.with_suffix(episodes_json.suffix + ".tmp")
+    last_err: OSError | None = None
+    for attempt in range(5):
+        try:
+            tmp_path.write_text(payload, encoding="utf-8")
+            tmp_path.replace(episodes_json)
+            return
+        except OSError as exc:
+            last_err = exc
+            time.sleep(0.15 * (attempt + 1))
+    raise last_err if last_err is not None else OSError(f"Failed to save {episodes_json}")
 
 
 def build_story_key_map(data_root: Path) -> dict[str, dict[str, str]]:

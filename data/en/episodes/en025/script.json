@@ -1,22 +1,22 @@
 {
   "episode_number": 25,
-  "source_post_no": "ep100",
-  "source_title": "First-Time Player's Boat Dance Battle With the Horde",
+  "source_post_no": "ep118",
+  "source_title": "0 Affliction, 0 Destruction, 44 Demonology",
   "source_url": "",
-  "subtitle": "A brand-new player escapes the starter zone at Lv.14—and ends up in a silent /dance battle on the Booty Bay boat.",
+  "subtitle": "Ask a Warlock if she's Affliction or Destro—and witness the purest 0/44/0 talent tree in Azeroth.",
   "cuts": [
     {
       "cut_index": 1,
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "나이트엘프 사제",
-        "노움 도적"
+        "오크 전사",
+        "인간 흑마법사"
       ],
-      "speaker": "나이트엘프 사제",
-      "dialogue": "My legs are sore from walking...\nbut questing together is SO fun!",
+      "speaker": "오크 전사",
+      "dialogue": "Quick question before we pull!\nAre you Affliction or Destruction?",
       "wordless": false,
-      "visual_prompt": "Low-angle full-body head-to-boots (66 percent frame height) newbie co-op questing shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent open pure #FFFFFF space for bubble (ONLY tiny self-contained grass-and-dirt floor ovals under boots; NEVER full-width ground strips, walls, trees, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left standing upright as the tallest highest silhouette in the left half, starry-eyed newbie Night Elf Priest (fair peach skin, lavender half-up hair, gold crescent tiara, pointed elf ears, huge sparkling joyful lavender-silver SD eyes with rosy cheeks and one happy sweat drop, purple gold-trimmed priest robe with short purple skirt, white sleeves and white stockings, waist mini Holy Book and gold Rosary, STRICTLY ZERO angel halo and STRICTLY ZERO wings, ONE straight gold cross staff stowed neatly on her back) beams warmly wiping her brow with one clean hand while holding a rolled blank cream quest parchment scroll (strictly zero text or markings) in her other hand. On the right, cheerful fellow newbie Gnome Rogue (fair peach skin, round human ears, bare unadorned blonde twin pigtails with pink and blue tips and STRICTLY ZERO hairpins, green forehead goggles, bright laughing blue SD eyes, black chin mask pulled below a big grin, dark hooded rogue cloak, brown leather tunic, green poison-vial belt, brown boots, EXACTLY TWO green daggers sheathed neatly at her waist, clean empty hands) bounces happily flashing an enthusiastic thumbs-up.",
+      "visual_prompt": "Low-angle full-body head-to-boots (66 percent frame height) casual pre-dungeon spec-check chat well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white open space for bubble (ONLY tiny self-contained stone dungeon floor ovals directly under boots; NEVER full-width ground strips, walls, doorways, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading, simple cute anime dot nose, ZERO semi-realistic shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, standing tallest as the clearly highest silhouette in the left half, curious friendly Orc Warrior (fair peach skin, green plush orc hood with TWO curved ivory horns and tiny fangs, full black bangs and jet-black high ponytail with red hairband, bright inquisitive crimson SD eyes, spiked red pauldrons, silver breastplate, red pleated skirt and red cape, STRICTLY ZERO tail, ONE 1H steel sword and ONE sturdy steel kite shield neatly strapped on her back, clean empty hands gesturing casually while asking) glances warmly at Warlock. On the right, beaming with innocent pride, Human Warlock (fair peach skin, dark-purple Warlock hood UP, black twin pigtails with purple tips, sparkling proud bright violet SD eyes, short flared dark-purple gothic hooded robe dress and black boots, small purple spellbook tucked at her waist, clean empty hands on her hips) puffs out her chest while EXACTLY ONE cute round squishy legless mouthless floating purple Voidwalker companion (0.45x height, starry belly, happy glowing eyes, gold bracers) hovers cheerfully beside her.",
       "tail_target": "left",
       "bubble_side": "left",
       "item_tooltip": null
@@ -26,30 +26,31 @@
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "노움 도적",
-        "나이트엘프 사제"
+        "인간 흑마법사",
+        "오크 전사"
       ],
-      "speaker": "노움 도적",
-      "dialogue": "Level 14—escaped the starter zone!\nA crowded MMO hits different!",
+      "speaker": "인간 흑마법사",
+      "dialogue": "Neither! 0 Affliction, 0 Destro—\nI put all 44 points into Demonology!",
       "wordless": false,
-      "visual_prompt": "Side-profile full-body head-to-boots (64 percent frame height) starting-zone graduation wonder shot placed left-to-center well inside generous pure #FFFFFF margins on ALL 4 edges leaving the ENTIRE top-right corner completely open pure #FFFFFF for the tooltip card (ONLY tiny self-contained grass-and-dirt floor ovals under boots; NEVER full-width ground strips, walls, horizons, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left standing upright as the tallest highest silhouette in the left half, excited Gnome Rogue (fair peach skin, round human ears, bare unadorned blonde twin pigtails with pink and blue tips and STRICTLY ZERO hairpins, green forehead goggles, sparkling hyped bright blue SD eyes, black chin mask pulled below a thrilled grin, dark hooded rogue cloak, brown leather tunic, green poison-vial belt, brown boots, EXACTLY TWO green daggers sheathed neatly at her waist) leans forward in side-profile waving a folded blank cream adventure map (strictly zero text, letters, or markings) in one hand while pointing eagerly ahead with her other clean hand. In the center-right (strictly keeping the entire top-right quadrant empty pure #FFFFFF), wide-eyed newbie Night Elf Priest (fair peach skin, lavender half-up hair, gold crescent tiara, pointed elf ears, dazzling awe-struck lavender-silver SD eyes, purple gold-trimmed priest robe with short purple skirt, white sleeves and white stockings, waist mini Holy Book and gold Rosary, STRICTLY ZERO angel halo and STRICTLY ZERO wings, ONE straight gold cross staff stowed neatly on her back, clean empty hands clasped happily near her chest) gazes out in wonder surrounded by compact warm golden adventure sparkles beside a tiny knee-high blank wooden road signpost (strictly zero text).",
+      "visual_prompt": "Side-profile proud talent-reveal full-body head-to-boots (62 percent frame height) all-in-demonology boast shot placed left-to-center well inside generous pure #FFFFFF margins on ALL 4 edges leaving the ENTIRE top-right corner completely open pure #FFFFFF for the tooltip card (ONLY tiny self-contained stone floor ovals directly under boots; NEVER full-width ground strips, walls, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading, simple cute anime dot nose, ZERO semi-realistic shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, leaning proudly forward in side-profile as the clearly tallest silhouette in the left half, beaming Human Warlock (fair peach skin, dark-purple Warlock hood UP, black twin pigtails with purple tips, starry proud bright violet SD eyes, wide triumphant grin, short flared dark-purple gothic hooded robe dress and black boots, small purple spellbook tucked at her waist) holds open a small glowing purple magical parchment scroll ringed by tiny violet magic sparkles (strictly zero text, words, or digits on the scroll) while EXACTLY ONE cute round squishy floating purple Voidwalker companion (0.45x height, starry belly, flexing both stubby arms proudly with sparkly glowing eyes, gold bracers) floats right beside her. Slightly lower in the center (strictly keeping the entire top-right quadrant completely empty pure #FFFFFF), leaning in squinting closely in sudden confusion, Orc Warrior (fair peach skin, green plush orc hood with TWO curved ivory horns and tiny fangs, jet-black high ponytail, bewildered blinking crimson SD eyes, spiked red pauldrons, silver breastplate, red skirt and cape, STRICTLY ZERO tail, 1H sword and steel shield stowed neatly on her back, clean empty hands) leans closer to double-check what she just saw.",
       "tail_target": "left",
       "bubble_side": "left",
       "item_tooltip": {
         "image_path": null,
-        "item_name": "First Azeroth Adventure",
+        "item_name": "All-In Demonology (0 / 44 / 0)",
         "wowhead_item_id": null,
-        "quality": "rare",
-        "slot_left": "Newbie Log",
-        "slot_right": "Lv.14 Graduated",
+        "quality": "epic",
+        "slot_left": "0 Affliction · 0 Destro",
+        "slot_right": "44 Demonology",
         "lines": [
-          "Strangers grouping on every quest",
-          "Opposite faction chat: Gibberish"
+          "Affliction: 0 points",
+          "Demonology: 44 points (ALL clicked)",
+          "Destruction: 0 points"
         ],
         "equip_effects": [
-          "Verdict: Walking hurts, but a lively world is unbeatable!"
+          "Note: Did not skip a single Demonology box from top to bottom."
         ],
-        "icon_name": "inv_misc_map_01",
+        "icon_name": "spell_shadow_summonvoidwalker",
         "preferred_corner": "top_right",
         "target_width": 288
       }
@@ -59,13 +60,13 @@
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "나이트엘프 사제",
-        "오크 전사"
+        "오크 전사",
+        "인간 흑마법사"
       ],
-      "speaker": "나이트엘프 사제",
-      "dialogue": "Thought that was a named boss!\nWait—that's an enemy Horde player?!",
+      "speaker": "오크 전사",
+      "dialogue": "Wait... you clicked EVERY SINGLE\nDemonology talent top to bottom?!",
       "wordless": false,
-      "visual_prompt": "High-angle dynamic encounter full-body head-to-boots (66 percent frame height) first-Horde-sighting shock shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent open pure #FFFFFF space for bubble (ONLY tiny self-contained stone path ovals under boots; NEVER full-width ground strips, walls, roads, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left standing upright as the tallest highest silhouette in the left half, startled newbie Night Elf Priest (fair peach skin, lavender half-up hair, gold crescent tiara, pointed elf ears, huge shocked wide lavender-silver SD eyes with flying panic sweat drops, purple gold-trimmed priest robe with short purple skirt, white sleeves and white stockings, waist mini Holy Book and gold Rosary, STRICTLY ZERO angel halo and STRICTLY ZERO wings, ONE straight gold cross staff stowed neatly on her back, clean empty hands raised defensively near her cheeks) jolts backward freezing stiff in comic alarm mistaking the traveler for a scary named boss. On the right, friendly Horde Orc Warrior (fair peach skin, green plush orc hood with ivory horns and tiny fangs, high black ponytail with red hairband, cheerful relaxed crimson SD eyes, spiked red pauldrons, silver breastplate, red pleated skirt and red cape, STRICTLY ZERO tail, ONE two-handed battleaxe stowed neatly on her back, clean empty hands) strolls calmly past giving a casual peaceful hello wave with zero hostility.",
+      "visual_prompt": "High-angle comedic disbelief full-body head-to-boots (64 percent frame height) talent-tree-inspection shock shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white open space for bubble (ONLY tiny self-contained stone floor ovals directly under boots; NEVER full-width ground strips, walls, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading, simple cute anime dot nose, ZERO semi-realistic shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, jolting back tallest as the clearly highest silhouette in the left half, flabbergasted Orc Warrior (fair peach skin, green plush orc hood with TWO curved ivory horns and tiny fangs, jet-black high ponytail flying up, wide stunned crimson SD eyes with flying panic sweat drops, spiked red pauldrons, silver breastplate, red pleated skirt and cape, STRICTLY ZERO tail, 1H sword and steel shield stowed neatly on her back, clean empty hands pointing wildly) points in utter disbelief at the glowing purple talent scroll. On the right, tilting her head innocently with rosy proud cheeks, unbothered Human Warlock (fair peach skin, dark-purple Warlock hood UP, black twin pigtails with purple tips, cheerful blinking bright violet SD eyes, dark-purple gothic hooded robe dress and black boots, small purple spellbook tucked at her waist, holding the blank glowing purple scroll) looks genuinely puzzled why Warrior is shocked, while EXACTLY ONE cute round squishy legless mouthless floating purple Voidwalker companion (0.45x height, starry belly, happy innocent glowing eyes, gold bracers) nods enthusiastically beside her.",
       "tail_target": "left",
       "bubble_side": "left",
       "item_tooltip": null
@@ -75,12 +76,12 @@
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "나이트엘프 사제"
+        "오크 전사"
       ],
       "speaker": null,
       "dialogue": null,
       "wordless": true,
-      "visual_prompt": "SINGLE SOLO CHARACTER ONLY — NEVER a turnaround sheet or multiple copies; centered Dutch-tilt big bust-up extreme close-up (76 percent frame height) starry-eyed newbie amazement freeze-frame well inside generous pure #FFFFFF margins on ALL 4 edges (NO ground strips, walls, or edge-touching effects) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. Completely enchanted solo newbie Night Elf Priest (fair peach skin, lavender half-up hair, gold crescent tiara, pointed elf ears, huge dazzling starry-eyed sparkling lavender-silver SD eyes shining with bright four-point anime star highlights, rosy flushed cheeks, delighted awe-struck open smile, purple gold-trimmed priest robe collar, white sleeves, STRICTLY ZERO angel halo and STRICTLY ZERO wings, top tip of her ONE straight gold cross staff peeking neatly behind her shoulder, clean empty hands clasped happily beneath her chin) gleams dead-center framed by compact warm golden-lavender wonder sparkles tightly encircling only her head well inside generous pure #FFFFFF margins.",
+      "visual_prompt": "SINGLE SOLO CHARACTER ONLY — NEVER a turnaround sheet or multiple copies; centered Dutch-tilt extreme big bust-up close-up (78 percent frame height) mind-blown-talent-tree freeze-frame well inside generous pure #FFFFFF margins on ALL 4 edges (NO ground strips, NO walls, NO edge-touching effects) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading, simple cute anime dot nose, ZERO semi-realistic shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. Completely short-circuited stunned solo Orc Warrior (fair peach skin with pale-blue shock shadow across her upper forehead, green plush orc hood with TWO curved ivory horns and tiny fangs, jet-black high ponytail, huge blank wide-open shock-ringed crimson SD eyes, jaw dropped wide open with a big comical sweat drop rolling down her cheek, spiked red pauldrons, silver breastplate collar, top edge of her steel shield peeking neatly behind her shoulder) freezes dead-center framed tightly by compact jagged comic shock bolts and one tiny translucent spirit wisp rising above her horns well inside generous pure #FFFFFF margins.",
       "tail_target": "center",
       "bubble_side": null,
       "item_tooltip": null
@@ -90,13 +91,13 @@
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "나이트엘프 사제",
+        "인간 흑마법사",
         "오크 전사"
       ],
-      "speaker": "나이트엘프 사제",
-      "dialogue": "Wait, no fighting on the Booty Bay boat?!\nCan't talk, so we /dance first!",
+      "speaker": "인간 흑마법사",
+      "dialogue": "If you're a Demonology Warlock,\nshouldn't you fill the whole tree?",
       "wordless": false,
-      "visual_prompt": "Over-the-shoulder dynamic slapstick dance-action full-body head-to-boots (66 percent frame height) Booty Bay boat silent dance-battle shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent open pure #FFFFFF space for bubble (ONLY tiny self-contained wooden boat-deck plank ovals under boots and one tiny coiled rope beside boots; NEVER full-width boat decks, ocean waves, railings, or edge-touching props) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left standing upright as the tallest highest silhouette in the left half, delightedly surprised newbie Night Elf Priest (fair peach skin, lavender half-up hair, gold crescent tiara, pointed elf ears, wide sparkling amused lavender-silver SD eyes with happy rosy cheeks, purple gold-trimmed priest robe with short purple skirt, white sleeves and white stockings, waist mini Holy Book and gold Rosary, STRICTLY ZERO angel halo and STRICTLY ZERO wings, ONE straight gold cross staff stowed neatly on her back, clean empty hands) sways eagerly into a playful dance step clapping along. On the right, exuberant Horde Orc Warrior (fair peach skin, green plush orc hood with ivory horns and tiny fangs, high black ponytail with red hairband, laughing excited crimson SD eyes, spiked red pauldrons, silver breastplate, red pleated skirt and red cape, STRICTLY ZERO tail, ONE two-handed battleaxe stowed neatly on her back, clean empty hands) is leaping mid-air busting out an absurdly enthusiastic goofy silent groove dance move with kicking boots and compact floating pastel golden sparkle bursts tightly around her.",
+      "visual_prompt": "Over-the-shoulder earnest-logic full-body head-to-boots (64 percent frame height) pure-demonology-conviction shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white open space for bubble (ONLY tiny self-contained stone floor ovals directly under boots; NEVER full-width ground strips, walls, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading, simple cute anime dot nose, ZERO semi-realistic shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, standing proudly with both fists clenched in sparkling sincerity as the clearly tallest silhouette in the left half, fiercely earnest Human Warlock (fair peach skin, dark-purple Warlock hood UP, black twin pigtails with purple tips, blazing determined starry bright violet SD eyes, confident beaming smile, short flared dark-purple gothic hooded robe dress and black boots, small purple spellbook tucked at her waist, clean empty hands raised earnestly) delivers her rock-solid logic ringed by compact bright purple pride sparkles, while EXACTLY ONE cute round squishy floating purple Voidwalker companion (0.45x height, starry belly, shining heroic eyes with tiny golden sparkles, gold bracers) poses heroically right beside her. On the right foreground seen partially from behind in over-the-shoulder view (100% full-body head-to-boots standing cleanly well inside margins), speechless Orc Warrior (fair peach skin, green plush orc hood with TWO curved ivory horns, jet-black ponytail, spiked red pauldrons, silver breastplate, red pleated skirt and cape, STRICTLY ZERO tail, 1H sword and steel shield strapped on her back) stares in quiet awe with a tiny sweat drop.",
       "tail_target": "left",
       "bubble_side": "left",
       "item_tooltip": null
@@ -106,13 +107,13 @@
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "나이트엘프 사제",
-        "오크 전사"
+        "오크 전사",
+        "인간 흑마법사"
       ],
-      "speaker": "나이트엘프 사제",
-      "dialogue": "Not a single shared word, yet\na packed world feels pure magic!",
+      "speaker": "오크 전사",
+      "dialogue": "Zero compromise, 100% pure Demo...\nHonestly, I respect the absolute chad build.",
       "wordless": false,
-      "visual_prompt": "Back-view three-quarter joyous dance finale full-body head-to-boots (64 percent frame height) cross-faction Booty Bay boat dance celebration shot well inside generous pure #FFFFFF margins on ALL 4 edges with generous pure #FFFFFF bubble space at top-left (ONLY tiny self-contained wooden boat-deck plank ovals under boots; NEVER full-width boat decks, ocean, railings, or edge-touching props) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left standing upright as the tallest highest silhouette in the left half, beaming Night Elf Priest (fair peach skin, lavender half-up hair, gold crescent tiara, pointed elf ears, joyful tightly curved laughing lavender-silver SD eyes and rosy cheeks, purple gold-trimmed priest robe with short purple skirt, white sleeves and white stockings, waist mini Holy Book and gold Rosary, STRICTLY ZERO angel halo and STRICTLY ZERO wings, ONE straight gold cross staff stowed neatly on her back, clean empty hands raised happily) is leaping mid-dance looking back over her shoulder with pure delight. On the right, grinning Horde Orc Warrior (fair peach skin, green plush orc hood with ivory horns and tiny fangs, high black ponytail with red hairband, laughing curved crimson SD eyes, spiked red pauldrons, silver breastplate, red pleated skirt and red cape, STRICTLY ZERO tail, ONE two-handed battleaxe stowed neatly on her back, clean empty hands) hops joyfully in sync mirroring her happy dance step surrounded by compact warm celebratory golden star sparkles well inside generous pure #FFFFFF margins.",
+      "visual_prompt": "Back-view three-quarter respectful-salute finale full-body head-to-boots (64 percent frame height) defeated-respect punchline shot well inside generous pure #FFFFFF margins on ALL 4 edges with generous pure #FFFFFF bubble space at top-left (ONLY tiny self-contained stone floor ovals directly under boots; NEVER full-width ground strips, walls, or edge-touching props) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading, simple cute anime dot nose, ZERO semi-realistic shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, standing tallest as the clearly highest silhouette in the left half, exhausted-yet-awestruck Orc Warrior (fair peach skin, green plush orc hood with TWO curved ivory horns and tiny fangs, full black bangs and jet-black high ponytail, half-lidded wryly impressed crimson SD eyes with a tiny sweat drop, spiked red pauldrons, silver breastplate, red pleated skirt and cape, STRICTLY ZERO tail, 1H sword and steel shield stowed neatly on her back, raising one clean empty hand in an earnest respectful thumbs-up) concedes total defeat to pure conviction. On the right, marching happily forward into the dungeon in cheerful three-quarter back-view glancing back with a proud wink, triumphant Human Warlock (fair peach skin, dark-purple Warlock hood UP, black twin pigtails with purple tips bouncing, joyful winking bright violet SD eyes, short flared dark-purple gothic hooded robe dress and black boots, small purple spellbook tucked at her waist, clean empty hands swinging happily) leads the way while EXACTLY ONE cute round squishy floating purple Voidwalker companion (0.45x height, starry belly, beaming proud glowing eyes, gold bracers) bounces merrily along at her heel.",
       "tail_target": "left",
       "bubble_side": "left",
       "item_tooltip": null

@@ -1,16 +1,16 @@
 {
   "episode_id": "zh007",
   "episode_number": 7,
-  "story_key": "forever_veteran_hunter_pull",
+  "story_key": "forever_tank_tax_green_loot",
   "subreddit": "",
-  "title": "二十年老手狂衝開三波怪：沒我你們推不動！",
-  "subtitle": "自稱二十年老玩家的獵人搶在坦克前多重射擊連開三群怪，還要全隊誇她有效率。",
-  "created_at": "2026-12-08T02:20:00Z",
+  "title": "綠裝也要收坦克稅？補師按貪婪直接被踢！",
+  "subtitle": "補師對路邊綠裝隨手按了貪婪，坦克立刻發飆宣布「所有綠裝都是坦克的」。",
+  "created_at": "2026-12-04T12:00:00Z",
   "cut_count": 6,
   "cast_used": [
-    "獸人戰士",
     "牛頭人德魯伊",
-    "矮人獵人"
+    "獸人戰士",
+    "地精盜賊"
   ],
   "full_image_rel": "data/zh/episodes/zh007/episode_full.jpg",
   "thumb_image_rel": "data/zh/episodes/zh007/thumb.jpg",
@@ -19,5 +19,5 @@
     "data/zh/episodes/zh007/page_2.jpg",
     "data/zh/episodes/zh007/page_3.jpg"
   ],
-  "x_hook": "「我玩二十年了聽我的！」搶開多重射擊拉來三群怪：「沒我這團根本推不動吧！」"
+  "x_hook": "隨機綠裝按貪婪 -> 坦克爆氣「所有綠裝都歸坦克！」還把正準備退隊的稀有補師光速踢掉。"
 }

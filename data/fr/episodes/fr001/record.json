@@ -1,15 +1,15 @@
 {
   "episode_id": "fr001",
   "episode_number": 1,
-  "story_key": "forever_wall_skip",
+  "story_key": "forever_free_summons_end",
   "subreddit": "",
-  "title": "Tournez-vous, je rate le saut sinon !",
-  "subtitle": "Une tank orque arrête tout le groupe devant un petit muret pour une raison bien connue.",
-  "created_at": "2026-12-07T08:00:00Z",
+  "title": "Fini les TP gratuits dès aujourd'hui",
+  "subtitle": "Une Démoniste brûle quatre fragments d'âme pour invoquer tout le groupe… et se fait virer aussitôt.",
+  "created_at": "2026-12-04T06:00:00Z",
   "cut_count": 6,
   "cast_used": [
     "Guerrière orque",
-    "Prêtresse elfe de la nuit",
+    "Démoniste humaine",
     "Voleuse gnome"
   ],
   "full_image_rel": "data/fr/episodes/fr001/episode_full.jpg",
@@ -19,5 +19,5 @@
     "data/fr/episodes/fr001/page_2.jpg",
     "data/fr/episodes/fr001/page_3.jpg"
   ],
-  "x_hook": "Le tank avant un skip de donjon : 'Tournez-vous tous. J'arrive littéralement pas à sauter si on me regarde.' *20 secondes de petits sauts* 'C'est bon, vous pouvez regarder.'"
+  "x_hook": "4 fragments d'âme dépensés pour invoquer tout le monde -> virée 2 secondes plus tard pour un Mage. La vie de Démoniste."
 }

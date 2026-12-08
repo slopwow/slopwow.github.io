@@ -1,0 +1,23 @@
+{
+  "episode_id": "de023",
+  "episode_number": 23,
+  "story_key": "forever_lone_wolf_bear",
+  "subreddit": "",
+  "title": "Bedarf gewürfelt, verkauft – und Einsamer Wolf MIT Pet",
+  "subtitle": "Erst verkauft die Jägerin die blaue Kette beim Händler – dann prüft die Gruppe ihre Talente.",
+  "created_at": "2026-12-08T03:10:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Zwergen-Jägerin",
+    "Troll-Schamanin",
+    "Menschen-Hexenmeisterin"
+  ],
+  "full_image_rel": "data/de/episodes/de023/episode_full.jpg",
+  "thumb_image_rel": "data/de/episodes/de023/thumb.jpg",
+  "page_images_rel": [
+    "data/de/episodes/de023/page_1.jpg",
+    "data/de/episodes/de023/page_2.jpg",
+    "data/de/episodes/de023/page_3.jpg"
+  ],
+  "x_hook": "Würfelt Bedarf auf blaue Kette -> verkauft sie beim Händler -> Gruppe prüft Talente -> 'Einsamer Wolf' (+20% ohne Pet) geskillt, aber läuft mit Bär rum!"
+}

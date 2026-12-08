@@ -2,6 +2,279 @@
   {
     "episode_id": "fr001",
     "episode_number": 1,
+    "story_key": "forever_free_summons_end",
+    "subreddit": "",
+    "title": "Fini les TP gratuits dès aujourd'hui",
+    "subtitle": "Une Démoniste brûle quatre fragments d'âme pour invoquer tout le groupe… et se fait virer aussitôt.",
+    "created_at": "2026-12-04T06:00:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Guerrière orque",
+      "Démoniste humaine",
+      "Voleuse gnome"
+    ],
+    "full_image_rel": "data/fr/episodes/fr001/episode_full.jpg",
+    "thumb_image_rel": "data/fr/episodes/fr001/thumb.jpg",
+    "page_images_rel": [
+      "data/fr/episodes/fr001/page_1.jpg",
+      "data/fr/episodes/fr001/page_2.jpg",
+      "data/fr/episodes/fr001/page_3.jpg"
+    ],
+    "x_hook": "4 fragments d'âme dépensés pour invoquer tout le monde -> virée 2 secondes plus tard pour un Mage. La vie de Démoniste."
+  },
+  {
+    "episode_id": "fr002",
+    "episode_number": 2,
+    "story_key": "forever_six_hours_brd",
+    "subreddit": "",
+    "title": "Six heures aux Profondeurs de Rochenoire",
+    "subtitle": "Une soigneuse débutante adore les donjons… jusqu'à ce qu'un run complet de BRD la brise.",
+    "created_at": "2026-12-04T07:00:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Druidesse taurène",
+      "Voleuse gnome",
+      "Démoniste humaine"
+    ],
+    "full_image_rel": "data/fr/episodes/fr002/episode_full.jpg",
+    "thumb_image_rel": "data/fr/episodes/fr002/thumb.jpg",
+    "page_images_rel": [
+      "data/fr/episodes/fr002/page_1.jpg",
+      "data/fr/episodes/fr002/page_2.jpg",
+      "data/fr/episodes/fr002/page_3.jpg"
+    ],
+    "x_hook": "'Les donjons c'est trop cool ! Les Profondeurs de Rochenoire ça va être rapide, non ?' 6 heures plus tard..."
+  },
+  {
+    "episode_id": "fr003",
+    "episode_number": 3,
+    "story_key": "forever_two_mice_duskwood",
+    "subreddit": "",
+    "title": "Deux petites souris au Bois de la Pénombre",
+    "subtitle": "Une Voleuse se cache de Balafré dans une tente… et découvre qu'elle n'est pas seule.",
+    "created_at": "2026-12-04T08:00:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Voleuse gnome",
+      "Chasseresse naine"
+    ],
+    "full_image_rel": "data/fr/episodes/fr003/episode_full.jpg",
+    "thumb_image_rel": "data/fr/episodes/fr003/thumb.jpg",
+    "page_images_rel": [
+      "data/fr/episodes/fr003/page_1.jpg",
+      "data/fr/episodes/fr003/page_2.jpg",
+      "data/fr/episodes/fr003/page_3.jpg"
+    ],
+    "x_hook": "Tu te caches dans une tente pour éviter Balafré au Bois de la Pénombre -> et tu croises le regard de la Chasseuse déjà planquée !"
+  },
+  {
+    "episode_id": "fr004",
+    "episode_number": 4,
+    "story_key": "forever_chest_steal_thanks",
+    "subreddit": "",
+    "title": "Merci d'avoir nettoyé le mob !",
+    "subtitle": "Une Druide sue face à un Gnoll gardant un coffre de quête… qu'une Voleuse lui chipe sous le nez.",
+    "created_at": "2026-12-04T09:00:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Druidesse taurène",
+      "Voleuse gnome"
+    ],
+    "full_image_rel": "data/fr/episodes/fr004/episode_full.jpg",
+    "thumb_image_rel": "data/fr/episodes/fr004/thumb.jpg",
+    "page_images_rel": [
+      "data/fr/episodes/fr004/page_1.jpg",
+      "data/fr/episodes/fr004/page_2.jpg",
+      "data/fr/episodes/fr004/page_3.jpg"
+    ],
+    "x_hook": "Tu combats le Gnoll devant le coffre de quête -> une Voleuse passe, le prend, dit merci et lance Sprint."
+  },
+  {
+    "episode_id": "fr005",
+    "episode_number": 5,
+    "story_key": "forever_wrong_bubble_bop",
+    "subreddit": "",
+    "title": "Mauvaise bulle, bon courage !",
+    "subtitle": "Sous une embuscade Horde, une Paladine confond Bénédiction de protection et Bouclier divin.",
+    "created_at": "2026-12-04T10:00:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Mage céleste",
+      "Paladine mort-vivante",
+      "Guerrière orque"
+    ],
+    "full_image_rel": "data/fr/episodes/fr005/episode_full.jpg",
+    "thumb_image_rel": "data/fr/episodes/fr005/thumb.jpg",
+    "page_images_rel": [
+      "data/fr/episodes/fr005/page_1.jpg",
+      "data/fr/episodes/fr005/page_2.jpg",
+      "data/fr/episodes/fr005/page_3.jpg"
+    ],
+    "x_hook": "'Embuscade Horde ! Béné de protec, vite !' -> La Paladine panique, lance sa PROPRE bulle et détale !"
+  },
+  {
+    "episode_id": "fr006",
+    "episode_number": 6,
+    "story_key": "forever_infinite_bread_glitch",
+    "subreddit": "",
+    "title": "Le glitch du pain infini",
+    "subtitle": "Une jeune Mage pense devenir riche à Hurlevent en vendant son eau invoquée à l'hôtel des ventes.",
+    "created_at": "2026-12-04T11:00:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Mage céleste",
+      "Chasseresse naine"
+    ],
+    "full_image_rel": "data/fr/episodes/fr006/episode_full.jpg",
+    "thumb_image_rel": "data/fr/episodes/fr006/thumb.jpg",
+    "page_images_rel": [
+      "data/fr/episodes/fr006/page_1.jpg",
+      "data/fr/episodes/fr006/page_2.jpg",
+      "data/fr/episodes/fr006/page_3.jpg"
+    ],
+    "x_hook": "Le plan de carrière de tout nouveau Mage : invoquer du pain à l'infini, tout vendre à l'HV, acheter Hurlevent."
+  },
+  {
+    "episode_id": "fr007",
+    "episode_number": 7,
+    "story_key": "forever_tank_tax_green_loot",
+    "subreddit": "",
+    "title": "La taxe du tank sur le loot vert",
+    "subtitle": "Une soigneuse fait Cupi sur un objet vert banal et découvre une règle de donjon inédite.",
+    "created_at": "2026-12-04T12:00:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Druidesse taurène",
+      "Guerrière orque",
+      "Voleuse gnome"
+    ],
+    "full_image_rel": "data/fr/episodes/fr007/episode_full.jpg",
+    "thumb_image_rel": "data/fr/episodes/fr007/thumb.jpg",
+    "page_images_rel": [
+      "data/fr/episodes/fr007/page_1.jpg",
+      "data/fr/episodes/fr007/page_2.jpg",
+      "data/fr/episodes/fr007/page_3.jpg"
+    ],
+    "x_hook": "Fait Cupi sur un loot vert -> Le tank hurle 'TOUS LES VERTS SONT POUR LE TANK !' et vire la soigneuse qui partait déjà."
+  },
+  {
+    "episode_id": "fr008",
+    "episode_number": 8,
+    "story_key": "forever_lv30_mage_reality",
+    "subreddit": "",
+    "title": "Mage niveau 30 : retour sur terre",
+    "subtitle": "Deux sangliers calment une jeune Mage trop sûre d'elle… avant que son premier donjon ne la conquière.",
+    "created_at": "2026-12-04T13:00:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Mage céleste",
+      "Guerrière orque",
+      "Prêtresse elfe de la nuit"
+    ],
+    "full_image_rel": "data/fr/episodes/fr008/episode_full.jpg",
+    "thumb_image_rel": "data/fr/episodes/fr008/thumb.jpg",
+    "page_images_rel": [
+      "data/fr/episodes/fr008/page_1.jpg",
+      "data/fr/episodes/fr008/page_2.jpg",
+      "data/fr/episodes/fr008/page_3.jpg"
+    ],
+    "x_hook": "Mourir contre deux sangliers -> attendre un sort épique au niv. 30 -> recevoir Éclair de givre rang 5 -> tomber amoureuse de son premier donjon !"
+  },
+  {
+    "episode_id": "fr009",
+    "episode_number": 9,
+    "story_key": "forever_paladin_needs_cloth",
+    "subreddit": "",
+    "title": "Si je peux l'équiper, je fais Besoin",
+    "subtitle": "Au Monastère écarlate, une Paladine tank fait Besoin sur la mêlée, le soin ET le tissu.",
+    "created_at": "2026-12-04T14:00:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Prêtresse elfe de la nuit",
+      "Paladine mort-vivante",
+      "Mage céleste"
+    ],
+    "full_image_rel": "data/fr/episodes/fr009/episode_full.jpg",
+    "thumb_image_rel": "data/fr/episodes/fr009/thumb.jpg",
+    "page_images_rel": [
+      "data/fr/episodes/fr009/page_1.jpg",
+      "data/fr/episodes/fr009/page_2.jpg",
+      "data/fr/episodes/fr009/page_3.jpg"
+    ],
+    "x_hook": "Paladin tank fait Besoin sur la masse mêlée, le marteau heal ET le tissu mage. 'Si je peux l'équiper, c'est Besoin.'"
+  },
+  {
+    "episode_id": "fr010",
+    "episode_number": 10,
+    "story_key": "forever_six_stacks_water",
+    "subreddit": "",
+    "title": "Six piles d'eau de Mage, s'il te plaît !",
+    "subtitle": "Une Mage propose gentiment de l'eau gratuite et reçoit une commande en gros de 120 bouteilles.",
+    "created_at": "2026-12-04T15:00:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Mage céleste",
+      "Druidesse taurène",
+      "Chasseresse naine"
+    ],
+    "full_image_rel": "data/fr/episodes/fr010/episode_full.jpg",
+    "thumb_image_rel": "data/fr/episodes/fr010/thumb.jpg",
+    "page_images_rel": [
+      "data/fr/episodes/fr010/page_1.jpg",
+      "data/fr/episodes/fr010/page_2.jpg",
+      "data/fr/episodes/fr010/page_3.jpg"
+    ],
+    "x_hook": "'Quelqu'un veut de l'eau ?' -> La soigneuse demande 6 piles, 120 bouteilles ! La Mage : 'J'ai l'air d'un distributeur ?!'"
+  },
+  {
+    "episode_id": "fr011",
+    "episode_number": 11,
+    "story_key": "forever_reset_damage_meter",
+    "subreddit": "",
+    "title": "Réinitialise ton Damage Meter",
+    "subtitle": "Une Démoniste arrogante critique le DPS de la Chasseuse… avant d'appuyer sur Reset.",
+    "created_at": "2026-12-04T16:00:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Démoniste humaine",
+      "Chasseresse naine",
+      "Chamane trolle"
+    ],
+    "full_image_rel": "data/fr/episodes/fr011/episode_full.jpg",
+    "thumb_image_rel": "data/fr/episodes/fr011/thumb.jpg",
+    "page_images_rel": [
+      "data/fr/episodes/fr011/page_1.jpg",
+      "data/fr/episodes/fr011/page_2.jpg",
+      "data/fr/episodes/fr011/page_3.jpg"
+    ],
+    "x_hook": "Démoniste qui critique le DPS -> 'Euh, t'as pas reset depuis le donjon d'avant.' -> Clique Reset -> Bonne dernière et quitte le groupe !"
+  },
+  {
+    "episode_id": "fr012",
+    "episode_number": 12,
+    "story_key": "forever_newbie_tank_pep_talk",
+    "subreddit": "",
+    "title": "Discours de motivation pour tank débutant",
+    "subtitle": "Une Guerrière vétérane rassure un jeune tank nerveux… et tacle gratuitement tous les DPS.",
+    "created_at": "2026-12-04T17:00:00Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Paladine mort-vivante",
+      "Guerrière orque",
+      "Chasseresse naine"
+    ],
+    "full_image_rel": "data/fr/episodes/fr012/episode_full.jpg",
+    "thumb_image_rel": "data/fr/episodes/fr012/thumb.jpg",
+    "page_images_rel": [
+      "data/fr/episodes/fr012/page_1.jpg",
+      "data/fr/episodes/fr012/page_2.jpg",
+      "data/fr/episodes/fr012/page_3.jpg"
+    ],
+    "x_hook": "Tank vétérane encourageant un débutant : 'N'aie jamais peur de tanker ! De toute façon, tous les lâches jouent DPS.'"
+  },
+  {
+    "episode_id": "fr013",
+    "episode_number": 13,
     "story_key": "forever_wall_skip",
     "subreddit": "",
     "title": "Tournez-vous, je rate le saut sinon !",
@@ -13,18 +286,18 @@
       "Prêtresse elfe de la nuit",
       "Voleuse gnome"
     ],
-    "full_image_rel": "data/fr/episodes/fr001/episode_full.jpg",
-    "thumb_image_rel": "data/fr/episodes/fr001/thumb.jpg",
+    "full_image_rel": "data/fr/episodes/fr013/episode_full.jpg",
+    "thumb_image_rel": "data/fr/episodes/fr013/thumb.jpg",
     "page_images_rel": [
-      "data/fr/episodes/fr001/page_1.jpg",
-      "data/fr/episodes/fr001/page_2.jpg",
-      "data/fr/episodes/fr001/page_3.jpg"
+      "data/fr/episodes/fr013/page_1.jpg",
+      "data/fr/episodes/fr013/page_2.jpg",
+      "data/fr/episodes/fr013/page_3.jpg"
     ],
     "x_hook": "Le tank avant un skip de donjon : 'Tournez-vous tous. J'arrive littéralement pas à sauter si on me regarde.' *20 secondes de petits sauts* 'C'est bon, vous pouvez regarder.'"
   },
   {
-    "episode_id": "fr002",
-    "episode_number": 2,
+    "episode_id": "fr014",
+    "episode_number": 14,
     "story_key": "forever_fake_bear_tank",
     "subreddit": "",
     "title": "Les Fakes drood tank, on vous voit !",
@@ -35,18 +308,18 @@
       "Druidesse taurène",
       "Prêtresse elfe de la nuit"
     ],
-    "full_image_rel": "data/fr/episodes/fr002/episode_full.jpg",
-    "thumb_image_rel": "data/fr/episodes/fr002/thumb.jpg",
+    "full_image_rel": "data/fr/episodes/fr014/episode_full.jpg",
+    "thumb_image_rel": "data/fr/episodes/fr014/thumb.jpg",
     "page_images_rel": [
-      "data/fr/episodes/fr002/page_1.jpg",
-      "data/fr/episodes/fr002/page_2.jpg",
-      "data/fr/episodes/fr002/page_3.jpg"
+      "data/fr/episodes/fr014/page_1.jpg",
+      "data/fr/episodes/fr014/page_2.jpg",
+      "data/fr/episodes/fr014/page_3.jpg"
     ],
     "x_hook": "Drood spé chat qui tag tank : 'On m'a jamais rien dit, ça passe toujours !' Le heal au bord du malaise : 'Parce qu'il n'y a QUE le heal qui voit tes 0 talents tank !'"
   },
   {
-    "episode_id": "fr003",
-    "episode_number": 3,
+    "episode_id": "fr015",
+    "episode_number": 15,
     "story_key": "forever_pvp_ganker_karma",
     "subreddit": "",
     "title": "10 niveaux de plus… et tu perds quand même ?",
@@ -57,18 +330,18 @@
       "Voleuse gnome",
       "Mage céleste"
     ],
-    "full_image_rel": "data/fr/episodes/fr003/episode_full.jpg",
-    "thumb_image_rel": "data/fr/episodes/fr003/thumb.jpg",
+    "full_image_rel": "data/fr/episodes/fr015/episode_full.jpg",
+    "thumb_image_rel": "data/fr/episodes/fr015/thumb.jpg",
     "page_images_rel": [
-      "data/fr/episodes/fr003/page_1.jpg",
-      "data/fr/episodes/fr003/page_2.jpg",
-      "data/fr/episodes/fr003/page_3.jpg"
+      "data/fr/episodes/fr015/page_1.jpg",
+      "data/fr/episodes/fr015/page_2.jpg",
+      "data/fr/episodes/fr015/page_3.jpg"
     ],
     "x_hook": "Ganker PvP avec 10 niveaux d'avance : engage de face une Mage full vie, finit en mouton et fuit en criant 'La prochaine fois j'attends que t'aies 10% PV !'"
   },
   {
-    "episode_id": "fr004",
-    "episode_number": 4,
+    "episode_id": "fr016",
+    "episode_number": 16,
     "story_key": "forever_hunter_weapon",
     "subreddit": "",
     "title": "Tout est une arme de Chasseur !",
@@ -79,40 +352,18 @@
       "Chasseresse naine",
       "Prêtresse elfe de la nuit"
     ],
-    "full_image_rel": "data/fr/episodes/fr004/episode_full.jpg",
-    "thumb_image_rel": "data/fr/episodes/fr004/thumb.jpg",
+    "full_image_rel": "data/fr/episodes/fr016/episode_full.jpg",
+    "thumb_image_rel": "data/fr/episodes/fr016/thumb.jpg",
     "page_images_rel": [
-      "data/fr/episodes/fr004/page_1.jpg",
-      "data/fr/episodes/fr004/page_2.jpg",
-      "data/fr/episodes/fr004/page_3.jpg"
+      "data/fr/episodes/fr016/page_1.jpg",
+      "data/fr/episodes/fr016/page_2.jpg",
+      "data/fr/episodes/fr016/page_3.jpg"
     ],
     "x_hook": "Chasseuse avant le boss : 'Je fais Besoin que sur mes vrais upgrades.' *Un bâton +22 Soins tombe* Besoin 99 : 'C'est BiS pour Guérison du familier !'"
   },
   {
-    "episode_id": "fr005",
-    "episode_number": 5,
-    "story_key": "forever_boat_hull_ride",
-    "subreddit": "",
-    "title": "Bateau raté, accrochée à la coque !",
-    "subtitle": "Une voleuse saute après le bateau pour rire… et voyage en première classe sur la coque.",
-    "created_at": "2026-12-08T02:00:00Z",
-    "cut_count": 6,
-    "cast_used": [
-      "Voleuse gnome",
-      "Chasseresse naine"
-    ],
-    "full_image_rel": "data/fr/episodes/fr005/episode_full.jpg",
-    "thumb_image_rel": "data/fr/episodes/fr005/thumb.jpg",
-    "page_images_rel": [
-      "data/fr/episodes/fr005/page_1.jpg",
-      "data/fr/episodes/fr005/page_2.jpg",
-      "data/fr/episodes/fr005/page_3.jpg"
-    ],
-    "x_hook": "Bateau raté -> saute pour la blague -> atterrit sur un pixel de bois sur la coque. 'Première classe vue sur mer !'"
-  },
-  {
-    "episode_id": "fr006",
-    "episode_number": 6,
+    "episode_id": "fr017",
+    "episode_number": 17,
     "story_key": "forever_mind_control_cliff",
     "subreddit": "",
     "title": "Zéro pex : 2h par jour de Contrôle mental",
@@ -124,18 +375,18 @@
       "Guerrière orque",
       "Chasseresse naine"
     ],
-    "full_image_rel": "data/fr/episodes/fr006/episode_full.jpg",
-    "thumb_image_rel": "data/fr/episodes/fr006/thumb.jpg",
+    "full_image_rel": "data/fr/episodes/fr017/episode_full.jpg",
+    "thumb_image_rel": "data/fr/episodes/fr017/thumb.jpg",
     "page_images_rel": [
-      "data/fr/episodes/fr006/page_1.jpg",
-      "data/fr/episodes/fr006/page_2.jpg",
-      "data/fr/episodes/fr006/page_3.jpg"
+      "data/fr/episodes/fr017/page_1.jpg",
+      "data/fr/episodes/fr017/page_2.jpg",
+      "data/fr/episodes/fr017/page_3.jpg"
     ],
     "x_hook": "Venue pour les clips de Contrôle mental -> 2h par jour entre Mille pointes, viaduc de Thandol et bateau de Baie-du-Butin. 'Je pexerai le mois prochain !'"
   },
   {
-    "episode_id": "fr007",
-    "episode_number": 7,
+    "episode_id": "fr018",
+    "episode_number": 18,
     "story_key": "forever_veteran_hunter_pull",
     "subreddit": "",
     "title": "La vétérane de 20 ans qui pull 3 packs",
@@ -147,18 +398,18 @@
       "Druidesse taurène",
       "Chasseresse naine"
     ],
-    "full_image_rel": "data/fr/episodes/fr007/episode_full.jpg",
-    "thumb_image_rel": "data/fr/episodes/fr007/thumb.jpg",
+    "full_image_rel": "data/fr/episodes/fr018/episode_full.jpg",
+    "thumb_image_rel": "data/fr/episodes/fr018/thumb.jpg",
     "page_images_rel": [
-      "data/fr/episodes/fr007/page_1.jpg",
-      "data/fr/episodes/fr007/page_2.jpg",
-      "data/fr/episodes/fr007/page_3.jpg"
+      "data/fr/episodes/fr018/page_1.jpg",
+      "data/fr/episodes/fr018/page_2.jpg",
+      "data/fr/episodes/fr018/page_3.jpg"
     ],
     "x_hook": "'J'ai 20 ans de WoW, suivez-moi !' -> Flèches multiples sur 3 packs -> 'Heureusement que je suis là !'"
   },
   {
-    "episode_id": "fr008",
-    "episode_number": 8,
+    "episode_id": "fr019",
+    "episode_number": 19,
     "story_key": "forever_healer_strike",
     "subreddit": "",
     "title": "DPS, full vie, gère ta mana et pas de loot !",
@@ -170,18 +421,18 @@
       "Guerrière orque",
       "Mage céleste"
     ],
-    "full_image_rel": "data/fr/episodes/fr008/episode_full.jpg",
-    "thumb_image_rel": "data/fr/episodes/fr008/thumb.jpg",
+    "full_image_rel": "data/fr/episodes/fr019/episode_full.jpg",
+    "thumb_image_rel": "data/fr/episodes/fr019/thumb.jpg",
     "page_images_rel": [
-      "data/fr/episodes/fr008/page_1.jpg",
-      "data/fr/episodes/fr008/page_2.jpg",
-      "data/fr/episodes/fr008/page_3.jpg"
+      "data/fr/episodes/fr019/page_1.jpg",
+      "data/fr/episodes/fr019/page_2.jpg",
+      "data/fr/episodes/fr019/page_3.jpg"
     ],
     "x_hook": "'Heal, DPS un peu, tiens tout le monde full vie, gère ta mana et touche pas au stuff puissance !' Le heal : 'Je tanke et je DPS solo aussi ?'"
   },
   {
-    "episode_id": "fr009",
-    "episode_number": 9,
+    "episode_id": "fr020",
+    "episode_number": 20,
     "story_key": "forever_quit_at_59_ding_60",
     "subreddit": "",
     "title": "J'arrête WoW aujourd'hui... (Ding 60 !)",
@@ -193,18 +444,18 @@
       "Chamane trolle",
       "Druidesse taurène"
     ],
-    "full_image_rel": "data/fr/episodes/fr009/episode_full.jpg",
-    "thumb_image_rel": "data/fr/episodes/fr009/thumb.jpg",
+    "full_image_rel": "data/fr/episodes/fr020/episode_full.jpg",
+    "thumb_image_rel": "data/fr/episodes/fr020/thumb.jpg",
     "page_images_rel": [
-      "data/fr/episodes/fr009/page_1.jpg",
-      "data/fr/episodes/fr009/page_2.jpg",
-      "data/fr/episodes/fr009/page_3.jpg"
+      "data/fr/episodes/fr020/page_1.jpg",
+      "data/fr/episodes/fr020/page_2.jpg",
+      "data/fr/episodes/fr020/page_3.jpg"
     ],
     "x_hook": "Guerrière : 'J'arrête ce jeu aujourd'hui.' Amie paniquée : 'T'es presque 60 !' Guerrière : 'Mon faible moi niveau 59 arrête... je renais NIVEAU MAX !'"
   },
   {
-    "episode_id": "fr010",
-    "episode_number": 10,
+    "episode_id": "fr021",
+    "episode_number": 21,
     "story_key": "forever_delay_the_raid",
     "subreddit": "",
     "title": "Il faut reporter le raid ! (Raison sérieuse)",
@@ -215,18 +466,18 @@
       "Paladine mort-vivante",
       "Guerrière orque"
     ],
-    "full_image_rel": "data/fr/episodes/fr010/episode_full.jpg",
-    "thumb_image_rel": "data/fr/episodes/fr010/thumb.jpg",
+    "full_image_rel": "data/fr/episodes/fr021/episode_full.jpg",
+    "thumb_image_rel": "data/fr/episodes/fr021/thumb.jpg",
     "page_images_rel": [
-      "data/fr/episodes/fr010/page_1.jpg",
-      "data/fr/episodes/fr010/page_2.jpg",
-      "data/fr/episodes/fr010/page_3.jpg"
+      "data/fr/episodes/fr021/page_1.jpg",
+      "data/fr/episodes/fr021/page_2.jpg",
+      "data/fr/episodes/fr021/page_3.jpg"
     ],
     "x_hook": "'Il faut absolument reporter l'ouverture du raid.' 'Un bug ? L'équilibrage ?' 'Non, je suis juste pas encore niveau 60.'"
   },
   {
-    "episode_id": "fr011",
-    "episode_number": 11,
+    "episode_id": "fr022",
+    "episode_number": 22,
     "story_key": "forever_mage_water_rank",
     "subreddit": "",
     "title": "Comment faire vriller un Mage en 1 seconde",
@@ -237,18 +488,18 @@
       "Voleuse gnome",
       "Mage céleste"
     ],
-    "full_image_rel": "data/fr/episodes/fr011/episode_full.jpg",
-    "thumb_image_rel": "data/fr/episodes/fr011/thumb.jpg",
+    "full_image_rel": "data/fr/episodes/fr022/episode_full.jpg",
+    "thumb_image_rel": "data/fr/episodes/fr022/thumb.jpg",
     "page_images_rel": [
-      "data/fr/episodes/fr011/page_1.jpg",
-      "data/fr/episodes/fr011/page_2.jpg",
-      "data/fr/episodes/fr011/page_3.jpg"
+      "data/fr/episodes/fr022/page_1.jpg",
+      "data/fr/episodes/fr022/page_2.jpg",
+      "data/fr/episodes/fr022/page_3.jpg"
     ],
     "x_hook": "'Mage, t'as de l'eau gratuite ?' -> Donne de l'Eau cristalline rang max -> 'Non, donne celle de plus haut niveau.' -> Drapeau de duel planté."
   },
   {
-    "episode_id": "fr012",
-    "episode_number": 12,
+    "episode_id": "fr023",
+    "episode_number": 23,
     "story_key": "forever_lone_wolf_bear",
     "subreddit": "",
     "title": "Besoin pour revendre… et Loup solitaire AVEC familier",
@@ -260,18 +511,18 @@
       "Chamane trolle",
       "Démoniste humaine"
     ],
-    "full_image_rel": "data/fr/episodes/fr012/episode_full.jpg",
-    "thumb_image_rel": "data/fr/episodes/fr012/thumb.jpg",
+    "full_image_rel": "data/fr/episodes/fr023/episode_full.jpg",
+    "thumb_image_rel": "data/fr/episodes/fr023/thumb.jpg",
     "page_images_rel": [
-      "data/fr/episodes/fr012/page_1.jpg",
-      "data/fr/episodes/fr012/page_2.jpg",
-      "data/fr/episodes/fr012/page_3.jpg"
+      "data/fr/episodes/fr023/page_1.jpg",
+      "data/fr/episodes/fr023/page_2.jpg",
+      "data/fr/episodes/fr023/page_3.jpg"
     ],
     "x_hook": "Fait Besoin sur un collier bleu -> le vend au marchand -> le groupe inspecte ses talents -> Loup solitaire (+20% sans familier) avec son ourson juste à côté !"
   },
   {
-    "episode_id": "fr013",
-    "episode_number": 13,
+    "episode_id": "fr024",
+    "episode_number": 24,
     "story_key": "forever_boat_dance_battle",
     "subreddit": "",
     "title": "Débutante sur le bateau : battle de danse avec la Horde",
@@ -283,18 +534,18 @@
       "Voleuse gnome",
       "Guerrière orque"
     ],
-    "full_image_rel": "data/fr/episodes/fr013/episode_full.jpg",
-    "thumb_image_rel": "data/fr/episodes/fr013/thumb.jpg",
+    "full_image_rel": "data/fr/episodes/fr024/episode_full.jpg",
+    "thumb_image_rel": "data/fr/episodes/fr024/thumb.jpg",
     "page_images_rel": [
-      "data/fr/episodes/fr013/page_1.jpg",
-      "data/fr/episodes/fr013/page_2.jpg",
-      "data/fr/episodes/fr013/page_3.jpg"
+      "data/fr/episodes/fr024/page_1.jpg",
+      "data/fr/episodes/fr024/page_2.jpg",
+      "data/fr/episodes/fr024/page_3.jpg"
     ],
     "x_hook": "Une débutante prend son premier joueur Horde pour un boss -> le croise sur le bateau -> aucune langue commune, donc battle de /danser !"
   },
   {
-    "episode_id": "fr014",
-    "episode_number": 14,
+    "episode_id": "fr025",
+    "episode_number": 25,
     "story_key": "forever_full_demo_warlock",
     "subreddit": "",
     "title": "0 Affliction, 0 Destruction, 44 Démonologie",
@@ -305,18 +556,18 @@
       "Guerrière orque",
       "Démoniste humaine"
     ],
-    "full_image_rel": "data/fr/episodes/fr014/episode_full.jpg",
-    "thumb_image_rel": "data/fr/episodes/fr014/thumb.jpg",
+    "full_image_rel": "data/fr/episodes/fr025/episode_full.jpg",
+    "thumb_image_rel": "data/fr/episodes/fr025/thumb.jpg",
     "page_images_rel": [
-      "data/fr/episodes/fr014/page_1.jpg",
-      "data/fr/episodes/fr014/page_2.jpg",
-      "data/fr/episodes/fr014/page_3.jpg"
+      "data/fr/episodes/fr025/page_1.jpg",
+      "data/fr/episodes/fr025/page_2.jpg",
+      "data/fr/episodes/fr025/page_3.jpg"
     ],
     "x_hook": "'T'es Affli ou Destru ?' Démoniste : 'Aucun des deux — 0/44/0, j'ai cliqué TOUTE la branche Démonologie de haut en bas.' Respect absolu."
   },
   {
-    "episode_id": "fr015",
-    "episode_number": 15,
+    "episode_id": "fr026",
+    "episode_number": 26,
     "story_key": "forever_hunter_ignores_los",
     "subreddit": "",
     "title": "Pull LoS du tank débutant… ruiné par une Chasseuse zen",
@@ -328,12 +579,12 @@
       "Prêtresse elfe de la nuit",
       "Chasseresse naine"
     ],
-    "full_image_rel": "data/fr/episodes/fr015/episode_full.jpg",
-    "thumb_image_rel": "data/fr/episodes/fr015/thumb.jpg",
+    "full_image_rel": "data/fr/episodes/fr026/episode_full.jpg",
+    "thumb_image_rel": "data/fr/episodes/fr026/thumb.jpg",
     "page_images_rel": [
-      "data/fr/episodes/fr015/page_1.jpg",
-      "data/fr/episodes/fr015/page_2.jpg",
-      "data/fr/episodes/fr015/page_3.jpg"
+      "data/fr/episodes/fr026/page_1.jpg",
+      "data/fr/episodes/fr026/page_2.jpg",
+      "data/fr/episodes/fr026/page_3.jpg"
     ],
     "x_hook": "Tank débutant : 'Cachez-vous derrière le mur pour casser la ligne de vue !' Chasseuse : 'Oh, j'ai la portée d'ici !' -> 'Mon 1v1 se passe bien, pourquoi tu râles ?'"
   }

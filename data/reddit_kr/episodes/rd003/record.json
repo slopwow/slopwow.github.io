@@ -1,15 +1,15 @@
 {
   "episode_id": "rd003",
   "episode_number": 3,
-  "story_key": "forever_pvp_ganker_karma",
+  "story_key": "forever_two_mice_duskwood",
   "subreddit": "",
-  "title": "10렙 낮은 유저 선빵 쳤다가 역관광 당한 썰",
-  "subtitle": "물 마시던 10렙 낮은 스카이본 법사를 덥친 고렙 도적이 1:1 정면승부에서 참교육당했다.",
-  "created_at": "2026-12-08T01:00:00Z",
+  "title": "그늘숲 누더기 피해 텐트 숨었더니 이미 있던 두 쥐",
+  "subtitle": "그늘숲 도로에서 로밍 중인 누더기를 피해 텐트에 숨었다가 먼저 와 있던 냥꾼과 마주친 썰.",
+  "created_at": "2026-12-04T08:00:00Z",
   "cut_count": 6,
   "cast_used": [
     "노움 도적",
-    "스카이본 마법사"
+    "드워프 사냥꾼"
   ],
   "full_image_rel": "data/reddit_kr/episodes/rd003/episode_full.jpg",
   "thumb_image_rel": "data/reddit_kr/episodes/rd003/thumb.jpg",
@@ -18,5 +18,5 @@
     "data/reddit_kr/episodes/rd003/page_2.jpg",
     "data/reddit_kr/episodes/rd003/page_3.jpg"
   ],
-  "x_hook": "10렙 높은 도적이 풀피 법사한테 선빵 쳤다가 양변 맞고 역관광: '다음엔 몹 3마리 몰고 딸피일 때만 칠 거야!'"
+  "x_hook": "그늘숲 누더기 피해 빈 텐트에 숨었는데 이미 냥꾼이 쭈그려 숨어 있음 -> 결국 쥐 두 마리처럼 지나가길 비는 중!"
 }

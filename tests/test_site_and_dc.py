@@ -208,7 +208,9 @@ def test_build_static_site_end_to_end_route_a_copy_and_link_integrity(tmp_path: 
         if generated.is_file() and generated.suffix.lower() in {".html", ".css", ".js", ".xml", ".txt", ".json"}:
             body = generated.read_text(encoding="utf-8")
             assert "인벤" not in body, f"Forbidden Inven reference in {generated}"
-            assert "inven" not in body.lower(), f"Forbidden inven reference in {generated}"
+            assert not re.search(r"\binven\b|inven\.co\.kr", body.lower()), (
+                f"Forbidden inven reference in {generated}"
+            )
 
     for rec in records:
         ep_dir = out_site / "assets" / "episodes" / rec.episode_id

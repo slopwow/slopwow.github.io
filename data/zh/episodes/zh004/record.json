@@ -1,15 +1,15 @@
 {
   "episode_id": "zh004",
   "episode_number": 4,
-  "story_key": "forever_hunter_weapon",
+  "story_key": "forever_chest_steal_thanks",
   "subreddit": "",
-  "title": "全需獵人：所有武器都是獵人武器！",
-  "subtitle": "保證絕不亂骰需求的獵人，看到 +22 治療法杖掉落的那一刻秒按需求。",
-  "created_at": "2026-12-07T11:00:00Z",
+  "title": "謝啦幫清怪！潛行盜賊當面摸走任務寶箱！",
+  "subtitle": "德魯伊辛苦打完看守寶箱的豺狼人，旁邊的盜賊趁亂摸走箱子還揮手道謝。",
+  "created_at": "2026-12-04T09:00:00Z",
   "cut_count": 6,
   "cast_used": [
-    "矮人獵人",
-    "夜精靈牧師"
+    "牛頭人德魯伊",
+    "地精盜賊"
   ],
   "full_image_rel": "data/zh/episodes/zh004/episode_full.jpg",
   "thumb_image_rel": "data/zh/episodes/zh004/thumb.jpg",
@@ -18,5 +18,5 @@
     "data/zh/episodes/zh004/page_2.jpg",
     "data/zh/episodes/zh004/page_3.jpg"
   ],
-  "x_hook": "開王前獵人拍胸保證：「我只骰獵人畢業裝！」結果噴了 +22 治療法杖秒骰 99 需求：「這是治療寵物神裝啊！」"
+  "x_hook": "汗流浹背幫清寶箱守衛 -> 潛行盜賊順手摸走還揮手說「謝啦幫清怪！」然後開疾跑溜走。"
 }

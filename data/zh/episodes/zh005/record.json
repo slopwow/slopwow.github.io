@@ -1,15 +1,16 @@
 {
   "episode_id": "zh005",
   "episode_number": 5,
-  "story_key": "forever_boat_hull_ride",
+  "story_key": "forever_wrong_bubble_bop",
   "subreddit": "",
-  "title": "錯過船隨手一跳，竟然掛在船身頭等艙！",
-  "subtitle": "錯過港口渡輪的盜賊想搞笑跳海，結果奇蹟似地卡在船身外側免費搭霸王船。",
-  "created_at": "2026-12-08T02:00:00Z",
+  "title": "按錯無敵啦！聖騎士開自己聖盾術原地落跑！",
+  "subtitle": "影牙城堡門口遭滿等部落偷襲，聖騎士找不到保護祝福，慌亂中開自己無敵拔腿就跑。",
+  "created_at": "2026-12-04T10:00:00Z",
   "cut_count": 6,
   "cast_used": [
-    "地精盜賊",
-    "矮人獵人"
+    "天裔法師",
+    "不死族聖騎士",
+    "獸人戰士"
   ],
   "full_image_rel": "data/zh/episodes/zh005/episode_full.jpg",
   "thumb_image_rel": "data/zh/episodes/zh005/thumb.jpg",
@@ -18,5 +19,5 @@
     "data/zh/episodes/zh005/page_2.jpg",
     "data/zh/episodes/zh005/page_3.jpg"
   ],
-  "x_hook": "沒趕上船想搞笑跳水，結果穩穩站上船身 1 像素木板：「這裡是頭等海景座欸，風超涼～」"
+  "x_hook": "「滿等部落偷襲！聖騎快給保護祝福！」-> 聖騎手忙腳亂開自己聖盾術拔腿狂奔：「兩個按鍵排在一起嘛…」"
 }

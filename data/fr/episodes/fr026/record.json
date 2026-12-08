@@ -1,0 +1,23 @@
+{
+  "episode_id": "fr026",
+  "episode_number": 26,
+  "story_key": "forever_hunter_ignores_los",
+  "subreddit": "",
+  "title": "Pull LoS du tank débutant… ruiné par une Chasseuse zen",
+  "subtitle": "Le tank demande à tous de se cacher derrière le pilier — la Chasseuse reste au milieu faire son 1v1.",
+  "created_at": "2026-12-08T03:40:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Guerrière orque",
+    "Prêtresse elfe de la nuit",
+    "Chasseresse naine"
+  ],
+  "full_image_rel": "data/fr/episodes/fr026/episode_full.jpg",
+  "thumb_image_rel": "data/fr/episodes/fr026/thumb.jpg",
+  "page_images_rel": [
+    "data/fr/episodes/fr026/page_1.jpg",
+    "data/fr/episodes/fr026/page_2.jpg",
+    "data/fr/episodes/fr026/page_3.jpg"
+  ],
+  "x_hook": "Tank débutant : 'Cachez-vous derrière le mur pour casser la ligne de vue !' Chasseuse : 'Oh, j'ai la portée d'ici !' -> 'Mon 1v1 se passe bien, pourquoi tu râles ?'"
+}

@@ -1,16 +1,16 @@
 {
   "episode_id": "rd008",
   "episode_number": 8,
-  "story_key": "forever_healer_strike",
+  "story_key": "forever_lv30_mage_reality",
   "subreddit": "",
-  "title": "힐러님 딜하세요 만피 유지하세요 입찰은 마세요",
-  "subtitle": "딜·마나·만피·무입찰 다 요구하다가 결국 힐러 물탐 파업 맞은 파티.",
-  "created_at": "2026-12-08T02:30:00Z",
+  "title": "생애 첫 와우 법사 30렙 후기 (얼화 5등급과 첫 인던 입덕)",
+  "subtitle": "무쌍을 기대했다가 동렙 몹 둘에 눕고 얼음 화살 5등급과 첫 던전에 입덕한 뉴비 법사.",
+  "created_at": "2026-12-04T13:00:00Z",
   "cut_count": 6,
   "cast_used": [
-    "나이트엘프 사제",
+    "스카이본 마법사",
     "오크 전사",
-    "스카이본 마법사"
+    "나이트엘프 사제"
   ],
   "full_image_rel": "data/reddit_kr/episodes/rd008/episode_full.jpg",
   "thumb_image_rel": "data/reddit_kr/episodes/rd008/thumb.jpg",
@@ -19,5 +19,5 @@
     "data/reddit_kr/episodes/rd008/page_2.jpg",
     "data/reddit_kr/episodes/rd008/page_3.jpg"
   ],
-  "x_hook": "'힐러님 딜하고 만피 유지하고 마나 관리하고 주문력엔 입찰 마요!' 힐러: '차라리 탱·딜도 제가 혼자 다 해드릴까요?'"
+  "x_hook": "동렙 몹 둘에 사망 -> 30렙 새 스킬 기대했더니 얼음 화살 5등급 -> 첫 인던 클리어 후 '친추 가자, 와우 갓겜이네!'"
 }

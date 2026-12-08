@@ -210,3 +210,42 @@ def test_unified_slopwowtoon_brand_lock_across_all_locales() -> None:
         if code == "ko_reddit":
             for kr_bad in ("역수출", "레딧"):
                 assert kr_bad not in idx_html, f"Forbidden KR label {kr_bad!r} leaked into reddit/index.html"
+
+
+def test_all_six_global_locales_have_identical_count_order_and_episode_numbers() -> None:
+    """All 6 global country editions must stay 100% synchronized in count, order, episode_number, and story_key."""
+    from wow_sloptoon.global_editions import load_global_episodes
+
+    en_records = load_global_episodes(PROJECT_ROOT / "data" / GLOBAL_LOCALES["en"].data_dir_name / "episodes.json")
+    assert len(en_records) >= 1
+    expected_nums = list(range(1, len(en_records) + 1))
+    expected_keys = [r.story_key for r in en_records]
+    assert [r.episode_number for r in en_records] == expected_nums, "EN episode numbers must be contiguous 1..N"
+    assert all(bool(k) for k in expected_keys), "Every global episode must have a non-empty story_key"
+    assert len(set(expected_keys)) == len(expected_keys), "Duplicate story_key in EN global archive"
+
+    for code in GLOBAL_LOCALE_ORDER:
+        loc = GLOBAL_LOCALES[code]
+        data_dir = PROJECT_ROOT / "data" / loc.data_dir_name
+        recs = load_global_episodes(data_dir / "episodes.json")
+        assert len(recs) == len(en_records), (
+            f"[{code}] episode count {len(recs)} != EN count {len(en_records)}"
+        )
+        assert [r.episode_number for r in recs] == expected_nums, (
+            f"[{code}] episode_number sequence mismatch vs 1..{len(en_records)}"
+        )
+        assert [r.story_key for r in recs] == expected_keys, (
+            f"[{code}] story_key order mismatch vs EN"
+        )
+        assert [r.episode_id for r in recs] == [f"{loc.ep_prefix}{n:03d}" for n in expected_nums], (
+            f"[{code}] episode_id sequence mismatch"
+        )
+        ep_dirs = sorted(p.name for p in (data_dir / "episodes").iterdir() if p.is_dir())
+        assert ep_dirs == [r.episode_id for r in recs], (
+            f"[{code}] orphan or missing episode directories: {ep_dirs}"
+        )
+        site_json = json.loads((PROJECT_ROOT / "site" / loc.route_dir / "data" / "episodes.json").read_text(encoding="utf-8"))
+        assert len(site_json) == len(en_records), f"site/{loc.route_dir}/data/episodes.json count mismatch"
+        assert [r["episode_number"] for r in site_json] == expected_nums
+        assert [r["story_key"] for r in site_json] == expected_keys
+

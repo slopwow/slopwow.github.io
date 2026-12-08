@@ -1,16 +1,16 @@
 {
   "episode_id": "de007",
   "episode_number": 7,
-  "story_key": "forever_veteran_hunter_pull",
+  "story_key": "forever_tank_tax_green_loot",
   "subreddit": "",
-  "title": "20-Jahre-Veteran pullt 3 Gruppen mit Mehrfachschuss",
-  "subtitle": "Eine '20-Jahre-Veteranin' rennt dem Tank davon, pullt 3 Gruppen und will noch Applaus.",
-  "created_at": "2026-12-08T02:20:00Z",
+  "title": "Tank-Steuer auf grünen Loot",
+  "subtitle": "Eine Heilerin würfelt Gier auf ein zufälliges grünes Teil – und lernt eine ganz neue Regel kennen.",
+  "created_at": "2026-12-04T12:00:00Z",
   "cut_count": 6,
   "cast_used": [
-    "Ork-Kriegerin",
     "Tauren-Druidin",
-    "Zwergen-Jägerin"
+    "Ork-Kriegerin",
+    "Gnom-Schurkin"
   ],
   "full_image_rel": "data/de/episodes/de007/episode_full.jpg",
   "thumb_image_rel": "data/de/episodes/de007/thumb.jpg",
@@ -19,5 +19,5 @@
     "data/de/episodes/de007/page_2.jpg",
     "data/de/episodes/de007/page_3.jpg"
   ],
-  "x_hook": "'Ich spiel seit 20 Jahren!' -> pullt 3 Gruppen mit Mehrfachschuss -> 'Ohne mich kämt ihr hier nie durch!'"
+  "x_hook": "Gier auf random grünen Loot gewürfelt -> Tank schreit 'ALLES GRÜNE GEHÖRT DEM TANK!' und kickt die Heilerin, die schon gehen wollte."
 }

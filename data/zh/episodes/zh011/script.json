@@ -1,22 +1,22 @@
 {
   "episode_number": 11,
-  "source_post_no": "ep026",
-  "source_title": "一秒讓法師原地爆炸的究極教學",
+  "source_post_no": "ep045",
+  "source_title": "傷害統計沒重置就在嘴隊友，按完歸零瞬間變墊底！",
   "source_url": "",
-  "subtitle": "伸手要免費水麵包，法師大方遞出滿等造水，對方卻嫌棄「我要高等一點的」。",
+  "subtitle": "愛炫耀的術士嘲笑獵人輸出墊底，被提醒沒清上個副本紀錄後一按重置立刻光速退隊。",
   "cuts": [
     {
       "cut_index": 1,
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "노움 도적",
-        "스카이본 마법사"
+        "인간 흑마법사",
+        "드워프 사냥꾼"
       ],
-      "speaker": "노움 도적",
-      "dialogue": "法師大人，請問可以施捨\n一點免費的水跟麵包嗎？",
+      "speaker": "인간 흑마법사",
+      "dialogue": "喂獵人，妳傷害怎麼墊底啊？\n進副本專門來搭順風車的嗎？！",
       "wordless": false,
-      "visual_prompt": "Low-angle cute 2.5-head chibi SD comic cut on a pure #FFFFFF background with minimal cobblestone ground touch. On the left, Gnome Rogue (bare unadorned blonde twin pigtails, zero hairpins, daggers sheathed at waist) clasps both empty hands pleadingly with sparkling cheeky eyes. On the right, Skyborne Mage stands with arms crossed and a smug generous smile, her blue crystal staff stowed on her back.",
+      "visual_prompt": "Low-angle boastful dungeon shot in cute 2.5-head chibi SD style on a pure #FFFFFF background with minimal stone floor touch and zero text, numbers, or speech bubbles. On the left, cocky Human Warlock (spellbook stowed) shoves a glowing fantasy crystal damage-meter tablet forward displaying simple colored horizontal gauge bars only (a long purple bar on top and a tiny short green bar at bottom) with a smug sneer while her cute 2.5-head chibi SD round squishy floating purple Voidwalker (starry belly, gold bracers) puffs its chest smugly beside her. On the right, chill Dwarf Hunter (single blunderbuss rifle stowed on back) leans in squinting calmly at the bars while her cute 2.5-head chibi SD round chubby brown baby bear wearing a green scarf tilts his head curiously beside her.",
       "tail_target": "left",
       "bubble_side": "left",
       "item_tooltip": null
@@ -26,46 +26,29 @@
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "스카이본 마법사",
-        "노움 도적"
+        "인간 흑마법사",
+        "드워프 사냥꾼"
       ],
-      "speaker": "스카이본 마법사",
-      "dialogue": "行啊，剛好剛造好的\n頂級晶水很充足，拿去喝！",
+      "speaker": "드워프 사냥꾼",
+      "dialogue": "呃…妳那個好像還累積著\n上一場副本沒重置的傷害喔？",
       "wordless": false,
-      "visual_prompt": "Over-the-shoulder side view in cute 2.5-head chibi SD style on a pure #FFFFFF background with minimal ground touch. On the left, Skyborne Mage (only one single blue crystal staff stowed diagonally on her back) proudly hands over a glowing blue corked glass flask of crystal water and a round conjured loaf of bread. On the right, Gnome Rogue (bare unadorned pigtails, daggers sheathed) reaches out lazily without even looking down.",
-      "tail_target": "left",
-      "bubble_side": "left",
-      "item_tooltip": {
-        "image_path": null,
-        "item_name": "魔法晶水",
-        "wowhead_item_id": null,
-        "quality": "common",
-        "slot_left": "法術製造",
-        "slot_right": "最高等級",
-        "lines": [
-          "需要等級 55",
-          "30 秒內共恢復 4200 點法力"
-        ],
-        "equip_effects": [
-          "使用：飲用時必須保持坐姿。"
-        ],
-        "icon_name": "inv_drink_18",
-        "preferred_corner": "top_right",
-        "target_width": 280
-      }
+      "visual_prompt": "Over-the-shoulder shot from behind Human Warlock (dark-purple hood and cute 2.5-head chibi SD round squishy floating purple Voidwalker with starry belly and gold bracers in lower-left foreground) looking at Dwarf Hunter on the right, in cute 2.5-head chibi SD style on a pure #FFFFFF background (zero text, numbers, or speech bubbles). On the right, unbothered Dwarf Hunter (single blunderbuss rifle stowed on back) taps a pointing finger calmly toward the unreset crystal meter tablet with a relaxed knowing half-smile while her cute 2.5-head chibi SD round chubby brown baby bear wearing a green scarf nods matter-of-factly beside her.",
+      "tail_target": "right",
+      "bubble_side": "right",
+      "item_tooltip": null
     },
     {
       "cut_index": 3,
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "노움 도적",
-        "스카이본 마법사"
+        "인간 흑마법사",
+        "트롤 주술사"
       ],
-      "speaker": "노움 도적",
-      "dialogue": "不是這個啦…\n給我等級高一點的那種。",
+      "speaker": "인간 흑마법사",
+      "dialogue": "哼，就算重置我還是第一名啦！\n看好我現在按下去…咦？",
       "wordless": false,
-      "visual_prompt": "Dutch-tilt diagonal close-up in cute 2.5-head chibi SD style on a pure #FFFFFF background. On the left, Gnome Rogue (bare unadorned pigtails, daggers sheathed) looks away with half-lidded deadpan eyes while carelessly pushing the glowing blue corked glass flask back with one hand without checking it. On the right, Skyborne Mage freezes stiffly with wide shocked star-pupil eyes, her staff stowed on her back.",
+      "visual_prompt": "High-angle comedic reveal shot in cute 2.5-head chibi SD style on a pure #FFFFFF background with minimal dungeon stone floor touch and zero text, numbers, or speech bubbles. On the left, cocky Human Warlock (spellbook stowed) pokes a glowing cyan reset crystal on the floating damage-meter tablet, freezing mid-smirk as the simple colored horizontal gauge bars instantly reshuffle so a long green bar surges to the top and a tiny stubby purple bar drops to dead last, while her cute 2.5-head chibi SD round squishy floating purple Voidwalker (starry belly, gold bracers) widens its eyes in alarm. On the right, Troll Shaman (single wooden totem staff stowed on back) leans in peering closely at the flipped colored bars with amazed widening eyes.",
       "tail_target": "left",
       "bubble_side": "left",
       "item_tooltip": null
@@ -75,28 +58,44 @@
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "스카이본 마법사"
+        "인간 흑마법사"
       ],
       "speaker": null,
       "dialogue": null,
       "wordless": true,
-      "visual_prompt": "Extreme big bust-up close-up filling 80 percent of frame height of centered Skyborne Mage in cute 2.5-head chibi SD style on a pure #FFFFFF background. Her face flushes crimson in silent trembling fury with twitching wide star-pupil eyes, comic anger veins popping, and white steam puffing from her ears as she clutches the glowing blue corked glass flask with both hands, her staff stowed on her back.",
+      "visual_prompt": "Centered Dutch-tilt extreme big bust-up close-up filling 82 percent of frame height in cute 2.5-head chibi SD style on a pure #FFFFFF background with pale vertical shock gloom lines and zero text or speech bubbles. Human Warlock (dark-purple hooded robe, black twin pigtails with purple tips, empty trembling hands) turns ghost-pale in sheer busted horror with tiny blank pinpoint eyes and pouring cold sweat while her cute 2.5-head chibi SD round squishy floating purple Voidwalker (starry belly, gold bracers) shrinks back sweating nervously beside her cheek.",
       "tail_target": "center",
       "bubble_side": null,
       "item_tooltip": null
     },
     {
       "cut_index": 5,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "드워프 사냥꾼",
+        "인간 흑마법사"
+      ],
+      "speaker": "드워프 사냥꾼",
+      "dialogue": "哎呀，一重置變成妳墊底了耶。\n這趟順風車搭得還舒服嗎？",
+      "wordless": false,
+      "visual_prompt": "Side-profile comedic roast shot in cute 2.5-head chibi SD style on a pure #FFFFFF background with minimal stone floor touch and zero text or speech bubbles. On the left, chill Dwarf Hunter (single blunderbuss rifle stowed on back) gives an innocent deadpan grin gesturing gently with empty hands while her cute 2.5-head chibi SD round chubby brown baby bear wearing a green scarf smugly crosses his stubby arms beside her. On the right, bright-red mortified Human Warlock (spellbook stowed) yanks her dark-purple hood down over her eyes trembling in shame as her cute 2.5-head chibi SD round squishy floating purple Voidwalker (starry belly, gold bracers) covers its eyes with its tiny gold-bracered hands.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 6,
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "스카이본 마법사",
-        "노움 도적"
+        "트롤 주술사",
+        "인간 흑마법사"
       ],
-      "speaker": "스카이본 마법사",
-      "dialogue": "這就是滿等最高級晶水啦！\n廢話少說，先接我決鬥旗！",
+      "speaker": "트롤 주술사",
+      "dialogue": "哈哈哈！一句話不說直接退組！\n嗆完人自己臉腫秒落跑啦！",
       "wordless": false,
-      "visual_prompt": "High-angle wide action finale in cute 2.5-head chibi SD style on a pure #FFFFFF background with minimal cobblestone ground touch. A cute chibi wooden fantasy duel flag with a plain blue pennant (zero symbols or text) slams into the ground at center. On the left, furious Skyborne Mage aims her glowing blue crystal staff forward with crackling arcane sparks; on the right, panicked Gnome Rogue (bare unadorned pigtails, daggers sheathed) dives backward into a puff of Vanish smoke.",
+      "visual_prompt": "Back-view wide slapstick comic finale in cute 2.5-head chibi SD style on a pure #FFFFFF background with minimal dungeon stone floor touch and zero text or speech bubbles. On the left, Troll Shaman (single wooden totem staff stowed on back) doubles over clutching her stomach laughing uproariously with joyful tears pointing toward the exit. On the right, mortified Human Warlock (spellbook stowed) sprints silently away at full speed in a frantic comic dust cloud leaving the dungeon while her cute 2.5-head chibi SD round squishy floating purple Voidwalker (starry belly, gold bracers) scrambles desperately behind her.",
       "tail_target": "left",
       "bubble_side": "left",
       "item_tooltip": null

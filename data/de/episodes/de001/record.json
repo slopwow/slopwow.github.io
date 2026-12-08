@@ -1,15 +1,15 @@
 {
   "episode_id": "de001",
   "episode_number": 1,
-  "story_key": "forever_wall_skip",
+  "story_key": "forever_free_summons_end",
   "subreddit": "",
-  "title": "Dreht euch um, ich kann nicht springen!",
-  "subtitle": "Eine stolze Ork-Tank stoppt die ganze Dungeon-Gruppe vor einem winzigen Mauer-Skip.",
-  "created_at": "2026-12-07T08:00:00Z",
+  "title": "Gratis-Beschwörungen enden heute",
+  "subtitle": "Eine Hexenmeisterin verbrennt vier Seelensplitter für die ganze Gruppe – und fliegt direkt raus.",
+  "created_at": "2026-12-04T06:00:00Z",
   "cut_count": 6,
   "cast_used": [
     "Ork-Kriegerin",
-    "Nachtelf-Priesterin",
+    "Menschen-Hexenmeisterin",
     "Gnom-Schurkin"
   ],
   "full_image_rel": "data/de/episodes/de001/episode_full.jpg",
@@ -19,5 +19,5 @@
     "data/de/episodes/de001/page_2.jpg",
     "data/de/episodes/de001/page_3.jpg"
   ],
-  "x_hook": "Tank vor einem Dungeon-Skip: 'Bitte alle umdrehen. Ich schaffe den Sprung nicht, wenn mir Leute zuschauen.' *20 Sekunden Hüpfgeräusche* 'Okay, ihr dürft wieder gucken.'"
+  "x_hook": "4 Seelensplitter für alle geopfert -> 2 Sekunden später für einen Magier gekickt. Hexer-Schmerz ist ewig."
 }

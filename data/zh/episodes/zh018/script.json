@@ -1,0 +1,121 @@
+{
+  "episode_number": 18,
+  "source_post_no": "ep066",
+  "source_title": "二十年老手狂衝開三波怪：沒我你們推不動！",
+  "source_url": "",
+  "subtitle": "自稱二十年老玩家的獵人搶在坦克前多重射擊連開三群怪，還要全隊誇她有效率。",
+  "cuts": [
+    {
+      "cut_index": 1,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "오크 전사",
+        "타우렌 드루이드"
+      ],
+      "speaker": "오크 전사",
+      "dialogue": "副本開打！慢慢推進，\n我一波一波穩穩拉！",
+      "wordless": false,
+      "visual_prompt": "Low-angle dungeon corridor start shot in cute 2.5-head chibi SD style. Full-body head-to-boots framing inside generous pure #FFFFFF margins on all 4 edges with ONLY tiny self-contained stone floor ovals under boots (never full-width ground strips, walls, doorways, or edge-touching rocks), zero text, letters, digits, SFX, panel borders, or speech bubbles. On the left, steady Orc Warrior protection tank (fair peach skin, never green skin, green plush orc hood with TWO curved ivory horns, jet-black ponytail and bangs, crimson eyes, EXACTLY TWO arms, holding ONLY ONE 1H sword pointed calmly ahead and ONE sturdy steel kite shield with outer armored face facing forward; strictly zero battle axe and zero second sword) leads with a focused confident grin. On the right, relieved Tauren Druid (brown plush cow hood with ivory horns and gold nose ring, brown bangs and eyes, leafy-green shoulder mantle, suede tunic, leafy wooden staff stowed neatly on her back) smiles warmly giving a cheerful empty-hand thumbs-up.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 2,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "오크 전사",
+        "드워프 사냥꾼"
+      ],
+      "speaker": "드워프 사냥꾼",
+      "dialogue": "現在誰還這樣拉怪啊？\n我二十年老手了！跟我走！",
+      "wordless": false,
+      "visual_prompt": "Side-profile impatient dungeon sprint shot in cute 2.5-head chibi SD style. Full-body head-to-boots framing inside generous pure #FFFFFF margins on all 4 edges with ONLY tiny self-contained stone floor ovals under boots (never full-width ground strips, walls, doorways, or edge-touching rocks), zero text, letters, digits, SFX, panel borders, or speech bubbles. On the left, stunned Orc Warrior protection tank (fair peach skin, never green skin, green plush orc hood with TWO curved ivory horns, jet-black ponytail and bangs, crimson eyes, EXACTLY TWO arms, holding ONLY ONE 1H sword and ONE sturdy steel kite shield; strictly zero battle axe and zero second sword) halts mid-step blinking in disbelief with a cold sweat drop. On the right, smug know-it-all Dwarf Hunter (COMPLETELY SMOOTH BEARDLESS GIRL CHIN, zero beard, green fur-trimmed ranger hood, ginger braided pigtails, amber eyes, ONE single wooden blunderbuss rifle stowed neatly on her back) sprints boldly ahead glancing back lecturing with a wagging empty finger and cocky grin while EXACTLY ONE round chubby brown baby bear wearing a green scarf trots eagerly on a tiny floor oval right beside her boots.",
+      "tail_target": "right",
+      "bubble_side": "right",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 3,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "드워프 사냥꾼",
+        "오크 전사"
+      ],
+      "speaker": "드워프 사냥꾼",
+      "dialogue": "多重射擊幫你全聚過來啦！\n坦克仇恨拉穩一點喔！",
+      "wordless": false,
+      "visual_prompt": "High-angle chaotic dungeon pull shot in cute 2.5-head chibi SD style. Full-body head-to-boots framing inside generous pure #FFFFFF margins on all 4 edges with wide open pure #FFFFFF upper-right space and ONLY tiny self-contained stone floor ovals under boots (never full-width ground strips, walls, doorways, or edge-touching rocks), zero text, letters, digits, SFX, panel borders, or speech bubbles. On the left, carefree beaming Dwarf Hunter (COMPLETELY SMOOTH BEARDLESS GIRL CHIN, zero beard, green fur-trimmed ranger hood, ginger braided pigtails, amber eyes, aiming and firing ONE single wooden blunderbuss rifle in both hands with zero extra gun on her back) blasts three bright golden spreading shots diagonally downward-right while EXACTLY ONE round chubby brown baby bear wearing a green scarf hops excitedly on a tiny floor oval beside her boots. Toward the lower-right, panicked Orc Warrior protection tank (fair peach skin, never green skin, green plush orc hood with TWO curved ivory horns, jet-black ponytail and bangs, crimson eyes, EXACTLY TWO arms, bracing desperately with ONLY ONE 1H sword and ONE sturdy steel kite shield with outer armored face facing enemies; strictly zero battle axe and zero second sword) gets charged simultaneously by three angry cute 2.5-head chibi SD armored skeleton dungeon mobs waving tiny swords with glowing red aggro sparks.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "多重射擊",
+        "wowhead_item_id": null,
+        "quality": "common",
+        "slot_left": "獵人技能",
+        "slot_right": "遠程",
+        "lines": [
+          "瞬發",
+          "最多攻擊 3 個目標"
+        ],
+        "equip_effects": [
+          "齊射箭矢，穩定幫全隊順手引來隔壁三群怪。"
+        ],
+        "icon_name": "ability_upgrademoonglaive",
+        "preferred_corner": "top_right",
+        "target_width": 288
+      }
+    },
+    {
+      "cut_index": 4,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "오크 전사"
+      ],
+      "speaker": null,
+      "dialogue": null,
+      "wordless": true,
+      "visual_prompt": "Centered Dutch-tilt extreme big bust-up close-up filling 83 percent of frame height in cute 2.5-head chibi SD style on a pure #FFFFFF background with generous pure #FFFFFF margins on left and right and zero panel borders, text, letters, digits, SFX, or speech bubbles. Utterly horrified Orc Warrior protection tank (fair peach skin, never green skin, green plush orc hood with TWO curved ivory horns, jet-black ponytail and bangs, crimson eyes, EXACTLY TWO arms, ONLY ONE sturdy steel kite shield rim and ONE 1H sword hilt stowed behind her shoulder; strictly zero battle axe and zero second sword) freezes pale-faced with tiny pinprick crimson eyes, wide screaming jaw, cold sweat droplets flying off her hood, and jagged pale shock lines radiating behind her.",
+      "tail_target": "center",
+      "bubble_side": null,
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 5,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "드워프 사냥꾼",
+        "오크 전사"
+      ],
+      "speaker": "드워프 사냥꾼",
+      "dialogue": "三群怪收得超漂亮吧？\n果然沒我這團根本推不動！",
+      "wordless": false,
+      "visual_prompt": "Over-the-shoulder comedic disaster shot from behind swamped Orc Warrior protection tank on the lower-right looking at smug Dwarf Hunter on the left, in cute 2.5-head chibi SD style. Full-body head-to-boots framing inside generous pure #FFFFFF margins on all 4 edges with ONLY tiny self-contained stone floor ovals under boots (never full-width ground strips, walls, doorways, or edge-touching rocks), zero text, letters, digits, SFX, panel borders, or speech bubbles. On the left, smug Dwarf Hunter (COMPLETELY SMOOTH BEARDLESS GIRL CHIN, zero beard, green fur-trimmed ranger hood, ginger braided pigtails, amber eyes, ONE single wooden blunderbuss rifle stowed neatly on her back) strikes a proud master-tactician pose crossing both empty arms with chin tilted high and glittering self-satisfied eyes while EXACTLY ONE round chubby brown baby bear wearing a green scarf sits innocently clapping his paws on a tiny floor oval beside her boots. On the lower-right, overwhelmed Orc Warrior protection tank (fair peach skin, never green skin, green plush orc hood with TWO curved ivory horns, jet-black ponytail and bangs, crimson eyes, EXACTLY TWO arms, frantically guarding with ONLY ONE 1H sword and ONE sturdy steel kite shield; strictly zero battle axe and zero second sword) gets dogpiled by three swarming cute 2.5-head chibi SD skeleton mobs amid cartoon dust puffs.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 6,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "타우렌 드루이드",
+        "오크 전사"
+      ],
+      "speaker": "타우렌 드루이드",
+      "dialogue": "拜託就算熟路也裝不懂，\n乖乖跟在坦克後面好嗎…",
+      "wordless": false,
+      "visual_prompt": "Back-view exhausted dungeon aftermath shot in cute 2.5-head chibi SD style. Full-body head-to-boots framing inside generous pure #FFFFFF margins on all 4 edges with ONLY tiny self-contained stone floor ovals under boots (never full-width ground strips, walls, doorways, or edge-touching rocks), zero text, letters, digits, SFX, panel borders, or speech bubbles. On the left, exhausted Tauren Druid (brown plush cow hood with ivory horns and gold nose ring, brown bangs and eyes, leafy-green shoulder mantle, suede tunic, leafy wooden staff stowed neatly on her back, tiny white comic bandage on hood) slumps looking back over her shoulder with hollow tired eyes while holding an empty uncorked open-necked translucent blue glass mana flask with the removed wooden cork visibly lying on the tiny floor oval beside her boots. On the right, utterly drained Orc Warrior protection tank (fair peach skin, never green skin, green plush orc hood with TWO curved ivory horns, jet-black ponytail and bangs, crimson eyes, EXACTLY TWO arms, ONLY ONE 1H sword and ONE sturdy steel kite shield stowed neatly on her back; strictly zero battle axe and zero second sword) collapses face-down on a tiny stone floor oval with dizzy spiral eyes and faint white fatigue steam rising above her.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    }
+  ]
+}

@@ -1,15 +1,14 @@
 {
   "episode_id": "fr006",
   "episode_number": 6,
-  "story_key": "forever_mind_control_cliff",
+  "story_key": "forever_infinite_bread_glitch",
   "subreddit": "",
-  "title": "Zéro pex : 2h par jour de Contrôle mental",
-  "subtitle": "Venue sur WoW pour jeter des gens des falaises, cette Prêtresse a oublié de monter de niveau.",
-  "created_at": "2026-12-08T02:10:00Z",
+  "title": "Le glitch du pain infini",
+  "subtitle": "Une jeune Mage pense devenir riche à Hurlevent en vendant son eau invoquée à l'hôtel des ventes.",
+  "created_at": "2026-12-04T11:00:00Z",
   "cut_count": 6,
   "cast_used": [
-    "Prêtresse elfe de la nuit",
-    "Guerrière orque",
+    "Mage céleste",
     "Chasseresse naine"
   ],
   "full_image_rel": "data/fr/episodes/fr006/episode_full.jpg",
@@ -19,5 +18,5 @@
     "data/fr/episodes/fr006/page_2.jpg",
     "data/fr/episodes/fr006/page_3.jpg"
   ],
-  "x_hook": "Venue pour les clips de Contrôle mental -> 2h par jour entre Mille pointes, viaduc de Thandol et bateau de Baie-du-Butin. 'Je pexerai le mois prochain !'"
+  "x_hook": "Le plan de carrière de tout nouveau Mage : invoquer du pain à l'infini, tout vendre à l'HV, acheter Hurlevent."
 }

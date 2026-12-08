@@ -1,103 +1,86 @@
 {
   "episode_number": 24,
-  "source_post_no": "ep037",
-  "source_title": "Needed the Blue Neck to Vendor It... With Lone Wolf + Pet",
+  "source_post_no": "ep100",
+  "source_title": "First-Time Player's Boat Dance Battle With the Horde",
   "source_url": "",
-  "subtitle": "A Hunter wins a Need roll just to vendor it—then the party inspects her 'No-Pet' Lone Wolf build.",
+  "subtitle": "A brand-new player escapes the starter zone at Lv.14—and ends up in a silent /dance battle on the Booty Bay boat.",
   "cuts": [
     {
       "cut_index": 1,
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "드워프 사냥꾼",
-        "트롤 주술사"
+        "나이트엘프 사제",
+        "노움 도적"
       ],
-      "speaker": "드워프 사냥꾼",
-      "dialogue": "Nice, won the Need roll on this\nblue neck! Let's check stats!",
+      "speaker": "나이트엘프 사제",
+      "dialogue": "My legs are sore from walking...\nbut questing together is SO fun!",
       "wordless": false,
-      "visual_prompt": "Low-angle shot in cute 2.5-head chibi SD style on a pure #FFFFFF background with a minimal stone floor patch and open pure white upper-right space. On the left, smug Dwarf Hunter (single blunderbuss rifle stowed on back) holds up a sparkling blue jeweled fantasy necklace examining it closely while her cute 2.5-head chibi SD round chubby brown baby bear wearing a green scarf peeks up excitedly beside her. On the right, Troll Shaman (single wooden totem staff stowed on back) watches suspiciously with crossed arms.",
+      "visual_prompt": "Low-angle full-body head-to-boots (66 percent frame height) newbie co-op questing shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent open pure #FFFFFF space for bubble (ONLY tiny self-contained grass-and-dirt floor ovals under boots; NEVER full-width ground strips, walls, trees, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left standing upright as the tallest highest silhouette in the left half, starry-eyed newbie Night Elf Priest (fair peach skin, lavender half-up hair, gold crescent tiara, pointed elf ears, huge sparkling joyful lavender-silver SD eyes with rosy cheeks and one happy sweat drop, purple gold-trimmed priest robe with short purple skirt, white sleeves and white stockings, waist mini Holy Book and gold Rosary, STRICTLY ZERO angel halo and STRICTLY ZERO wings, ONE straight gold cross staff stowed neatly on her back) beams warmly wiping her brow with one clean hand while holding a rolled blank cream quest parchment scroll (strictly zero text or markings) in her other hand. On the right, cheerful fellow newbie Gnome Rogue (fair peach skin, round human ears, bare unadorned blonde twin pigtails with pink and blue tips and STRICTLY ZERO hairpins, green forehead goggles, bright laughing blue SD eyes, black chin mask pulled below a big grin, dark hooded rogue cloak, brown leather tunic, green poison-vial belt, brown boots, EXACTLY TWO green daggers sheathed neatly at her waist, clean empty hands) bounces happily flashing an enthusiastic thumbs-up.",
       "tail_target": "left",
       "bubble_side": "left",
-      "item_tooltip": {
-        "image_path": null,
-        "item_name": "Necklace of the Ancient Guardian",
-        "wowhead_item_id": null,
-        "quality": "rare",
-        "slot_left": "Neck",
-        "slot_right": "",
-        "lines": [
-          "Binds when picked up",
-          "+7 Agility · +6 Stamina",
-          "Requires Level 34"
-        ],
-        "equip_effects": [
-          "Equip: Increases Attack Power by 10."
-        ],
-        "icon_name": "inv_jewelry_amulet_01",
-        "preferred_corner": "top_right",
-        "target_width": 284
-      }
+      "item_tooltip": null
     },
     {
       "cut_index": 2,
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "드워프 사냥꾼",
-        "인간 흑마법사"
+        "노움 도적",
+        "나이트엘프 사제"
       ],
-      "speaker": "드워프 사냥꾼",
-      "dialogue": "Meh, worse than my quest neck.\nGuess I'll just vendor it for gold!",
+      "speaker": "노움 도적",
+      "dialogue": "Level 14—escaped the starter zone!\nA crowded MMO hits different!",
       "wordless": false,
-      "visual_prompt": "Side-profile comedic shot in cute 2.5-head chibi SD style on a pure #FFFFFF background with minimal cobblestone ground touch. On the left, carefree Dwarf Hunter (single blunderbuss rifle stowed on back) casually hands the glowing blue necklace over a tiny wooden merchant stand to a cute 2.5-head chibi SD town vendor NPC for shiny round gold coins while her cute 2.5-head chibi SD round chubby brown baby bear wearing a green scarf tilts his head confused beside her. On the right, Human Warlock (dark-purple hooded robe, black twin pigtails with purple tips, small purple spellbook tucked under arm) and her cute 2.5-head chibi SD round squishy floating purple Voidwalker with a starry belly and gold bracers freeze in horrified shock.",
+      "visual_prompt": "Side-profile full-body head-to-boots (64 percent frame height) starting-zone graduation wonder shot placed left-to-center well inside generous pure #FFFFFF margins on ALL 4 edges leaving the ENTIRE top-right corner completely open pure #FFFFFF for the tooltip card (ONLY tiny self-contained grass-and-dirt floor ovals under boots; NEVER full-width ground strips, walls, horizons, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left standing upright as the tallest highest silhouette in the left half, excited Gnome Rogue (fair peach skin, round human ears, bare unadorned blonde twin pigtails with pink and blue tips and STRICTLY ZERO hairpins, green forehead goggles, sparkling hyped bright blue SD eyes, black chin mask pulled below a thrilled grin, dark hooded rogue cloak, brown leather tunic, green poison-vial belt, brown boots, EXACTLY TWO green daggers sheathed neatly at her waist) leans forward in side-profile waving a folded blank cream adventure map (strictly zero text, letters, or markings) in one hand while pointing eagerly ahead with her other clean hand. In the center-right (strictly keeping the entire top-right quadrant empty pure #FFFFFF), wide-eyed newbie Night Elf Priest (fair peach skin, lavender half-up hair, gold crescent tiara, pointed elf ears, dazzling awe-struck lavender-silver SD eyes, purple gold-trimmed priest robe with short purple skirt, white sleeves and white stockings, waist mini Holy Book and gold Rosary, STRICTLY ZERO angel halo and STRICTLY ZERO wings, ONE straight gold cross staff stowed neatly on her back, clean empty hands clasped happily near her chest) gazes out in wonder surrounded by compact warm golden adventure sparkles beside a tiny knee-high blank wooden road signpost (strictly zero text).",
       "tail_target": "left",
       "bubble_side": "left",
-      "item_tooltip": null
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "First Azeroth Adventure",
+        "wowhead_item_id": null,
+        "quality": "rare",
+        "slot_left": "Newbie Log",
+        "slot_right": "Lv.14 Graduated",
+        "lines": [
+          "Strangers grouping on every quest",
+          "Opposite faction chat: Gibberish"
+        ],
+        "equip_effects": [
+          "Verdict: Walking hurts, but a lively world is unbeatable!"
+        ],
+        "icon_name": "inv_misc_map_01",
+        "preferred_corner": "top_right",
+        "target_width": 288
+      }
     },
     {
       "cut_index": 3,
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "트롤 주술사",
-        "인간 흑마법사"
+        "나이트엘프 사제",
+        "오크 전사"
       ],
-      "speaker": "트롤 주술사",
-      "dialogue": "WAIT—32 points in Marksmanship\nand you specced LONE WOLF?!",
+      "speaker": "나이트엘프 사제",
+      "dialogue": "Thought that was a named boss!\nWait—that's an enemy Horde player?!",
       "wordless": false,
-      "visual_prompt": "Over-the-shoulder shot from behind Human Warlock (dark-purple hood in right foreground) and her cute 2.5-head chibi SD round squishy floating purple Voidwalker with a starry belly and gold bracers looking at Troll Shaman on the left, in cute 2.5-head chibi SD style on a pure #FFFFFF background. Troll Shaman (single wooden totem staff stowed on back) leans forward looking utterly horrified over a small glowing golden talent-tree constellation sphere hovering low near chest height (simple golden dots and thin connecting lines only, zero text or numbers), leaving open pure #FFFFFF space above her head.",
+      "visual_prompt": "High-angle dynamic encounter full-body head-to-boots (66 percent frame height) first-Horde-sighting shock shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent open pure #FFFFFF space for bubble (ONLY tiny self-contained stone path ovals under boots; NEVER full-width ground strips, walls, roads, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left standing upright as the tallest highest silhouette in the left half, startled newbie Night Elf Priest (fair peach skin, lavender half-up hair, gold crescent tiara, pointed elf ears, huge shocked wide lavender-silver SD eyes with flying panic sweat drops, purple gold-trimmed priest robe with short purple skirt, white sleeves and white stockings, waist mini Holy Book and gold Rosary, STRICTLY ZERO angel halo and STRICTLY ZERO wings, ONE straight gold cross staff stowed neatly on her back, clean empty hands raised defensively near her cheeks) jolts backward freezing stiff in comic alarm mistaking the traveler for a scary named boss. On the right, friendly Horde Orc Warrior (fair peach skin, green plush orc hood with ivory horns and tiny fangs, high black ponytail with red hairband, cheerful relaxed crimson SD eyes, spiked red pauldrons, silver breastplate, red pleated skirt and red cape, STRICTLY ZERO tail, ONE two-handed battleaxe stowed neatly on her back, clean empty hands) strolls calmly past giving a casual peaceful hello wave with zero hostility.",
       "tail_target": "left",
       "bubble_side": "left",
-      "item_tooltip": {
-        "image_path": null,
-        "item_name": "Lone Wolf",
-        "wowhead_item_id": null,
-        "quality": "common",
-        "slot_left": "Hunter Talent",
-        "slot_right": "Marksmanship",
-        "lines": [
-          "Passive"
-        ],
-        "equip_effects": [
-          "Increases all damage by 20% while you have NO active pet."
-        ],
-        "icon_name": "spell_hunter_lonewolf",
-        "preferred_corner": "top_right",
-        "target_width": 290
-      }
+      "item_tooltip": null
     },
     {
       "cut_index": 4,
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "드워프 사냥꾼"
+        "나이트엘프 사제"
       ],
       "speaker": null,
       "dialogue": null,
       "wordless": true,
-      "visual_prompt": "Centered Dutch-tilt extreme big bust-up close-up filling 80 percent of frame height in cute 2.5-head chibi SD style on a pure #FFFFFF background. Dwarf Hunter's cute 2.5-head chibi SD round chubby brown baby bear wearing a green scarf looms in close foreground with huge teary betrayed pouting eyes and puffed cheeks, while right beside him clueless Dwarf Hunter (single blunderbuss rifle stowed on back) blinks serenely with tiny blank dot eyes as a little comic cracked heart floats between them (zero text or letters).",
+      "visual_prompt": "SINGLE SOLO CHARACTER ONLY — NEVER a turnaround sheet or multiple copies; centered Dutch-tilt big bust-up extreme close-up (76 percent frame height) starry-eyed newbie amazement freeze-frame well inside generous pure #FFFFFF margins on ALL 4 edges (NO ground strips, walls, or edge-touching effects) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. Completely enchanted solo newbie Night Elf Priest (fair peach skin, lavender half-up hair, gold crescent tiara, pointed elf ears, huge dazzling starry-eyed sparkling lavender-silver SD eyes shining with bright four-point anime star highlights, rosy flushed cheeks, delighted awe-struck open smile, purple gold-trimmed priest robe collar, white sleeves, STRICTLY ZERO angel halo and STRICTLY ZERO wings, top tip of her ONE straight gold cross staff peeking neatly behind her shoulder, clean empty hands clasped happily beneath her chin) gleams dead-center framed by compact warm golden-lavender wonder sparkles tightly encircling only her head well inside generous pure #FFFFFF margins.",
       "tail_target": "center",
       "bubble_side": null,
       "item_tooltip": null
@@ -107,13 +90,13 @@
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "인간 흑마법사",
-        "드워프 사냥꾼"
+        "나이트엘프 사제",
+        "오크 전사"
       ],
-      "speaker": "인간 흑마법사",
-      "dialogue": "You took the NO-PET talent and\nyou're STILL running with a bear?!",
+      "speaker": "나이트엘프 사제",
+      "dialogue": "Wait, no fighting on the Booty Bay boat?!\nCan't talk, so we /dance first!",
       "wordless": false,
-      "visual_prompt": "High-angle reaction shot in cute 2.5-head chibi SD style on a pure #FFFFFF background with minimal stone ground touch. On the left, exasperated Human Warlock (dark-purple hooded robe, black twin pigtails with purple tips, empty gesturing hands) and her cute 2.5-head chibi SD round squishy floating purple Voidwalker with a starry belly and gold bracers both point accusingly toward the right with wide stunned eyes. On the right, Dwarf Hunter (single blunderbuss rifle stowed on back) scratches her cheek awkwardly while her cute 2.5-head chibi SD round chubby brown baby bear in a green scarf crosses his stubby arms pouting furiously with his back turned to her.",
+      "visual_prompt": "Over-the-shoulder dynamic slapstick dance-action full-body head-to-boots (66 percent frame height) Booty Bay boat silent dance-battle shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent open pure #FFFFFF space for bubble (ONLY tiny self-contained wooden boat-deck plank ovals under boots and one tiny coiled rope beside boots; NEVER full-width boat decks, ocean waves, railings, or edge-touching props) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left standing upright as the tallest highest silhouette in the left half, delightedly surprised newbie Night Elf Priest (fair peach skin, lavender half-up hair, gold crescent tiara, pointed elf ears, wide sparkling amused lavender-silver SD eyes with happy rosy cheeks, purple gold-trimmed priest robe with short purple skirt, white sleeves and white stockings, waist mini Holy Book and gold Rosary, STRICTLY ZERO angel halo and STRICTLY ZERO wings, ONE straight gold cross staff stowed neatly on her back, clean empty hands) sways eagerly into a playful dance step clapping along. On the right, exuberant Horde Orc Warrior (fair peach skin, green plush orc hood with ivory horns and tiny fangs, high black ponytail with red hairband, laughing excited crimson SD eyes, spiked red pauldrons, silver breastplate, red pleated skirt and red cape, STRICTLY ZERO tail, ONE two-handed battleaxe stowed neatly on her back, clean empty hands) is leaping mid-air busting out an absurdly enthusiastic goofy silent groove dance move with kicking boots and compact floating pastel golden sparkle bursts tightly around her.",
       "tail_target": "left",
       "bubble_side": "left",
       "item_tooltip": null
@@ -123,13 +106,13 @@
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "트롤 주술사",
-        "드워프 사냥꾼"
+        "나이트엘프 사제",
+        "오크 전사"
       ],
-      "speaker": "트롤 주술사",
-      "dialogue": "Vendoring loot AND betraying your pet?\nBlocked—now you're truly a Lone Wolf!",
+      "speaker": "나이트엘프 사제",
+      "dialogue": "Not a single shared word, yet\na packed world feels pure magic!",
       "wordless": false,
-      "visual_prompt": "High-angle wide back-view comic finale in cute 2.5-head chibi SD style on a pure #FFFFFF background with minimal cobblestone ground touch. On the left, fed-up Troll Shaman (single wooden totem staff stowed on back) marches briskly away waving a dismissive hand over her shoulder. On the right, Dwarf Hunter (single blunderbuss rifle stowed on back) stands stranded alone under a tiny gloomy storm puff while her pouting cute 2.5-head chibi SD round chubby brown baby bear in a green scarf waddles indignantly after Troll Shaman instead.",
+      "visual_prompt": "Back-view three-quarter joyous dance finale full-body head-to-boots (64 percent frame height) cross-faction Booty Bay boat dance celebration shot well inside generous pure #FFFFFF margins on ALL 4 edges with generous pure #FFFFFF bubble space at top-left (ONLY tiny self-contained wooden boat-deck plank ovals under boots; NEVER full-width boat decks, ocean, railings, or edge-touching props) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left standing upright as the tallest highest silhouette in the left half, beaming Night Elf Priest (fair peach skin, lavender half-up hair, gold crescent tiara, pointed elf ears, joyful tightly curved laughing lavender-silver SD eyes and rosy cheeks, purple gold-trimmed priest robe with short purple skirt, white sleeves and white stockings, waist mini Holy Book and gold Rosary, STRICTLY ZERO angel halo and STRICTLY ZERO wings, ONE straight gold cross staff stowed neatly on her back, clean empty hands raised happily) is leaping mid-dance looking back over her shoulder with pure delight. On the right, grinning Horde Orc Warrior (fair peach skin, green plush orc hood with ivory horns and tiny fangs, high black ponytail with red hairband, laughing curved crimson SD eyes, spiked red pauldrons, silver breastplate, red pleated skirt and red cape, STRICTLY ZERO tail, ONE two-handed battleaxe stowed neatly on her back, clean empty hands) hops joyfully in sync mirroring her happy dance step surrounded by compact warm celebratory golden star sparkles well inside generous pure #FFFFFF margins.",
       "tail_target": "left",
       "bubble_side": "left",
       "item_tooltip": null

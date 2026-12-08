@@ -1,15 +1,16 @@
 {
   "episode_id": "zh010",
   "episode_number": 10,
-  "story_key": "forever_delay_the_raid",
+  "story_key": "forever_six_stacks_water",
   "subreddit": "",
-  "title": "認真建言：團本應該延期開放！（理由超誠實）",
-  "subtitle": "語氣嚴肅呼籲延後團隊副本開放日期的聖騎士，給出了一個令人無法反駁的誠實理由。",
-  "created_at": "2026-12-08T02:50:00Z",
+  "title": "一次跟法師要六組水？120 瓶批發訂單嚇傻法師！",
+  "subtitle": "法師熱心問開打前誰要水，補師竟然直接開口要 6 組共 120 瓶。",
+  "created_at": "2026-12-04T15:00:00Z",
   "cut_count": 6,
   "cast_used": [
-    "不死族聖騎士",
-    "獸人戰士"
+    "天裔法師",
+    "牛頭人德魯伊",
+    "矮人獵人"
   ],
   "full_image_rel": "data/zh/episodes/zh010/episode_full.jpg",
   "thumb_image_rel": "data/zh/episodes/zh010/thumb.jpg",
@@ -18,5 +19,5 @@
     "data/zh/episodes/zh010/page_2.jpg",
     "data/zh/episodes/zh010/page_3.jpg"
   ],
-  "x_hook": "嚴肅發言：「我真心覺得團本該延期開放！」隊友：「是有 Bug 嗎？」聖騎士：「因為我還沒練到滿等。」"
+  "x_hook": "「出發前有人要水嗎？」補師：「我補師，給我 6 組就好，120 瓶比較安心！」法師當場靈魂出竅。"
 }

@@ -1,0 +1,22 @@
+{
+  "episode_id": "es025",
+  "episode_number": 25,
+  "story_key": "forever_full_demo_warlock",
+  "subreddit": "",
+  "title": "0 Aflicción, 0 Destrucción, 44 Demonología",
+  "subtitle": "Le pregunta a la Bruja su especialización y descubre el árbol 0/44/0 más puro de todo Azeroth.",
+  "created_at": "2026-12-08T03:30:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Guerrera orca",
+    "Bruja humana"
+  ],
+  "full_image_rel": "data/es/episodes/es025/episode_full.jpg",
+  "thumb_image_rel": "data/es/episodes/es025/thumb.jpg",
+  "page_images_rel": [
+    "data/es/episodes/es025/page_1.jpg",
+    "data/es/episodes/es025/page_2.jpg",
+    "data/es/episodes/es025/page_3.jpg"
+  ],
+  "x_hook": "'¿Eres Aflicción o Destrucción?' Bruja: 'Ninguna: 0/44/0, puse TODOS los puntos en Demonología.' Guerrera: 'Respeto absoluto.'"
+}

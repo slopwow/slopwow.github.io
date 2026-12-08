@@ -1,15 +1,14 @@
 {
   "episode_id": "es006",
   "episode_number": 6,
-  "story_key": "forever_mind_control_cliff",
+  "story_key": "forever_infinite_bread_glitch",
   "subreddit": "",
-  "title": "Dejó de subir nivel por tirar gente de riscos",
-  "subtitle": "Una Sacerdotisa entró por los clips de Control mental y ahora ficha 2 horas diarias en el risco.",
-  "created_at": "2026-12-08T02:10:00Z",
+  "title": "El truco del pan infinito",
+  "subtitle": "Una Maga novata intenta hacerse rica subastando su agua y pan conjurados gratis.",
+  "created_at": "2026-12-04T11:00:00Z",
   "cut_count": 6,
   "cast_used": [
-    "Sacerdotisa elfa de la noche",
-    "Guerrera orca",
+    "Maga celeste",
     "Cazadora enana"
   ],
   "full_image_rel": "data/es/episodes/es006/episode_full.jpg",
@@ -19,5 +18,5 @@
     "data/es/episodes/es006/page_2.jpg",
     "data/es/episodes/es006/page_3.jpg"
   ],
-  "x_hook": "Entró por los vídeos de Control mental -> 2 horas diarias tirando gente en Mil Agujas y Bahía del Botín. '¡Subiré de nivel el mes que viene!'"
+  "x_hook": "El primer plan de negocio de todo Mago nuevo: conjurar agua infinita, venderla en la subasta y comprar Ventormenta."
 }

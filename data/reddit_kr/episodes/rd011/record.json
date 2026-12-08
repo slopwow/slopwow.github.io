@@ -1,15 +1,16 @@
 {
   "episode_id": "rd011",
   "episode_number": 11,
-  "story_key": "forever_mage_water_rank",
+  "story_key": "forever_reset_damage_meter",
   "subreddit": "",
-  "title": "법사들 1초 만에 화나게 하는 법 (만렙 결정수 굴욕)",
-  "subtitle": "공짜 물빵 부탁해 만렙 결정수를 받아놓고 '레벨 높은 거 달라'고 퇴짜 놓은 도적.",
-  "created_at": "2026-12-08T03:00:00Z",
-  "cut_count": 5,
+  "title": "초기화 안 한 딜 미터기로 훈수 둔 흑마의 최후",
+  "subtitle": "이전 던전 누적 미터기로 냥꾼을 타박하다 리셋 누르고 꼴찌 찍자말자 탈주한 흑마.",
+  "created_at": "2026-12-04T16:00:00Z",
+  "cut_count": 6,
   "cast_used": [
-    "노움 도적",
-    "스카이본 마법사"
+    "인간 흑마법사",
+    "드워프 사냥꾼",
+    "트롤 주술사"
   ],
   "full_image_rel": "data/reddit_kr/episodes/rd011/episode_full.jpg",
   "thumb_image_rel": "data/reddit_kr/episodes/rd011/thumb.jpg",
@@ -18,5 +19,5 @@
     "data/reddit_kr/episodes/rd011/page_2.jpg",
     "data/reddit_kr/episodes/rd011/page_3.jpg"
   ],
-  "x_hook": "'법사님 공짜 물빵 좀요' -> 만렙 결정수 건넴 -> '아니 이거 말고 레벨 높은 거요' -> 즉시 결투 깃발!"
+  "x_hook": "'야 냥꾼 니 딜 왜 바닥이냐?' -> '이전 던전 초기화 안 하셨는데요?' -> 리셋 클릭 후 본인 꼴찌 뜨자 무언 파티 탈퇴!"
 }

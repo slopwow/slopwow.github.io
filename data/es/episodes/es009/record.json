@@ -1,16 +1,16 @@
 {
   "episode_id": "es009",
   "episode_number": 9,
-  "story_key": "forever_quit_at_59_ding_60",
+  "story_key": "forever_paladin_needs_cloth",
   "subreddit": "",
-  "title": "Hoy dejo el juego... (para renacer a nivel 60)",
-  "subtitle": "Una Guerrera anuncia muy seria que deja el juego, solo para trolear con su subida a nivel 60.",
-  "created_at": "2026-12-08T02:40:00Z",
+  "title": "Si me lo puedo equipar, tiro Necesidad",
+  "subtitle": "Una Paladina tanque tira Necesidad por maza cuerpo a cuerpo, martillo de sanación y tela.",
+  "created_at": "2026-12-04T14:00:00Z",
   "cut_count": 6,
   "cast_used": [
-    "Guerrera orca",
-    "Chamana trol",
-    "Druida tauren"
+    "Sacerdotisa elfa de la noche",
+    "Paladina no-muerta",
+    "Maga celeste"
   ],
   "full_image_rel": "data/es/episodes/es009/episode_full.jpg",
   "thumb_image_rel": "data/es/episodes/es009/thumb.jpg",
@@ -19,5 +19,5 @@
     "data/es/episodes/es009/page_2.jpg",
     "data/es/episodes/es009/page_3.jpg"
   ],
-  "x_hook": "Guerrera: 'Hoy dejo este juego.' Amiga: '¡Si casi eres 60!' Guerrera: 'Mi yo débil de nivel 59 lo deja... ¡y renazco a NIVEL MÁXIMO!'"
+  "x_hook": "Paladín tanque tira Necesidad a maza melee, martillo heal Y tela de mago: 'Si me lo puedo equipar, tiro Necesidad.'"
 }

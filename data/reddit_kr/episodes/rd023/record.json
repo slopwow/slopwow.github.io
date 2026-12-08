@@ -1,0 +1,23 @@
+{
+  "episode_id": "rd023",
+  "episode_number": 23,
+  "story_key": "forever_lone_wolf_bear",
+  "subreddit": "",
+  "title": "입찰한 파템 상점행 + 고독한 늑대 찍고 곰 데려온 냥꾼",
+  "subtitle": "입찰해 먹은 파템 목걸이를 상점에 팔고, 펫 없는 '고독한 늑대' 특성으로 곰과 다니는 냥꾼.",
+  "created_at": "2026-12-08T03:10:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "드워프 사냥꾼",
+    "트롤 주술사",
+    "인간 흑마법사"
+  ],
+  "full_image_rel": "data/reddit_kr/episodes/rd023/episode_full.jpg",
+  "thumb_image_rel": "data/reddit_kr/episodes/rd023/thumb.jpg",
+  "page_images_rel": [
+    "data/reddit_kr/episodes/rd023/page_1.jpg",
+    "data/reddit_kr/episodes/rd023/page_2.jpg",
+    "data/reddit_kr/episodes/rd023/page_3.jpg"
+  ],
+  "x_hook": "파템 목걸이 입찰 -> 상점행 -> 특성창 확인했더니 펫 없을 때 20% 증뎀 '고독한 늑대' 찍고 곰 데리고 다님!"
+}

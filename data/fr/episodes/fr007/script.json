@@ -1,24 +1,23 @@
 {
   "episode_number": 7,
-  "source_post_no": "ep066",
-  "source_title": "La vétérane de 20 ans qui pull 3 packs",
+  "source_post_no": "ep025",
+  "source_title": "La taxe du tank sur le loot vert",
   "source_url": "",
-  "subtitle": "Une Chasseuse « 20 ans d'expérience » double le tank, lance Flèches multiples et réclame un merci.",
+  "subtitle": "Une soigneuse fait Cupi sur un objet vert banal et découvre une règle de donjon inédite.",
   "cuts": [
     {
       "cut_index": 1,
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "오크 전사",
         "타우렌 드루이드"
       ],
-      "speaker": "오크 전사",
-      "dialogue": "C'est parti ! On y va tranquille,\nje pull un pack à la fois !",
+      "speaker": "타우렌 드루이드",
+      "dialogue": "Oh, un petit loot vert !\nAllez, Cupi tranquille.",
       "wordless": false,
-      "visual_prompt": "Low-angle dungeon corridor start shot in cute 2.5-head chibi SD style. Full-body head-to-boots framing inside generous pure #FFFFFF margins on all 4 edges with ONLY tiny self-contained stone floor ovals under boots (never full-width ground strips, walls, doorways, or edge-touching rocks), zero text, letters, digits, SFX, panel borders, or speech bubbles. On the left, steady Orc Warrior protection tank (fair peach skin, never green skin, green plush orc hood with TWO curved ivory horns, jet-black ponytail and bangs, crimson eyes, EXACTLY TWO arms, holding ONLY ONE 1H sword pointed calmly ahead and ONE sturdy steel kite shield with outer armored face facing forward; strictly zero battle axe and zero second sword) leads with a focused confident grin. On the right, relieved Tauren Druid (brown plush cow hood with ivory horns and gold nose ring, brown bangs and eyes, leafy-green shoulder mantle, suede tunic, leafy wooden staff stowed neatly on her back) smiles warmly giving a cheerful empty-hand thumbs-up.",
-      "tail_target": "left",
-      "bubble_side": "left",
+      "visual_prompt": "High-angle medium shot in cute 2.5-head chibi SD comic style on a pure #FFFFFF background. On the left, Tauren Druid (she/her, leafy wooden staff neatly strapped to her back) happily holds up a chunky 6-sided white-and-gold cube die with round dot pips only (no digits) above a small glowing green loot pouch on a minimal dungeon stone floor patch.",
+      "tail_target": "right",
+      "bubble_side": "right",
       "item_tooltip": null
     },
     {
@@ -27,14 +26,14 @@
       "layout_slot": "bottom",
       "characters": [
         "오크 전사",
-        "드워프 사냥꾼"
+        "타우렌 드루이드"
       ],
-      "speaker": "드워프 사냥꾼",
-      "dialogue": "Qui pull encore comme ça ?!\nJ'ai 20 ans de jeu ! Par ici !",
+      "speaker": "오크 전사",
+      "dialogue": "Hé ! Tous les objets verts reviennent\nau tank ! Pourquoi tu fais Cupi ?!",
       "wordless": false,
-      "visual_prompt": "Side-profile impatient dungeon sprint shot in cute 2.5-head chibi SD style. Full-body head-to-boots framing inside generous pure #FFFFFF margins on all 4 edges with ONLY tiny self-contained stone floor ovals under boots (never full-width ground strips, walls, doorways, or edge-touching rocks), zero text, letters, digits, SFX, panel borders, or speech bubbles. On the left, stunned Orc Warrior protection tank (fair peach skin, never green skin, green plush orc hood with TWO curved ivory horns, jet-black ponytail and bangs, crimson eyes, EXACTLY TWO arms, holding ONLY ONE 1H sword and ONE sturdy steel kite shield; strictly zero battle axe and zero second sword) halts mid-step blinking in disbelief with a cold sweat drop. On the right, smug know-it-all Dwarf Hunter (COMPLETELY SMOOTH BEARDLESS GIRL CHIN, zero beard, green fur-trimmed ranger hood, ginger braided pigtails, amber eyes, ONE single wooden blunderbuss rifle stowed neatly on her back) sprints boldly ahead glancing back lecturing with a wagging empty finger and cocky grin while EXACTLY ONE round chubby brown baby bear wearing a green scarf trots eagerly on a tiny floor oval right beside her boots.",
-      "tail_target": "right",
-      "bubble_side": "right",
+      "visual_prompt": "Dynamic low-angle side-profile confrontation shot in cute 2.5-head chibi SD comic style on a pure #FFFFFF background with a minimal stone floor patch. On the left, Orc Warrior tank (she/her, steel shield strapped to her left arm and one-handed axe cleanly sheathed at her waist) leans forward aggressively, pointing an accusing finger with her free right hand at Tauren Druid (she/her) on the right, who flinches back in startled confusion with tiny sweatdrops and her leafy wooden staff stowed on her back.",
+      "tail_target": "left",
+      "bubble_side": "left",
       "item_tooltip": null
     },
     {
@@ -42,45 +41,28 @@
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "드워프 사냥꾼",
+        "타우렌 드루이드",
         "오크 전사"
       ],
-      "speaker": "드워프 사냥꾼",
-      "dialogue": "Je pack tout aux Flèches multiples !\nTiens bien l'aggro, le tank !",
+      "speaker": "타우렌 드루이드",
+      "dialogue": "Une taxe tank sur du loot vert ?\nLaisse tomber, je pars.",
       "wordless": false,
-      "visual_prompt": "High-angle chaotic dungeon pull shot in cute 2.5-head chibi SD style. Full-body head-to-boots framing inside generous pure #FFFFFF margins on all 4 edges with wide open pure #FFFFFF upper-right space and ONLY tiny self-contained stone floor ovals under boots (never full-width ground strips, walls, doorways, or edge-touching rocks), zero text, letters, digits, SFX, panel borders, or speech bubbles. On the left, carefree beaming Dwarf Hunter (COMPLETELY SMOOTH BEARDLESS GIRL CHIN, zero beard, green fur-trimmed ranger hood, ginger braided pigtails, amber eyes, aiming and firing ONE single wooden blunderbuss rifle in both hands with zero extra gun on her back) blasts three bright golden spreading shots diagonally downward-right while EXACTLY ONE round chubby brown baby bear wearing a green scarf hops excitedly on a tiny floor oval beside her boots. Toward the lower-right, panicked Orc Warrior protection tank (fair peach skin, never green skin, green plush orc hood with TWO curved ivory horns, jet-black ponytail and bangs, crimson eyes, EXACTLY TWO arms, bracing desperately with ONLY ONE 1H sword and ONE sturdy steel kite shield with outer armored face facing enemies; strictly zero battle axe and zero second sword) gets charged simultaneously by three angry cute 2.5-head chibi SD armored skeleton dungeon mobs waving tiny swords with glowing red aggro sparks.",
+      "visual_prompt": "Over-the-shoulder shot from behind Orc Warrior tank (she/her, steel shield and one-handed axe on her back) in the right foreground looking at Tauren Druid (she/her) on the left, in cute 2.5-head chibi SD comic style on a pure #FFFFFF background. Tauren Druid throws both hands up in frustrated disbelief as she turns toward the exit, her leafy wooden staff safely stowed on her back.",
       "tail_target": "left",
       "bubble_side": "left",
-      "item_tooltip": {
-        "image_path": null,
-        "item_name": "Flèches multiples",
-        "wowhead_item_id": null,
-        "quality": "common",
-        "slot_left": "Technique de Chasseur",
-        "slot_right": "À distance",
-        "lines": [
-          "Instantané",
-          "Touche jusqu'à 3 cibles"
-        ],
-        "equip_effects": [
-          "Tire une volée qui ramène immanquablement trois packs d'un coup."
-        ],
-        "icon_name": "ability_upgrademoonglaive",
-        "preferred_corner": "top_right",
-        "target_width": 288
-      }
+      "item_tooltip": null
     },
     {
       "cut_index": 4,
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "오크 전사"
+        "타우렌 드루이드"
       ],
       "speaker": null,
       "dialogue": null,
       "wordless": true,
-      "visual_prompt": "Centered Dutch-tilt extreme big bust-up close-up filling 83 percent of frame height in cute 2.5-head chibi SD style on a pure #FFFFFF background with generous pure #FFFFFF margins on left and right and zero panel borders, text, letters, digits, SFX, or speech bubbles. Utterly horrified Orc Warrior protection tank (fair peach skin, never green skin, green plush orc hood with TWO curved ivory horns, jet-black ponytail and bangs, crimson eyes, EXACTLY TWO arms, ONLY ONE sturdy steel kite shield rim and ONE 1H sword hilt stowed behind her shoulder; strictly zero battle axe and zero second sword) freezes pale-faced with tiny pinprick crimson eyes, wide screaming jaw, cold sweat droplets flying off her hood, and jagged pale shock lines radiating behind her.",
+      "visual_prompt": "Extreme big bust-up close-up filling 80 percent of the frame height in cute 2.5-head chibi SD comic style on a pure #FFFFFF background. Centered Tauren Druid (she/her) is frozen in utter comical shock with huge blank white wide eyes, jaw dropped open, a tiny chibi ghost soul floating out from her head, and a comical red impact starburst with blue kick-teleport sparkles erupting behind her (zero text or letters).",
       "tail_target": "center",
       "bubble_side": null,
       "item_tooltip": null
@@ -90,13 +72,13 @@
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "드워프 사냥꾼",
+        "노움 도적",
         "오크 전사"
       ],
-      "speaker": "드워프 사냥꾼",
-      "dialogue": "Trois packs réunis nickel, non ?\nSans moi on n'avancerait jamais !",
+      "speaker": "노움 도적",
+      "dialogue": "Attends… t'as vraiment viré la rare\nsoigneuse alors qu'elle partait déjà ?",
       "wordless": false,
-      "visual_prompt": "Over-the-shoulder comedic disaster shot from behind swamped Orc Warrior protection tank on the lower-right looking at smug Dwarf Hunter on the left, in cute 2.5-head chibi SD style. Full-body head-to-boots framing inside generous pure #FFFFFF margins on all 4 edges with ONLY tiny self-contained stone floor ovals under boots (never full-width ground strips, walls, doorways, or edge-touching rocks), zero text, letters, digits, SFX, panel borders, or speech bubbles. On the left, smug Dwarf Hunter (COMPLETELY SMOOTH BEARDLESS GIRL CHIN, zero beard, green fur-trimmed ranger hood, ginger braided pigtails, amber eyes, ONE single wooden blunderbuss rifle stowed neatly on her back) strikes a proud master-tactician pose crossing both empty arms with chin tilted high and glittering self-satisfied eyes while EXACTLY ONE round chubby brown baby bear wearing a green scarf sits innocently clapping his paws on a tiny floor oval beside her boots. On the lower-right, overwhelmed Orc Warrior protection tank (fair peach skin, never green skin, green plush orc hood with TWO curved ivory horns, jet-black ponytail and bangs, crimson eyes, EXACTLY TWO arms, frantically guarding with ONLY ONE 1H sword and ONE sturdy steel kite shield; strictly zero battle axe and zero second sword) gets dogpiled by three swarming cute 2.5-head chibi SD skeleton mobs amid cartoon dust puffs.",
+      "visual_prompt": "Three-quarter shot on a minimal dungeon floor patch in cute 2.5-head chibi SD comic style on a pure #FFFFFF background. On the right, Orc Warrior tank (she/her) stands smugly with arms crossed and her one-handed axe and steel shield strapped cleanly to her back; on the left, Gnome Rogue (she/her, bare unadorned blonde twin pigtails with zero hairpins, daggers sheathed at waist) gives her a flat deadpan stare while pointing a thumb toward an empty dungeon doorway.",
       "tail_target": "left",
       "bubble_side": "left",
       "item_tooltip": null
@@ -106,15 +88,14 @@
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "타우렌 드루이드",
-        "오크 전사"
+        "타우렌 드루이드"
       ],
       "speaker": "타우렌 드루이드",
-      "dialogue": "Même si tu connais le donjon,\nreste juste derrière le tank...",
+      "dialogue": "Virée sur-le-champ pour une Cupi…\nLa taxe sur le vert, du jamais vu.",
       "wordless": false,
-      "visual_prompt": "Back-view exhausted dungeon aftermath shot in cute 2.5-head chibi SD style. Full-body head-to-boots framing inside generous pure #FFFFFF margins on all 4 edges with ONLY tiny self-contained stone floor ovals under boots (never full-width ground strips, walls, doorways, or edge-touching rocks), zero text, letters, digits, SFX, panel borders, or speech bubbles. On the left, exhausted Tauren Druid (brown plush cow hood with ivory horns and gold nose ring, brown bangs and eyes, leafy-green shoulder mantle, suede tunic, leafy wooden staff stowed neatly on her back, tiny white comic bandage on hood) slumps looking back over her shoulder with hollow tired eyes while holding an empty uncorked open-necked translucent blue glass mana flask with the removed wooden cork visibly lying on the tiny floor oval beside her boots. On the right, utterly drained Orc Warrior protection tank (fair peach skin, never green skin, green plush orc hood with TWO curved ivory horns, jet-black ponytail and bangs, crimson eyes, EXACTLY TWO arms, ONLY ONE 1H sword and ONE sturdy steel kite shield stowed neatly on her back; strictly zero battle axe and zero second sword) collapses face-down on a tiny stone floor oval with dizzy spiral eyes and faint white fatigue steam rising above her.",
-      "tail_target": "left",
-      "bubble_side": "left",
+      "visual_prompt": "High-angle wide finale shot in cute 2.5-head chibi SD comic style on a pure #FFFFFF background. Centered on a minimal stone floor patch outside a small cute swirling blue dungeon portal, Tauren Druid (she/her) sits slumped alone on the ground with her leafy wooden staff resting neatly beside her, dizzy swirl lines over her head and an utterly exhausted deadpan expression.",
+      "tail_target": "center",
+      "bubble_side": "right",
       "item_tooltip": null
     }
   ]

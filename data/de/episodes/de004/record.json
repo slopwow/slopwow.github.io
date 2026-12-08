@@ -1,15 +1,15 @@
 {
   "episode_id": "de004",
   "episode_number": 4,
-  "story_key": "forever_hunter_weapon",
+  "story_key": "forever_chest_steal_thanks",
   "subreddit": "",
-  "title": "Ich würfel auf alles (Jägerwaffe!)",
-  "subtitle": "Eine Jägerin schwört, nur auf echte Upgrades zu würfeln – bis der +22-Heilstab droppt.",
-  "created_at": "2026-12-07T11:00:00Z",
+  "title": "Danke fürs Mob-Kloppen!",
+  "subtitle": "Eine Druidin kämpft schwitzend um eine Questtruhe – bis eine Schurkin sie direkt vor ihrer Nase klaut.",
+  "created_at": "2026-12-04T09:00:00Z",
   "cut_count": 6,
   "cast_used": [
-    "Zwergen-Jägerin",
-    "Nachtelf-Priesterin"
+    "Tauren-Druidin",
+    "Gnom-Schurkin"
   ],
   "full_image_rel": "data/de/episodes/de004/episode_full.jpg",
   "thumb_image_rel": "data/de/episodes/de004/thumb.jpg",
@@ -18,5 +18,5 @@
     "data/de/episodes/de004/page_2.jpg",
     "data/de/episodes/de004/page_3.jpg"
   ],
-  "x_hook": "Jäger vor dem Boss: 'Ich mach nur Bedarf auf echte Jäger-Upgrades.' *+22 Heilstab droppt* Jäger würfelt 99 Bedarf: 'BiS für Tier heilen!'"
+  "x_hook": "Du kämpfst gegen den Gnoll an der Questtruhe -> Schurkin schleicht ran, lootet sie, winkt 'Danke!' und sprintet weg."
 }

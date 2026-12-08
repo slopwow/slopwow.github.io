@@ -1,16 +1,16 @@
 {
   "episode_id": "de008",
   "episode_number": 8,
-  "story_key": "forever_healer_strike",
+  "story_key": "forever_lv30_mage_reality",
   "subreddit": "",
-  "title": "Mach Schaden, halt alle voll, spar Mana, kein Loot!",
-  "subtitle": "Die Gruppe verlangt alles gleichzeitig von der Heilerin – bis sie in den Trink-Streik geht.",
-  "created_at": "2026-12-08T02:30:00Z",
+  "title": "Level-30-Magier: Realitätscheck",
+  "subtitle": "Zwei Wildschweine bremsen eine übermütige Neuling-Magierin – bis ihr erster Dungeon sie fesselt.",
+  "created_at": "2026-12-04T13:00:00Z",
   "cut_count": 6,
   "cast_used": [
-    "Nachtelf-Priesterin",
+    "Himmels-Magierin",
     "Ork-Kriegerin",
-    "Himmels-Magierin"
+    "Nachtelf-Priesterin"
   ],
   "full_image_rel": "data/de/episodes/de008/episode_full.jpg",
   "thumb_image_rel": "data/de/episodes/de008/thumb.jpg",
@@ -19,5 +19,5 @@
     "data/de/episodes/de008/page_2.jpg",
     "data/de/episodes/de008/page_3.jpg"
   ],
-  "x_hook": "'Heiler, mach Schaden, halt alle auf 100%, spar Mana und würfel nicht auf Zaubermacht!' Heilerin: 'Soll ich gleich auch noch tanken?'"
+  "x_hook": "An zwei Wildschweinen sterben -> auf Level 30 einen epischen neuen Zauber erwarten -> Frostblitz Rang 5 bekommen -> im ersten Dungeon verlieben!"
 }

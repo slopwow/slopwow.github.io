@@ -1,16 +1,16 @@
 {
   "episode_id": "rd012",
   "episode_number": 12,
-  "story_key": "forever_lone_wolf_bear",
+  "story_key": "forever_newbie_tank_pep_talk",
   "subreddit": "",
-  "title": "입찰한 파템 상점행 + 고독한 늑대 찍고 곰 데려온 냥꾼",
-  "subtitle": "입찰해 먹은 파템 목걸이를 상점에 팔고, 펫 없는 '고독한 늑대' 특성으로 곰과 다니는 냥꾼.",
-  "created_at": "2026-12-08T03:10:00Z",
+  "title": "뉴비 탱커 기 살려주다 딜러 뼈 때린 고인물 전탱",
+  "subtitle": "처음 탱커 서는 뉴비를 따뜻하게 응원하다가 주변 딜러들에게 광역 팩폭을 날린 전사.",
+  "created_at": "2026-12-04T17:00:00Z",
   "cut_count": 6,
   "cast_used": [
-    "드워프 사냥꾼",
-    "트롤 주술사",
-    "인간 흑마법사"
+    "언데드 성기사",
+    "오크 전사",
+    "드워프 사냥꾼"
   ],
   "full_image_rel": "data/reddit_kr/episodes/rd012/episode_full.jpg",
   "thumb_image_rel": "data/reddit_kr/episodes/rd012/thumb.jpg",
@@ -19,5 +19,5 @@
     "data/reddit_kr/episodes/rd012/page_2.jpg",
     "data/reddit_kr/episodes/rd012/page_3.jpg"
   ],
-  "x_hook": "파템 목걸이 입찰 -> 상점행 -> 특성창 확인했더니 펫 없을 때 20% 증뎀 '고독한 늑대' 찍고 곰 데리고 다님!"
+  "x_hook": "고인물 전탱의 뉴비 응원: '겁먹지 말고 탱 해라! 겁쟁이들은 딜러 하러 갔으니까.' 옆에 있던 딜러: '가만히 있던 딜러는 왜 때려?!'"
 }

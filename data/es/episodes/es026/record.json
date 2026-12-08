@@ -1,0 +1,23 @@
+{
+  "episode_id": "es026",
+  "episode_number": 26,
+  "story_key": "forever_hunter_ignores_los",
+  "subreddit": "",
+  "title": "Pull con LoS de tanque novata… arruinado por una Cazadora",
+  "subtitle": "La tanque pide esconderse tras el pilar y la Cazadora se queda en medio echando un 1v1.",
+  "created_at": "2026-12-08T03:40:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Guerrera orca",
+    "Sacerdotisa elfa de la noche",
+    "Cazadora enana"
+  ],
+  "full_image_rel": "data/es/episodes/es026/episode_full.jpg",
+  "thumb_image_rel": "data/es/episodes/es026/thumb.jpg",
+  "page_images_rel": [
+    "data/es/episodes/es026/page_1.jpg",
+    "data/es/episodes/es026/page_2.jpg",
+    "data/es/episodes/es026/page_3.jpg"
+  ],
+  "x_hook": "Tanque: '¡Todos detrás del muro para cortar visión!' Cazadora en medio: '¡Desde aquí llego! ¡Oso, ataca!' -> '¿Por qué te enfadas si vamos 1v1 genial?'"
+}

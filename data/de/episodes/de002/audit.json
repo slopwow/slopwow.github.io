@@ -34,21 +34,21 @@
       "wordless": false,
       "bubble_count": 1,
       "overlap_px": 0,
-      "min_clearance_px": 17.1,
+      "min_clearance_px": 19.0,
       "font_size": 23,
       "art_bbox": [
-        127,
-        350,
-        779,
+        45,
+        301,
+        854,
         817
       ],
       "tail_target": "left",
       "bubble_center": [
-        361.9,
-        227.0
+        358.8,
+        176.0
       ],
       "bubble_side_resolved": "left",
-      "art_height_ratio": 0.5627,
+      "art_height_ratio": 0.6217,
       "cut_index": 1,
       "slot": "top",
       "page": 1
@@ -57,12 +57,12 @@
       "wordless": false,
       "bubble_count": 1,
       "overlap_px": 0,
-      "min_clearance_px": 8.0,
+      "min_clearance_px": 13.6,
       "font_size": 17,
       "art_bbox": [
-        176,
-        140,
-        668,
+        185,
+        171,
+        658,
         427
       ],
       "tail_target": "left",
@@ -73,10 +73,10 @@
         566,
         10,
         830,
-        131
+        148
       ],
       "tooltip_overlap_px": 0,
-      "art_height_ratio": 0.6583,
+      "art_height_ratio": 0.5872,
       "cut_index": 2,
       "slot": "bottom",
       "page": 1
@@ -85,21 +85,21 @@
       "wordless": false,
       "bubble_count": 1,
       "overlap_px": 0,
-      "min_clearance_px": 18.6,
+      "min_clearance_px": 25.1,
       "font_size": 23,
       "art_bbox": [
-        75,
-        313,
-        822,
+        44,
+        363,
+        854,
         817
       ],
       "tail_target": "left",
       "bubble_center": [
-        358.8,
-        187.0
+        354.3,
+        250.0
       ],
       "bubble_side_resolved": "left",
-      "art_height_ratio": 0.6072,
+      "art_height_ratio": 0.547,
       "cut_index": 3,
       "slot": "top",
       "page": 2
@@ -111,13 +111,13 @@
       "min_clearance_px": 999.0,
       "font_size": null,
       "art_bbox": [
-        229,
+        284,
         14,
-        614,
-        435
+        559,
+        421
       ],
       "art_cx": 421.5,
-      "art_height_ratio": 0.9656,
+      "art_height_ratio": 0.9335,
       "cut_index": 4,
       "slot": "bottom",
       "page": 2
@@ -126,21 +126,21 @@
       "wordless": false,
       "bubble_count": 1,
       "overlap_px": 0,
-      "min_clearance_px": 11.2,
+      "min_clearance_px": 18.4,
       "font_size": 23,
       "art_bbox": [
-        124,
-        346,
-        801,
+        45,
+        289,
+        854,
         817
       ],
       "tail_target": "left",
       "bubble_center": [
-        352.8,
-        212.0
+        385.4,
+        167.9
       ],
       "bubble_side_resolved": "left",
-      "art_height_ratio": 0.5675,
+      "art_height_ratio": 0.6361,
       "cut_index": 5,
       "slot": "top",
       "page": 3
@@ -149,18 +149,18 @@
       "wordless": false,
       "bubble_count": 1,
       "overlap_px": 0,
-      "min_clearance_px": 9.2,
+      "min_clearance_px": 7.0,
       "font_size": 18,
       "art_bbox": [
-        98,
+        168,
         138,
-        745,
+        674,
         429
       ],
       "tail_target": "left",
       "bubble_center": [
-        290.0,
-        59.8
+        330.1,
+        56.7
       ],
       "bubble_side_resolved": "left",
       "layout_mode_resolved": "top_left",

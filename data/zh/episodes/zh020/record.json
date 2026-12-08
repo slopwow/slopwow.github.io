@@ -1,0 +1,23 @@
+{
+  "episode_id": "zh020",
+  "episode_number": 20,
+  "story_key": "forever_quit_at_59_ding_60",
+  "subreddit": "",
+  "title": "悲壯宣告今天退坑…結果是 60 級滿等轉生釣魚！",
+  "subtitle": "表情沉重說今天起退坑的戰士，把隊友騙到快哭出來才喊出「滿等重生」！",
+  "created_at": "2026-12-08T02:40:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "獸人戰士",
+    "食人妖薩滿",
+    "牛頭人德魯伊"
+  ],
+  "full_image_rel": "data/zh/episodes/zh020/episode_full.jpg",
+  "thumb_image_rel": "data/zh/episodes/zh020/thumb.jpg",
+  "page_images_rel": [
+    "data/zh/episodes/zh020/page_1.jpg",
+    "data/zh/episodes/zh020/page_2.jpg",
+    "data/zh/episodes/zh020/page_3.jpg"
+  ],
+  "x_hook": "戰士沉重宣言：「我今天起退坑。」隊友急挽留：「都快 60 級了！」戰士：「過去軟弱的 59 級退坑，現在以滿等重生！」"
+}

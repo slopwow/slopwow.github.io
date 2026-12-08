@@ -1,15 +1,14 @@
 {
   "episode_id": "de006",
   "episode_number": 6,
-  "story_key": "forever_mind_control_cliff",
+  "story_key": "forever_infinite_bread_glitch",
   "subreddit": "",
-  "title": "Kein Leveln – 2 Stunden täglich Klippen-Dienst",
-  "subtitle": "Eine Priesterin startete wegen Gedankenkontrolle-Clips – und schubst nun im Schichtdienst.",
-  "created_at": "2026-12-08T02:10:00Z",
+  "title": "Der unendliche Brot-Glitch",
+  "subtitle": "Eine frische Magierin will ihr Reittier finanzieren – indem sie gratis gezaubertes Brot versteigert.",
+  "created_at": "2026-12-04T11:00:00Z",
   "cut_count": 6,
   "cast_used": [
-    "Nachtelf-Priesterin",
-    "Ork-Kriegerin",
+    "Himmels-Magierin",
     "Zwergen-Jägerin"
   ],
   "full_image_rel": "data/de/episodes/de006/episode_full.jpg",
@@ -19,5 +18,5 @@
     "data/de/episodes/de006/page_2.jpg",
     "data/de/episodes/de006/page_3.jpg"
   ],
-  "x_hook": "Wegen Gedankenkontrolle-Clips angefangen -> 2 Stunden täglich Klippendienst. 'Leveln kann ich nächsten Monat noch!'"
+  "x_hook": "Jeder neue Magier am Tag 1: unendlich Gratis-Wasser und Brot zaubern -> ins Auktionshaus -> Sturmwind kaufen!"
 }

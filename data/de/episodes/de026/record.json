@@ -1,0 +1,23 @@
+{
+  "episode_id": "de026",
+  "episode_number": 26,
+  "story_key": "forever_hunter_ignores_los",
+  "subreddit": "",
+  "title": "Anfänger-Tank macht LoS-Pull – Jägerin bleibt einfach stehen",
+  "subtitle": "Alle verstecken sich brav hinter der Säule – nur die Jägerin liefert sich mitten im Raum ein 1-gegen-1.",
+  "created_at": "2026-12-08T03:40:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Ork-Kriegerin",
+    "Nachtelf-Priesterin",
+    "Zwergen-Jägerin"
+  ],
+  "full_image_rel": "data/de/episodes/de026/episode_full.jpg",
+  "thumb_image_rel": "data/de/episodes/de026/thumb.jpg",
+  "page_images_rel": [
+    "data/de/episodes/de026/page_1.jpg",
+    "data/de/episodes/de026/page_2.jpg",
+    "data/de/episodes/de026/page_3.jpg"
+  ],
+  "x_hook": "Tank: 'Alle hinter die Wand für LoS!' Jägerin mitten im Raum: 'Hey, ich hab Reichweite! Bär, los!' -> 'Mein 1v1 läuft super, warum so sauer?'"
+}

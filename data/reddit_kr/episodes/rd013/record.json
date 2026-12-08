@@ -1,16 +1,16 @@
 {
   "episode_id": "rd013",
   "episode_number": 13,
-  "story_key": "forever_boat_dance_battle",
+  "story_key": "forever_wall_skip",
   "subreddit": "",
-  "title": "시작섬 탈출하고 무법항 배에서 호드랑 댄스배틀 뜬 뉴비",
-  "subtitle": "14렙 시작섬을 갓 탈출한 뉴비가 호드를 네임드 몹으로 착각했다가 배에서 춤춘 썰.",
-  "created_at": "2026-12-08T03:20:00Z",
+  "title": "님들 잠깐 뒤돌아 계세요, 쳐다보면 점프 못 함",
+  "subtitle": "던전 벽점프 스킵 앞에서 파티원 전원에게 뒤돌아 서 달라고 부탁한 오크 탱커 실화.",
+  "created_at": "2026-12-07T08:00:00Z",
   "cut_count": 6,
   "cast_used": [
+    "오크 전사",
     "나이트엘프 사제",
-    "노움 도적",
-    "오크 전사"
+    "노움 도적"
   ],
   "full_image_rel": "data/reddit_kr/episodes/rd013/episode_full.jpg",
   "thumb_image_rel": "data/reddit_kr/episodes/rd013/thumb.jpg",
@@ -19,5 +19,5 @@
     "data/reddit_kr/episodes/rd013/page_2.jpg",
     "data/reddit_kr/episodes/rd013/page_3.jpg"
   ],
-  "x_hook": "14렙 시작섬 탈출 -> 호드를 네임드 몹으로 착각 -> 무법항 배에서 말 안 통하니 댄스배틀! 사람 많은 RPG는 진짜 재밌다!"
+  "x_hook": "북미 글로벌 실화) 던전 스킵 앞에서 탱커가 갑자기 '님들 전원 뒤돌아 계세요, 쳐다보면 점프 못 함' -> 20초간 낑낑대는 소리 -> '자 이제 보셔도 됩니다.'"
 }

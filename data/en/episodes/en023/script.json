@@ -1,102 +1,135 @@
 {
   "episode_number": 23,
-  "source_post_no": "ep026",
-  "source_title": "How to Enrage Any Mage in 1 Second",
+  "source_post_no": "ep037",
+  "source_title": "Needed the Blue Neck to Vendor It... With Lone Wolf + Pet",
   "source_url": "",
-  "subtitle": "Ask for free water, get handed max-rank Crystal Water—and immediately demand 'the higher-level one.'",
+  "subtitle": "A Hunter wins a Need roll just to vendor it—then the party inspects her 'No-Pet' Lone Wolf build.",
   "cuts": [
     {
       "cut_index": 1,
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "노움 도적",
-        "스카이본 마법사"
+        "드워프 사냥꾼",
+        "트롤 주술사"
       ],
-      "speaker": "노움 도적",
-      "dialogue": "Hey Mage, could you spare\nsome free food and water?",
+      "speaker": "드워프 사냥꾼",
+      "dialogue": "Nice, won the Need roll on this\nblue neck! Let's check stats!",
       "wordless": false,
-      "visual_prompt": "Low-angle cute 2.5-head chibi SD comic cut on a pure #FFFFFF background with minimal cobblestone ground touch. On the left, Gnome Rogue (bare unadorned blonde twin pigtails, zero hairpins, daggers sheathed at waist) clasps both empty hands pleadingly with sparkling cheeky eyes. On the right, Skyborne Mage stands with arms crossed and a smug generous smile, her blue crystal staff stowed on her back.",
+      "visual_prompt": "Low-angle shot in cute 2.5-head chibi SD style on a pure #FFFFFF background with a minimal stone floor patch and open pure white upper-right space. On the left, smug Dwarf Hunter (single blunderbuss rifle stowed on back) holds up a sparkling blue jeweled fantasy necklace examining it closely while her cute 2.5-head chibi SD round chubby brown baby bear wearing a green scarf peeks up excitedly beside her. On the right, Troll Shaman (single wooden totem staff stowed on back) watches suspiciously with crossed arms.",
       "tail_target": "left",
       "bubble_side": "left",
-      "item_tooltip": null
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "Necklace of the Ancient Guardian",
+        "wowhead_item_id": null,
+        "quality": "rare",
+        "slot_left": "Neck",
+        "slot_right": "",
+        "lines": [
+          "Binds when picked up",
+          "+7 Agility · +6 Stamina",
+          "Requires Level 34"
+        ],
+        "equip_effects": [
+          "Equip: Increases Attack Power by 10."
+        ],
+        "icon_name": "inv_jewelry_amulet_01",
+        "preferred_corner": "top_right",
+        "target_width": 284
+      }
     },
     {
       "cut_index": 2,
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "스카이본 마법사",
-        "노움 도적"
+        "드워프 사냥꾼",
+        "인간 흑마법사"
       ],
-      "speaker": "스카이본 마법사",
-      "dialogue": "Sure thing! Just conjured fresh\nCrystal Water—take a stack!",
+      "speaker": "드워프 사냥꾼",
+      "dialogue": "Meh, worse than my quest neck.\nGuess I'll just vendor it for gold!",
       "wordless": false,
-      "visual_prompt": "Over-the-shoulder side view in cute 2.5-head chibi SD style on a pure #FFFFFF background with minimal ground touch. On the left, Skyborne Mage (only one single blue crystal staff stowed diagonally on her back) proudly hands over a glowing blue corked glass flask of crystal water and a round conjured loaf of bread. On the right, Gnome Rogue (bare unadorned pigtails, daggers sheathed) reaches out lazily without even looking down.",
+      "visual_prompt": "Side-profile comedic shot in cute 2.5-head chibi SD style on a pure #FFFFFF background with minimal cobblestone ground touch. On the left, carefree Dwarf Hunter (single blunderbuss rifle stowed on back) casually hands the glowing blue necklace over a tiny wooden merchant stand to a cute 2.5-head chibi SD town vendor NPC for shiny round gold coins while her cute 2.5-head chibi SD round chubby brown baby bear wearing a green scarf tilts his head confused beside her. On the right, Human Warlock (dark-purple hooded robe, black twin pigtails with purple tips, small purple spellbook tucked under arm) and her cute 2.5-head chibi SD round squishy floating purple Voidwalker with a starry belly and gold bracers freeze in horrified shock.",
       "tail_target": "left",
       "bubble_side": "left",
-      "item_tooltip": {
-        "image_path": null,
-        "item_name": "Conjured Crystal Water",
-        "wowhead_item_id": null,
-        "quality": "common",
-        "slot_left": "Conjured Item",
-        "slot_right": "Max Rank",
-        "lines": [
-          "Requires Level 55",
-          "Restores 4,200 mana over 30 sec"
-        ],
-        "equip_effects": [
-          "Use: Must remain seated while drinking."
-        ],
-        "icon_name": "inv_drink_18",
-        "preferred_corner": "top_right",
-        "target_width": 280
-      }
+      "item_tooltip": null
     },
     {
       "cut_index": 3,
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "노움 도적",
-        "스카이본 마법사"
+        "트롤 주술사",
+        "인간 흑마법사"
       ],
-      "speaker": "노움 도적",
-      "dialogue": "Nah, not this stuff...\ngimme the higher-level one.",
+      "speaker": "트롤 주술사",
+      "dialogue": "WAIT—32 points in Marksmanship\nand you specced LONE WOLF?!",
       "wordless": false,
-      "visual_prompt": "Dutch-tilt diagonal close-up in cute 2.5-head chibi SD style on a pure #FFFFFF background. On the left, Gnome Rogue (bare unadorned pigtails, daggers sheathed) looks away with half-lidded deadpan eyes while carelessly pushing the glowing blue corked glass flask back with one hand without checking it. On the right, Skyborne Mage freezes stiffly with wide shocked star-pupil eyes, her staff stowed on her back.",
+      "visual_prompt": "Over-the-shoulder shot from behind Human Warlock (dark-purple hood in right foreground) and her cute 2.5-head chibi SD round squishy floating purple Voidwalker with a starry belly and gold bracers looking at Troll Shaman on the left, in cute 2.5-head chibi SD style on a pure #FFFFFF background. Troll Shaman (single wooden totem staff stowed on back) leans forward looking utterly horrified over a small glowing golden talent-tree constellation sphere hovering low near chest height (simple golden dots and thin connecting lines only, zero text or numbers), leaving open pure #FFFFFF space above her head.",
       "tail_target": "left",
       "bubble_side": "left",
-      "item_tooltip": null
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "Lone Wolf",
+        "wowhead_item_id": null,
+        "quality": "common",
+        "slot_left": "Hunter Talent",
+        "slot_right": "Marksmanship",
+        "lines": [
+          "Passive"
+        ],
+        "equip_effects": [
+          "Increases all damage by 20% while you have NO active pet."
+        ],
+        "icon_name": "spell_hunter_lonewolf",
+        "preferred_corner": "top_right",
+        "target_width": 290
+      }
     },
     {
       "cut_index": 4,
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "스카이본 마법사"
+        "드워프 사냥꾼"
       ],
       "speaker": null,
       "dialogue": null,
       "wordless": true,
-      "visual_prompt": "Extreme big bust-up close-up filling 80 percent of frame height of centered Skyborne Mage in cute 2.5-head chibi SD style on a pure #FFFFFF background. Her face flushes crimson in silent trembling fury with twitching wide star-pupil eyes, comic anger veins popping, and white steam puffing from her ears as she clutches the glowing blue corked glass flask with both hands, her staff stowed on her back.",
+      "visual_prompt": "Centered Dutch-tilt extreme big bust-up close-up filling 80 percent of frame height in cute 2.5-head chibi SD style on a pure #FFFFFF background. Dwarf Hunter's cute 2.5-head chibi SD round chubby brown baby bear wearing a green scarf looms in close foreground with huge teary betrayed pouting eyes and puffed cheeks, while right beside him clueless Dwarf Hunter (single blunderbuss rifle stowed on back) blinks serenely with tiny blank dot eyes as a little comic cracked heart floats between them (zero text or letters).",
       "tail_target": "center",
       "bubble_side": null,
       "item_tooltip": null
     },
     {
       "cut_index": 5,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "인간 흑마법사",
+        "드워프 사냥꾼"
+      ],
+      "speaker": "인간 흑마법사",
+      "dialogue": "You took the NO-PET talent and\nyou're STILL running with a bear?!",
+      "wordless": false,
+      "visual_prompt": "High-angle reaction shot in cute 2.5-head chibi SD style on a pure #FFFFFF background with minimal stone ground touch. On the left, exasperated Human Warlock (dark-purple hooded robe, black twin pigtails with purple tips, empty gesturing hands) and her cute 2.5-head chibi SD round squishy floating purple Voidwalker with a starry belly and gold bracers both point accusingly toward the right with wide stunned eyes. On the right, Dwarf Hunter (single blunderbuss rifle stowed on back) scratches her cheek awkwardly while her cute 2.5-head chibi SD round chubby brown baby bear in a green scarf crosses his stubby arms pouting furiously with his back turned to her.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 6,
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "스카이본 마법사",
-        "노움 도적"
+        "트롤 주술사",
+        "드워프 사냥꾼"
       ],
-      "speaker": "스카이본 마법사",
-      "dialogue": "THIS IS MAX-RANK CRYSTAL WATER!\nAccept this duel flag RIGHT NOW!",
+      "speaker": "트롤 주술사",
+      "dialogue": "Vendoring loot AND betraying your pet?\nBlocked—now you're truly a Lone Wolf!",
       "wordless": false,
-      "visual_prompt": "High-angle wide action finale in cute 2.5-head chibi SD style on a pure #FFFFFF background with minimal cobblestone ground touch. A cute chibi wooden fantasy duel flag with a plain blue pennant (zero symbols or text) slams into the ground at center. On the left, furious Skyborne Mage aims her glowing blue crystal staff forward with crackling arcane sparks; on the right, panicked Gnome Rogue (bare unadorned pigtails, daggers sheathed) dives backward into a puff of Vanish smoke.",
+      "visual_prompt": "High-angle wide back-view comic finale in cute 2.5-head chibi SD style on a pure #FFFFFF background with minimal cobblestone ground touch. On the left, fed-up Troll Shaman (single wooden totem staff stowed on back) marches briskly away waving a dismissive hand over her shoulder. On the right, Dwarf Hunter (single blunderbuss rifle stowed on back) stands stranded alone under a tiny gloomy storm puff while her pouting cute 2.5-head chibi SD round chubby brown baby bear in a green scarf waddles indignantly after Troll Shaman instead.",
       "tail_target": "left",
       "bubble_side": "left",
       "item_tooltip": null

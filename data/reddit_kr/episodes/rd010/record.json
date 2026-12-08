@@ -1,15 +1,16 @@
 {
   "episode_id": "rd010",
   "episode_number": 10,
-  "story_key": "forever_delay_the_raid",
+  "story_key": "forever_six_stacks_water",
   "subreddit": "",
-  "title": "소신발언) 레이드 연기했으면 좋겠습니다 (이유 있음)",
-  "subtitle": "비장하게 레이드 오픈 연기를 주장하더니 본인이 아직 만렙 못 찍었다는 성기사.",
-  "created_at": "2026-12-08T02:50:00Z",
+  "title": "법사에게 생수 6덩이(120병) 주문한 힐러",
+  "subtitle": "출발 전 물 필요한지 물었다가 6덩이 120병 도매 주문을 받은 법사의 충격.",
+  "created_at": "2026-12-04T15:00:00Z",
   "cut_count": 6,
   "cast_used": [
-    "언데드 성기사",
-    "오크 전사"
+    "스카이본 마법사",
+    "타우렌 드루이드",
+    "드워프 사냥꾼"
   ],
   "full_image_rel": "data/reddit_kr/episodes/rd010/episode_full.jpg",
   "thumb_image_rel": "data/reddit_kr/episodes/rd010/thumb.jpg",
@@ -18,5 +19,5 @@
     "data/reddit_kr/episodes/rd010/page_2.jpg",
     "data/reddit_kr/episodes/rd010/page_3.jpg"
   ],
-  "x_hook": "'진지하게 레이드 오픈 연기했으면 좋겠습니다.' '밸런스나 버그 문제?' '제가 아직 만렙을 못 찍었기 때문입니다.'"
+  "x_hook": "'물 필요한 분?' -> 힐러: '저 물 6덩이만요! 120병이면 든든할 듯' -> 법사: '내가 정수기냐?!'"
 }

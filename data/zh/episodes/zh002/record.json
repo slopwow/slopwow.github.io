@@ -1,15 +1,16 @@
 {
   "episode_id": "zh002",
   "episode_number": 2,
-  "story_key": "forever_fake_bear_tank",
+  "story_key": "forever_six_hours_brd",
   "subreddit": "",
-  "title": "假熊坦現形記（只有補師看得出來！）",
-  "subtitle": "為了秒排副本用貓德天賦硬排坦克，還自信滿滿說「每次都過得了」，補師藍水喝到見底。",
-  "created_at": "2026-12-08T00:00:00Z",
+  "title": "黑石深淵新手團一打六小時，補師直接厭世！",
+  "subtitle": "剛說副本超好玩的萌新補師，走進黑石深淵迷宮六小時後徹底崩潰。",
+  "created_at": "2026-12-04T07:00:00Z",
   "cut_count": 6,
   "cast_used": [
     "牛頭人德魯伊",
-    "夜精靈牧師"
+    "地精盜賊",
+    "人類術士"
   ],
   "full_image_rel": "data/zh/episodes/zh002/episode_full.jpg",
   "thumb_image_rel": "data/zh/episodes/zh002/thumb.jpg",
@@ -18,5 +19,5 @@
     "data/zh/episodes/zh002/page_2.jpg",
     "data/zh/episodes/zh002/page_3.jpg"
   ],
-  "x_hook": "貓德偷排坦克：「我一直都這樣坦啊，從沒人抱怨過！」滿地空藍水的補師：「因為整團只有補師發現你零坦克天賦！」"
+  "x_hook": "「副本好好玩！黑石深淵應該很快吧？」結果迷路兩小時加酒館全引，六小時打完直接人類厭惡！"
 }

@@ -1,15 +1,15 @@
 {
   "episode_id": "en022",
   "episode_number": 22,
-  "story_key": "forever_delay_the_raid",
+  "story_key": "forever_mage_water_rank",
   "subreddit": "",
-  "title": "Please Delay the Raid Launch (Serious Reason)",
-  "subtitle": "A solemn Paladin demands Blizzard delay the raid opening—for one brutally honest reason.",
-  "created_at": "2026-12-08T02:50:00Z",
-  "cut_count": 6,
+  "title": "How to Enrage Any Mage in 1 Second",
+  "subtitle": "Ask for free water, get handed max-rank Crystal Water—and immediately demand 'the higher-level one.'",
+  "created_at": "2026-12-08T03:00:00Z",
+  "cut_count": 5,
   "cast_used": [
-    "Undead Paladin",
-    "Orc Warrior"
+    "Gnome Rogue",
+    "Skyborne Mage"
   ],
   "full_image_rel": "data/en/episodes/en022/episode_full.jpg",
   "thumb_image_rel": "data/en/episodes/en022/thumb.jpg",
@@ -18,5 +18,5 @@
     "data/en/episodes/en022/page_2.png",
     "data/en/episodes/en022/page_3.png"
   ],
-  "x_hook": "'Everyone listen, we MUST delay the raid launch.' 'Balance issue? Bug?' 'No—I'm just not max level yet. Have fun.'"
+  "x_hook": "'Mage, got free water?' -> Hands over max-rank Conjured Crystal Water -> 'Nah, gimme the higher-level one.' -> Mage slams a duel flag down."
 }

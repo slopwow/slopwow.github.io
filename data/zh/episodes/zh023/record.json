@@ -1,0 +1,23 @@
+{
+  "episode_id": "zh023",
+  "episode_number": 23,
+  "story_key": "forever_lone_wolf_bear",
+  "subreddit": "",
+  "title": "需求藍裝拿去賣商店…還點了「獨行俠」卻帶著熊寶寶！",
+  "subtitle": "獵人按需求搶下藍項鍊直接賣 NPC，隊友一查天賦才發現更驚人的「無寵物增傷」。",
+  "created_at": "2026-12-08T03:10:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "矮人獵人",
+    "食人妖薩滿",
+    "人類術士"
+  ],
+  "full_image_rel": "data/zh/episodes/zh023/episode_full.jpg",
+  "thumb_image_rel": "data/zh/episodes/zh023/thumb.jpg",
+  "page_images_rel": [
+    "data/zh/episodes/zh023/page_1.jpg",
+    "data/zh/episodes/zh023/page_2.jpg",
+    "data/zh/episodes/zh023/page_3.jpg"
+  ],
+  "x_hook": "需求搶藍裝拿去賣商店 -> 隊友檢查天賦傻眼：點了無寵物增傷 20% 的「獨行俠」，身邊還跟著一隻小熊！"
+}

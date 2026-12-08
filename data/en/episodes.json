@@ -2,7 +2,7 @@
   {
     "episode_id": "en001",
     "episode_number": 1,
-    "story_key": "",
+    "story_key": "forever_free_summons_end",
     "subreddit": "",
     "title": "Free Summons End Today",
     "subtitle": "A Warlock burns four Soul Shards summoning the group and gets kicked right before pull.",
@@ -25,7 +25,7 @@
   {
     "episode_id": "en002",
     "episode_number": 2,
-    "story_key": "",
+    "story_key": "forever_six_hours_brd",
     "subreddit": "",
     "title": "Six Hours in Blackrock Depths",
     "subtitle": "A cheerful first-time healer loves dungeons until a full Blackrock Depths run breaks her.",
@@ -48,7 +48,7 @@
   {
     "episode_id": "en003",
     "episode_number": 3,
-    "story_key": "",
+    "story_key": "forever_two_mice_duskwood",
     "subreddit": "",
     "title": "Two Mice in Duskwood",
     "subtitle": "A Rogue ducks into a roadside tent to hide from Stitches and finds company already inside.",
@@ -70,7 +70,7 @@
   {
     "episode_id": "en004",
     "episode_number": 4,
-    "story_key": "",
+    "story_key": "forever_chest_steal_thanks",
     "subreddit": "",
     "title": "Thanks for Clearing the Mob",
     "subtitle": "A Druid fights a Gnoll guarding a quest chest only for a stealthed Rogue to stroll off with it.",
@@ -92,7 +92,7 @@
   {
     "episode_id": "en005",
     "episode_number": 5,
-    "story_key": "",
+    "story_key": "forever_wrong_bubble_bop",
     "subreddit": "",
     "title": "Wrong Bubble, Good Luck",
     "subtitle": "Under a sudden Horde ambush, a Paladin mixes up Blessing of Protection with Divine Shield.",
@@ -115,7 +115,7 @@
   {
     "episode_id": "en006",
     "episode_number": 6,
-    "story_key": "",
+    "story_key": "forever_infinite_bread_glitch",
     "subreddit": "",
     "title": "The Infinite Bread Glitch",
     "subtitle": "A brand-new Mage tries to fund her mount by auctioning free conjured food and water.",
@@ -137,7 +137,7 @@
   {
     "episode_id": "en007",
     "episode_number": 7,
-    "story_key": "",
+    "story_key": "forever_tank_tax_green_loot",
     "subreddit": "",
     "title": "Tank Tax on Green Loot",
     "subtitle": "A healer rolls Greed on a random green drop and learns about a brand-new dungeon rule.",
@@ -160,7 +160,7 @@
   {
     "episode_id": "en008",
     "episode_number": 8,
-    "story_key": "",
+    "story_key": "forever_lv30_mage_reality",
     "subreddit": "",
     "title": "Level 30 Mage Reality Check",
     "subtitle": "Two wild boars humble a cocky sprout Mage right before Frostbolt Rank 5 and her first dungeon.",
@@ -183,7 +183,7 @@
   {
     "episode_id": "en009",
     "episode_number": 9,
-    "story_key": "",
+    "story_key": "forever_paladin_needs_cloth",
     "subreddit": "",
     "title": "If I Can Equip It, I Roll Need",
     "subtitle": "A Protection Paladin rolls Need on melee, healing, and cloth gear in one Scarlet Monastery run.",
@@ -206,7 +206,7 @@
   {
     "episode_id": "en010",
     "episode_number": 10,
-    "story_key": "",
+    "story_key": "forever_six_stacks_water",
     "subreddit": "",
     "title": "Six Stacks of Mage Water",
     "subtitle": "A friendly Mage offers free dungeon water and gets hit with a wholesale order from the healer.",
@@ -229,7 +229,7 @@
   {
     "episode_id": "en011",
     "episode_number": 11,
-    "story_key": "",
+    "story_key": "forever_reset_damage_meter",
     "subreddit": "",
     "title": "Reset Your Damage Meter",
     "subtitle": "A boastful Warlock flames the Hunter's DPS until someone points out the unreset meter.",
@@ -252,7 +252,7 @@
   {
     "episode_id": "en012",
     "episode_number": 12,
-    "story_key": "",
+    "story_key": "forever_newbie_tank_pep_talk",
     "subreddit": "",
     "title": "Newbie Tank Pep Talk",
     "subtitle": "A veteran Warrior cheers up a nervous first-time tank and accidentally roasts every DPS nearby.",
@@ -364,28 +364,6 @@
   {
     "episode_id": "en017",
     "episode_number": 17,
-    "story_key": "forever_boat_hull_ride",
-    "subreddit": "",
-    "title": "Missed the Boat, Clung to the Hull",
-    "subtitle": "A Rogue jumps after a departing boat as a joke—and somehow rides first-class on the outside hull.",
-    "created_at": "2026-12-08T02:00:00Z",
-    "cut_count": 6,
-    "cast_used": [
-      "Gnome Rogue",
-      "Dwarf Hunter"
-    ],
-    "full_image_rel": "data/en/episodes/en017/episode_full.jpg",
-    "thumb_image_rel": "data/en/episodes/en017/thumb.jpg",
-    "page_images_rel": [
-      "data/en/episodes/en017/page_1.png",
-      "data/en/episodes/en017/page_2.png",
-      "data/en/episodes/en017/page_3.png"
-    ],
-    "x_hook": "Missed the harbor boat -> jumped in 'for the laughs' -> miraculously landed on a 1-pixel plank on the outside hull. 'First-class ocean view!'"
-  },
-  {
-    "episode_id": "en018",
-    "episode_number": 18,
     "story_key": "forever_mind_control_cliff",
     "subreddit": "",
     "title": "Quit Leveling to Mind-Control People Off Cliffs",
@@ -397,18 +375,18 @@
       "Orc Warrior",
       "Dwarf Hunter"
     ],
-    "full_image_rel": "data/en/episodes/en018/episode_full.jpg",
-    "thumb_image_rel": "data/en/episodes/en018/thumb.jpg",
+    "full_image_rel": "data/en/episodes/en017/episode_full.jpg",
+    "thumb_image_rel": "data/en/episodes/en017/thumb.jpg",
     "page_images_rel": [
-      "data/en/episodes/en018/page_1.png",
-      "data/en/episodes/en018/page_2.png",
-      "data/en/episodes/en018/page_3.png"
+      "data/en/episodes/en017/page_1.png",
+      "data/en/episodes/en017/page_2.png",
+      "data/en/episodes/en017/page_3.png"
     ],
     "x_hook": "Joined WoW after seeing Mind Control cliff clips -> clocks in 2 hours daily at Thousand Needles, Thandol Span, and the Booty Bay boat. 'I'll level next month!'"
   },
   {
-    "episode_id": "en019",
-    "episode_number": 19,
+    "episode_id": "en018",
+    "episode_number": 18,
     "story_key": "forever_veteran_hunter_pull",
     "subreddit": "",
     "title": "The 20-Year Veteran Who Multi-Shots 3 Packs",
@@ -420,18 +398,18 @@
       "Tauren Druid",
       "Dwarf Hunter"
     ],
-    "full_image_rel": "data/en/episodes/en019/episode_full.jpg",
-    "thumb_image_rel": "data/en/episodes/en019/thumb.jpg",
+    "full_image_rel": "data/en/episodes/en018/episode_full.jpg",
+    "thumb_image_rel": "data/en/episodes/en018/thumb.jpg",
     "page_images_rel": [
-      "data/en/episodes/en019/page_1.png",
-      "data/en/episodes/en019/page_2.png",
-      "data/en/episodes/en019/page_3.png"
+      "data/en/episodes/en018/page_1.png",
+      "data/en/episodes/en018/page_2.png",
+      "data/en/episodes/en018/page_3.png"
     ],
     "x_hook": "'I've played 20 years, watch!' -> Multi-Shots 3 dungeon packs onto the tank -> 'See? You'd never clear without me!'"
   },
   {
-    "episode_id": "en020",
-    "episode_number": 20,
+    "episode_id": "en019",
+    "episode_number": 19,
     "story_key": "forever_healer_strike",
     "subreddit": "",
     "title": "DPS, Keep Us 100%, Save Mana, Don't Roll Loot",
@@ -443,18 +421,18 @@
       "Orc Warrior",
       "Skyborne Mage"
     ],
-    "full_image_rel": "data/en/episodes/en020/episode_full.jpg",
-    "thumb_image_rel": "data/en/episodes/en020/thumb.jpg",
+    "full_image_rel": "data/en/episodes/en019/episode_full.jpg",
+    "thumb_image_rel": "data/en/episodes/en019/thumb.jpg",
     "page_images_rel": [
-      "data/en/episodes/en020/page_1.png",
-      "data/en/episodes/en020/page_2.png",
-      "data/en/episodes/en020/page_3.png"
+      "data/en/episodes/en019/page_1.png",
+      "data/en/episodes/en019/page_2.png",
+      "data/en/episodes/en019/page_3.png"
     ],
     "x_hook": "'Healer, Smite DPS, keep everyone 100%, manage mana, AND never roll spellpower!' Healer: 'Want me to tank and DPS solo too?' *sits down drinking*"
   },
   {
-    "episode_id": "en021",
-    "episode_number": 21,
+    "episode_id": "en020",
+    "episode_number": 20,
     "story_key": "forever_quit_at_59_ding_60",
     "subreddit": "",
     "title": "I'm Quitting WoW Today... (To Reborn at 60)",
@@ -466,18 +444,18 @@
       "Troll Shaman",
       "Tauren Druid"
     ],
-    "full_image_rel": "data/en/episodes/en021/episode_full.jpg",
-    "thumb_image_rel": "data/en/episodes/en021/thumb.jpg",
+    "full_image_rel": "data/en/episodes/en020/episode_full.jpg",
+    "thumb_image_rel": "data/en/episodes/en020/thumb.jpg",
     "page_images_rel": [
-      "data/en/episodes/en021/page_1.png",
-      "data/en/episodes/en021/page_2.png",
-      "data/en/episodes/en021/page_3.png"
+      "data/en/episodes/en020/page_1.png",
+      "data/en/episodes/en020/page_2.png",
+      "data/en/episodes/en020/page_3.png"
     ],
     "x_hook": "Warrior: 'I'm quitting this game today.' Friend in tears: 'You're almost 60!' Warrior: 'The weak Level 59 me quits today... and I'm REBORN as Max Level!'"
   },
   {
-    "episode_id": "en022",
-    "episode_number": 22,
+    "episode_id": "en021",
+    "episode_number": 21,
     "story_key": "forever_delay_the_raid",
     "subreddit": "",
     "title": "Please Delay the Raid Launch (Serious Reason)",
@@ -488,18 +466,18 @@
       "Undead Paladin",
       "Orc Warrior"
     ],
-    "full_image_rel": "data/en/episodes/en022/episode_full.jpg",
-    "thumb_image_rel": "data/en/episodes/en022/thumb.jpg",
+    "full_image_rel": "data/en/episodes/en021/episode_full.jpg",
+    "thumb_image_rel": "data/en/episodes/en021/thumb.jpg",
     "page_images_rel": [
-      "data/en/episodes/en022/page_1.png",
-      "data/en/episodes/en022/page_2.png",
-      "data/en/episodes/en022/page_3.png"
+      "data/en/episodes/en021/page_1.png",
+      "data/en/episodes/en021/page_2.png",
+      "data/en/episodes/en021/page_3.png"
     ],
     "x_hook": "'Everyone listen, we MUST delay the raid launch.' 'Balance issue? Bug?' 'No—I'm just not max level yet. Have fun.'"
   },
   {
-    "episode_id": "en023",
-    "episode_number": 23,
+    "episode_id": "en022",
+    "episode_number": 22,
     "story_key": "forever_mage_water_rank",
     "subreddit": "",
     "title": "How to Enrage Any Mage in 1 Second",
@@ -510,18 +488,18 @@
       "Gnome Rogue",
       "Skyborne Mage"
     ],
-    "full_image_rel": "data/en/episodes/en023/episode_full.jpg",
-    "thumb_image_rel": "data/en/episodes/en023/thumb.jpg",
+    "full_image_rel": "data/en/episodes/en022/episode_full.jpg",
+    "thumb_image_rel": "data/en/episodes/en022/thumb.jpg",
     "page_images_rel": [
-      "data/en/episodes/en023/page_1.png",
-      "data/en/episodes/en023/page_2.png",
-      "data/en/episodes/en023/page_3.png"
+      "data/en/episodes/en022/page_1.png",
+      "data/en/episodes/en022/page_2.png",
+      "data/en/episodes/en022/page_3.png"
     ],
     "x_hook": "'Mage, got free water?' -> Hands over max-rank Conjured Crystal Water -> 'Nah, gimme the higher-level one.' -> Mage slams a duel flag down."
   },
   {
-    "episode_id": "en024",
-    "episode_number": 24,
+    "episode_id": "en023",
+    "episode_number": 23,
     "story_key": "forever_lone_wolf_bear",
     "subreddit": "",
     "title": "Needed the Blue Neck to Vendor It... With Lone Wolf + Pet",
@@ -533,18 +511,18 @@
       "Troll Shaman",
       "Human Warlock"
     ],
-    "full_image_rel": "data/en/episodes/en024/episode_full.jpg",
-    "thumb_image_rel": "data/en/episodes/en024/thumb.jpg",
+    "full_image_rel": "data/en/episodes/en023/episode_full.jpg",
+    "thumb_image_rel": "data/en/episodes/en023/thumb.jpg",
     "page_images_rel": [
-      "data/en/episodes/en024/page_1.png",
-      "data/en/episodes/en024/page_2.png",
-      "data/en/episodes/en024/page_3.png"
+      "data/en/episodes/en023/page_1.png",
+      "data/en/episodes/en023/page_2.png",
+      "data/en/episodes/en023/page_3.png"
     ],
     "x_hook": "Hunter wins Need roll -> vendors the blue neck -> party inspects her talents -> she specced 'Lone Wolf' (+20% dmg WITHOUT a pet) while dragging a bear cub around!"
   },
   {
-    "episode_id": "en025",
-    "episode_number": 25,
+    "episode_id": "en024",
+    "episode_number": 24,
     "story_key": "forever_boat_dance_battle",
     "subreddit": "",
     "title": "First-Time Player's Boat Dance Battle With the Horde",
@@ -556,18 +534,18 @@
       "Gnome Rogue",
       "Orc Warrior"
     ],
-    "full_image_rel": "data/en/episodes/en025/episode_full.jpg",
-    "thumb_image_rel": "data/en/episodes/en025/thumb.jpg",
+    "full_image_rel": "data/en/episodes/en024/episode_full.jpg",
+    "thumb_image_rel": "data/en/episodes/en024/thumb.jpg",
     "page_images_rel": [
-      "data/en/episodes/en025/page_1.png",
-      "data/en/episodes/en025/page_2.png",
-      "data/en/episodes/en025/page_3.png"
+      "data/en/episodes/en024/page_1.png",
+      "data/en/episodes/en024/page_2.png",
+      "data/en/episodes/en024/page_3.png"
     ],
     "x_hook": "Newbie mistakes first Horde player for a raid boss -> meets them on the Booty Bay boat -> no shared language, so they break into a full /dance battle!"
   },
   {
-    "episode_id": "en026",
-    "episode_number": 26,
+    "episode_id": "en025",
+    "episode_number": 25,
     "story_key": "forever_full_demo_warlock",
     "subreddit": "",
     "title": "0 Affliction, 0 Destruction, 44 Demonology",
@@ -578,18 +556,18 @@
       "Orc Warrior",
       "Human Warlock"
     ],
-    "full_image_rel": "data/en/episodes/en026/episode_full.jpg",
-    "thumb_image_rel": "data/en/episodes/en026/thumb.jpg",
+    "full_image_rel": "data/en/episodes/en025/episode_full.jpg",
+    "thumb_image_rel": "data/en/episodes/en025/thumb.jpg",
     "page_images_rel": [
-      "data/en/episodes/en026/page_1.png",
-      "data/en/episodes/en026/page_2.png",
-      "data/en/episodes/en026/page_3.png"
+      "data/en/episodes/en025/page_1.png",
+      "data/en/episodes/en025/page_2.png",
+      "data/en/episodes/en025/page_3.png"
     ],
     "x_hook": "'Are you Affliction or Destruction?' Warlock: 'Neither—0/44/0, I clicked EVERY Demonology box from top to bottom.' Warrior: 'I respect the pure chad energy.'"
   },
   {
-    "episode_id": "en027",
-    "episode_number": 27,
+    "episode_id": "en026",
+    "episode_number": 26,
     "story_key": "forever_hunter_ignores_los",
     "subreddit": "",
     "title": "Rookie Tank's LoS Pull vs. One Oblivious Hunter",
@@ -601,12 +579,12 @@
       "Night Elf Priest",
       "Dwarf Hunter"
     ],
-    "full_image_rel": "data/en/episodes/en027/episode_full.jpg",
-    "thumb_image_rel": "data/en/episodes/en027/thumb.jpg",
+    "full_image_rel": "data/en/episodes/en026/episode_full.jpg",
+    "thumb_image_rel": "data/en/episodes/en026/thumb.jpg",
     "page_images_rel": [
-      "data/en/episodes/en027/page_1.png",
-      "data/en/episodes/en027/page_2.png",
-      "data/en/episodes/en027/page_3.png"
+      "data/en/episodes/en026/page_1.png",
+      "data/en/episodes/en026/page_2.png",
+      "data/en/episodes/en026/page_3.png"
     ],
     "x_hook": "Rookie tank: 'Hide behind the wall for LoS!' Hunter in the open: 'Oh I'm in range! Bear, go!' -> 'Huh? Me and the caster are having a great 1v1, why u mad?'"
   }

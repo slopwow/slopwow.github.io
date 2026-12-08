@@ -1,0 +1,23 @@
+{
+  "episode_id": "fr023",
+  "episode_number": 23,
+  "story_key": "forever_lone_wolf_bear",
+  "subreddit": "",
+  "title": "Besoin pour revendre… et Loup solitaire AVEC familier",
+  "subtitle": "Une Chasseuse vend au marchand le collier bleu gagné au Besoin, puis révèle son talent Loup solitaire.",
+  "created_at": "2026-12-08T03:10:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Chasseresse naine",
+    "Chamane trolle",
+    "Démoniste humaine"
+  ],
+  "full_image_rel": "data/fr/episodes/fr023/episode_full.jpg",
+  "thumb_image_rel": "data/fr/episodes/fr023/thumb.jpg",
+  "page_images_rel": [
+    "data/fr/episodes/fr023/page_1.jpg",
+    "data/fr/episodes/fr023/page_2.jpg",
+    "data/fr/episodes/fr023/page_3.jpg"
+  ],
+  "x_hook": "Fait Besoin sur un collier bleu -> le vend au marchand -> le groupe inspecte ses talents -> Loup solitaire (+20% sans familier) avec son ourson juste à côté !"
+}

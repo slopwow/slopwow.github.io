@@ -1,16 +1,16 @@
 {
   "episode_id": "en019",
   "episode_number": 19,
-  "story_key": "forever_veteran_hunter_pull",
+  "story_key": "forever_healer_strike",
   "subreddit": "",
-  "title": "The 20-Year Veteran Who Multi-Shots 3 Packs",
-  "subtitle": "A '20-year veteran' Hunter sprints ahead of the tank, Multi-Shots 3 rooms, and expects applause.",
-  "created_at": "2026-12-08T02:20:00Z",
+  "title": "DPS, Keep Us 100%, Save Mana, Don't Roll Loot",
+  "subtitle": "A party piles impossible demands on their healer—until she calmly goes on a drinking strike.",
+  "created_at": "2026-12-08T02:30:00Z",
   "cut_count": 6,
   "cast_used": [
+    "Night Elf Priest",
     "Orc Warrior",
-    "Tauren Druid",
-    "Dwarf Hunter"
+    "Skyborne Mage"
   ],
   "full_image_rel": "data/en/episodes/en019/episode_full.jpg",
   "thumb_image_rel": "data/en/episodes/en019/thumb.jpg",
@@ -19,5 +19,5 @@
     "data/en/episodes/en019/page_2.png",
     "data/en/episodes/en019/page_3.png"
   ],
-  "x_hook": "'I've played 20 years, watch!' -> Multi-Shots 3 dungeon packs onto the tank -> 'See? You'd never clear without me!'"
+  "x_hook": "'Healer, Smite DPS, keep everyone 100%, manage mana, AND never roll spellpower!' Healer: 'Want me to tank and DPS solo too?' *sits down drinking*"
 }

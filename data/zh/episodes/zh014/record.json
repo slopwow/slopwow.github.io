@@ -1,15 +1,15 @@
 {
   "episode_id": "zh014",
   "episode_number": 14,
-  "story_key": "forever_full_demo_warlock",
+  "story_key": "forever_fake_bear_tank",
   "subreddit": "",
-  "title": "痛苦 0、毀滅 0、惡魔 44！純度 100% 真硬漢術士",
-  "subtitle": "開打前問術士走痛苦還是毀滅，結果對方亮出一張從頭點滿到尾的 0/44/0 天賦樹。",
-  "created_at": "2026-12-08T03:30:00Z",
+  "title": "假熊坦現形記（只有補師看得出來！）",
+  "subtitle": "為了秒排副本用貓德天賦硬排坦克，還自信滿滿說「每次都過得了」，補師藍水喝到見底。",
+  "created_at": "2026-12-08T00:00:00Z",
   "cut_count": 6,
   "cast_used": [
-    "獸人戰士",
-    "人類術士"
+    "牛頭人德魯伊",
+    "夜精靈牧師"
   ],
   "full_image_rel": "data/zh/episodes/zh014/episode_full.jpg",
   "thumb_image_rel": "data/zh/episodes/zh014/thumb.jpg",
@@ -18,5 +18,5 @@
     "data/zh/episodes/zh014/page_2.jpg",
     "data/zh/episodes/zh014/page_3.jpg"
   ],
-  "x_hook": "「術士妳是痛苦還是毀滅？」術士：「都不是！痛苦 0 毀滅 0，惡魔學識 44 點全滿！」戰士：「這純度我服了。」"
+  "x_hook": "貓德偷排坦克：「我一直都這樣坦啊，從沒人抱怨過！」滿地空藍水的補師：「因為整團只有補師發現你零坦克天賦！」"
 }

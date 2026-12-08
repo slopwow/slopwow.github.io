@@ -2,7 +2,7 @@
   {
     "episode_id": "en001",
     "episode_number": 1,
-    "story_key": "",
+    "story_key": "forever_free_summons_end",
     "subreddit": "",
     "title": "Free Summons End Today",
     "subtitle": "A Warlock burns four Soul Shards summoning the group and gets kicked right before pull.",
@@ -44,7 +44,7 @@
   {
     "episode_id": "en002",
     "episode_number": 2,
-    "story_key": "",
+    "story_key": "forever_six_hours_brd",
     "subreddit": "",
     "title": "Six Hours in Blackrock Depths",
     "subtitle": "A cheerful first-time healer loves dungeons until a full Blackrock Depths run breaks her.",
@@ -86,7 +86,7 @@
   {
     "episode_id": "en003",
     "episode_number": 3,
-    "story_key": "",
+    "story_key": "forever_two_mice_duskwood",
     "subreddit": "",
     "title": "Two Mice in Duskwood",
     "subtitle": "A Rogue ducks into a roadside tent to hide from Stitches and finds company already inside.",
@@ -122,7 +122,7 @@
   {
     "episode_id": "en004",
     "episode_number": 4,
-    "story_key": "",
+    "story_key": "forever_chest_steal_thanks",
     "subreddit": "",
     "title": "Thanks for Clearing the Mob",
     "subtitle": "A Druid fights a Gnoll guarding a quest chest only for a stealthed Rogue to stroll off with it.",
@@ -158,7 +158,7 @@
   {
     "episode_id": "en005",
     "episode_number": 5,
-    "story_key": "",
+    "story_key": "forever_wrong_bubble_bop",
     "subreddit": "",
     "title": "Wrong Bubble, Good Luck",
     "subtitle": "Under a sudden Horde ambush, a Paladin mixes up Blessing of Protection with Divine Shield.",
@@ -200,7 +200,7 @@
   {
     "episode_id": "en006",
     "episode_number": 6,
-    "story_key": "",
+    "story_key": "forever_infinite_bread_glitch",
     "subreddit": "",
     "title": "The Infinite Bread Glitch",
     "subtitle": "A brand-new Mage tries to fund her mount by auctioning free conjured food and water.",
@@ -236,7 +236,7 @@
   {
     "episode_id": "en007",
     "episode_number": 7,
-    "story_key": "",
+    "story_key": "forever_tank_tax_green_loot",
     "subreddit": "",
     "title": "Tank Tax on Green Loot",
     "subtitle": "A healer rolls Greed on a random green drop and learns about a brand-new dungeon rule.",
@@ -278,7 +278,7 @@
   {
     "episode_id": "en008",
     "episode_number": 8,
-    "story_key": "",
+    "story_key": "forever_lv30_mage_reality",
     "subreddit": "",
     "title": "Level 30 Mage Reality Check",
     "subtitle": "Two wild boars humble a cocky sprout Mage right before Frostbolt Rank 5 and her first dungeon.",
@@ -320,7 +320,7 @@
   {
     "episode_id": "en009",
     "episode_number": 9,
-    "story_key": "",
+    "story_key": "forever_paladin_needs_cloth",
     "subreddit": "",
     "title": "If I Can Equip It, I Roll Need",
     "subtitle": "A Protection Paladin rolls Need on melee, healing, and cloth gear in one Scarlet Monastery run.",
@@ -362,7 +362,7 @@
   {
     "episode_id": "en010",
     "episode_number": 10,
-    "story_key": "",
+    "story_key": "forever_six_stacks_water",
     "subreddit": "",
     "title": "Six Stacks of Mage Water",
     "subtitle": "A friendly Mage offers free dungeon water and gets hit with a wholesale order from the healer.",
@@ -404,7 +404,7 @@
   {
     "episode_id": "en011",
     "episode_number": 11,
-    "story_key": "",
+    "story_key": "forever_reset_damage_meter",
     "subreddit": "",
     "title": "Reset Your Damage Meter",
     "subtitle": "A boastful Warlock flames the Hunter's DPS until someone points out the unreset meter.",
@@ -446,7 +446,7 @@
   {
     "episode_id": "en012",
     "episode_number": 12,
-    "story_key": "",
+    "story_key": "forever_newbie_tank_pep_talk",
     "subreddit": "",
     "title": "Newbie Tank Pep Talk",
     "subtitle": "A veteran Warrior cheers up a nervous first-time tank and accidentally roasts every DPS nearby.",
@@ -638,42 +638,6 @@
   {
     "episode_id": "en017",
     "episode_number": 17,
-    "story_key": "forever_boat_hull_ride",
-    "subreddit": "",
-    "title": "Missed the Boat, Clung to the Hull",
-    "subtitle": "A Rogue jumps after a departing boat as a joke—and somehow rides first-class on the outside hull.",
-    "created_at": "2026-12-08T02:00:00Z",
-    "date_short": "2026-12-08",
-    "cut_count": 6,
-    "cast_used": [
-      "Gnome Rogue",
-      "Dwarf Hunter"
-    ],
-    "cast_chips": [
-      {
-        "id": "gnome_rogue",
-        "name": "Gnome Rogue",
-        "color": "#FFC107"
-      },
-      {
-        "id": "dwarf_hunter",
-        "name": "Dwarf Hunter",
-        "color": "#2E7D32"
-      }
-    ],
-    "full_image": "assets/episodes/en017/episode_full.jpg?v=8fc0238c",
-    "thumb_image": "assets/episodes/en017/thumb.jpg?v=3cd00fc6",
-    "page_images": [
-      "assets/episodes/en017/page_1.png?v=47afd58b",
-      "assets/episodes/en017/page_2.png?v=b465ad80",
-      "assets/episodes/en017/page_3.png?v=70fbd1ab"
-    ],
-    "x_hook": "Missed the harbor boat -> jumped in 'for the laughs' -> miraculously landed on a 1-pixel plank on the outside hull. 'First-class ocean view!'",
-    "canonical_url": "https://slopwow.github.io/en/episodes/en017.html"
-  },
-  {
-    "episode_id": "en018",
-    "episode_number": 18,
     "story_key": "forever_mind_control_cliff",
     "subreddit": "",
     "title": "Quit Leveling to Mind-Control People Off Cliffs",
@@ -703,19 +667,19 @@
         "color": "#2E7D32"
       }
     ],
-    "full_image": "assets/episodes/en018/episode_full.jpg?v=ab7e0d8a",
-    "thumb_image": "assets/episodes/en018/thumb.jpg?v=f818f508",
+    "full_image": "assets/episodes/en017/episode_full.jpg?v=012b7c7b",
+    "thumb_image": "assets/episodes/en017/thumb.jpg?v=f55438c5",
     "page_images": [
-      "assets/episodes/en018/page_1.png?v=2e8f7691",
-      "assets/episodes/en018/page_2.png?v=4cd547f2",
-      "assets/episodes/en018/page_3.png?v=07997eee"
+      "assets/episodes/en017/page_1.png?v=2e8f7691",
+      "assets/episodes/en017/page_2.png?v=4cd547f2",
+      "assets/episodes/en017/page_3.png?v=07997eee"
     ],
     "x_hook": "Joined WoW after seeing Mind Control cliff clips -> clocks in 2 hours daily at Thousand Needles, Thandol Span, and the Booty Bay boat. 'I'll level next month!'",
-    "canonical_url": "https://slopwow.github.io/en/episodes/en018.html"
+    "canonical_url": "https://slopwow.github.io/en/episodes/en017.html"
   },
   {
-    "episode_id": "en019",
-    "episode_number": 19,
+    "episode_id": "en018",
+    "episode_number": 18,
     "story_key": "forever_veteran_hunter_pull",
     "subreddit": "",
     "title": "The 20-Year Veteran Who Multi-Shots 3 Packs",
@@ -745,19 +709,19 @@
         "color": "#2E7D32"
       }
     ],
-    "full_image": "assets/episodes/en019/episode_full.jpg?v=a21f5cc0",
-    "thumb_image": "assets/episodes/en019/thumb.jpg?v=005910b0",
+    "full_image": "assets/episodes/en018/episode_full.jpg?v=5349ade3",
+    "thumb_image": "assets/episodes/en018/thumb.jpg?v=5f91a5e5",
     "page_images": [
-      "assets/episodes/en019/page_1.png?v=c1930301",
-      "assets/episodes/en019/page_2.png?v=c501654a",
-      "assets/episodes/en019/page_3.png?v=89590787"
+      "assets/episodes/en018/page_1.png?v=c1930301",
+      "assets/episodes/en018/page_2.png?v=c501654a",
+      "assets/episodes/en018/page_3.png?v=89590787"
     ],
     "x_hook": "'I've played 20 years, watch!' -> Multi-Shots 3 dungeon packs onto the tank -> 'See? You'd never clear without me!'",
-    "canonical_url": "https://slopwow.github.io/en/episodes/en019.html"
+    "canonical_url": "https://slopwow.github.io/en/episodes/en018.html"
   },
   {
-    "episode_id": "en020",
-    "episode_number": 20,
+    "episode_id": "en019",
+    "episode_number": 19,
     "story_key": "forever_healer_strike",
     "subreddit": "",
     "title": "DPS, Keep Us 100%, Save Mana, Don't Roll Loot",
@@ -787,19 +751,19 @@
         "color": "#29B6F6"
       }
     ],
-    "full_image": "assets/episodes/en020/episode_full.jpg?v=086c1ece",
-    "thumb_image": "assets/episodes/en020/thumb.jpg?v=768c58e2",
+    "full_image": "assets/episodes/en019/episode_full.jpg?v=94883a45",
+    "thumb_image": "assets/episodes/en019/thumb.jpg?v=171cf15f",
     "page_images": [
-      "assets/episodes/en020/page_1.png?v=35fea50f",
-      "assets/episodes/en020/page_2.png?v=ebf59ece",
-      "assets/episodes/en020/page_3.png?v=06a4c282"
+      "assets/episodes/en019/page_1.png?v=35fea50f",
+      "assets/episodes/en019/page_2.png?v=ebf59ece",
+      "assets/episodes/en019/page_3.png?v=06a4c282"
     ],
     "x_hook": "'Healer, Smite DPS, keep everyone 100%, manage mana, AND never roll spellpower!' Healer: 'Want me to tank and DPS solo too?' *sits down drinking*",
-    "canonical_url": "https://slopwow.github.io/en/episodes/en020.html"
+    "canonical_url": "https://slopwow.github.io/en/episodes/en019.html"
   },
   {
-    "episode_id": "en021",
-    "episode_number": 21,
+    "episode_id": "en020",
+    "episode_number": 20,
     "story_key": "forever_quit_at_59_ding_60",
     "subreddit": "",
     "title": "I'm Quitting WoW Today... (To Reborn at 60)",
@@ -829,19 +793,19 @@
         "color": "#8D6E63"
       }
     ],
-    "full_image": "assets/episodes/en021/episode_full.jpg?v=20a907ee",
-    "thumb_image": "assets/episodes/en021/thumb.jpg?v=046273cc",
+    "full_image": "assets/episodes/en020/episode_full.jpg?v=7760185f",
+    "thumb_image": "assets/episodes/en020/thumb.jpg?v=15dc11bb",
     "page_images": [
-      "assets/episodes/en021/page_1.png?v=84506a9b",
-      "assets/episodes/en021/page_2.png?v=9dc70365",
-      "assets/episodes/en021/page_3.png?v=f01f8757"
+      "assets/episodes/en020/page_1.png?v=84506a9b",
+      "assets/episodes/en020/page_2.png?v=9dc70365",
+      "assets/episodes/en020/page_3.png?v=f01f8757"
     ],
     "x_hook": "Warrior: 'I'm quitting this game today.' Friend in tears: 'You're almost 60!' Warrior: 'The weak Level 59 me quits today... and I'm REBORN as Max Level!'",
-    "canonical_url": "https://slopwow.github.io/en/episodes/en021.html"
+    "canonical_url": "https://slopwow.github.io/en/episodes/en020.html"
   },
   {
-    "episode_id": "en022",
-    "episode_number": 22,
+    "episode_id": "en021",
+    "episode_number": 21,
     "story_key": "forever_delay_the_raid",
     "subreddit": "",
     "title": "Please Delay the Raid Launch (Serious Reason)",
@@ -865,19 +829,19 @@
         "color": "#4CAF50"
       }
     ],
-    "full_image": "assets/episodes/en022/episode_full.jpg?v=df4b0893",
-    "thumb_image": "assets/episodes/en022/thumb.jpg?v=d41e8f57",
+    "full_image": "assets/episodes/en021/episode_full.jpg?v=7e508aeb",
+    "thumb_image": "assets/episodes/en021/thumb.jpg?v=f4334c6c",
     "page_images": [
-      "assets/episodes/en022/page_1.png?v=c6e8dad1",
-      "assets/episodes/en022/page_2.png?v=7de3f6fb",
-      "assets/episodes/en022/page_3.png?v=cbf5f487"
+      "assets/episodes/en021/page_1.png?v=c6e8dad1",
+      "assets/episodes/en021/page_2.png?v=7de3f6fb",
+      "assets/episodes/en021/page_3.png?v=cbf5f487"
     ],
     "x_hook": "'Everyone listen, we MUST delay the raid launch.' 'Balance issue? Bug?' 'No—I'm just not max level yet. Have fun.'",
-    "canonical_url": "https://slopwow.github.io/en/episodes/en022.html"
+    "canonical_url": "https://slopwow.github.io/en/episodes/en021.html"
   },
   {
-    "episode_id": "en023",
-    "episode_number": 23,
+    "episode_id": "en022",
+    "episode_number": 22,
     "story_key": "forever_mage_water_rank",
     "subreddit": "",
     "title": "How to Enrage Any Mage in 1 Second",
@@ -901,19 +865,19 @@
         "color": "#29B6F6"
       }
     ],
-    "full_image": "assets/episodes/en023/episode_full.jpg?v=d2d71389",
-    "thumb_image": "assets/episodes/en023/thumb.jpg?v=95d664a1",
+    "full_image": "assets/episodes/en022/episode_full.jpg?v=c4936139",
+    "thumb_image": "assets/episodes/en022/thumb.jpg?v=49af03c5",
     "page_images": [
-      "assets/episodes/en023/page_1.png?v=6545326c",
-      "assets/episodes/en023/page_2.png?v=86c3122e",
-      "assets/episodes/en023/page_3.png?v=c7de473f"
+      "assets/episodes/en022/page_1.png?v=6545326c",
+      "assets/episodes/en022/page_2.png?v=86c3122e",
+      "assets/episodes/en022/page_3.png?v=c7de473f"
     ],
     "x_hook": "'Mage, got free water?' -> Hands over max-rank Conjured Crystal Water -> 'Nah, gimme the higher-level one.' -> Mage slams a duel flag down.",
-    "canonical_url": "https://slopwow.github.io/en/episodes/en023.html"
+    "canonical_url": "https://slopwow.github.io/en/episodes/en022.html"
   },
   {
-    "episode_id": "en024",
-    "episode_number": 24,
+    "episode_id": "en023",
+    "episode_number": 23,
     "story_key": "forever_lone_wolf_bear",
     "subreddit": "",
     "title": "Needed the Blue Neck to Vendor It... With Lone Wolf + Pet",
@@ -943,19 +907,19 @@
         "color": "#6A1B9A"
       }
     ],
-    "full_image": "assets/episodes/en024/episode_full.jpg?v=b16b0752",
-    "thumb_image": "assets/episodes/en024/thumb.jpg?v=a41a5e1c",
+    "full_image": "assets/episodes/en023/episode_full.jpg?v=c1560d9d",
+    "thumb_image": "assets/episodes/en023/thumb.jpg?v=91c5b325",
     "page_images": [
-      "assets/episodes/en024/page_1.png?v=988bcee3",
-      "assets/episodes/en024/page_2.png?v=59f9723c",
-      "assets/episodes/en024/page_3.png?v=81960e0c"
+      "assets/episodes/en023/page_1.png?v=988bcee3",
+      "assets/episodes/en023/page_2.png?v=59f9723c",
+      "assets/episodes/en023/page_3.png?v=81960e0c"
     ],
     "x_hook": "Hunter wins Need roll -> vendors the blue neck -> party inspects her talents -> she specced 'Lone Wolf' (+20% dmg WITHOUT a pet) while dragging a bear cub around!",
-    "canonical_url": "https://slopwow.github.io/en/episodes/en024.html"
+    "canonical_url": "https://slopwow.github.io/en/episodes/en023.html"
   },
   {
-    "episode_id": "en025",
-    "episode_number": 25,
+    "episode_id": "en024",
+    "episode_number": 24,
     "story_key": "forever_boat_dance_battle",
     "subreddit": "",
     "title": "First-Time Player's Boat Dance Battle With the Horde",
@@ -985,19 +949,19 @@
         "color": "#4CAF50"
       }
     ],
-    "full_image": "assets/episodes/en025/episode_full.jpg?v=17cef8b5",
-    "thumb_image": "assets/episodes/en025/thumb.jpg?v=e77cbd98",
+    "full_image": "assets/episodes/en024/episode_full.jpg?v=683cdeb3",
+    "thumb_image": "assets/episodes/en024/thumb.jpg?v=ea8565b3",
     "page_images": [
-      "assets/episodes/en025/page_1.png?v=8a5c4925",
-      "assets/episodes/en025/page_2.png?v=320387bd",
-      "assets/episodes/en025/page_3.png?v=dc68d455"
+      "assets/episodes/en024/page_1.png?v=8a5c4925",
+      "assets/episodes/en024/page_2.png?v=320387bd",
+      "assets/episodes/en024/page_3.png?v=dc68d455"
     ],
     "x_hook": "Newbie mistakes first Horde player for a raid boss -> meets them on the Booty Bay boat -> no shared language, so they break into a full /dance battle!",
-    "canonical_url": "https://slopwow.github.io/en/episodes/en025.html"
+    "canonical_url": "https://slopwow.github.io/en/episodes/en024.html"
   },
   {
-    "episode_id": "en026",
-    "episode_number": 26,
+    "episode_id": "en025",
+    "episode_number": 25,
     "story_key": "forever_full_demo_warlock",
     "subreddit": "",
     "title": "0 Affliction, 0 Destruction, 44 Demonology",
@@ -1021,19 +985,19 @@
         "color": "#6A1B9A"
       }
     ],
-    "full_image": "assets/episodes/en026/episode_full.jpg?v=7aa850e5",
-    "thumb_image": "assets/episodes/en026/thumb.jpg?v=c4e41002",
+    "full_image": "assets/episodes/en025/episode_full.jpg?v=25aaf2f2",
+    "thumb_image": "assets/episodes/en025/thumb.jpg?v=573378ee",
     "page_images": [
-      "assets/episodes/en026/page_1.png?v=2b811895",
-      "assets/episodes/en026/page_2.png?v=e50d84bb",
-      "assets/episodes/en026/page_3.png?v=2a2c428d"
+      "assets/episodes/en025/page_1.png?v=2b811895",
+      "assets/episodes/en025/page_2.png?v=e50d84bb",
+      "assets/episodes/en025/page_3.png?v=2a2c428d"
     ],
     "x_hook": "'Are you Affliction or Destruction?' Warlock: 'Neither—0/44/0, I clicked EVERY Demonology box from top to bottom.' Warrior: 'I respect the pure chad energy.'",
-    "canonical_url": "https://slopwow.github.io/en/episodes/en026.html"
+    "canonical_url": "https://slopwow.github.io/en/episodes/en025.html"
   },
   {
-    "episode_id": "en027",
-    "episode_number": 27,
+    "episode_id": "en026",
+    "episode_number": 26,
     "story_key": "forever_hunter_ignores_los",
     "subreddit": "",
     "title": "Rookie Tank's LoS Pull vs. One Oblivious Hunter",
@@ -1063,14 +1027,14 @@
         "color": "#2E7D32"
       }
     ],
-    "full_image": "assets/episodes/en027/episode_full.jpg?v=b1c438e7",
-    "thumb_image": "assets/episodes/en027/thumb.jpg?v=b01c6dd0",
+    "full_image": "assets/episodes/en026/episode_full.jpg?v=e0780371",
+    "thumb_image": "assets/episodes/en026/thumb.jpg?v=65a5c52b",
     "page_images": [
-      "assets/episodes/en027/page_1.png?v=6368fd6a",
-      "assets/episodes/en027/page_2.png?v=4724ac24",
-      "assets/episodes/en027/page_3.png?v=33c8ca0e"
+      "assets/episodes/en026/page_1.png?v=6368fd6a",
+      "assets/episodes/en026/page_2.png?v=4724ac24",
+      "assets/episodes/en026/page_3.png?v=33c8ca0e"
     ],
     "x_hook": "Rookie tank: 'Hide behind the wall for LoS!' Hunter in the open: 'Oh I'm in range! Bear, go!' -> 'Huh? Me and the caster are having a great 1v1, why u mad?'",
-    "canonical_url": "https://slopwow.github.io/en/episodes/en027.html"
+    "canonical_url": "https://slopwow.github.io/en/episodes/en026.html"
   }
 ]

@@ -1,16 +1,16 @@
 {
   "episode_id": "de012",
   "episode_number": 12,
-  "story_key": "forever_lone_wolf_bear",
+  "story_key": "forever_newbie_tank_pep_talk",
   "subreddit": "",
-  "title": "Bedarf gewürfelt, verkauft – und Einsamer Wolf MIT Pet",
-  "subtitle": "Erst verkauft die Jägerin die blaue Kette beim Händler – dann prüft die Gruppe ihre Talente.",
-  "created_at": "2026-12-08T03:10:00Z",
+  "title": "Mut-Rede für Anfänger-Tanks",
+  "subtitle": "Eine erfahrene Kriegerin macht einer nervösen Tank-Anfängerin Mut – und röstet nebenbei alle DDs.",
+  "created_at": "2026-12-04T17:00:00Z",
   "cut_count": 6,
   "cast_used": [
-    "Zwergen-Jägerin",
-    "Troll-Schamanin",
-    "Menschen-Hexenmeisterin"
+    "Untote Paladina",
+    "Ork-Kriegerin",
+    "Zwergen-Jägerin"
   ],
   "full_image_rel": "data/de/episodes/de012/episode_full.jpg",
   "thumb_image_rel": "data/de/episodes/de012/thumb.jpg",
@@ -19,5 +19,5 @@
     "data/de/episodes/de012/page_2.jpg",
     "data/de/episodes/de012/page_3.jpg"
   ],
-  "x_hook": "Würfelt Bedarf auf blaue Kette -> verkauft sie beim Händler -> Gruppe prüft Talente -> 'Einsamer Wolf' (+20% ohne Pet) geskillt, aber läuft mit Bär rum!"
+  "x_hook": "Tank-Veteranin ermutigt einen Neuling: 'Hab keine Angst vorm Tanken! Die ganzen Feiglinge spielen eh DD.' Jägerin daneben: 'Hey!!'"
 }

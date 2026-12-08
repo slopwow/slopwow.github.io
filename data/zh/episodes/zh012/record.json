@@ -1,16 +1,16 @@
 {
   "episode_id": "zh012",
   "episode_number": 12,
-  "story_key": "forever_lone_wolf_bear",
+  "story_key": "forever_newbie_tank_pep_talk",
   "subreddit": "",
-  "title": "需求藍裝拿去賣商店…還點了「獨行俠」卻帶著熊寶寶！",
-  "subtitle": "獵人按需求搶下藍項鍊直接賣 NPC，隊友一查天賦才發現更驚人的「無寵物增傷」。",
-  "created_at": "2026-12-08T03:10:00Z",
+  "title": "新手坦克信心喊話！順便把旁邊的輸出全掃射了一輪",
+  "subtitle": "老手戰士熱情鼓勵第一次當坦克的萌新，最後一句卻讓旁邊的輸出中槍倒地。",
+  "created_at": "2026-12-04T17:00:00Z",
   "cut_count": 6,
   "cast_used": [
-    "矮人獵人",
-    "食人妖薩滿",
-    "人類術士"
+    "不死族聖騎士",
+    "獸人戰士",
+    "矮人獵人"
   ],
   "full_image_rel": "data/zh/episodes/zh012/episode_full.jpg",
   "thumb_image_rel": "data/zh/episodes/zh012/thumb.jpg",
@@ -19,5 +19,5 @@
     "data/zh/episodes/zh012/page_2.jpg",
     "data/zh/episodes/zh012/page_3.jpg"
   ],
-  "x_hook": "需求搶藍裝拿去賣商店 -> 隊友檢查天賦傻眼：點了無寵物增傷 20% 的「獨行俠」，身邊還跟著一隻小熊！"
+  "x_hook": "老手坦鼓勵萌新：「別怕當坦克！反正膽小鬼全都跑去玩輸出了。」旁邊路過的獵人：「欸幹嘛突然掃射我們？！」"
 }

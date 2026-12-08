@@ -1,15 +1,15 @@
 {
   "episode_id": "rd004",
   "episode_number": 4,
-  "story_key": "forever_hunter_weapon",
+  "story_key": "forever_chest_steal_thanks",
   "subreddit": "",
-  "title": "모든 무기는 냥꾼 무기다 (+22 치증 지팡이 입찰 썰)",
-  "subtitle": "진짜 냥꾼 업글만 입찰한다던 사냥꾼이 치증 +22 힐러 지팡이에 99 주사위를 굴렸다.",
-  "created_at": "2026-12-07T11:00:00Z",
+  "title": "몹 정리 고마워! 눈앞에서 퀘템 상자 낼름 도적",
+  "subtitle": "땀 뻘뻘 흘리며 몹을 정리했더니 눈앞에서 퀘스트 상자만 집어먹고 튄 얌체 도적.",
+  "created_at": "2026-12-04T09:00:00Z",
   "cut_count": 6,
   "cast_used": [
-    "드워프 사냥꾼",
-    "나이트엘프 사제"
+    "타우렌 드루이드",
+    "노움 도적"
   ],
   "full_image_rel": "data/reddit_kr/episodes/rd004/episode_full.jpg",
   "thumb_image_rel": "data/reddit_kr/episodes/rd004/thumb.jpg",
@@ -18,5 +18,5 @@
     "data/reddit_kr/episodes/rd004/page_2.jpg",
     "data/reddit_kr/episodes/rd004/page_3.jpg"
   ],
-  "x_hook": "보스 전 냥꾼: '걱정 마세요, 전 진짜 냥꾼 템만 입찰해요!' -> +22 치증 힐러 지팡이 드랍 -> 주사위 99 입찰: '야수 치료 종결템이거든요!'"
+  "x_hook": "퀘템 상자 지키던 몹 정리하는 사이 도적이 낼름 집어먹고 '몹 정리 고마워! 수고해ㅋㅋ!' 하고 전력 질주!"
 }

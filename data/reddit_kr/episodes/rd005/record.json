@@ -1,15 +1,16 @@
 {
   "episode_id": "rd005",
   "episode_number": 5,
-  "story_key": "forever_boat_hull_ride",
+  "story_key": "forever_wrong_bubble_bop",
   "subreddit": "",
-  "title": "여기 걸쳐지는구나 (배 옆구리 1등석 무임승차)",
-  "subtitle": "배 놓친 도적이 웃기려고 바다로 뛰었다가 배 옆구리에 걸쳐져 1등석 무임승차한 썰.",
-  "created_at": "2026-12-08T02:00:00Z",
+  "title": "보축 달라니까 본인 무적 켜고 튄 성기사",
+  "subtitle": "그림자송곳니 성채 앞 기습 상황에서 보호의 축복 대신 본인 천상의 보호막을 켜고 도망친 성기사.",
+  "created_at": "2026-12-04T10:00:00Z",
   "cut_count": 6,
   "cast_used": [
-    "노움 도적",
-    "드워프 사냥꾼"
+    "스카이본 마법사",
+    "언데드 성기사",
+    "오크 전사"
   ],
   "full_image_rel": "data/reddit_kr/episodes/rd005/episode_full.jpg",
   "thumb_image_rel": "data/reddit_kr/episodes/rd005/thumb.jpg",
@@ -18,5 +19,5 @@
     "data/reddit_kr/episodes/rd005/page_2.jpg",
     "data/reddit_kr/episodes/rd005/page_3.jpg"
   ],
-  "x_hook": "배 놓쳐서 웃기려고 뛰어내렸더니 배 옆구리 1픽셀 턱에 착지: '여기 1등석인데? 바람도 딱 좋네~'"
+  "x_hook": "'만렙 호드 기습! 보호의 축복 빨리!' -> 성기사 당황해서 본인 천상의 보호막 켜고 혼자 줄행랑!"
 }

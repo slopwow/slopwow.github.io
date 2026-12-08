@@ -1,15 +1,15 @@
 {
   "episode_id": "es004",
   "episode_number": 4,
-  "story_key": "forever_hunter_weapon",
+  "story_key": "forever_chest_steal_thanks",
   "subreddit": "",
-  "title": "¡Toda arma es arma de Cazador!",
-  "subtitle": "Una Cazadora jura tirar Necesidad solo a sus mejoras reales… hasta que cae el bastón +22 Sanación.",
-  "created_at": "2026-12-07T11:00:00Z",
+  "title": "¡Gracias por limpiar el bicho!",
+  "subtitle": "Una Druida pelea con un Gnoll por un cofre de misión y una Pícara se lo lleva en sus narices.",
+  "created_at": "2026-12-04T09:00:00Z",
   "cut_count": 6,
   "cast_used": [
-    "Cazadora enana",
-    "Sacerdotisa elfa de la noche"
+    "Druida tauren",
+    "Pícara gnoma"
   ],
   "full_image_rel": "data/es/episodes/es004/episode_full.jpg",
   "thumb_image_rel": "data/es/episodes/es004/thumb.jpg",
@@ -18,5 +18,5 @@
     "data/es/episodes/es004/page_2.jpg",
     "data/es/episodes/es004/page_3.jpg"
   ],
-  "x_hook": "Cazadora antes del jefe: 'Solo tiro Necesidad a mejoras reales.' *Cae bastón +22 Sanación* Tira 99 Necesidad: '¡Es BiS para Aliviar mascota!'"
+  "x_hook": "Sudando contra el Gnoll del cofre de misión -> llega una Pícara, lo abre, saluda '¡Gracias!' y sale corriendo con Sprint."
 }

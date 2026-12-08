@@ -1,24 +1,24 @@
 {
   "episode_number": 2,
-  "source_post_no": "fr135960",
-  "source_title": "假熊坦現形記（只有補師看得出來！）",
-  "source_url": "https://eu.forums.blizzard.com/fr/wow/t/les-fakes-drood-tank-on-vous-voit/135960",
-  "subtitle": "為了秒排副本用貓德天賦硬排坦克，還自信滿滿說「每次都過得了」，補師藍水喝到見底。",
+  "source_post_no": "ep084",
+  "source_title": "黑石深淵新手團一打六小時，補師直接厭世！",
+  "source_url": "",
+  "subtitle": "剛說副本超好玩的萌新補師，走進黑石深淵迷宮六小時後徹底崩潰。",
   "cuts": [
     {
       "cut_index": 1,
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "tauren_druid",
-        "nightelf_priest"
+        "타우렌 드루이드",
+        "노움 도적"
       ],
-      "speaker": "tauren_druid",
-      "dialogue": "放心啦補師！我一直都這樣坦，\n每次都穩穩過關！",
+      "speaker": "타우렌 드루이드",
+      "dialogue": "副本真的太好玩啦！\n黑石深淵初見應該很快就能通吧？",
       "wordless": false,
-      "visual_prompt": "Cheerful dungeon start shot on compact stone floor patches well inside generous pure #FFFFFF margins. On the left, overly confident Tauren Druid (brown fluffy tauren plush hood with curved horns and nose ring, leaf shoulder mantle, oak nature staff strapped on her back) puffs out her chest flexing both stubby arms proudly with bright sparkles and a beaming grin. On the right, gentle Night Elf Priest (lavender wavy half-up hair, golden cross staff on back, no halo/wings) smiles warmly clapping her hands in trusting relief.",
+      "visual_prompt": "Low-angle full-body head-to-boots (66 percent frame height) bright naive dungeon-entrance shot well inside generous pure #FFFFFF margins on ALL 4 edges (ONLY tiny self-contained stone floor ovals under boots; NEVER full-width ground strips, walls, doorways, or edge-touching rocks) in delicate thin-ink 2-to-2.5 head Korean anime SD chibi style on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, cheerful innocent newbie Tauren Druid (fair peach skin, brown plush cow hood with ivory horns and gold plush hood nose ring, zero human nose ring, brown bangs and sparkling warm brown eyes, leafy-green shoulder mantle, suede tunic, herb pouch and boots, ZERO cow tail, ONE simple single-shaft leafy wooden staff stowed neatly on her back, clean empty hands clenched eagerly) bounces happily surrounded by sunny sparkles. On the right, overconfident Gnome Rogue (fair peach skin, round human ears, bare unadorned blonde twin pigtails with pink and blue tips, 0 hairpins, green forehead goggles, bright blue eyes, BLACK chin mask, dark rogue cloak, poison-vial belt, EXACTLY TWO green daggers sheathed at waist, clean empty hands) gives a cheeky swaggering thumbs-up.",
       "tail_target": "left",
-      "bubble_side": null,
+      "bubble_side": "left",
       "item_tooltip": null
     },
     {
@@ -26,30 +26,30 @@
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "nightelf_priest",
-        "tauren_druid"
+        "노움 도적",
+        "인간 흑마법사"
       ],
-      "speaker": "nightelf_priest",
-      "dialogue": "等等——妳的血條怎麼\n挨一下就瞬間蒸發了？！",
+      "speaker": "노움 도적",
+      "dialogue": "欸…我們在同條走廊繞兩小時了？\n鑰匙房到底在哪裡來著？",
       "wordless": false,
-      "visual_prompt": "Chaotic comedic dungeon pull placed left-to-center on compact stone ovals inside generous pure #FFFFFF margins, leaving the entire top-right corner completely open pure #FFFFFF for the tooltip card. On the left, frantic panicked Night Elf Priest sweats huge anime drops chugging a corked blue glass mana flask in one hand while casting blazing golden emergency healing sparkles with the other hand. In the center, flimsy Tauren Druid crouches playfully swatting with cute kitty-paw hands while getting bonked with dizzy comic stars by a tiny grumpy 2.5-head SD chibi dungeon skeleton mob.",
+      "visual_prompt": "Side-profile full-body head-to-boots (64 percent frame height) lost-in-labyrinth shot placed left-to-center well inside generous pure #FFFFFF margins on ALL 4 edges leaving open pure #FFFFFF top-right corner for tooltip (ONLY tiny self-contained stone floor ovals under boots; NEVER full-width ground strips, walls, doorways, or edge-touching rocks) in delicate thin-ink 2-to-2.5 head Korean anime SD chibi style on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, sweating Gnome Rogue (fair peach skin, round human ears, bare unadorned blonde twin pigtails with pink and blue tips, 0 hairpins, green forehead goggles, puzzled blue eyes, BLACK chin mask, dark rogue cloak, poison-vial belt, EXACTLY TWO green daggers sheathed at waist) holds an upside-down crumpled blank cream parchment map (completely blank with strictly zero text, zero letters, zero digits) scratching her cheek nervously. In the center-right, confused Human Warlock (fair peach skin, round human ears, dark-purple Warlock hood UP, TWO twin black pigtails with purple tips, bright violet eyes, dark-purple gothic hooded robe dress and black boots, holding one small glowing violet soul shard crystal) looks sideways in bewilderment while EXACTLY ONE squishy floating purple Voidwalker companion (starry belly, cute glowing eyes, twin gold bracers on both arms, ZERO red imp) floats beside her scratching its round head.",
       "tail_target": "left",
-      "bubble_side": null,
+      "bubble_side": "left",
       "item_tooltip": {
         "image_path": null,
-        "item_name": "「假熊坦」天賦配置",
+        "item_name": "黑石深淵",
         "wowhead_item_id": null,
         "quality": "rare",
-        "slot_left": "排隊職責：坦克",
-        "slot_right": "實質：純貓輸出",
+        "slot_left": "5 人副本",
+        "slot_right": "52–60 級",
         "lines": [
-          "坦克減傷天賦：0 / 31",
-          "承受傷害：+240%"
+          "黑石山地下超大型矮人城市",
+          "18 隻首領 · 超級迷宮結構"
         ],
         "equip_effects": [
-          "被動：只有拚命刷血的補師會發現。"
+          "警告：初見全通團進場，走出門口已經天黑。"
         ],
-        "icon_name": "ability_druid_catform",
+        "icon_name": "inv_misc_key_08",
         "preferred_corner": "top_right",
         "target_width": 288
       }
@@ -59,15 +59,15 @@
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "tauren_druid",
-        "nightelf_priest"
+        "인간 흑마법사",
+        "타우렌 드루이드"
       ],
-      "speaker": "tauren_druid",
-      "dialogue": "看吧零滅團！從來沒有人\n嫌棄過我的坦克技術！",
+      "speaker": "인간 흑마법사",
+      "dialogue": "完蛋！我不小心引到整間酒館了！\n補師快救我啊！！",
       "wordless": false,
-      "visual_prompt": "High-contrast post-fight comedy shot on compact stone floor patches inside pure #FFFFFF margins. On the left, proud Tauren Druid stands tall with hands on her hips beaming smugly surrounded by victory sparkles. On the right, utterly exhausted Night Elf Priest sits slumped flat on the stone floor surrounded by 6 empty tilted corked glass mana flasks, messy frizzy hair, dizzy hollow eyes, and a tiny pale chibi ghost puff drifting out of her head.",
+      "visual_prompt": "High-angle dynamic action full-body head-to-boots (66 percent frame height) tavern-aggro disaster shot well inside generous pure #FFFFFF margins on ALL 4 edges (ONLY tiny self-contained stone floor ovals under boots; NEVER full-width ground strips, walls, doorways, or edge-touching rocks) in delicate thin-ink 2-to-2.5 head Korean anime SD chibi style on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, panicked Human Warlock (fair peach skin, round human ears, dark-purple Warlock hood UP, TWO twin black pigtails with purple tips, terrified bright violet eyes, dark-purple gothic hooded robe dress and black boots, clean empty hands flailing wildly) sprints frantically across her stone oval with EXACTLY ONE squishy floating purple Voidwalker companion (starry belly, cute panicked eyes, twin gold bracers on both arms, ZERO red imp) zooming nervously behind her as two miniature cute 2.5-head chibi SD grumpy dark-iron tavern guard figurines wave tiny wooden mugs in pursuit. On the right, exhausted Tauren Druid (fair peach skin, brown plush cow hood with ivory horns and gold plush hood nose ring, brown bangs, dark tired eye-bags, leafy-green shoulder mantle, suede tunic, herb pouch and boots, ZERO cow tail) grips her ONE simple single-shaft leafy wooden staff with shaking hands and giant panic sweat drops.",
       "tail_target": "left",
-      "bubble_side": null,
+      "bubble_side": "left",
       "item_tooltip": null
     },
     {
@@ -75,13 +75,13 @@
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "nightelf_priest"
+        "타우렌 드루이드"
       ],
       "speaker": null,
       "dialogue": null,
       "wordless": true,
-      "visual_prompt": "SINGLE SOLO CHARACTER extreme big bust-up close-up filling 80 percent of frame height centered on pure #FFFFFF margins. Night Elf Priest (lavender hair, golden moon circlet, pointed elf ears, purple cape collar, no halo/wings) holds up an empty cracked blue glass mana flask in front of her chest with completely hollow lifeless eyes, a frozen twitching polite smile, one cold sweatdrop, and compact vertical dark gloom lines tightly framing only her head.",
-      "tail_target": "left",
+      "visual_prompt": "SINGLE SOLO CHARACTER — NEVER a turnaround sheet or multiple copies; centered Dutch-tilt full-body head-to-boots (70 percent frame height) soul-shattered 6-hour-wipe freeze-frame well inside generous pure #FFFFFF margins on ALL 4 edges (ONLY one tiny self-contained stone oval under boots; NEVER full-width ground strips, walls, or edge-touching props) in delicate thin-ink 2-to-2.5 head Korean anime SD chibi style on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. Completely hollowed-out Tauren Druid (fair peach skin, brown plush cow hood with ivory horns and gold plush hood nose ring, zero human nose ring, brown bangs, heavy dark exhaustion shadows over wide blank lifeless white eyes, leafy-green shoulder mantle, suede tunic, herb pouch and boots, ZERO cow tail) stands hunched and trembling holding her ONE simple single-shaft leafy wooden staff drooping limply downward with a faint quivering frown; keep all dark dramatic gloom lines strictly compact around her head well inside pure #FFFFFF margins.",
+      "tail_target": "center",
       "bubble_side": null,
       "item_tooltip": null
     },
@@ -90,15 +90,15 @@
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "nightelf_priest",
-        "tauren_druid"
+        "노움 도적",
+        "타우렌 드루이드"
       ],
-      "speaker": "nightelf_priest",
-      "dialogue": "因為整團只有補師發現\n妳根本零坦克天賦。",
+      "speaker": "노움 도적",
+      "dialogue": "太棒了！剛好六小時通關！\n原班人馬再刷一場對吧？",
       "wordless": false,
-      "visual_prompt": "Side-profile tense deadpan interrogation shot on compact stone floor patches inside generous pure #FFFFFF margins. On the left, terrifyingly calm Night Elf Priest leans forward holding out a blank cream talent-inspection parchment scroll with flat unblinking lavender eyes and tiny dark shadow aura wisps around her shoulders. On the right, caught-red-handed Tauren Druid shrinks back smiling sheepishly with wide nervous eyes and a big sweatdrop.",
+      "visual_prompt": "Three-quarter comedic contrast full-body head-to-boots (66 percent frame height) oblivious-teammate celebration shot well inside generous pure #FFFFFF margins on ALL 4 edges (ONLY tiny self-contained stone floor ovals under boots; NEVER full-width ground strips, walls, doorways, or edge-touching rocks) in delicate thin-ink 2-to-2.5 head Korean anime SD chibi style on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, bafflingly energetic Gnome Rogue (fair peach skin, round human ears, bare unadorned blonde twin pigtails with pink and blue tips, 0 hairpins, green forehead goggles, sparkling blue eyes, BLACK chin mask, dark rogue cloak, poison-vial belt, EXACTLY TWO green daggers sheathed at waist, clean empty hands) leaps cheerfully throwing up a bright peace sign right beside a tiny leftover white vanish smoke puff. On the right, petrified zombie-eyed Tauren Druid (fair peach skin, brown plush cow hood with ivory horns and gold plush hood nose ring, brown bangs, dark eye-bags, leafy-green shoulder mantle, suede tunic, herb pouch and boots, ZERO cow tail, ONE simple single-shaft leafy wooden staff stowed neatly on her back, clean empty hands hanging limp) stands frozen in stunned silence as a tiny translucent wispy spirit puff floats comically out of her open mouth.",
       "tail_target": "left",
-      "bubble_side": null,
+      "bubble_side": "left",
       "item_tooltip": null
     },
     {
@@ -106,15 +106,15 @@
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "nightelf_priest",
-        "tauren_druid"
+        "타우렌 드루이드",
+        "인간 흑마법사"
       ],
-      "speaker": "nightelf_priest",
-      "dialogue": "好啊妳去開王！我倒要看看\n「每次都穩過」有多穩！",
+      "speaker": "타우렌 드루이드",
+      "dialogue": "我收回副本好玩那句話…\n我已經開始厭惡人類了。",
       "wordless": false,
-      "visual_prompt": "Wide comedic finale shot on tiny stone floor patches inside generous pure #FFFFFF margins. On the left, utterly serene Night Elf Priest sits comfortably on a small wooden dungeon crate sipping calmly from a warm wooden mug with peaceful closed eyes (completely refusing to heal). On the right, panicked Tauren Druid sprints wildly in circles waving a tiny white surrender flag while chased by a tiny grumpy 2.5-head SD chibi dungeon boss.",
+      "visual_prompt": "Back-view full-body head-to-boots (66 percent frame height) hearthstone walk-off finale well inside generous pure #FFFFFF margins on ALL 4 edges (ONLY tiny self-contained stone floor ovals under boots; NEVER full-width ground strips, walls, doorways, or edge-touching rocks) in delicate thin-ink 2-to-2.5 head Korean anime SD chibi style on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, completely broken Tauren Druid seen three-quarters from behind (fair peach skin, brown plush cow hood with ivory horns and gold plush hood nose ring, brown bangs, leafy-green shoulder mantle, suede tunic, herb pouch and boots, ZERO cow tail, ONE simple single-shaft leafy wooden staff stowed neatly on her back) trudges away clutching a smooth oval hearthstone with a glowing cyan spiral rune in one hand, glancing coldly back over her shoulder with haunted dark-ringed eyes. On the right, guilty apologetic Human Warlock (fair peach skin, round human ears, dark-purple Warlock hood UP, TWO twin black pigtails with purple tips, shy violet eyes, dark-purple gothic hooded robe dress and black boots, clean empty hands pressed together apologetically) and EXACTLY ONE squishy floating purple Voidwalker companion (starry belly, cute sheepish eyes, twin gold bracers on both arms, ZERO red imp) shrink back awkwardly with giant nervous sweat drops.",
       "tail_target": "left",
-      "bubble_side": null,
+      "bubble_side": "left",
       "item_tooltip": null
     }
   ]

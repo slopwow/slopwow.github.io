@@ -1,16 +1,16 @@
 {
   "episode_id": "zh009",
   "episode_number": 9,
-  "story_key": "forever_quit_at_59_ding_60",
+  "story_key": "forever_paladin_needs_cloth",
   "subreddit": "",
-  "title": "悲壯宣告今天退坑…結果是 60 級滿等轉生釣魚！",
-  "subtitle": "表情沉重說今天起退坑的戰士，把隊友騙到快哭出來才喊出「滿等重生」！",
-  "created_at": "2026-12-08T02:40:00Z",
+  "title": "能穿就全按需求！布甲職業最該避開的坦克聖騎",
+  "subtitle": "血色大教堂通關，防騎連近戰槌、治療槌加布甲法傷裝全部按需求通吃。",
+  "created_at": "2026-12-04T14:00:00Z",
   "cut_count": 6,
   "cast_used": [
-    "獸人戰士",
-    "食人妖薩滿",
-    "牛頭人德魯伊"
+    "夜精靈牧師",
+    "不死族聖騎士",
+    "天裔法師"
   ],
   "full_image_rel": "data/zh/episodes/zh009/episode_full.jpg",
   "thumb_image_rel": "data/zh/episodes/zh009/thumb.jpg",
@@ -19,5 +19,5 @@
     "data/zh/episodes/zh009/page_2.jpg",
     "data/zh/episodes/zh009/page_3.jpg"
   ],
-  "x_hook": "戰士沉重宣言：「我今天起退坑。」隊友急挽留：「都快 60 級了！」戰士：「過去軟弱的 59 級退坑，現在以滿等重生！」"
+  "x_hook": "坦聖騎把近戰槌、治療槌、法傷布甲全都按需求：「聖騎士什麼甲都能穿，能裝就按需求啊！」"
 }

@@ -1,15 +1,15 @@
 {
   "episode_id": "es003",
   "episode_number": 3,
-  "story_key": "forever_pvp_ganker_karma",
+  "story_key": "forever_two_mice_duskwood",
   "subreddit": "",
-  "title": "10 niveles por encima… ¡y aún así pierde!",
-  "subtitle": "Una Pícara engreída embosca a una Maga celeste 10 niveles menor y acaba humillada en un 1v1 justo.",
-  "created_at": "2026-12-08T01:00:00Z",
+  "title": "Dos ratoncitos en Bosque del Ocaso",
+  "subtitle": "Una Pícara se esconde de Puntos en una tienda y descubre que ya tenía inquilina.",
+  "created_at": "2026-12-04T08:00:00Z",
   "cut_count": 6,
   "cast_used": [
     "Pícara gnoma",
-    "Maga celeste"
+    "Cazadora enana"
   ],
   "full_image_rel": "data/es/episodes/es003/episode_full.jpg",
   "thumb_image_rel": "data/es/episodes/es003/thumb.jpg",
@@ -18,5 +18,5 @@
     "data/es/episodes/es003/page_2.jpg",
     "data/es/episodes/es003/page_3.jpg"
   ],
-  "x_hook": "Ganker con 10 niveles de ventaja ataca a una Maga con vida llena, acaba en oveja y huye gritando: '¡La próxima espero a que estés al 10% de vida!'"
+  "x_hook": "Te metes en una tienda de Bosque del Ocaso para esconderte de Puntos -> y ya hay una Cazadora agachada dentro."
 }

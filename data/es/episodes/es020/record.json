@@ -1,0 +1,23 @@
+{
+  "episode_id": "es020",
+  "episode_number": 20,
+  "story_key": "forever_quit_at_59_ding_60",
+  "subreddit": "",
+  "title": "Hoy dejo el juego... (para renacer a nivel 60)",
+  "subtitle": "Una Guerrera anuncia muy seria que deja el juego, solo para trolear con su subida a nivel 60.",
+  "created_at": "2026-12-08T02:40:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Guerrera orca",
+    "Chamana trol",
+    "Druida tauren"
+  ],
+  "full_image_rel": "data/es/episodes/es020/episode_full.jpg",
+  "thumb_image_rel": "data/es/episodes/es020/thumb.jpg",
+  "page_images_rel": [
+    "data/es/episodes/es020/page_1.jpg",
+    "data/es/episodes/es020/page_2.jpg",
+    "data/es/episodes/es020/page_3.jpg"
+  ],
+  "x_hook": "Guerrera: 'Hoy dejo este juego.' Amiga: '¡Si casi eres 60!' Guerrera: 'Mi yo débil de nivel 59 lo deja... ¡y renazco a NIVEL MÁXIMO!'"
+}

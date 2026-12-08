@@ -1,15 +1,16 @@
 {
   "episode_id": "es002",
   "episode_number": 2,
-  "story_key": "forever_fake_bear_tank",
+  "story_key": "forever_six_hours_brd",
   "subreddit": "",
-  "title": "¡Druida tanque falso (solo el healer lo nota)!",
-  "subtitle": "Una druida en rama gato se apunta de tanque jurando que «siempre funciona» mientras el healer suda sangre.",
-  "created_at": "2026-12-08T00:00:00Z",
+  "title": "Seis horas en Profundidades de Roca Negra",
+  "subtitle": "Una sanadora novata ama las mazmorras… hasta que un recorrido completo por BRD la destroza.",
+  "created_at": "2026-12-04T07:00:00Z",
   "cut_count": 6,
   "cast_used": [
     "Druida tauren",
-    "Sacerdotisa elfa de la noche"
+    "Pícara gnoma",
+    "Bruja humana"
   ],
   "full_image_rel": "data/es/episodes/es002/episode_full.jpg",
   "thumb_image_rel": "data/es/episodes/es002/thumb.jpg",
@@ -18,5 +19,5 @@
     "data/es/episodes/es002/page_2.jpg",
     "data/es/episodes/es002/page_3.jpg"
   ],
-  "x_hook": "Druida gato apuntándose de tanque: '¡Nunca nadie se ha quejado!' Healer rodeada de frascos vacíos: '¡Porque SOLO el healer nota tus 0 talentos de tanque!'"
+  "x_hook": "'¡Las mazmorras son divertidísimas! Roca Negra será rapidita, ¿no?' Famosas últimas palabras antes de 6 horas de laberinto."
 }

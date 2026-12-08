@@ -1,24 +1,24 @@
 {
   "episode_number": 5,
-  "source_post_no": "ep018",
-  "source_title": "여기 걸쳐지는구나 (배 옆구리 1등석 무임승차)",
+  "source_post_no": "ep041",
+  "source_title": "보축 달라니까 본인 무적 켜고 튄 성기사",
   "source_url": "",
-  "subtitle": "배 놓친 도적이 웃기려고 바다로 뛰었다가 배 옆구리에 걸쳐져 1등석 무임승차한 썰.",
+  "subtitle": "그림자송곳니 성채 앞 기습 상황에서 보호의 축복 대신 본인 천상의 보호막을 켜고 도망친 성기사.",
   "cuts": [
     {
       "cut_index": 1,
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "gnome_rogue",
-        "dwarf_hunter"
+        "스카이본 마법사",
+        "언데드 성기사"
       ],
-      "speaker": "gnome_rogue",
-      "dialogue": "아, 배 또 놓쳤네!\n웃기려고 그냥 뛴다!",
+      "speaker": "스카이본 마법사",
+      "dialogue": "그송성채 깔끔하게 깼네!\n입구 나와서 한숨 돌리자",
       "wordless": false,
-      "visual_prompt": "Dynamic harbor comedy leap on a tiny wooden pier edge well inside generous pure #FFFFFF margins. On the left, mischievous Gnome Rogue (green goggles, bare blonde-pink-blue twin pigtails, dark charcoal cloak, compact green daggers at waist) launches herself dramatically mid-air off the wooden dock toward the right with a cheeky winking grin and cartoon leap wind lines. Behind her on the dock, smooth-chinned beardless Dwarf Hunter (green fur-trimmed hood, ginger braided pigtails, blunderbuss on back) and her green-scarf Baby Bear stare in alarmed shock leaning forward.",
-      "tail_target": "right",
-      "bubble_side": "right",
+      "visual_prompt": "High-angle establishing shot outside a medieval stone keep archway in cute 2.5-head chibi SD style on a pure #FFFFFF background with a minimal cobblestone ground patch. On the left, cheerful Skyborne Mage (sky-blue high side-ponytail, tilted blue wizard hat with smiling cloud-wing badge, cloud capelet, single blue crystal staff stowed on back) stretches both empty arms happily after clearing the dungeon. On the right, relaxed Undead Paladin (round white skull cap, silver bob, white-gold cape, compact one-handed mace and sturdy gold kite shield stowed neatly on back) nods tiredly beside her.",
+      "tail_target": "left",
+      "bubble_side": "left",
       "item_tooltip": null
     },
     {
@@ -26,60 +26,61 @@
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "dwarf_hunter",
-        "gnome_rogue"
+        "스카이본 마법사",
+        "오크 전사"
       ],
-      "speaker": "dwarf_hunter",
-      "dialogue": "와… 진짜 배\n옆구리에 걸쳐졌네?!",
+      "speaker": "스카이본 마법사",
+      "dialogue": "으악!! 만렙 호드 기습이다!\n기사님 보호의 축복 빨리!!",
       "wordless": false,
-      "visual_prompt": "Wide comedic maritime shot placed left-to-center inside generous pure #FFFFFF margins, leaving the entire top-right corner completely open pure #FFFFFF for the tooltip card. On a small wooden pier corner on the left, smooth-chinned beardless Dwarf Hunter and her green-scarf Baby Bear point out over tiny pastel-blue water ripples with jaw-dropped shock eyes. In the center, a compact cute wooden fantasy sailing boat hull floats on a tiny blue ripple patch—and Gnome Rogue is miraculously perched perched right on a tiny narrow wooden plank sticking out of the outside hull wall, posing proudly with sparkles!",
+      "visual_prompt": "Low-angle ambush action shot in cute 2.5-head chibi SD style on a pure #FFFFFF background with minimal dusty cobblestone ground touch. On the left, terrified Skyborne Mage (sky-blue high side-ponytail, tilted blue wizard hat with smiling cloud-wing badge, single blue crystal staff stowed on back) scrambles backward clutching her hat with empty hands in panic. On the right, fierce high-level Orc Warrior ambusher (green plush orc hood with horns and fangs, crimson eyes, spiked red pauldrons) lunges forward grinning wickedly while swinging her battle axe (zero text or letters).",
       "tail_target": "left",
       "bubble_side": "left",
-      "item_tooltip": {
-        "image_path": null,
-        "item_name": "배 옆구리 1픽셀 턱",
-        "wowhead_item_id": null,
-        "quality": "uncommon",
-        "slot_left": "교통 물리학",
-        "slot_right": "1픽셀 발판",
-        "lines": [
-          "정상 갑판 탑승: 0%",
-          "외벽 무임승차: 100%"
-        ],
-        "equip_effects": [
-          "지속 효과: 대륙 이동 로딩 화면도 멀쩡히 버팁니다."
-        ],
-        "icon_name": "inv_misc_spyglass_02",
-        "preferred_corner": "top_right",
-        "target_width": 288
-      }
+      "item_tooltip": null
     },
     {
       "cut_index": 3,
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "gnome_rogue"
+        "언데드 성기사",
+        "스카이본 마법사"
       ],
-      "speaker": "gnome_rogue",
-      "dialogue": "여기 1등석인데?\n바람도 딱 좋네~",
+      "speaker": "언데드 성기사",
+      "dialogue": "어어 보축 어디 있지?!\n몰라 내 무적 켜고 튄다!!",
       "wordless": false,
-      "visual_prompt": "Hilarious side-profile luxury gag on a compact wooden ship-hull rail section well inside generous pure #FFFFFF margins. Solo Gnome Rogue lounges casually with legs crossed and arms folded behind her head on the ridiculously tiny 1-inch wooden ledge on the outside wall of the boat hull, smug peaceful smile, dark cloak fluttering stylishly in the sea breeze with tiny sparkling sea-spray droplets.",
-      "tail_target": "center",
+      "visual_prompt": "Side-profile high-speed sprinting shot in cute 2.5-head chibi SD style on a pure #FFFFFF background with minimal ground dust puffs and open pure white upper-right space. On the left, wide-eyed panicked Undead Paladin (compact one-handed mace and sturdy gold kite shield stowed on back so empty hands pump wildly) sprints furiously leftward wrapped inside a glowing translucent golden Divine Shield bubble aura. On the lower-right, abandoned Skyborne Mage (single blue crystal staff stowed on back) reaches out in shocked betrayal with trembling hands (zero text or letters).",
+      "tail_target": "left",
       "bubble_side": "left",
-      "item_tooltip": null
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "천상의 보호막",
+        "wowhead_item_id": null,
+        "quality": "common",
+        "slot_left": "성기사 주문",
+        "slot_right": "신성",
+        "lines": [
+          "즉시 시전",
+          "재사용 대기시간 5분"
+        ],
+        "equip_effects": [
+          "12초 동안 모든 공격과 주문에 면역이 됩니다. (본인 전용!)"
+        ],
+        "icon_name": "spell_holy_divineshield",
+        "preferred_corner": "top_right",
+        "target_width": 290
+      }
     },
     {
       "cut_index": 4,
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "dwarf_hunter"
+        "스카이본 마법사"
       ],
       "speaker": null,
       "dialogue": null,
       "wordless": true,
-      "visual_prompt": "SINGLE SOLO CHARACTER extreme big bust-up close-up filling 80 percent of frame height centered on pure #FFFFFF margins (no companion pet). Smooth-chinned beardless Dwarf Hunter (green fur-trimmed hood, ginger braided pigtails, amber eyes, zero beard) squints through a tiny brass spyglass held to one eye with utter deadpan disbelief, one eyebrow raised high and a single huge comic sweatdrop on her temple.",
+      "visual_prompt": "Centered Dutch-tilt extreme big bust-up close-up filling 80 percent of frame height in cute 2.5-head chibi SD style on a pure #FFFFFF background. Skyborne Mage (sky-blue high side-ponytail, tilted blue wizard hat with smiling cloud-wing badge slightly askew, cloud capelet) freezes completely soul-drained with hollow white blank shock eyes, jaw dropped wide open, and giant cold sweat drops in utter disbelief (zero text, letters, or speech bubbles).",
       "tail_target": "center",
       "bubble_side": null,
       "item_tooltip": null
@@ -89,13 +90,13 @@
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "dwarf_hunter",
-        "gnome_rogue"
+        "스카이본 마법사",
+        "오크 전사"
       ],
-      "speaker": "dwarf_hunter",
-      "dialogue": "야, 대륙 넘어가면\n바다에 빠지는 거 아냐?",
+      "speaker": "스카이본 마법사",
+      "dialogue": "나 보축 달라니까 본인 무적?!\n파티원 버리고 혼자 튀냐?!",
       "wordless": false,
-      "visual_prompt": "Comedic deck-to-hull angle shot on a compact curved wooden ship railing prop inside generous pure #FFFFFF margins. On the left leaning over the upper wooden ship railing, worried smooth-chinned beardless Dwarf Hunter calls down waving one hand while her green-scarf Baby Bear peers nervously over the rail beside her. Just below outside the wooden hull ledge on the right, totally unfazed Gnome Rogue balances on one boot giving a breezy smug wink and finger-gun.",
+      "visual_prompt": "Over-the-shoulder shot from behind Orc Warrior (green plush orc hood in right foreground, battle axe resting casually on shoulder while blinking confusedly into the distance) looking down at defeated Skyborne Mage on the left, in cute 2.5-head chibi SD style on a pure #FFFFFF background with minimal cobblestone ground touch. On the left, Skyborne Mage (blue wizard hat crooked, single blue crystal staff dropped beside her) lies sprawled face-down pounding the stones with tiny fists and swirling dizzy stars in furious disbelief.",
       "tail_target": "left",
       "bubble_side": "left",
       "item_tooltip": null
@@ -105,15 +106,15 @@
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "gnome_rogue",
-        "dwarf_hunter"
+        "스카이본 마법사",
+        "언데드 성기사"
       ],
-      "speaker": "gnome_rogue",
-      "dialogue": "어림없지!\n무임승차 대성공~",
+      "speaker": "언데드 성기사",
+      "dialogue": "보축이랑 무적이 옆 칸이었어…\n적 가면 부활시켜 줄게",
       "wordless": false,
-      "visual_prompt": "Triumphant comedic arrival finale on a compact wooden destination dock edge inside generous pure #FFFFFF margins. On the left, smug triumphant Gnome Rogue hops cleanly onto the wooden dock with hands on her hips sparkling proudly like a VIP celebrity. On the right, exhausted speechless Dwarf Hunter and her green-scarf Baby Bear step off the boat behind her staring at her with flat deadpan half-lidded eyes and sweatdrops.",
-      "tail_target": "left",
-      "bubble_side": "left",
+      "visual_prompt": "Back-view three-quarter wide comic finale in cute 2.5-head chibi SD style on a pure #FFFFFF background with minimal cobblestone ground touch. On the lower-left, defeated Skyborne Mage (tilted blue wizard hat crooked, single blue crystal staff lying beside her) stays sprawled face-down motionless under a tiny gloomy sigh cloud. On the right, sheepish Undead Paladin (compact one-handed mace and sturdy gold kite shield stowed on back, faint fading golden bubble sparkles around her) looks back over her shoulder waving an awkward empty hand with guilty golden eyes and cold sweat drops.",
+      "tail_target": "right",
+      "bubble_side": "right",
       "item_tooltip": null
     }
   ]

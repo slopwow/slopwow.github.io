@@ -1,16 +1,16 @@
 {
   "episode_id": "zh008",
   "episode_number": 8,
-  "story_key": "forever_healer_strike",
+  "story_key": "forever_lv30_mage_reality",
   "subreddit": "",
-  "title": "補師要輸出、控魔、滿血還不准骰裝？直接罷工！",
-  "subtitle": "隊友對補師開出一堆神仙要求，最後換來補師原地坐下喝水大罷工。",
-  "created_at": "2026-12-08T02:30:00Z",
+  "title": "人生第一次玩 30 級法師心得：被兩隻野豬教育再愛上副本！",
+  "subtitle": "以為能開無雙的新手法師慘死野豬腳下，熬到 30 級只學到寒冰箭 5 級，卻在首刷副本直接入坑。",
+  "created_at": "2026-12-04T13:00:00Z",
   "cut_count": 6,
   "cast_used": [
-    "夜精靈牧師",
+    "天裔法師",
     "獸人戰士",
-    "天裔法師"
+    "夜精靈牧師"
   ],
   "full_image_rel": "data/zh/episodes/zh008/episode_full.jpg",
   "thumb_image_rel": "data/zh/episodes/zh008/thumb.jpg",
@@ -19,5 +19,5 @@
     "data/zh/episodes/zh008/page_2.jpg",
     "data/zh/episodes/zh008/page_3.jpg"
   ],
-  "x_hook": "「補師抽空打傷害、全團維持滿血、自己控魔、法傷裝不准骰！」補師：「乾脆坦跟輸出我也全包了好不好？」"
+  "x_hook": "被兩隻同級野豬打死 -> 苦等 30 級新大招結果是寒冰箭 5 級 -> 打完人生第一個副本直接愛上這神作！"
 }

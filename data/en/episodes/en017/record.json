@@ -1,14 +1,15 @@
 {
   "episode_id": "en017",
   "episode_number": 17,
-  "story_key": "forever_boat_hull_ride",
+  "story_key": "forever_mind_control_cliff",
   "subreddit": "",
-  "title": "Missed the Boat, Clung to the Hull",
-  "subtitle": "A Rogue jumps after a departing boat as a joke—and somehow rides first-class on the outside hull.",
-  "created_at": "2026-12-08T02:00:00Z",
+  "title": "Quit Leveling to Mind-Control People Off Cliffs",
+  "subtitle": "A Priest joined WoW for Mind Control cliff clips—and now works a daily 2-hour gravity shift.",
+  "created_at": "2026-12-08T02:10:00Z",
   "cut_count": 6,
   "cast_used": [
-    "Gnome Rogue",
+    "Night Elf Priest",
+    "Orc Warrior",
     "Dwarf Hunter"
   ],
   "full_image_rel": "data/en/episodes/en017/episode_full.jpg",
@@ -18,5 +19,5 @@
     "data/en/episodes/en017/page_2.png",
     "data/en/episodes/en017/page_3.png"
   ],
-  "x_hook": "Missed the harbor boat -> jumped in 'for the laughs' -> miraculously landed on a 1-pixel plank on the outside hull. 'First-class ocean view!'"
+  "x_hook": "Joined WoW after seeing Mind Control cliff clips -> clocks in 2 hours daily at Thousand Needles, Thandol Span, and the Booty Bay boat. 'I'll level next month!'"
 }

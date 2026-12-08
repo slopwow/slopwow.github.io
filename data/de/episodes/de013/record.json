@@ -1,16 +1,16 @@
 {
   "episode_id": "de013",
   "episode_number": 13,
-  "story_key": "forever_boat_dance_battle",
+  "story_key": "forever_wall_skip",
   "subreddit": "",
-  "title": "Neuling-Tagebuch: Tanzduell mit der Horde auf dem Schiff",
-  "subtitle": "Mit Level 14 raus aus dem Startgebiet – und auf dem Beutebucht-Schiff sofort ein /tanzen-Duell mit der Horde.",
-  "created_at": "2026-12-08T03:20:00Z",
+  "title": "Dreht euch um, ich kann nicht springen!",
+  "subtitle": "Eine stolze Ork-Tank stoppt die ganze Dungeon-Gruppe vor einem winzigen Mauer-Skip.",
+  "created_at": "2026-12-07T08:00:00Z",
   "cut_count": 6,
   "cast_used": [
+    "Ork-Kriegerin",
     "Nachtelf-Priesterin",
-    "Gnom-Schurkin",
-    "Ork-Kriegerin"
+    "Gnom-Schurkin"
   ],
   "full_image_rel": "data/de/episodes/de013/episode_full.jpg",
   "thumb_image_rel": "data/de/episodes/de013/thumb.jpg",
@@ -19,5 +19,5 @@
     "data/de/episodes/de013/page_2.jpg",
     "data/de/episodes/de013/page_3.jpg"
   ],
-  "x_hook": "Neuling hält ersten Hordler für einen Boss -> trifft ihn auf dem Beutebucht-Schiff -> keine gemeinsame Sprache, also startet ein /tanzen-Duell!"
+  "x_hook": "Tank vor einem Dungeon-Skip: 'Bitte alle umdrehen. Ich schaffe den Sprung nicht, wenn mir Leute zuschauen.' *20 Sekunden Hüpfgeräusche* 'Okay, ihr dürft wieder gucken.'"
 }

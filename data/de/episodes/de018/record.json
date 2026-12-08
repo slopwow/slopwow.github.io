@@ -1,0 +1,23 @@
+{
+  "episode_id": "de018",
+  "episode_number": 18,
+  "story_key": "forever_veteran_hunter_pull",
+  "subreddit": "",
+  "title": "20-Jahre-Veteran pullt 3 Gruppen mit Mehrfachschuss",
+  "subtitle": "Eine '20-Jahre-Veteranin' rennt dem Tank davon, pullt 3 Gruppen und will noch Applaus.",
+  "created_at": "2026-12-08T02:20:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Ork-Kriegerin",
+    "Tauren-Druidin",
+    "Zwergen-Jägerin"
+  ],
+  "full_image_rel": "data/de/episodes/de018/episode_full.jpg",
+  "thumb_image_rel": "data/de/episodes/de018/thumb.jpg",
+  "page_images_rel": [
+    "data/de/episodes/de018/page_1.jpg",
+    "data/de/episodes/de018/page_2.jpg",
+    "data/de/episodes/de018/page_3.jpg"
+  ],
+  "x_hook": "'Ich spiel seit 20 Jahren!' -> pullt 3 Gruppen mit Mehrfachschuss -> 'Ohne mich kämt ihr hier nie durch!'"
+}

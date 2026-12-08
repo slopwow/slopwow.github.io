@@ -1,15 +1,16 @@
 {
   "episode_id": "zh011",
   "episode_number": 11,
-  "story_key": "forever_mage_water_rank",
+  "story_key": "forever_reset_damage_meter",
   "subreddit": "",
-  "title": "一秒讓法師原地爆炸的究極教學",
-  "subtitle": "伸手要免費水麵包，法師大方遞出滿等造水，對方卻嫌棄「我要高等一點的」。",
-  "created_at": "2026-12-08T03:00:00Z",
-  "cut_count": 5,
+  "title": "傷害統計沒重置就在嘴隊友，按完歸零瞬間變墊底！",
+  "subtitle": "愛炫耀的術士嘲笑獵人輸出墊底，被提醒沒清上個副本紀錄後一按重置立刻光速退隊。",
+  "created_at": "2026-12-04T16:00:00Z",
+  "cut_count": 6,
   "cast_used": [
-    "地精盜賊",
-    "天裔法師"
+    "人類術士",
+    "矮人獵人",
+    "食人妖薩滿"
   ],
   "full_image_rel": "data/zh/episodes/zh011/episode_full.jpg",
   "thumb_image_rel": "data/zh/episodes/zh011/thumb.jpg",
@@ -18,5 +19,5 @@
     "data/zh/episodes/zh011/page_2.jpg",
     "data/zh/episodes/zh011/page_3.jpg"
   ],
-  "x_hook": "「法師能給點免費水嗎？」遞上頂級魔法晶水 -> 「不是這個，給我等級高一點的。」法師秒插決鬥旗！"
+  "x_hook": "術士嗆獵人輸出墊底 -> 「欸妳沒重置上一場的傷害統計喔。」-> 按下重置瞬間變最後一名，一聲不吭直接退組！"
 }

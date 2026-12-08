@@ -1,0 +1,23 @@
+{
+  "episode_id": "de024",
+  "episode_number": 24,
+  "story_key": "forever_boat_dance_battle",
+  "subreddit": "",
+  "title": "Neuling-Tagebuch: Tanzduell mit der Horde auf dem Schiff",
+  "subtitle": "Mit Level 14 raus aus dem Startgebiet – und auf dem Beutebucht-Schiff sofort ein /tanzen-Duell mit der Horde.",
+  "created_at": "2026-12-08T03:20:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Nachtelf-Priesterin",
+    "Gnom-Schurkin",
+    "Ork-Kriegerin"
+  ],
+  "full_image_rel": "data/de/episodes/de024/episode_full.jpg",
+  "thumb_image_rel": "data/de/episodes/de024/thumb.jpg",
+  "page_images_rel": [
+    "data/de/episodes/de024/page_1.jpg",
+    "data/de/episodes/de024/page_2.jpg",
+    "data/de/episodes/de024/page_3.jpg"
+  ],
+  "x_hook": "Neuling hält ersten Hordler für einen Boss -> trifft ihn auf dem Beutebucht-Schiff -> keine gemeinsame Sprache, also startet ein /tanzen-Duell!"
+}

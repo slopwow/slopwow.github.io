@@ -1,15 +1,16 @@
 {
   "episode_id": "fr002",
   "episode_number": 2,
-  "story_key": "forever_fake_bear_tank",
+  "story_key": "forever_six_hours_brd",
   "subreddit": "",
-  "title": "Les Fakes drood tank, on vous voit !",
-  "subtitle": "Une druide spé chat tag en tank en jurant que « ça passe toujours »… grâce au heal en sueur.",
-  "created_at": "2026-12-08T00:00:00Z",
+  "title": "Six heures aux Profondeurs de Rochenoire",
+  "subtitle": "Une soigneuse débutante adore les donjons… jusqu'à ce qu'un run complet de BRD la brise.",
+  "created_at": "2026-12-04T07:00:00Z",
   "cut_count": 6,
   "cast_used": [
     "Druidesse taurène",
-    "Prêtresse elfe de la nuit"
+    "Voleuse gnome",
+    "Démoniste humaine"
   ],
   "full_image_rel": "data/fr/episodes/fr002/episode_full.jpg",
   "thumb_image_rel": "data/fr/episodes/fr002/thumb.jpg",
@@ -18,5 +19,5 @@
     "data/fr/episodes/fr002/page_2.jpg",
     "data/fr/episodes/fr002/page_3.jpg"
   ],
-  "x_hook": "Drood spé chat qui tag tank : 'On m'a jamais rien dit, ça passe toujours !' Le heal au bord du malaise : 'Parce qu'il n'y a QUE le heal qui voit tes 0 talents tank !'"
+  "x_hook": "'Les donjons c'est trop cool ! Les Profondeurs de Rochenoire ça va être rapide, non ?' 6 heures plus tard..."
 }

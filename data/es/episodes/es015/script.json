@@ -1,24 +1,24 @@
 {
   "episode_number": 15,
-  "source_post_no": "ep119",
-  "source_title": "Pull con LoS de tanque novata… arruinado por una Cazadora",
-  "source_url": "",
-  "subtitle": "La tanque pide esconderse tras el pilar y la Cazadora se queda en medio echando un 1v1.",
+  "source_post_no": "fr135966",
+  "source_title": "10 niveles por encima… ¡y aún así pierde!",
+  "source_url": "https://eu.forums.blizzard.com/fr/wow/t/pourquoi-attaquer-un-joueur-7-%C3%A0-10-niveaux-en-dessous%E2%80%A6-pour-finir-par-perdre/135966",
+  "subtitle": "Una Pícara engreída embosca a una Maga celeste 10 niveles menor y acaba humillada en un 1v1 justo.",
   "cuts": [
     {
       "cut_index": 1,
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "오크 전사",
-        "나이트엘프 사제"
+        "gnome_rogue",
+        "skyborne_mage"
       ],
-      "speaker": "오크 전사",
-      "dialogue": "¡Voy a cortar visión a los magos!\n¡Todos detrás de esta columna!",
+      "speaker": "gnome_rogue",
+      "dialogue": "¿Diez niveles menos Y bebiendo?\n¡Jeje, honor gratis! Mirad esto.",
       "wordless": false,
-      "visual_prompt": "Low-angle full-body head-to-boots (66 percent frame height) earnest newbie-tank line-of-sight pull briefing well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white open space for bubble (ONLY tiny self-contained stone floor ovals under boots and ONE compact free-standing cute chibi gray stone dungeon pillar prop neatly positioned in the mid-center well inside white margins; NEVER full-width ground strips, full walls, ceilings, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading, simple cute anime dot nose, ZERO semi-realistic shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, standing tallest leaning eagerly beside the compact stone pillar as the clearly highest silhouette in the left half, earnest newbie tank Orc Warrior (fair peach skin, green plush orc hood with TWO curved ivory horns and tiny fangs, full black bangs and jet-black high ponytail with red hairband, focused determined crimson SD eyes with one tiny enthusiastic sweat drop, spiked red pauldrons, silver breastplate, red pleated skirt and cape, STRICTLY ZERO tail, EXACTLY TWO arms holding ONLY ONE simple single-bladed 1H steel sword gesturing toward the stone pillar and ONE single sturdy steel kite shield held firmly in her other hand, clean red cape on back with nothing strapped on her back) briefs the party like a textbook tactician. On the right, nodding attentively ready to follow orders, Night Elf Priest (fair peach skin, lavender half-up hair, gold crescent tiara, pointed elf ears, big lively lavender-silver SD eyes, purple gold-trimmed priest robe, waist mini Holy Book and gold Rosary, ONE gold cross staff stowed neatly on her back, STRICTLY ZERO angel halo and ZERO wings, clean empty hands giving a neat OK sign) steps smoothly toward the safe side of the stone pillar.",
+      "visual_prompt": "Playful outdoor world PvP ambush setup on tiny grass ovals inside generous pure #FFFFFF margins. On the left, sneaky cocky Gnome Rogue (green goggles, bare blonde-pink-blue twin pigtails, dark charcoal cloak, compact green daggers at waist) peeks slyly from behind a small round green bush rubbing her gloved hands with a mischievous winking grin. On the right, serene Skyborne Mage (sky-blue high side-ponytail, blue cloud-badge wizard hat, cloud cape, mini sheep charm at waist, blue crystal staff resting beside her) sits peacefully sipping from a corked blue glass water flask.",
       "tail_target": "left",
-      "bubble_side": "left",
+      "bubble_side": null,
       "item_tooltip": null
     },
     {
@@ -26,30 +26,30 @@
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "나이트엘프 사제",
-        "오크 전사"
+        "gnome_rogue",
+        "skyborne_mage"
       ],
-      "speaker": "나이트엘프 사제",
-      "dialogue": "¡Entendido! ¡Pegadita al muro!\n¡Un pull de manual, tanque novata!",
+      "speaker": "gnome_rogue",
+      "dialogue": "¡SORPRESA! Disfruta el paseo\nal cementerio, novatilla—",
       "wordless": false,
-      "visual_prompt": "Side-profile cozy-hiding full-body head-to-boots (62 percent frame height) textbook-wall-tuck teamwork shot placed left-to-center well inside generous pure #FFFFFF margins on ALL 4 edges leaving the ENTIRE top-right corner completely open pure #FFFFFF for the tooltip card (ONLY tiny self-contained stone floor ovals under boots and ONE compact free-standing chibi gray stone dungeon pillar prop tucked neatly in the center well inside margins; NEVER full-width ground strips, walls, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading, simple cute anime dot nose, ZERO semi-realistic shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, tucked neatly shoulder-to-pillar in side-profile as the clearly tallest silhouette in the left half, obedient cheerful Night Elf Priest (fair peach skin, lavender half-up hair, gold crescent tiara, pointed elf ears, sparkling approving lavender-silver SD eyes, warm encouraging smile, purple gold-trimmed priest robe, waist mini Holy Book and gold Rosary, ONE gold cross staff stowed neatly on her back, STRICTLY ZERO angel halo and ZERO wings, clean empty hands tucked neatly against her chest) praises the pull. Right beside the stone pillar in the center (strictly keeping the entire top-right quadrant completely empty pure #FFFFFF), peeking carefully around the edge with proud sparkling eyes, newbie tank Orc Warrior (fair peach skin, green plush orc hood with TWO curved ivory horns and tiny fangs, jet-black high ponytail, thrilled proud crimson SD eyes, spiked red pauldrons, silver breastplate, red pleated skirt and cape, STRICTLY ZERO tail, EXACTLY TWO arms holding ONLY ONE simple single-bladed 1H steel sword and ONE single sturdy steel kite shield ready, clean red cape on back with nothing strapped on her back) beams with rookie tank confidence.",
+      "visual_prompt": "Dynamic comedic ambush leap placed left-to-center on tiny grass ovals inside generous pure #FFFFFF margins, leaving the entire top-right corner completely open pure #FFFFFF for the tooltip card. On the left-center, showy Gnome Rogue leaps dramatically through the air with flashy action sparkles brandishing her compact green dagger. In the center, utterly unbothered Skyborne Mage calmly sets down her blue water flask and looks up with cool half-lidded bright cyan star-pupil eyes.",
       "tail_target": "left",
-      "bubble_side": "left",
+      "bubble_side": null,
       "item_tooltip": {
         "image_path": null,
-        "item_name": "Pull de línea de visión (LoS)",
+        "item_name": "Emboscada PvP de mundo",
         "wowhead_item_id": null,
         "quality": "uncommon",
-        "slot_left": "Táctica básica",
-        "slot_right": "Todos cubiertos",
+        "slot_left": "Ventaja",
+        "slot_right": "+10 Niveles",
         "lines": [
-          "Regla: Todo el grupo tras un muro",
-          "Resultado: Los magos se acercan al tanque"
+          "Apertura: Golpe bajo en sigilo",
+          "Confianza: 100%"
         ],
         "equip_effects": [
-          "Fallo: Si un solo DPS dispara al aire libre, nunca vendrán."
+          "Uso: Sale el tiro por la culata en un 1v1 justo."
         ],
-        "icon_name": "ability_warrior_defensivestance",
+        "icon_name": "ability_cheapshot",
         "preferred_corner": "top_right",
         "target_width": 288
       }
@@ -59,15 +59,15 @@
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "드워프 사냥꾼",
-        "오크 전사"
+        "skyborne_mage",
+        "gnome_rogue"
       ],
-      "speaker": "드워프 사냥꾼",
-      "dialogue": "¿Eh? ¡Desde aquí tengo alcance~\nOso, ¡al ataque! ¡Yo disparo ya!",
+      "speaker": "skyborne_mage",
+      "dialogue": "¿Vida llena, sin mobs, y gastas\ntodos tus CDs al aire?",
       "wordless": false,
-      "visual_prompt": "High-angle dynamic disaster-pull full-body head-to-boots (64 percent frame height) oblivious-hunter-ruining-LoS shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white open space for bubble (ONLY tiny self-contained stone floor ovals under boots, cub paws, and a tiny distant chibi skeleton; NEVER full-width ground strips, walls, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading, simple cute anime dot nose, ZERO semi-realistic shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left standing wide out in the completely open floor space tallest as the clearly highest silhouette in the left half, blissfully oblivious Dwarf Hunter (smooth bare peach anime-girl face and chin with rosy cheeks, ZERO beard, ZERO facial hair, NEVER a 3rd chin braid, green fur-trimmed ranger hood and short cape, ONLY TWO thick ginger braided pigtails, carefree winking amber SD eyes, cheerful grin, brown fur-trimmed leather coat and boots) aims and fires her wooden blunderbuss rifle firing bright cartoon spark-puff shots across the gap while EXACTLY ONE cute round chubby brown baby bear cub (0.45x height, cream muzzle, excited smile, green scarf) dashes eagerly straight toward a tiny cute plump 2.5-head chibi SD skeleton mage mob (adorable round skull, tiny mage wand, STRICTLY 2D thin-ink chibi SD style, NEVER scary) standing far back trading tiny cyan magic bolts right back at her. Lower on the right tucked by the compact stone pillar, horrified newbie tank Orc Warrior (fair peach skin, green plush orc hood with TWO curved ivory horns, jet-black ponytail, wide devastated crimson SD eyes, spiked red pauldrons, silver breastplate, red skirt and cape, STRICTLY ZERO tail, holding ONLY ONE 1H steel sword and ONE sturdy steel kite shield, clean red cape on back) watches her textbook pull collapse in real time.",
+      "visual_prompt": "Hilarious magical counter-play shot on compact grass ovals inside pure #FFFFFF margins. On the left, poised Skyborne Mage calmly points her glowing blue crystal-orb staff creating a crisp swirl of pastel-blue frost sparkles with a cool deadpan smirk. On the right, the ferocious high-level Gnome Rogue has been polymorphed into a super round fluffy blushing white 2.5-head SD chibi sheep wearing her signature green goggles on its wooly forehead, flailing tiny hooves in pure panic.",
       "tail_target": "left",
-      "bubble_side": "left",
+      "bubble_side": null,
       "item_tooltip": null
     },
     {
@@ -75,13 +75,13 @@
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "오크 전사"
+        "gnome_rogue"
       ],
       "speaker": null,
       "dialogue": null,
       "wordless": true,
-      "visual_prompt": "SINGLE SOLO CHARACTER ONLY — NEVER a turnaround sheet or multiple copies; centered Dutch-tilt extreme big bust-up close-up (80 percent frame height) rookie-tank-blood-pressure-overload freeze-frame well inside generous pure #FFFFFF margins on ALL 4 edges (NO ground strips, NO walls, NO edge-touching effects) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading, simple cute anime dot nose, ZERO semi-realistic shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. Silently boiling over in absolute disbelief, solo newbie tank Orc Warrior (fair peach skin flushed comic-red across her cheeks with a tense forehead shadow, green plush orc hood with TWO curved ivory horns and tiny fangs, full black bangs and jet-black high ponytail bristling up, razor-wide twitching enraged crimson SD eyes, clenched gritting teeth, spiked red pauldrons, silver breastplate collar, upper rim of her ONE sturdy steel kite shield and ONE 1H steel sword hilt trembling tightly in front of her) freezes dead-center framed tightly by two compact cartoon red anger puffs and tiny sizzling steam curls well inside generous pure #FFFFFF margins.",
-      "tail_target": "center",
+      "visual_prompt": "SINGLE SOLO CHARACTER extreme big bust-up close-up filling 80 percent of frame height centered on pure #FFFFFF margins. Humiliated Gnome Rogue (green goggles tilted crookedly, bare blonde-pink-blue twin pigtails frizzed wildly upward, black face scarf, dark cloak collar) stares straight ahead with huge dizzy spiral shock eyes, a quivering stunned frown, tiny spinning comic stars, and a cute translucent pale-blue chibi ghost soul drifting out from between her pigtails.",
+      "tail_target": "left",
       "bubble_side": null,
       "item_tooltip": null
     },
@@ -90,15 +90,15 @@
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "오크 전사",
-        "드워프 사냥꾼"
+        "skyborne_mage",
+        "gnome_rogue"
       ],
-      "speaker": "오크 전사",
-      "dialogue": "¡DIJE DETRÁS DEL MURO!\n¡Si disparas ahí, los magos NO vienen!!",
+      "speaker": "skyborne_mage",
+      "dialogue": "Diez niveles más, mejor equipo,\nprimer golpe… ¿y AÚN pierdes?",
       "wordless": false,
-      "visual_prompt": "Over-the-shoulder explosive-rant full-body head-to-boots (64 percent frame height) tank-losing-it-over-LoS shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white open space for bubble (ONLY tiny self-contained stone floor ovals under boots and two tiny chibi melee skeletons; NEVER full-width ground strips, walls, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading, simple cute anime dot nose, ZERO semi-realistic shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left leaning furiously forward tallest as the clearly highest silhouette in the left half, exasperated shouting newbie tank Orc Warrior (fair peach skin, green plush orc hood with TWO curved ivory horns and tiny fangs, full black bangs and jet-black high ponytail swinging wildly, fiery furious crimson SD eyes with a tiny red comic anger mark, spiked red pauldrons, silver breastplate, red pleated skirt and cape, STRICTLY ZERO tail, EXACTLY TWO arms holding ONE sturdy steel kite shield blocking two tiny cute plump 2.5-head chibi SD melee skeleton mobs bonking harmlessly against it and waving her ONE simple 1H steel sword toward Hunter, clean red cape on back with nothing strapped on her back) roars in pure tank agony. On the right standing far out in the open blinking in total innocence, unbothered Dwarf Hunter (smooth bare peach anime-girl face and chin with rosy cheeks, ZERO beard, ZERO facial hair, NEVER a 3rd chin braid, green fur-trimmed ranger hood and short cape, ONLY TWO thick ginger braided pigtails, clueless blinking amber SD eyes, brown fur-trimmed leather coat and boots, holding her wooden blunderbuss rifle casually) turns halfway back while EXACTLY ONE cute round chubby brown baby bear cub (0.45x height, cream muzzle, happy smile, green scarf) sits proudly pawing at tiny harmless cyan magic sparkles.",
+      "visual_prompt": "Deadpan post-duel reality check on tiny grass ovals inside generous pure #FFFFFF margins. On the left, Skyborne Mage stands serenely brushing imaginary dust off her blue cloud cape peering down with amused bright cyan star-pupil eyes and a polite smile. On the right, utterly defeated Gnome Rogue sits slumped cross-legged on the grass hiding her crimson-blushing face behind her dark cloak with tiny embarrassment steam puffs.",
       "tail_target": "left",
-      "bubble_side": "left",
+      "bubble_side": null,
       "item_tooltip": null
     },
     {
@@ -106,15 +106,15 @@
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "드워프 사냥꾼",
-        "오크 전사"
+        "gnome_rogue",
+        "skyborne_mage"
       ],
-      "speaker": "드워프 사냥꾼",
-      "dialogue": "¿Qué pasa? El mago y yo echamos un\n1v1 buenísimo, ¿por qué te enfadas?",
+      "speaker": "gnome_rogue",
+      "dialogue": "¡La próxima espero a que estés\nal 10% de vida con tres mobs!",
       "wordless": false,
-      "visual_prompt": "Back-view three-quarter oblivious-innocence finale full-body head-to-boots (64 percent frame height) happy-hunter-vs-defeated-tank punchline shot well inside generous pure #FFFFFF margins on ALL 4 edges with generous pure #FFFFFF bubble space at top-left (ONLY tiny self-contained stone floor ovals directly under boots and paws; NEVER full-width ground strips, walls, or edge-touching props) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading, simple cute anime dot nose, ZERO semi-realistic shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left standing casually tallest as the clearly highest silhouette in the left half, genuinely bewildered innocent Dwarf Hunter (smooth bare peach anime-girl face and chin with rosy cheeks, ZERO beard, ZERO facial hair, NEVER a 3rd chin braid, green fur-trimmed ranger hood and short cape, ONLY TWO thick ginger braided pigtails, wide innocent blinking amber SD eyes with one tiny question-curious tilt, brown fur-trimmed leather coat and boots, ONE wooden blunderbuss rifle stowed neatly on her back, clean empty hand gently scratching her cheek) truly cannot grasp the problem while EXACTLY ONE cute round chubby brown baby bear cub (0.45x height, cream muzzle, cute proud smile, green scarf) waves a little paw cheerfully beside her boots. On the right slumped face-down on the stone floor oval in three-quarter back-view with her ONE sturdy steel kite shield and ONE 1H steel sword resting right beside her, soul-drained newbie tank Orc Warrior (fair peach skin, green plush orc hood with TWO curved ivory horns drooping, full black bangs and jet-black ponytail, spiked red pauldrons, silver breastplate, red pleated skirt and cape, STRICTLY ZERO tail) gives up on humanity as a tiny comical white spirit wisp floats peacefully up from her hood.",
+      "visual_prompt": "Wide comedic finale shot on tiny grass ovals inside generous pure #FFFFFF margins. On the left, mortified Gnome Rogue sprints frantically away toward the left edge waving a tiny white surrender flag with comic dust puffs behind her boots shouting back over her shoulder with teary angry eyes. On the right, completely unbothered Skyborne Mage sits calmly back down on the grass oval peacefully sipping her corked blue glass water flask again.",
       "tail_target": "left",
-      "bubble_side": "left",
+      "bubble_side": null,
       "item_tooltip": null
     }
   ]

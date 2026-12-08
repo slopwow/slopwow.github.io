@@ -1,16 +1,16 @@
 {
   "episode_id": "de009",
   "episode_number": 9,
-  "story_key": "forever_quit_at_59_ding_60",
+  "story_key": "forever_paladin_needs_cloth",
   "subreddit": "",
-  "title": "Ich hör heute mit WoW auf... (Ding 60!)",
-  "subtitle": "Eine Kriegerin verkündet feierlich ihren Abschied – nur um ihren Freund mit Level 60 zu trollen.",
-  "created_at": "2026-12-08T02:40:00Z",
+  "title": "Wenn ich's anlegen kann, würfel ich Bedarf",
+  "subtitle": "Eine Schutz-Paladina würfelt im Scharlachroten Kloster Bedarf auf Nahkampf-, Heil- UND Stoff-Loot.",
+  "created_at": "2026-12-04T14:00:00Z",
   "cut_count": 6,
   "cast_used": [
-    "Ork-Kriegerin",
-    "Troll-Schamanin",
-    "Tauren-Druidin"
+    "Nachtelf-Priesterin",
+    "Untote Paladina",
+    "Himmels-Magierin"
   ],
   "full_image_rel": "data/de/episodes/de009/episode_full.jpg",
   "thumb_image_rel": "data/de/episodes/de009/thumb.jpg",
@@ -19,5 +19,5 @@
     "data/de/episodes/de009/page_2.jpg",
     "data/de/episodes/de009/page_3.jpg"
   ],
-  "x_hook": "Kriegerin: 'Ich höre heute auf.' Freundin geschockt: 'Du bist fast 60!' Kriegerin: 'Mein schwaches Lv.59-Ich hört auf – ich bin jetzt MAXLEVEL!'"
+  "x_hook": "Tank-Paladin würfelt Bedarf auf Nahkampf-Streitkolben, Heiler-Hammer UND Stoff-Zaubermacht. 'Wenn ich es anlegen kann, ist es Bedarf.'"
 }

@@ -1,16 +1,16 @@
 {
   "episode_id": "fr012",
   "episode_number": 12,
-  "story_key": "forever_lone_wolf_bear",
+  "story_key": "forever_newbie_tank_pep_talk",
   "subreddit": "",
-  "title": "Besoin pour revendre… et Loup solitaire AVEC familier",
-  "subtitle": "Une Chasseuse vend au marchand le collier bleu gagné au Besoin, puis révèle son talent Loup solitaire.",
-  "created_at": "2026-12-08T03:10:00Z",
+  "title": "Discours de motivation pour tank débutant",
+  "subtitle": "Une Guerrière vétérane rassure un jeune tank nerveux… et tacle gratuitement tous les DPS.",
+  "created_at": "2026-12-04T17:00:00Z",
   "cut_count": 6,
   "cast_used": [
-    "Chasseresse naine",
-    "Chamane trolle",
-    "Démoniste humaine"
+    "Paladine mort-vivante",
+    "Guerrière orque",
+    "Chasseresse naine"
   ],
   "full_image_rel": "data/fr/episodes/fr012/episode_full.jpg",
   "thumb_image_rel": "data/fr/episodes/fr012/thumb.jpg",
@@ -19,5 +19,5 @@
     "data/fr/episodes/fr012/page_2.jpg",
     "data/fr/episodes/fr012/page_3.jpg"
   ],
-  "x_hook": "Fait Besoin sur un collier bleu -> le vend au marchand -> le groupe inspecte ses talents -> Loup solitaire (+20% sans familier) avec son ourson juste à côté !"
+  "x_hook": "Tank vétérane encourageant un débutant : 'N'aie jamais peur de tanker ! De toute façon, tous les lâches jouent DPS.'"
 }

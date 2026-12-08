@@ -1,24 +1,23 @@
 {
   "episode_number": 3,
-  "source_post_no": "fr135966",
-  "source_title": "10 niveles por encima… ¡y aún así pierde!",
-  "source_url": "https://eu.forums.blizzard.com/fr/wow/t/pourquoi-attaquer-un-joueur-7-%C3%A0-10-niveaux-en-dessous%E2%80%A6-pour-finir-par-perdre/135966",
-  "subtitle": "Una Pícara engreída embosca a una Maga celeste 10 niveles menor y acaba humillada en un 1v1 justo.",
+  "source_post_no": "ep063",
+  "source_title": "Dos ratoncitos en Bosque del Ocaso",
+  "source_url": "",
+  "subtitle": "Una Pícara se esconde de Puntos en una tienda y descubre que ya tenía inquilina.",
   "cuts": [
     {
       "cut_index": 1,
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "gnome_rogue",
-        "skyborne_mage"
+        "노움 도적"
       ],
-      "speaker": "gnome_rogue",
-      "dialogue": "¿Diez niveles menos Y bebiendo?\n¡Jeje, honor gratis! Mirad esto.",
+      "speaker": "노움 도적",
+      "dialogue": "¡Uah, Puntos en el camino!\n¡Me da un golpe y me deja plana!",
       "wordless": false,
-      "visual_prompt": "Playful outdoor world PvP ambush setup on tiny grass ovals inside generous pure #FFFFFF margins. On the left, sneaky cocky Gnome Rogue (green goggles, bare blonde-pink-blue twin pigtails, dark charcoal cloak, compact green daggers at waist) peeks slyly from behind a small round green bush rubbing her gloved hands with a mischievous winking grin. On the right, serene Skyborne Mage (sky-blue high side-ponytail, blue cloud-badge wizard hat, cloud cape, mini sheep charm at waist, blue crystal staff resting beside her) sits peacefully sipping from a corked blue glass water flask.",
+      "visual_prompt": "Low-angle full-body head-to-boots Duskwood road encounter framed inside generous pure #FFFFFF margins on all 4 edges (ONLY tiny self-contained grass-and-dirt floor ovals under boots; NEVER full-width ground strips, walls, doorways, or edge-touching trees) in cute 2.5-head chibi SD style on a pure #FFFFFF background with zero panel borders, text, letters, SFX, or speech bubbles. On the left, startled Gnome Rogue (bare unadorned blonde twin pigtails with pink/blue tips, zero hairpins, green forehead goggles, chin mask, dark rogue cloak, EXACTLY TWO waist-sheathed green daggers, BOTH HANDS EMPTY) skids to an alarmed halt with wide shocked blue eyes and raised empty hands. On the right, a chubby cute 2.5-head chibi SD stitched pale-green abomination mob (roaming Stitches with plush stitch seams, goofy glowing eyes, and a tiny toy cleaver) lumbers heavily forward on its own tiny dust oval.",
       "tail_target": "left",
-      "bubble_side": null,
+      "bubble_side": "left",
       "item_tooltip": null
     },
     {
@@ -26,48 +25,30 @@
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "gnome_rogue",
-        "skyborne_mage"
+        "노움 도적"
       ],
-      "speaker": "gnome_rogue",
-      "dialogue": "¡SORPRESA! Disfruta el paseo\nal cementerio, novatilla—",
+      "speaker": "노움 도적",
+      "dialogue": "¡Uy, momentazo de sigilo!\n¡Me meto en esta tienda vacía!",
       "wordless": false,
-      "visual_prompt": "Dynamic comedic ambush leap placed left-to-center on tiny grass ovals inside generous pure #FFFFFF margins, leaving the entire top-right corner completely open pure #FFFFFF for the tooltip card. On the left-center, showy Gnome Rogue leaps dramatically through the air with flashy action sparkles brandishing her compact green dagger. In the center, utterly unbothered Skyborne Mage calmly sets down her blue water flask and looks up with cool half-lidded bright cyan star-pupil eyes.",
+      "visual_prompt": "Side-profile full-body head-to-boots stealth dive shot framed inside generous pure #FFFFFF margins on all 4 edges (ONLY tiny self-contained grass floor ovals under boots and tent; NEVER full-width ground strips, walls, doorways, or edge-touching props) in cute 2.5-head chibi SD style on a pure #FFFFFF background with zero panel borders, text, letters, SFX, or speech bubbles. On the left, mischievous crouching Gnome Rogue (bare unadorned blonde twin pigtails with pink/blue tips, zero hairpins, green forehead goggles, chin mask, dark rogue cloak, EXACTLY TWO waist-sheathed green daggers, BOTH HANDS EMPTY) tiptoes eagerly with a playful sneaky grin toward a compact freestanding miniature brown canvas A-frame tent standing neatly well inside the right white margin with its front cloth flap slightly parted.",
       "tail_target": "left",
-      "bubble_side": null,
-      "item_tooltip": {
-        "image_path": null,
-        "item_name": "Emboscada PvP de mundo",
-        "wowhead_item_id": null,
-        "quality": "uncommon",
-        "slot_left": "Ventaja",
-        "slot_right": "+10 Niveles",
-        "lines": [
-          "Apertura: Golpe bajo en sigilo",
-          "Confianza: 100%"
-        ],
-        "equip_effects": [
-          "Uso: Sale el tiro por la culata en un 1v1 justo."
-        ],
-        "icon_name": "ability_cheapshot",
-        "preferred_corner": "top_right",
-        "target_width": 288
-      }
+      "bubble_side": "left",
+      "item_tooltip": null
     },
     {
       "cut_index": 3,
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "skyborne_mage",
-        "gnome_rogue"
+        "노움 도적",
+        "드워프 사냥꾼"
       ],
-      "speaker": "skyborne_mage",
-      "dialogue": "¿Vida llena, sin mobs, y gastas\ntodos tus CDs al aire?",
+      "speaker": "노움 도적",
+      "dialogue": "Espera… ¿ya hay una Cazadora\nescondida aquí dentro?!",
       "wordless": false,
-      "visual_prompt": "Hilarious magical counter-play shot on compact grass ovals inside pure #FFFFFF margins. On the left, poised Skyborne Mage calmly points her glowing blue crystal-orb staff creating a crisp swirl of pastel-blue frost sparkles with a cool deadpan smirk. On the right, the ferocious high-level Gnome Rogue has been polymorphed into a super round fluffy blushing white 2.5-head SD chibi sheep wearing her signature green goggles on its wooly forehead, flailing tiny hooves in pure panic.",
+      "visual_prompt": "High-angle full-body head-to-boots tent reveal shot framed inside generous pure #FFFFFF margins on all 4 edges (ONLY a compact freestanding open-front miniature canvas tent on a tiny self-contained grass floor oval well inside the white margins; NEVER full-width ground strips, walls, doorways, or edge-touching props) in cute 2.5-head chibi SD style on a pure #FFFFFF background with zero panel borders, text, letters, SFX, or speech bubbles. Inside the compact freestanding tent, on the left, diving-in Gnome Rogue (bare unadorned blonde twin pigtails with pink/blue tips, zero hairpins, green forehead goggles, chin mask, dark rogue cloak, EXACTLY TWO waist-sheathed green daggers, BOTH HANDS EMPTY) freezes mid-crawl with wide shocked blue eyes. Already squished on the right inside the tent is startled Dwarf Hunter (COMPLETELY SMOOTH BEARDLESS GIRL CHIN, zero beard, green fur-trimmed ranger hood and short cape, thick ginger braided pigtails, ONE single blunderbuss rifle stowed neatly on her back, both empty hands frozen mid-hush) huddled beside EXACTLY ONE chubby brown baby bear wearing a green scarf peeking wide-eyed on the ground beside her.",
       "tail_target": "left",
-      "bubble_side": null,
+      "bubble_side": "left",
       "item_tooltip": null
     },
     {
@@ -75,13 +56,14 @@
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "gnome_rogue"
+        "노움 도적",
+        "드워프 사냥꾼"
       ],
       "speaker": null,
       "dialogue": null,
       "wordless": true,
-      "visual_prompt": "SINGLE SOLO CHARACTER extreme big bust-up close-up filling 80 percent of frame height centered on pure #FFFFFF margins. Humiliated Gnome Rogue (green goggles tilted crookedly, bare blonde-pink-blue twin pigtails frizzed wildly upward, black face scarf, dark cloak collar) stares straight ahead with huge dizzy spiral shock eyes, a quivering stunned frown, tiny spinning comic stars, and a cute translucent pale-blue chibi ghost soul drifting out from between her pigtails.",
-      "tail_target": "left",
+      "visual_prompt": "Centered Dutch-tilt extreme big bust-up close-up filling 83 percent of frame height in cute 2.5-head chibi SD style on a pure #FFFFFF background with zero panel borders, text, letters, SFX, or speech bubbles. Locked in frozen silent eye-contact shock: on the left, Gnome Rogue (bare unadorned blonde twin pigtails with pink/blue tips, zero hairpins, green forehead goggles, chin mask, dark rogue cloak, EXACTLY TWO waist-sheathed green daggers tucked at waist, BOTH HANDS EMPTY) blinks with giant stunned blue eyes and cold sweat drops; on the right, Dwarf Hunter (COMPLETELY SMOOTH BEARDLESS GIRL CHIN, zero beard, green fur-trimmed ranger hood and short cape, thick ginger braided pigtails, ONE single blunderbuss rifle barrel behind her shoulder) locks wide panicked amber eyes back at her while EXACTLY ONE chubby brown baby bear wearing a green scarf pops its round head up between them staring blankly with tiny dot eyes.",
+      "tail_target": "center",
       "bubble_side": null,
       "item_tooltip": null
     },
@@ -90,15 +72,15 @@
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "skyborne_mage",
-        "gnome_rogue"
+        "노움 도적",
+        "드워프 사냥꾼"
       ],
-      "speaker": "skyborne_mage",
-      "dialogue": "Diez niveles más, mejor equipo,\nprimer golpe… ¿y AÚN pierdes?",
+      "speaker": "드워프 사냥꾼",
+      "dialogue": "¿Salir a pelear? ¡Chist!\n¡Lo rozamos y morimos las dos!",
       "wordless": false,
-      "visual_prompt": "Deadpan post-duel reality check on tiny grass ovals inside generous pure #FFFFFF margins. On the left, Skyborne Mage stands serenely brushing imaginary dust off her blue cloud cape peering down with amused bright cyan star-pupil eyes and a polite smile. On the right, utterly defeated Gnome Rogue sits slumped cross-legged on the grass hiding her crimson-blushing face behind her dark cloak with tiny embarrassment steam puffs.",
-      "tail_target": "left",
-      "bubble_side": null,
+      "visual_prompt": "Over-the-shoulder three-quarter full-body head-to-boots whispered debate shot framed inside generous pure #FFFFFF margins on all 4 edges (ONLY a compact freestanding open-front miniature canvas tent on a tiny self-contained grass floor oval well inside the white margins; NEVER full-width ground strips, walls, doorways, or edge-touching props) seen past Gnome Rogue on the left (bare unadorned blonde twin pigtails with pink/blue tips, zero hairpins, green forehead goggles, chin mask, dark rogue cloak, EXACTLY TWO waist-sheathed green daggers, eagerly gesturing one empty thumb toward the tent opening) looking at Dwarf Hunter on the right, in cute 2.5-head chibi SD style on a pure #FFFFFF background with zero panel borders, text, letters, SFX, or speech bubbles. On the right, terrified Dwarf Hunter (COMPLETELY SMOOTH BEARDLESS GIRL CHIN, zero beard, green fur-trimmed ranger hood and short cape, thick ginger braided pigtails, ONE single blunderbuss rifle stowed neatly on her back) frantically presses an empty finger to her lips shaking her head furiously while EXACTLY ONE chubby brown baby bear wearing a green scarf covers its tiny round ears trembling on the ground beside her.",
+      "tail_target": "right",
+      "bubble_side": "right",
       "item_tooltip": null
     },
     {
@@ -106,15 +88,15 @@
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "gnome_rogue",
-        "skyborne_mage"
+        "노움 도적",
+        "드워프 사냥꾼"
       ],
-      "speaker": "gnome_rogue",
-      "dialogue": "¡La próxima espero a que estés\nal 10% de vida con tres mobs!",
+      "speaker": "노움 도적",
+      "dialogue": "Así que aquí estamos, dos ratones\nrezando para que Puntos siga de largo…",
       "wordless": false,
-      "visual_prompt": "Wide comedic finale shot on tiny grass ovals inside generous pure #FFFFFF margins. On the left, mortified Gnome Rogue sprints frantically away toward the left edge waving a tiny white surrender flag with comic dust puffs behind her boots shouting back over her shoulder with teary angry eyes. On the right, completely unbothered Skyborne Mage sits calmly back down on the grass oval peacefully sipping her corked blue glass water flask again.",
+      "visual_prompt": "Back-view full-body head-to-boots comedic finale framed inside generous pure #FFFFFF margins on all 4 edges (ONLY tiny self-contained grass floor ovals under the compact freestanding miniature tent and Stitches's feet; NEVER full-width ground strips, walls, doorways, or edge-touching props) in cute 2.5-head chibi SD style on a pure #FFFFFF background with zero panel borders, text, letters, SFX, or speech bubbles. On the left inside the compact freestanding miniature canvas tent, Gnome Rogue (bare unadorned blonde twin pigtails with pink/blue tips, zero hairpins, dark rogue cloak, EXACTLY TWO waist-sheathed green daggers, BOTH HANDS EMPTY) and Dwarf Hunter (COMPLETELY SMOOTH BEARDLESS GIRL CHIN, zero beard, green fur-trimmed ranger hood and short cape, thick ginger braided pigtails, ONE single blunderbuss rifle stowed neatly on her back) crouch tightly shoulder-to-shoulder hugging their knees like two shivering mice beside EXACTLY ONE chubby brown baby bear wearing a green scarf huddled quietly on the ground beside Hunter. On the right, the chubby cute 2.5-head chibi SD stitched pale-green abomination mob (roaming Stitches with plush stitch seams and tiny toy cleaver) lumbers obliviously right past them.",
       "tail_target": "left",
-      "bubble_side": null,
+      "bubble_side": "left",
       "item_tooltip": null
     }
   ]

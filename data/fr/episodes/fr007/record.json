@@ -1,16 +1,16 @@
 {
   "episode_id": "fr007",
   "episode_number": 7,
-  "story_key": "forever_veteran_hunter_pull",
+  "story_key": "forever_tank_tax_green_loot",
   "subreddit": "",
-  "title": "La vétérane de 20 ans qui pull 3 packs",
-  "subtitle": "Une Chasseuse « 20 ans d'expérience » double le tank, lance Flèches multiples et réclame un merci.",
-  "created_at": "2026-12-08T02:20:00Z",
+  "title": "La taxe du tank sur le loot vert",
+  "subtitle": "Une soigneuse fait Cupi sur un objet vert banal et découvre une règle de donjon inédite.",
+  "created_at": "2026-12-04T12:00:00Z",
   "cut_count": 6,
   "cast_used": [
-    "Guerrière orque",
     "Druidesse taurène",
-    "Chasseresse naine"
+    "Guerrière orque",
+    "Voleuse gnome"
   ],
   "full_image_rel": "data/fr/episodes/fr007/episode_full.jpg",
   "thumb_image_rel": "data/fr/episodes/fr007/thumb.jpg",
@@ -19,5 +19,5 @@
     "data/fr/episodes/fr007/page_2.jpg",
     "data/fr/episodes/fr007/page_3.jpg"
   ],
-  "x_hook": "'J'ai 20 ans de WoW, suivez-moi !' -> Flèches multiples sur 3 packs -> 'Heureusement que je suis là !'"
+  "x_hook": "Fait Cupi sur un loot vert -> Le tank hurle 'TOUS LES VERTS SONT POUR LE TANK !' et vire la soigneuse qui partait déjà."
 }

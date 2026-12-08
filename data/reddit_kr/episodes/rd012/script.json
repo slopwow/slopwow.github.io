@@ -1,58 +1,40 @@
 {
   "episode_number": 12,
-  "source_post_no": "ep037",
-  "source_title": "입찰한 파템 상점행 + 고독한 늑대 찍고 곰 데려온 냥꾼",
+  "source_post_no": "ep077",
+  "source_title": "뉴비 탱커 기 살려주다 딜러 뼈 때린 고인물 전탱",
   "source_url": "",
-  "subtitle": "입찰해 먹은 파템 목걸이를 상점에 팔고, 펫 없는 '고독한 늑대' 특성으로 곰과 다니는 냥꾼.",
+  "subtitle": "처음 탱커 서는 뉴비를 따뜻하게 응원하다가 주변 딜러들에게 광역 팩폭을 날린 전사.",
   "cuts": [
     {
       "cut_index": 1,
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "드워프 사냥꾼",
-        "트롤 주술사"
+        "언데드 성기사",
+        "오크 전사"
       ],
-      "speaker": "드워프 사냥꾼",
-      "dialogue": "오 파템 목걸이 입찰 성공!\n스탯 좀 비교해 볼까?",
+      "speaker": "언데드 성기사",
+      "dialogue": "저 처음 탱커 서는 건데…\n던전 길도 패턴도 몰라요.",
       "wordless": false,
-      "visual_prompt": "Low-angle shot in cute 2.5-head chibi SD style on a pure #FFFFFF background with a minimal stone floor patch and open pure white upper-right space. On the left, smug Dwarf Hunter (single blunderbuss rifle stowed on back) holds up a sparkling blue jeweled fantasy necklace examining it closely while her cute 2.5-head chibi SD round chubby brown baby bear wearing a green scarf peeks up excitedly beside her. On the right, Troll Shaman (single wooden totem staff stowed on back) watches suspiciously with crossed arms.",
+      "visual_prompt": "Low-angle full-body head-to-boots dungeon entrance pep-talk setup framed inside generous pure #FFFFFF margins on all 4 edges (ONLY tiny self-contained stone floor ovals under boots; NEVER full-width ground strips, walls, doorways, or edge-touching rocks) in cute plump 2.5-head Korean anime SD chibi style on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, nervous newbie tank Undead Paladin (fair peach skin, prominently wearing round white skull cap with black skull eye sockets, silver bob, bright golden tired eyes widened with worry, white-gold paladin cape with neck bow, tunic and boots, holding ONLY ONE simple 1H gold-trimmed mace and ONE single sturdy gold-trimmed paladin shield hugged timidly to her chest, clean white-gold cape on back with nothing strapped on her back) trembles with knocking knees and sweat drops. On the right, veteran tank Orc Warrior (fair peach skin, green plush orc hood with TWO curved ivory horns, jet-black ponytail, crimson eyes, EXACTLY TWO arms, holding ONLY ONE simple single-bladed 1H steel sword and ONE single sturdy steel kite shield with outer armored face forward, clean red cape on back with nothing strapped on her back) stands tall smiling warmly with fearless swagger.",
       "tail_target": "left",
       "bubble_side": "left",
-      "item_tooltip": {
-        "image_path": null,
-        "item_name": "고대 수호자의 목걸이",
-        "wowhead_item_id": null,
-        "quality": "rare",
-        "slot_left": "목",
-        "slot_right": "",
-        "lines": [
-          "획득 시 귀속",
-          "민첩성 +7 · 체력 +6",
-          "요구 레벨 34"
-        ],
-        "equip_effects": [
-          "착용 효과: 공격력이 10만큼 증가합니다."
-        ],
-        "icon_name": "inv_jewelry_amulet_01",
-        "preferred_corner": "top_right",
-        "target_width": 284
-      }
+      "item_tooltip": null
     },
     {
       "cut_index": 2,
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "드워프 사냥꾼",
-        "인간 흑마법사"
+        "언데드 성기사",
+        "오크 전사"
       ],
-      "speaker": "드워프 사냥꾼",
-      "dialogue": "에이 내 퀘템 목걸이보다 구리네\n걍 상점 NPC한테 팔아야지",
+      "speaker": "오크 전사",
+      "dialogue": "길도 패턴도 몰라도 돼!\n한 땀 풀링해도 다 용서해줘!",
       "wordless": false,
-      "visual_prompt": "Side-profile comedic shot in cute 2.5-head chibi SD style on a pure #FFFFFF background with minimal cobblestone ground touch. On the left, carefree Dwarf Hunter (single blunderbuss rifle stowed on back) casually hands the glowing blue necklace over a tiny wooden merchant stand to a cute 2.5-head chibi SD town vendor NPC for shiny round gold coins while her cute 2.5-head chibi SD round chubby brown baby bear wearing a green scarf tilts his head confused beside her. On the right, Human Warlock (dark-purple hooded robe, black twin pigtails with purple tips, small purple spellbook tucked under arm) and her cute 2.5-head chibi SD round squishy floating purple Voidwalker with a starry belly and gold bracers freeze in horrified shock.",
-      "tail_target": "left",
-      "bubble_side": "left",
+      "visual_prompt": "Side-profile full-body head-to-boots booming mentor encouragement shot framed inside generous pure #FFFFFF margins on all 4 edges (ONLY tiny self-contained stone floor ovals under boots; NEVER full-width ground strips, walls, doorways, or edge-touching rocks) in cute plump 2.5-head Korean anime SD chibi style on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, wide-eyed newbie tank Undead Paladin (fair peach skin, prominently wearing round white skull cap with black skull eye sockets, silver bob, bright golden eyes glistening with hope, white-gold paladin cape with neck bow, tunic and boots, holding ONLY ONE simple 1H gold-trimmed mace and ONE single sturdy gold-trimmed paladin shield, clean white-gold cape on back with nothing strapped on her back) listens eagerly in side-profile. On the right, charismatic veteran tank Orc Warrior (fair peach skin, green plush orc hood with TWO curved ivory horns, jet-black ponytail, blazing crimson eyes, EXACTLY TWO arms, holding ONLY ONE simple single-bladed 1H steel sword pointed boldly forward and ONE single sturdy steel kite shield raised high, clean red cape on back with nothing strapped on her back) leans enthusiastically forward roaring an encouraging pep talk.",
+      "tail_target": "right",
+      "bubble_side": "right",
       "item_tooltip": null
     },
     {
@@ -60,44 +42,28 @@
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "트롤 주술사",
-        "인간 흑마법사"
+        "오크 전사",
+        "언데드 성기사"
       ],
-      "speaker": "트롤 주술사",
-      "dialogue": "야 특성창 보니 사격 32포에\n고독한 늑대 찍었잖아?!",
+      "speaker": "오크 전사",
+      "dialogue": "실수해도 다 알려주니까\n당당함 하나로 밀고 나가!",
       "wordless": false,
-      "visual_prompt": "Over-the-shoulder shot from behind Human Warlock (dark-purple hood in right foreground) and her cute 2.5-head chibi SD round squishy floating purple Voidwalker with a starry belly and gold bracers looking at Troll Shaman on the left, in cute 2.5-head chibi SD style on a pure #FFFFFF background. Troll Shaman (single wooden totem staff stowed on back) leans forward looking utterly horrified over a small glowing golden talent-tree constellation sphere hovering low near chest height (simple golden dots and thin connecting lines only, zero text or numbers), leaving open pure #FFFFFF space above her head.",
+      "visual_prompt": "High-angle full-body head-to-boots heroic confidence awakening shot framed inside generous pure #FFFFFF margins on all 4 edges (ONLY tiny self-contained stone floor ovals under boots; NEVER full-width ground strips, walls, doorways, or edge-touching rocks) in cute plump 2.5-head Korean anime SD chibi style on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, fired-up veteran tank Orc Warrior (fair peach skin, green plush orc hood with TWO curved ivory horns, jet-black ponytail, crimson eyes, EXACTLY TWO arms, holding ONLY ONE simple single-bladed 1H steel sword thrust skyward and ONE single sturdy steel kite shield firmly at her side, clean red cape on back with nothing strapped on her back) beams proudly like a drill sergeant. On the right, newly inspired newbie tank Undead Paladin (fair peach skin, prominently wearing round white skull cap with black skull eye sockets, silver bob, bright golden eyes sparkling with fiery determination, white-gold paladin cape with neck bow, tunic and boots, holding ONLY ONE simple 1H gold-trimmed mace and ONE single sturdy gold-trimmed paladin shield thrust confidently forward, clean white-gold cape on back with nothing strapped on her back) puffs out her chest surrounded by bright golden confidence sparkles.",
       "tail_target": "left",
       "bubble_side": "left",
-      "item_tooltip": {
-        "image_path": null,
-        "item_name": "고독한 늑대",
-        "wowhead_item_id": null,
-        "quality": "common",
-        "slot_left": "사냥꾼 특성",
-        "slot_right": "사격",
-        "lines": [
-          "지속 효과"
-        ],
-        "equip_effects": [
-          "활성화된 야수(펫)가 없을 때 모든 공격력이 20%만큼 증가합니다."
-        ],
-        "icon_name": "spell_hunter_lonewolf",
-        "preferred_corner": "top_right",
-        "target_width": 290
-      }
+      "item_tooltip": null
     },
     {
       "cut_index": 4,
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "드워프 사냥꾼"
+        "언데드 성기사"
       ],
       "speaker": null,
       "dialogue": null,
       "wordless": true,
-      "visual_prompt": "Centered Dutch-tilt extreme big bust-up close-up filling 80 percent of frame height in cute 2.5-head chibi SD style on a pure #FFFFFF background. Dwarf Hunter's cute 2.5-head chibi SD round chubby brown baby bear wearing a green scarf looms in close foreground with huge teary betrayed pouting eyes and puffed cheeks, while right beside him clueless Dwarf Hunter (single blunderbuss rifle stowed on back) blinks serenely with tiny blank dot eyes as a little comic cracked heart floats between them (zero text or letters).",
+      "visual_prompt": "SINGLE SOLO CHARACTER portrait — NEVER a turnaround sheet or multiple copies; centered Dutch-tilt extreme big bust-up close-up filling 82 percent of frame height in cute plump 2.5-head Korean anime SD chibi style on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. Newly swaggering ultra-confident tank Undead Paladin (fair peach skin, prominently wearing round white skull cap with black skull eye sockets, silver bob, bright golden eyes blazing with starry heroic pride, white-gold paladin cape with neck bow, upper gold rim of ONE sturdy gold-trimmed paladin shield and ONE 1H mace head peeking near her shoulders) flashes a dazzling triumphant smirk; keep all radiant golden confidence sparkle lines strictly compact around her head well inside pure #FFFFFF left, right, and top margins.",
       "tail_target": "center",
       "bubble_side": null,
       "item_tooltip": null
@@ -107,13 +73,13 @@
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "인간 흑마법사",
+        "오크 전사",
         "드워프 사냥꾼"
       ],
-      "speaker": "인간 흑마법사",
-      "dialogue": "펫 버리는 특성 찍고\n곰 데리고 다니는 건 뭔데?!",
+      "speaker": "오크 전사",
+      "dialogue": "겁먹지 말고 탱 해라!\n겁쟁이들은 딜러 하러 갔으니까.",
       "wordless": false,
-      "visual_prompt": "High-angle reaction shot in cute 2.5-head chibi SD style on a pure #FFFFFF background with minimal stone ground touch. On the left, exasperated Human Warlock (dark-purple hooded robe, black twin pigtails with purple tips, empty gesturing hands) and her cute 2.5-head chibi SD round squishy floating purple Voidwalker with a starry belly and gold bracers both point accusingly toward the right with wide stunned eyes. On the right, Dwarf Hunter (single blunderbuss rifle stowed on back) scratches her cheek awkwardly while her cute 2.5-head chibi SD round chubby brown baby bear in a green scarf crosses his stubby arms pouting furiously with his back turned to her.",
+      "visual_prompt": "Three-quarter dynamic action full-body head-to-boots savage DPS roast shot framed inside generous pure #FFFFFF margins on all 4 edges (BOTH characters 100% full-body head-to-boots standing on tiny self-contained stone floor ovals well inside generous pure #FFFFFF margins on ALL 4 edges — NEVER crop foreground legs or boots at the bottom edge; NEVER full-width ground strips, walls, doorways, or edge-touching rocks) in cute plump 2.5-head Korean anime SD chibi style on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, smug veteran tank Orc Warrior (fair peach skin, green plush orc hood with TWO curved ivory horns, jet-black ponytail, crimson eyes, EXACTLY TWO arms, holding ONLY ONE simple single-bladed 1H steel sword resting casually against her shoulder and ONE single sturdy steel kite shield planted cleanly beside her boot, clean red cape on back with nothing strapped on her back) jerks a cocky grinning look toward the right. On the right, DPS Dwarf Hunter (smooth bare peach anime-girl face and chin with rosy cheeks matching Ref, green fur-trimmed ranger hood, thick ginger braided pigtails, amber eyes, brown fur-trimmed leather coat and boots, ONE wooden blunderbuss rifle stowed neatly on her back, clean empty hands) is leaping backward flinching in stunned recoil while EXACTLY ONE chubby brown baby bear wearing green scarf on ground beside her boots also jolts back with wide startled eyes.",
       "tail_target": "left",
       "bubble_side": "left",
       "item_tooltip": null
@@ -123,15 +89,15 @@
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "트롤 주술사",
+        "언데드 성기사",
         "드워프 사냥꾼"
       ],
-      "speaker": "트롤 주술사",
-      "dialogue": "템 상점행에 펫 버린 특성?\n차단해서 진짜 고독해져라!",
+      "speaker": "드워프 사냥꾼",
+      "dialogue": "야! 가만히 있던 딜러는\n왜 갑자기 뼈를 때려?!",
       "wordless": false,
-      "visual_prompt": "High-angle wide back-view comic finale in cute 2.5-head chibi SD style on a pure #FFFFFF background with minimal cobblestone ground touch. On the left, fed-up Troll Shaman (single wooden totem staff stowed on back) marches briskly away waving a dismissive hand over her shoulder. On the right, Dwarf Hunter (single blunderbuss rifle stowed on back) stands stranded alone under a tiny gloomy storm puff while her pouting cute 2.5-head chibi SD round chubby brown baby bear in a green scarf waddles indignantly after Troll Shaman instead.",
-      "tail_target": "left",
-      "bubble_side": "left",
+      "visual_prompt": "Back-view full-body head-to-boots swaggering finale framed inside generous pure #FFFFFF margins on all 4 edges (ONLY tiny self-contained stone floor ovals under boots; NEVER full-width ground strips, walls, doorways, or edge-touching rocks) in cute plump 2.5-head Korean anime SD chibi style on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, completely transformed swaggering tank Undead Paladin seen from behind (fair peach skin, prominently wearing round white skull cap with black skull eye sockets, silver bob, fluttering white-gold paladin cape with neck bow, tunic and boots, holding ONLY ONE simple 1H gold-trimmed mace and ONE single sturdy gold-trimmed paladin shield raised high, clean white-gold cape on back with nothing strapped on her back) marches fearlessly forward into battle. On the right, flustered DPS Dwarf Hunter (smooth bare peach anime-girl face and chin with rosy cheeks matching Ref, green fur-trimmed ranger hood, thick ginger braided pigtails, amber eyes, brown fur-trimmed leather coat and boots, ONE wooden blunderbuss rifle stowed neatly on her back, clean empty hands) looks back over her shoulder waving one protesting empty hand with flushed indignant cheeks while EXACTLY ONE chubby brown baby bear wearing green scarf on ground beside her boots tilts its head with a tiny sweat drop.",
+      "tail_target": "right",
+      "bubble_side": "right",
       "item_tooltip": null
     }
   ]

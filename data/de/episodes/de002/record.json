@@ -1,15 +1,16 @@
 {
   "episode_id": "de002",
   "episode_number": 2,
-  "story_key": "forever_fake_bear_tank",
+  "story_key": "forever_six_hours_brd",
   "subreddit": "",
-  "title": "Fake-Bärtank (Nur der Heiler merkt's!)",
-  "subtitle": "Eine Katzen-Druidin meldet als Tank an und schwört, es klappt immer – auf Kosten aller Manatränke.",
-  "created_at": "2026-12-08T00:00:00Z",
+  "title": "Sechs Stunden in den Schwarzfelstiefen",
+  "subtitle": "Eine fröhliche Heilerin liebt Dungeons – bis ein Komplett-Run in den Schwarzfelstiefen sie bricht.",
+  "created_at": "2026-12-04T07:00:00Z",
   "cut_count": 6,
   "cast_used": [
     "Tauren-Druidin",
-    "Nachtelf-Priesterin"
+    "Gnom-Schurkin",
+    "Menschen-Hexenmeisterin"
   ],
   "full_image_rel": "data/de/episodes/de002/episode_full.jpg",
   "thumb_image_rel": "data/de/episodes/de002/thumb.jpg",
@@ -18,5 +19,5 @@
     "data/de/episodes/de002/page_2.jpg",
     "data/de/episodes/de002/page_3.jpg"
   ],
-  "x_hook": "Katzen-Druidin meldet als Tank: 'Es hat sich noch nie jemand beschwert!' Heilerin umgeben von leeren Manatränken: 'Weil NUR der Heiler deine 0 Tank-Talente merkt!'"
+  "x_hook": "'Dungeons machen so Spaß! Schwarzfelstiefen gehen sicher fix, oder?' Berühmte letzte Worte vor 6 Stunden Labyrinth."
 }

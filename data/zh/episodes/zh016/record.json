@@ -1,0 +1,22 @@
+{
+  "episode_id": "zh016",
+  "episode_number": 16,
+  "story_key": "forever_hunter_weapon",
+  "subreddit": "",
+  "title": "全需獵人：所有武器都是獵人武器！",
+  "subtitle": "保證絕不亂骰需求的獵人，看到 +22 治療法杖掉落的那一刻秒按需求。",
+  "created_at": "2026-12-07T11:00:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "矮人獵人",
+    "夜精靈牧師"
+  ],
+  "full_image_rel": "data/zh/episodes/zh016/episode_full.jpg",
+  "thumb_image_rel": "data/zh/episodes/zh016/thumb.jpg",
+  "page_images_rel": [
+    "data/zh/episodes/zh016/page_1.jpg",
+    "data/zh/episodes/zh016/page_2.jpg",
+    "data/zh/episodes/zh016/page_3.jpg"
+  ],
+  "x_hook": "開王前獵人拍胸保證：「我只骰獵人畢業裝！」結果噴了 +22 治療法杖秒骰 99 需求：「這是治療寵物神裝啊！」"
+}

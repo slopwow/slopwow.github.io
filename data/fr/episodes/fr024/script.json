@@ -1,0 +1,121 @@
+{
+  "episode_number": 24,
+  "source_post_no": "ep100",
+  "source_title": "Débutante sur le bateau : battle de danse avec la Horde",
+  "source_url": "",
+  "subtitle": "Tout juste sortie de la zone de départ au niv. 14, elle finit en battle /danser sur le bateau de Baie-du-Butin.",
+  "cuts": [
+    {
+      "cut_index": 1,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "나이트엘프 사제",
+        "노움 도적"
+      ],
+      "speaker": "나이트엘프 사제",
+      "dialogue": "J'ai mal aux jambes à force de marcher...\nmais quêter ensemble, c'est trop bien !",
+      "wordless": false,
+      "visual_prompt": "Low-angle full-body head-to-boots (66 percent frame height) newbie co-op questing shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent open pure #FFFFFF space for bubble (ONLY tiny self-contained grass-and-dirt floor ovals under boots; NEVER full-width ground strips, walls, trees, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left standing upright as the tallest highest silhouette in the left half, starry-eyed newbie Night Elf Priest (fair peach skin, lavender half-up hair, gold crescent tiara, pointed elf ears, huge sparkling joyful lavender-silver SD eyes with rosy cheeks and one happy sweat drop, purple gold-trimmed priest robe with short purple skirt, white sleeves and white stockings, waist mini Holy Book and gold Rosary, STRICTLY ZERO angel halo and STRICTLY ZERO wings, ONE straight gold cross staff stowed neatly on her back) beams warmly wiping her brow with one clean hand while holding a rolled blank cream quest parchment scroll (strictly zero text or markings) in her other hand. On the right, cheerful fellow newbie Gnome Rogue (fair peach skin, round human ears, bare unadorned blonde twin pigtails with pink and blue tips and STRICTLY ZERO hairpins, green forehead goggles, bright laughing blue SD eyes, black chin mask pulled below a big grin, dark hooded rogue cloak, brown leather tunic, green poison-vial belt, brown boots, EXACTLY TWO green daggers sheathed neatly at her waist, clean empty hands) bounces happily flashing an enthusiastic thumbs-up.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 2,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "노움 도적",
+        "나이트엘프 사제"
+      ],
+      "speaker": "노움 도적",
+      "dialogue": "Niveau 14, sortie de la zone de départ !\nUn MMO plein de monde, rien de mieux !",
+      "wordless": false,
+      "visual_prompt": "Side-profile full-body head-to-boots (64 percent frame height) starting-zone graduation wonder shot placed left-to-center well inside generous pure #FFFFFF margins on ALL 4 edges leaving the ENTIRE top-right corner completely open pure #FFFFFF for the tooltip card (ONLY tiny self-contained grass-and-dirt floor ovals under boots; NEVER full-width ground strips, walls, horizons, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left standing upright as the tallest highest silhouette in the left half, excited Gnome Rogue (fair peach skin, round human ears, bare unadorned blonde twin pigtails with pink and blue tips and STRICTLY ZERO hairpins, green forehead goggles, sparkling hyped bright blue SD eyes, black chin mask pulled below a thrilled grin, dark hooded rogue cloak, brown leather tunic, green poison-vial belt, brown boots, EXACTLY TWO green daggers sheathed neatly at her waist) leans forward in side-profile waving a folded blank cream adventure map (strictly zero text, letters, or markings) in one hand while pointing eagerly ahead with her other clean hand. In the center-right (strictly keeping the entire top-right quadrant empty pure #FFFFFF), wide-eyed newbie Night Elf Priest (fair peach skin, lavender half-up hair, gold crescent tiara, pointed elf ears, dazzling awe-struck lavender-silver SD eyes, purple gold-trimmed priest robe with short purple skirt, white sleeves and white stockings, waist mini Holy Book and gold Rosary, STRICTLY ZERO angel halo and STRICTLY ZERO wings, ONE straight gold cross staff stowed neatly on her back, clean empty hands clasped happily near her chest) gazes out in wonder surrounded by compact warm golden adventure sparkles beside a tiny knee-high blank wooden road signpost (strictly zero text).",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "Première aventure en Azeroth",
+        "wowhead_item_id": null,
+        "quality": "rare",
+        "slot_left": "Journal de débutante",
+        "slot_right": "Niv. 14 accompli",
+        "lines": [
+          "Des joueurs partout sur chaque quête",
+          "Faction adverse : Langue incompréhensible"
+        ],
+        "equip_effects": [
+          "Avis : Marcher fatigue, mais un monde vivant c'est génial !"
+        ],
+        "icon_name": "inv_misc_map_01",
+        "preferred_corner": "top_right",
+        "target_width": 288
+      }
+    },
+    {
+      "cut_index": 3,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "나이트엘프 사제",
+        "오크 전사"
+      ],
+      "speaker": "나이트엘프 사제",
+      "dialogue": "J'ai cru que c'était un boss élite !\nAttends... c'est un joueur de la Horde ?!",
+      "wordless": false,
+      "visual_prompt": "High-angle dynamic encounter full-body head-to-boots (66 percent frame height) first-Horde-sighting shock shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent open pure #FFFFFF space for bubble (ONLY tiny self-contained stone path ovals under boots; NEVER full-width ground strips, walls, roads, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left standing upright as the tallest highest silhouette in the left half, startled newbie Night Elf Priest (fair peach skin, lavender half-up hair, gold crescent tiara, pointed elf ears, huge shocked wide lavender-silver SD eyes with flying panic sweat drops, purple gold-trimmed priest robe with short purple skirt, white sleeves and white stockings, waist mini Holy Book and gold Rosary, STRICTLY ZERO angel halo and STRICTLY ZERO wings, ONE straight gold cross staff stowed neatly on her back, clean empty hands raised defensively near her cheeks) jolts backward freezing stiff in comic alarm mistaking the traveler for a scary named boss. On the right, friendly Horde Orc Warrior (fair peach skin, green plush orc hood with ivory horns and tiny fangs, high black ponytail with red hairband, cheerful relaxed crimson SD eyes, spiked red pauldrons, silver breastplate, red pleated skirt and red cape, STRICTLY ZERO tail, ONE two-handed battleaxe stowed neatly on her back, clean empty hands) strolls calmly past giving a casual peaceful hello wave with zero hostility.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 4,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "나이트엘프 사제"
+      ],
+      "speaker": null,
+      "dialogue": null,
+      "wordless": true,
+      "visual_prompt": "SINGLE SOLO CHARACTER ONLY — NEVER a turnaround sheet or multiple copies; centered Dutch-tilt big bust-up extreme close-up (76 percent frame height) starry-eyed newbie amazement freeze-frame well inside generous pure #FFFFFF margins on ALL 4 edges (NO ground strips, walls, or edge-touching effects) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. Completely enchanted solo newbie Night Elf Priest (fair peach skin, lavender half-up hair, gold crescent tiara, pointed elf ears, huge dazzling starry-eyed sparkling lavender-silver SD eyes shining with bright four-point anime star highlights, rosy flushed cheeks, delighted awe-struck open smile, purple gold-trimmed priest robe collar, white sleeves, STRICTLY ZERO angel halo and STRICTLY ZERO wings, top tip of her ONE straight gold cross staff peeking neatly behind her shoulder, clean empty hands clasped happily beneath her chin) gleams dead-center framed by compact warm golden-lavender wonder sparkles tightly encircling only her head well inside generous pure #FFFFFF margins.",
+      "tail_target": "center",
+      "bubble_side": null,
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 5,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "나이트엘프 사제",
+        "오크 전사"
+      ],
+      "speaker": "나이트엘프 사제",
+      "dialogue": "Pas de bagarre sur le bateau ?!\nOn se comprend pas, alors on /danse !",
+      "wordless": false,
+      "visual_prompt": "Over-the-shoulder dynamic slapstick dance-action full-body head-to-boots (66 percent frame height) Booty Bay boat silent dance-battle shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent open pure #FFFFFF space for bubble (ONLY tiny self-contained wooden boat-deck plank ovals under boots and one tiny coiled rope beside boots; NEVER full-width boat decks, ocean waves, railings, or edge-touching props) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left standing upright as the tallest highest silhouette in the left half, delightedly surprised newbie Night Elf Priest (fair peach skin, lavender half-up hair, gold crescent tiara, pointed elf ears, wide sparkling amused lavender-silver SD eyes with happy rosy cheeks, purple gold-trimmed priest robe with short purple skirt, white sleeves and white stockings, waist mini Holy Book and gold Rosary, STRICTLY ZERO angel halo and STRICTLY ZERO wings, ONE straight gold cross staff stowed neatly on her back, clean empty hands) sways eagerly into a playful dance step clapping along. On the right, exuberant Horde Orc Warrior (fair peach skin, green plush orc hood with ivory horns and tiny fangs, high black ponytail with red hairband, laughing excited crimson SD eyes, spiked red pauldrons, silver breastplate, red pleated skirt and red cape, STRICTLY ZERO tail, ONE two-handed battleaxe stowed neatly on her back, clean empty hands) is leaping mid-air busting out an absurdly enthusiastic goofy silent groove dance move with kicking boots and compact floating pastel golden sparkle bursts tightly around her.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 6,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "나이트엘프 사제",
+        "오크 전사"
+      ],
+      "speaker": "나이트엘프 사제",
+      "dialogue": "Pas un mot en commun, et pourtant\navec autant de monde c'est magique !",
+      "wordless": false,
+      "visual_prompt": "Back-view three-quarter joyous dance finale full-body head-to-boots (64 percent frame height) cross-faction Booty Bay boat dance celebration shot well inside generous pure #FFFFFF margins on ALL 4 edges with generous pure #FFFFFF bubble space at top-left (ONLY tiny self-contained wooden boat-deck plank ovals under boots; NEVER full-width boat decks, ocean, railings, or edge-touching props) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left standing upright as the tallest highest silhouette in the left half, beaming Night Elf Priest (fair peach skin, lavender half-up hair, gold crescent tiara, pointed elf ears, joyful tightly curved laughing lavender-silver SD eyes and rosy cheeks, purple gold-trimmed priest robe with short purple skirt, white sleeves and white stockings, waist mini Holy Book and gold Rosary, STRICTLY ZERO angel halo and STRICTLY ZERO wings, ONE straight gold cross staff stowed neatly on her back, clean empty hands raised happily) is leaping mid-dance looking back over her shoulder with pure delight. On the right, grinning Horde Orc Warrior (fair peach skin, green plush orc hood with ivory horns and tiny fangs, high black ponytail with red hairband, laughing curved crimson SD eyes, spiked red pauldrons, silver breastplate, red pleated skirt and red cape, STRICTLY ZERO tail, ONE two-handed battleaxe stowed neatly on her back, clean empty hands) hops joyfully in sync mirroring her happy dance step surrounded by compact warm celebratory golden star sparkles well inside generous pure #FFFFFF margins.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    }
+  ]
+}

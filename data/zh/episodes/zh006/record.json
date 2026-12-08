@@ -1,15 +1,14 @@
 {
   "episode_id": "zh006",
   "episode_number": 6,
-  "story_key": "forever_mind_control_cliff",
+  "story_key": "forever_infinite_bread_glitch",
   "subreddit": "",
-  "title": "為了把人推下懸崖入坑，每天打卡兩小時放棄練級",
-  "subtitle": "看心靈控制摔死影片入坑的牧師，每天巡迴懸崖、大橋與藏寶海灣渡輪，徹底忘記練等。",
-  "created_at": "2026-12-08T02:10:00Z",
+  "title": "無限造麵包致富計畫？萌新法師想靠拍賣場發大財！",
+  "subtitle": "剛創角的新手法師發現能免費造水造麵包，興奮衝去拍賣場才發現無法上架。",
+  "created_at": "2026-12-04T11:00:00Z",
   "cut_count": 6,
   "cast_used": [
-    "夜精靈牧師",
-    "獸人戰士",
+    "天裔法師",
     "矮人獵人"
   ],
   "full_image_rel": "data/zh/episodes/zh006/episode_full.jpg",
@@ -19,5 +18,5 @@
     "data/zh/episodes/zh006/page_2.jpg",
     "data/zh/episodes/zh006/page_3.jpg"
   ],
-  "x_hook": "看心控摔人影片入坑，每天打卡兩小時：「趁人多不推以後就推不到了！練等下個月再說！」"
+  "x_hook": "每個新手法師的第一個商業計畫：免費無限造水麵包 -> 丟拍賣場 -> 今晚買下暴風城！"
 }

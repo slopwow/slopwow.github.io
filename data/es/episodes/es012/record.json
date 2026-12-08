@@ -1,16 +1,16 @@
 {
   "episode_id": "es012",
   "episode_number": 12,
-  "story_key": "forever_lone_wolf_bear",
+  "story_key": "forever_newbie_tank_pep_talk",
   "subreddit": "",
-  "title": "Tira Necesidad para venderlo… y Lobo solitario CON mascota",
-  "subtitle": "Una Cazadora vende el collar azul al mercader y luego descubren su talento de 'sin mascota'.",
-  "created_at": "2026-12-08T03:10:00Z",
+  "title": "Charla motivacional para tanques novatos",
+  "subtitle": "Una Guerrera veterana anima a una tanque principiante y de paso fulmina a todos los DPS.",
+  "created_at": "2026-12-04T17:00:00Z",
   "cut_count": 6,
   "cast_used": [
-    "Cazadora enana",
-    "Chamana trol",
-    "Bruja humana"
+    "Paladina no-muerta",
+    "Guerrera orca",
+    "Cazadora enana"
   ],
   "full_image_rel": "data/es/episodes/es012/episode_full.jpg",
   "thumb_image_rel": "data/es/episodes/es012/thumb.jpg",
@@ -19,5 +19,5 @@
     "data/es/episodes/es012/page_2.jpg",
     "data/es/episodes/es012/page_3.jpg"
   ],
-  "x_hook": "Gana collar azul con Necesidad -> lo vende al NPC -> le inspeccionan los talentos -> lleva 'Lobo solitario' (+20% SIN mascota) paseando con su oso."
+  "x_hook": "Tanque veterana animando a una novata: '¡Nunca temas tanquear! Total, todos los cobardes se hicieron DPS.'"
 }

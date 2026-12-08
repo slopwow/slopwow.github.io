@@ -1,0 +1,23 @@
+{
+  "episode_id": "es019",
+  "episode_number": 19,
+  "story_key": "forever_healer_strike",
+  "subreddit": "",
+  "title": "Haz DPS, vida al 100%, ahorra maná y sin botín",
+  "subtitle": "El grupo exige lo imposible a su sanadora hasta que se planta en huelga de bebida.",
+  "created_at": "2026-12-08T02:30:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Sacerdotisa elfa de la noche",
+    "Guerrera orca",
+    "Maga celeste"
+  ],
+  "full_image_rel": "data/es/episodes/es019/episode_full.jpg",
+  "thumb_image_rel": "data/es/episodes/es019/thumb.jpg",
+  "page_images_rel": [
+    "data/es/episodes/es019/page_1.jpg",
+    "data/es/episodes/es019/page_2.jpg",
+    "data/es/episodes/es019/page_3.jpg"
+  ],
+  "x_hook": "'Healer, haz DPS, vida al 100%, ahorra maná y NO tires a poder con hechizos.' Healer: '¿También tanqueo y hago todo el DPS yo sola?'"
+}

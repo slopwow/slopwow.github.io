@@ -1,16 +1,15 @@
 {
   "episode_id": "zh015",
   "episode_number": 15,
-  "story_key": "forever_hunter_ignores_los",
+  "story_key": "forever_pvp_ganker_karma",
   "subreddit": "",
-  "title": "新手坦克卡視角拉怪，獵人站空地直接跟法系怪單挑！",
-  "subtitle": "新手坦克拜託全隊躲柱子後卡視角，獵人卻原地放熊開射還反問「幹嘛生氣？」。",
-  "created_at": "2026-12-08T03:40:00Z",
+  "title": "高十級偷襲反被單殺的野外 PvP 奇觀",
+  "subtitle": "自負盜賊高出十級偷襲正在喝水的天裔法師，結果正面單挑被變羊打到懷疑人生。",
+  "created_at": "2026-12-08T01:00:00Z",
   "cut_count": 6,
   "cast_used": [
-    "獸人戰士",
-    "夜精靈牧師",
-    "矮人獵人"
+    "地精盜賊",
+    "天裔法師"
   ],
   "full_image_rel": "data/zh/episodes/zh015/episode_full.jpg",
   "thumb_image_rel": "data/zh/episodes/zh015/thumb.jpg",
@@ -19,5 +18,5 @@
     "data/zh/episodes/zh015/page_2.jpg",
     "data/zh/episodes/zh015/page_3.jpg"
   ],
-  "x_hook": "新手坦：「大家躲牆後卡視角！」獵人站大廳中央：「欸我這射得到！熊上！」->「我跟法怪 1v1 打超順，幹嘛生氣？」"
+  "x_hook": "高 10 級盜賊偷襲滿血法師，結果被變羊反殺，邊逃邊喊：「下次我等你殘血拉三隻怪再偷襲！」"
 }

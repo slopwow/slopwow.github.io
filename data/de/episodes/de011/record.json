@@ -1,15 +1,16 @@
 {
   "episode_id": "de011",
   "episode_number": 11,
-  "story_key": "forever_mage_water_rank",
+  "story_key": "forever_reset_damage_meter",
   "subreddit": "",
-  "title": "Wie man jeden Magier in 1 Sekunde auf die Palme bringt",
-  "subtitle": "Gratis-Wasser schnorren, Max-Rang Kristallwasser bekommen – und sofort nach 'dem besseren' fragen.",
-  "created_at": "2026-12-08T03:00:00Z",
-  "cut_count": 5,
+  "title": "Setz mal dein Damage-Meter zurück",
+  "subtitle": "Eine prahlerische Hexenmeisterin flamet die Jägerin – bis jemand den vergessenen Reset bemerkt.",
+  "created_at": "2026-12-04T16:00:00Z",
+  "cut_count": 6,
   "cast_used": [
-    "Gnom-Schurkin",
-    "Himmels-Magierin"
+    "Menschen-Hexenmeisterin",
+    "Zwergen-Jägerin",
+    "Troll-Schamanin"
   ],
   "full_image_rel": "data/de/episodes/de011/episode_full.jpg",
   "thumb_image_rel": "data/de/episodes/de011/thumb.jpg",
@@ -18,5 +19,5 @@
     "data/de/episodes/de011/page_2.jpg",
     "data/de/episodes/de011/page_3.jpg"
   ],
-  "x_hook": "'Magier, hast du gratis Wasser?' -> Gibt Max-Rang Kristallwasser -> 'Nee, gib mal das für höheres Level.' -> Duellflagge knallt in den Boden."
+  "x_hook": "Hexerin flamet den Schaden der Jägerin -> 'Ähm, du hast das Meter seit dem letzten Dungeon nicht resettet.' -> Klickt Reset -> Letzter Platz -> Insta-Leave!"
 }

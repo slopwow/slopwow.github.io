@@ -1,0 +1,23 @@
+{
+  "episode_id": "zh017",
+  "episode_number": 17,
+  "story_key": "forever_mind_control_cliff",
+  "subreddit": "",
+  "title": "為了把人推下懸崖入坑，每天打卡兩小時放棄練級",
+  "subtitle": "看心靈控制摔死影片入坑的牧師，每天巡迴懸崖、大橋與藏寶海灣渡輪，徹底忘記練等。",
+  "created_at": "2026-12-08T02:10:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "夜精靈牧師",
+    "獸人戰士",
+    "矮人獵人"
+  ],
+  "full_image_rel": "data/zh/episodes/zh017/episode_full.jpg",
+  "thumb_image_rel": "data/zh/episodes/zh017/thumb.jpg",
+  "page_images_rel": [
+    "data/zh/episodes/zh017/page_1.jpg",
+    "data/zh/episodes/zh017/page_2.jpg",
+    "data/zh/episodes/zh017/page_3.jpg"
+  ],
+  "x_hook": "看心控摔人影片入坑，每天打卡兩小時：「趁人多不推以後就推不到了！練等下個月再說！」"
+}

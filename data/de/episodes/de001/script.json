@@ -1,9 +1,9 @@
 {
   "episode_number": 1,
-  "source_post_no": "en013",
-  "source_title": "Dreht euch um, ich kann nicht springen!",
+  "source_post_no": "ep095",
+  "source_title": "Gratis-Beschwörungen enden heute",
   "source_url": "",
-  "subtitle": "Eine stolze Ork-Tank stoppt die ganze Dungeon-Gruppe vor einem winzigen Mauer-Skip.",
+  "subtitle": "Eine Hexenmeisterin verbrennt vier Seelensplitter für die ganze Gruppe – und fliegt direkt raus.",
   "cuts": [
     {
       "cut_index": 1,
@@ -11,12 +11,12 @@
       "layout_slot": "top",
       "characters": [
         "오크 전사",
-        "나이트엘프 사제"
+        "인간 흑마법사"
       ],
       "speaker": "오크 전사",
-      "dialogue": "Stopp! Bevor wir diesen Skip machen,\ndreht euch bitte alle kurz um.",
+      "dialogue": "Hey Hexer, du bist schon am Dungeon!\nKannst du uns alle eben porten?",
       "wordless": false,
-      "visual_prompt": "Low-angle full-body dungeon corridor skip setup on tiny stone floor ovals well inside generous pure #FFFFFF margins. On the left, Orc Warrior tank stands beside a knee-high carved dungeon stone wall ledge, raising one empty open palm in an urgent 'stop' gesture with a tense, flustered expression and tiny sweat drops, her battle axe and round steel shield stowed neatly on her back. On the right, Night Elf Priest stops mid-step tilting her head curiously with a gentle perplexed blink, her golden cross staff stowed neatly on her back and clean empty hands.",
+      "visual_prompt": "Low-angle full-body head-to-boots (66 percent frame height) overly sweet dungeon-summon invite shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white empty space for bubble (ONLY tiny self-contained stone floor ovals under boots; NEVER full-width ground strips, walls, doorways, or edge-touching rocks) in delicate thin-ink 2-to-2.5 head Korean anime SD chibi style on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, deceptively cheerful Orc Warrior party leader (fair peach skin, green plush orc hood with ivory horns and tiny fangs, high black ponytail with red hairband, sparkling overly polite crimson eyes with a sly grin, spiked red pauldrons, silver breastplate, red pleated skirt and red cape, ONE battle axe stowed neatly on her back, clean empty hands clasped together pleadingly) leans forward begging sweetly for a dungeon summon. On the right, earnest obliging Human Warlock (fair peach skin, dark-purple Warlock hood UP, black twin pigtails with purple tips, bright eager violet eyes, dark-purple gothic hooded robe dress and black boots, clutching her small purple spellbook politely) nods happily while her round squishy floating purple Voidwalker companion (starry belly, cute cheerful glowing eyes, gold bracers, 0.45x height) hovers right beside her waving both stubby arms enthusiastically.",
       "tail_target": "left",
       "bubble_side": "left",
       "item_tooltip": null
@@ -26,60 +26,61 @@
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "나이트엘프 사제",
+        "인간 흑마법사",
         "노움 도적"
       ],
-      "speaker": "나이트엘프 사제",
-      "dialogue": "Oh, eine geheime Aggro-Mechanik?\nWir drehen uns sofort weg!",
+      "speaker": "인간 흑마법사",
+      "dialogue": "Kein Seelensplitter wird gespart!\nAlle vier Teamkollegen geportet!",
       "wordless": false,
-      "visual_prompt": "Side-angle full-body comedy shot on tiny stone floor ovals inside generous pure #FFFFFF margins. On the left, earnest Night Elf Priest with sparkling amazed eyes obediently pivots 180 degrees to face away toward the far left, nodding solemnly as if respecting sacred raid tactics, staff stowed on her back. On the right, Gnome Rogue (bare unadorned blonde twin pigtails with pink-purple ombre tips, zero hairpins, daggers sheathed at waist) briskly spins around to face away too, giving a cheeky thumbs-up over her shoulder.",
+      "visual_prompt": "Side-profile dynamic casting full-body head-to-boots (62 percent frame height) hardworking Ritual of Summoning shot placed left-to-center well inside generous pure #FFFFFF margins on ALL 4 edges leaving the ENTIRE top-right corner completely empty pure #FFFFFF for the tooltip card (ONLY tiny self-contained stone floor ovals under boots; NEVER full-width ground strips, walls, doorways, or edge-touching rocks) in delicate thin-ink 2-to-2.5 head Korean anime SD chibi style on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, earnestly sweating Human Warlock (fair peach skin, dark-purple Warlock hood UP, black twin pigtails with purple tips, focused bright violet eyes, dark-purple gothic hooded robe dress and black boots, purple spellbook tucked at her waist) leans forward in side-profile channeling glowing violet summoning magic between both outstretched clean hands as three luminous violet crystal Soul Shards orbit tightly around her palms, while her round squishy floating purple Voidwalker companion (starry belly, cute determined glowing eyes, gold bracers, 0.45x height) hovers eagerly beside her boosting tiny violet sparkles. In the center, arriving Gnome Rogue (fair peach skin, bare unadorned blonde twin pigtails with pink-to-purple ombre tips and ZERO hairpins, green forehead goggles, bright casual blue eyes, black chin mask, dark hooded rogue cloak, brown leather tunic, green poison-vial belt, brown boots, twin green daggers sheathed neatly at her waist, clean empty hands) steps casually out of a compact swirling violet summoning rift portal (ZERO text, runes, or letters).",
       "tail_target": "left",
       "bubble_side": "left",
-      "item_tooltip": null
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "Ritual der Beschwörung",
+        "wowhead_item_id": null,
+        "quality": "epic",
+        "slot_left": "Hexerzauber",
+        "slot_right": "1 Seelensplitter",
+        "lines": [
+          "5 Sek. Zauberzeit · 2 Klicks nötig",
+          "Portet faule Mitspieler quer durch Azeroth"
+        ],
+        "equip_effects": [
+          "Warnung: Alle 4 zu porten führt oft zum sofortigen Gruppenkick."
+        ],
+        "icon_name": "spell_shadow_twilight",
+        "preferred_corner": "top_right",
+        "target_width": 292
+      }
     },
     {
       "cut_index": 3,
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "오크 전사"
+        "오크 전사",
+        "인간 흑마법사"
       ],
       "speaker": "오크 전사",
-      "dialogue": "Nein... ich schaffe diesen Sprung\neinfach nicht, wenn wer zuguckt!",
+      "dialogue": "Super, alle sind da! Danke!\nIch kick dich jetzt für 'nen Magier!",
       "wordless": false,
-      "visual_prompt": "Three-quarter full-body confession shot positioned left-to-center on a tiny stone floor oval, leaving the entire top-right corner completely empty pure #FFFFFF for the tooltip card. Solo Orc Warrior tank stands next to the modest knee-high stone wall ledge, covering her blushing face shyly with one hand while pointing nervously at the ledge with her other empty hand, bright embarrassed blush and wavy comic sweat drops, weapons stowed neatly on her back.",
+      "visual_prompt": "High-angle dynamic betrayal full-body head-to-boots (66 percent frame height) ruthless instant party-kick shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white empty space for bubble (ONLY tiny self-contained stone floor ovals under boots; NEVER full-width ground strips, walls, doorways, or edge-touching rocks) in delicate thin-ink 2-to-2.5 head Korean anime SD chibi style on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, coldly smirking Orc Warrior party leader (fair peach skin, green plush orc hood with ivory horns and tiny fangs, high black ponytail with red hairband, chilly unbothered half-lidded crimson eyes, spiked red pauldrons, silver breastplate, red pleated skirt and red cape, ONE battle axe stowed neatly on her back) casually rips a small blank parchment party-invite scroll cleanly in two with both hands without a shred of guilt. On the right, stunned Human Warlock (fair peach skin, dark-purple Warlock hood UP, black twin pigtails with purple tips, huge wide shocked violet eyes, dark-purple gothic hooded robe dress and black boots, clutching an empty open leather Soul Shard pouch in both hands) recoils mid-step in utter shock while her round squishy floating purple Voidwalker companion (starry belly, wide startled glowing eyes, gold bracers, 0.45x height) jolts backward beside her with tiny comic shock sparks.",
       "tail_target": "left",
       "bubble_side": "left",
-      "item_tooltip": {
-        "image_path": null,
-        "item_name": "Dungeon-Mauer-Skip",
-        "wowhead_item_id": null,
-        "quality": "uncommon",
-        "slot_left": "Speedrun-Technik",
-        "slot_right": "Kniehohe Kante",
-        "lines": [
-          "Erfolgschance allein: 100%",
-          "Mit 4 Zuschauern: 0,4%"
-        ],
-        "equip_effects": [
-          "Passiv: Lampenfieber verlängert jeden Sprung um 20 Sekunden."
-        ],
-        "icon_name": "ability_rogue_sprint",
-        "preferred_corner": "top_right",
-        "target_width": 288
-      }
+      "item_tooltip": null
     },
     {
       "cut_index": 4,
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "오크 전사"
+        "인간 흑마법사"
       ],
       "speaker": null,
       "dialogue": null,
       "wordless": true,
-      "visual_prompt": "SINGLE SOLO CHARACTER big bust-up extreme close-up filling 80 percent of frame height centered on pure #FFFFFF margins. Beet-red flustered Orc Warrior tank mid-awkward desperate hop with scrunched determined eyes, clenched teeth, puffing cheeks, tiny flailing empty hands, and comical sweat droplets flying around her green plush orc hood while the very top stone edge of the tiny wall stubbornly stays just out of reach below her chin; compact comic motion puffs tightly around her head.",
+      "visual_prompt": "SINGLE SOLO CHARACTER — NEVER a turnaround sheet or multiple copies; centered Dutch-tilt big bust-up extreme close-up (78 percent frame height) heartbroken betrayed warlock freeze-frame well inside generous pure #FFFFFF margins on ALL 4 edges (NO companion pet in this solo close-up; NO ground strips, walls, or edge-touching effects) in delicate thin-ink 2-to-2.5 head Korean anime SD chibi style on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. Utterly crushed dumbfounded solo Human Warlock (fair peach skin, dark-purple Warlock hood UP, black twin pigtails with purple tips, huge hollow glassy shocked violet SD eyes brimming with giant comical anime tears, quivering mouth frozen agape in pure betrayal, dark-purple gothic hooded robe collar) stands dead-center weakly holding up her empty upside-down cloth Soul Shard pouch with one tiny violet dust puff drifting out as compact pale-blue vertical gloom lines and one tiny translucent comic soul wisp tightly frame only her head well inside pure #FFFFFF margins.",
       "tail_target": "center",
       "bubble_side": null,
       "item_tooltip": null
@@ -90,12 +91,12 @@
       "layout_slot": "top",
       "characters": [
         "노움 도적",
-        "나이트엘프 사제"
+        "인간 흑마법사"
       ],
       "speaker": "노움 도적",
-      "dialogue": "Das war jetzt Sprungversuch sieben...\nSollen wir ihr helfen?",
+      "dialogue": "Es gibt jetzt echt ein Blacklist-Addon\nfür solche Port-Abzocker!",
       "wordless": false,
-      "visual_prompt": "Back-three-quarter full-body comedic waiting shot on tiny stone floor ovals inside pure #FFFFFF margins. On the left, Gnome Rogue (bare blonde twin pigtails with pink-purple ombre tips, zero hairpins, daggers sheathed) stands politely facing away to the left with hands clasped behind her back, glancing sideways with a wry half-lidded smirk and sweatdrop. On the right, Night Elf Priest stands obediently facing away too with polite folded hands and an awkward sympathetic smile as tiny distant comic dust puffs appear near the far right floor edge (no third character, no text).",
+      "visual_prompt": "Over-the-shoulder conspiratorial whisper full-body head-to-boots (66 percent frame height) overseas blacklist-addon gossip shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white empty space for bubble (ONLY tiny self-contained stone floor ovals under boots; NEVER full-width ground strips, walls, doorways, or edge-touching rocks) in delicate thin-ink 2-to-2.5 head Korean anime SD chibi style on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, sympathetic whispering Gnome Rogue (fair peach skin, bare unadorned blonde twin pigtails with pink-to-purple ombre tips and ZERO hairpins, green forehead goggles, knowing sly bright blue eyes, black chin mask, dark hooded rogue cloak, brown leather tunic, green poison-vial belt, brown boots, twin green daggers sheathed neatly at her waist) leans in cupping one clean empty hand beside her mouth while gesturing toward a fresh rolled blank parchment scroll in her other hand. On the right, burning-mad Human Warlock (fair peach skin, dark-purple Warlock hood UP, black twin pigtails with purple tips, blazing vengeful violet eyes with tear tracks still on her cheeks, dark-purple gothic hooded robe dress and black boots) grips a feathered wooden quill pen fiercely in one hand while her round squishy floating purple Voidwalker companion (starry belly, fiercely furrowed glowing eyes, gold bracers, 0.45x height) puffs up angrily beside her shaking both stubby arms.",
       "tail_target": "left",
       "bubble_side": "left",
       "item_tooltip": null
@@ -105,13 +106,13 @@
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "오크 전사",
-        "나이트엘프 사제"
+        "인간 흑마법사",
+        "노움 도적"
       ],
-      "speaker": "오크 전사",
-      "dialogue": "Ähem. Okay, ihr dürft gucken.\nFolgt jetzt meinem Profi-Skip.",
+      "speaker": "인간 흑마법사",
+      "dialogue": "Diese Kriegerin steht auf Platz 1!\nGratis-Taxi ist ab HEUTE vorbei!",
       "wordless": false,
-      "visual_prompt": "Low-angle full-body triumphant finale on tiny stone floor patches inside generous pure #FFFFFF margins. On the left, Orc Warrior tank stands perched proudly atop the knee-high stone wall ledge with hands planted boldly on her hips, pretending nothing happened with a super smug heroic grin and tiny sparkle stars around her horns (still slightly out of breath with one faint sweat drop). On the right, Night Elf Priest finally turns around looking up at her with an amused deadpan smile and gentle polite clapping.",
+      "visual_prompt": "Back-view three-quarter dynamic action full-body head-to-boots (64 percent frame height) furious blacklist-scribbling finale well inside generous pure #FFFFFF margins on ALL 4 edges with generous pure #FFFFFF bubble space at top-left (ONLY tiny self-contained stone floor ovals under boots; NEVER full-width ground strips, walls, doorways, or edge-touching rocks) in delicate thin-ink 2-to-2.5 head Korean anime SD chibi style on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, kneeling intently in fierce concentration, furious Human Warlock (fair peach skin, dark-purple Warlock hood UP, black twin pigtails with purple tips, glowing outraged violet eyes with tiny red comic anger puffs tightly near her hood, dark-purple gothic hooded robe dress and black boots) vigorously scribbles wavy blank ink squiggles (STRICTLY ZERO letters, words, or digits) onto a long unrolled blank cream parchment blacklist scroll with a feathered quill pen while her round squishy floating purple Voidwalker companion (starry belly, intensely squinting determined eyes, gold bracers, 0.45x height) pins down the far edge of the blank parchment scroll with both stubby arms radiating compact violet fury sparks. On the right, walking briskly away glancing back over her shoulder with a wry nervous sweat drop, amused Gnome Rogue (fair peach skin, bare unadorned blonde twin pigtails with pink-to-purple ombre tips and ZERO hairpins, green forehead goggles, bright laughing blue eyes, black chin mask, dark hooded rogue cloak, brown leather tunic, green poison-vial belt, brown boots, twin green daggers sheathed neatly at her waist, clean empty hands) waves a cheeky goodbye kicking up tiny white comedic sprint puffs.",
       "tail_target": "left",
       "bubble_side": "left",
       "item_tooltip": null

@@ -1,0 +1,121 @@
+{
+  "episode_number": 21,
+  "source_post_no": "ep113",
+  "source_title": "Bitte verschiebt den Raid-Start! (Wichtiger Grund)",
+  "source_url": "",
+  "subtitle": "Eine ernste Paladina fordert eine Raid-Verschiebung – aus einem entwaffnend ehrlichen Grund.",
+  "cuts": [
+    {
+      "cut_index": 1,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "언데드 성기사",
+        "오크 전사"
+      ],
+      "speaker": "언데드 성기사",
+      "dialogue": "Bitte alle kurz herhören.\nIch habe ein ernstes Statement.",
+      "wordless": false,
+      "visual_prompt": "Low-angle grand podium full-body head-to-boots (66 percent frame height) solemn soapbox-speech opening shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white open space for bubble (ONLY tiny self-contained stone plaza floor ovals under boots and a compact wooden crate podium; NEVER full-width ground strips, walls, buildings, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, perched proudly atop a small knee-high wooden crate as the clearly tallest silhouette in the left half, dead-serious stately Undead Paladin (fair peach skin, round white skull cap with black skull eye sockets, silver bob, solemn noble gleaming golden SD eyes, dignified composed expression, white-and-gold paladin cape with neck bow fluttering heroically, white-gold tunic and boots, ONE golden warhammer stowed neatly on her back, clean empty hand raised eloquently like a statesman) prepares to deliver a historic proclamation. Lower on the right, looking up respectfully intrigued, attentive Orc Warrior (fair peach skin, green plush orc hood with ivory horns and tiny fangs, high black ponytail with red hairband, wide curious impressed crimson SD eyes, spiked red pauldrons, silver breastplate, red pleated skirt and red cape, STRICTLY ZERO tail, ONE two-handed battleaxe stowed neatly on her back, clean empty hands resting attentively at her sides) stops everything to listen seriously.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 2,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "언데드 성기사",
+        "오크 전사"
+      ],
+      "speaker": "언데드 성기사",
+      "dialogue": "Der kommende Raid-Start sollte\nunbedingt verschoben werden.",
+      "wordless": false,
+      "visual_prompt": "Side-profile dignified proclamation full-body head-to-boots (62 percent frame height) raid-delay-petition speech shot placed left-to-center well inside generous pure #FFFFFF margins on ALL 4 edges leaving the ENTIRE top-right corner completely open pure #FFFFFF for the tooltip card (ONLY tiny self-contained stone floor ovals under boots and crate; NEVER full-width ground strips, walls, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, standing tall atop her small wooden crate in noble side-profile as the clearly highest silhouette in the left half, earnest eloquent Undead Paladin (fair peach skin, round white skull cap with black skull eye sockets, silver bob, deeply grave principled golden SD eyes, white-and-gold paladin cape with neck bow, white-gold tunic and boots, ONE golden warhammer stowed neatly on her back) holds up an unrolled blank official petition parchment scroll (strictly zero text, letters, or digits) in one hand while pressing her other clean hand solemnly to her chest framed softly by tiny noble golden light glints. In the center (strictly keeping the entire top-right quadrant completely empty pure #FFFFFF), nodding deeply intrigued, Orc Warrior (fair peach skin, green plush orc hood with ivory horns and tiny fangs, high black ponytail with red hairband, serious thoughtful crimson SD eyes, spiked red pauldrons, silver breastplate, red pleated skirt and red cape, STRICTLY ZERO tail, ONE two-handed battleaxe stowed neatly on her back, clean empty hand stroking her chin thoughtfully) assumes a major server-wide balance issue is coming.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "Raid-Starttermin",
+        "wowhead_item_id": null,
+        "quality": "epic",
+        "slot_left": "Raid-Countdown",
+        "slot_right": "Ab Level 60",
+        "lines": [
+          "Vielspieler: Komplett Pre-BiS",
+          "Entspannte Spieler: Noch am Leveln"
+        ],
+        "equip_effects": [
+          "Hauptgrund: Die Sprecherin hat selbst noch kein Maxlevel."
+        ],
+        "icon_name": "inv_misc_pocketwatch_01",
+        "preferred_corner": "top_right",
+        "target_width": 288
+      }
+    },
+    {
+      "cut_index": 3,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "오크 전사",
+        "언데드 성기사"
+      ],
+      "speaker": "오크 전사",
+      "dialogue": "Oh, Balancing-Problem oder Bug?\nWas ist dein Grund? Sag schon!",
+      "wordless": false,
+      "visual_prompt": "High-angle eager-audience full-body head-to-boots (64 percent frame height) anticipating-profound-reason shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white open space for bubble (ONLY tiny self-contained stone floor ovals under boots and crate; NEVER full-width ground strips, walls, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, leaning eagerly forward tallest as the clearly highest silhouette in the left half, fully invested Orc Warrior (fair peach skin, green plush orc hood with ivory horns and tiny fangs, high black ponytail with red hairband, sparkling eager attentive crimson SD eyes, spiked red pauldrons, silver breastplate, red pleated skirt and red cape, STRICTLY ZERO tail, ONE two-handed battleaxe stowed neatly on her back, clean empty hands cupped forward eagerly) leans in ready to hear an insightful game-design argument. On the right atop her little crate, taking a dramatic slow deep breath with eyes closed calmly before dropping the truth, composed Undead Paladin (fair peach skin, round white skull cap with black skull eye sockets, silver bob, serene shut golden eyes with majestic poise, white-and-gold paladin cape with neck bow, white-gold tunic and boots, ONE golden warhammer stowed neatly on her back, clean empty hands resting calmly behind her back) savors the suspense.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 4,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "언데드 성기사"
+      ],
+      "speaker": null,
+      "dialogue": null,
+      "wordless": true,
+      "visual_prompt": "SINGLE SOLO CHARACTER ONLY — NEVER a turnaround sheet or multiple copies; centered Dutch-tilt big bust-up extreme close-up (76 percent frame height) absurdly-majestic-honesty freeze-frame well inside generous pure #FFFFFF margins on ALL 4 edges (NO ground strips, NO walls, NO edge-touching rays) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. Radiating hilariously misplaced historic-statesman gravitas, utterly shameless dignified solo Undead Paladin (fair peach skin, round white skull cap with black skull eye sockets, silver bob softly fluttering, HUGE crystal-clear brutally honest gleaming golden SD eyes shimmering with righteous anime starlight highlights, completely serene composed deadpan dignified mouth, white-and-gold paladin cape collar with neck bow, top head of her ONE golden warhammer peeking neatly behind her shoulder) gazes dead-center framed tightly by compact radiant golden halo-sparkle glints and majestic speech-climax starburst sparks encircling only her head well inside generous pure #FFFFFF margins.",
+      "tail_target": "center",
+      "bubble_side": null,
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 5,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "언데드 성기사",
+        "오크 전사"
+      ],
+      "speaker": "언데드 성기사",
+      "dialogue": "Weil ich selbst noch nicht\nMaxlevel bin. Frohes Zocken.",
+      "wordless": false,
+      "visual_prompt": "Over-the-shoulder deadpan-mic-drop full-body head-to-boots (64 percent frame height) brutally-honest-punchline reveal shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white open space for bubble (ONLY tiny self-contained stone floor ovals under boots and crate; NEVER full-width ground strips, walls, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, stepping neatly off her crate with a polite parting bow as the clearly tallest silhouette in the left half, refreshingly shameless Undead Paladin (fair peach skin, round white skull cap with black skull eye sockets, silver bob, calm smiling polite golden SD eyes with zero guilt, white-and-gold paladin cape with neck bow, white-gold tunic and boots, ONE golden warhammer stowed neatly on her back, clean empty hand giving a gracious courteous salute) wraps up her speech cleanly. On the right, tumbling dramatically backward off balance in comic pratfall shock, utterly floored Orc Warrior (fair peach skin, green plush orc hood with ivory horns and tiny fangs, high black ponytail with red hairband, blown-wide dumbfounded blank crimson SD eyes with huge flying comic sweat drops, spiked red pauldrons, silver breastplate, red pleated skirt and red cape, STRICTLY ZERO tail, ONE two-handed battleaxe stowed neatly on her back, clean empty arms flailing backward) nearly falls over from the anticlimax.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 6,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "오크 전사",
+        "언데드 성기사"
+      ],
+      "speaker": "오크 전사",
+      "dialogue": "BRUTAL EHRLICH, WAS?!\nSo seriös getan nur DAFÜR?!",
+      "wordless": false,
+      "visual_prompt": "Back-view three-quarter cracking-up finale full-body head-to-boots (64 percent frame height) brutally-honest-walk-off punchline shot well inside generous pure #FFFFFF margins on ALL 4 edges with generous pure #FFFFFF bubble space at top-left (ONLY tiny self-contained stone plaza floor ovals under boots; NEVER full-width ground strips, walls, or edge-touching props) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, doubled over laughing slapping her knee as the clearly tallest silhouette in the left half, cracking-up Orc Warrior (fair peach skin, green plush orc hood with ivory horns and tiny fangs, high black ponytail with red hairband, joyful squeezed-shut laughing crimson SD eyes with happy tears and wide laughing grin, spiked red pauldrons, silver breastplate, red pleated skirt and red cape, STRICTLY ZERO tail, ONE two-handed battleaxe stowed neatly on her back, clean empty hand pointing helplessly at Paladin) bursts out laughing at the pure audacity. On the right, casually strolling away in calm back-view toward the low-level questing road with zero embarrassment, unbothered Undead Paladin (fair peach skin, round white skull cap with black skull eye sockets, silver bob, serene half-glancing golden SD eye over her shoulder, white-and-gold paladin cape with neck bow, white-gold tunic and boots, ONE golden warhammer stowed neatly on her back, clean empty hand giving a tiny relaxed farewell wave) heads straight back to grinding XP ringed by tiny cheerful pastel sparkles.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    }
+  ]
+}

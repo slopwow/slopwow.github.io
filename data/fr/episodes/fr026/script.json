@@ -1,0 +1,121 @@
+{
+  "episode_number": 26,
+  "source_post_no": "ep119",
+  "source_title": "Pull LoS du tank débutant… ruiné par une Chasseuse zen",
+  "source_url": "",
+  "subtitle": "Le tank demande à tous de se cacher derrière le pilier — la Chasseuse reste au milieu faire son 1v1.",
+  "cuts": [
+    {
+      "cut_index": 1,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "오크 전사",
+        "나이트엘프 사제"
+      ],
+      "speaker": "오크 전사",
+      "dialogue": "Je vais casser la ligne de vue !\nTout le monde derrière le pilier !",
+      "wordless": false,
+      "visual_prompt": "Low-angle full-body head-to-boots (66 percent frame height) earnest newbie-tank line-of-sight pull briefing well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white open space for bubble (ONLY tiny self-contained stone floor ovals under boots and ONE compact free-standing cute chibi gray stone dungeon pillar prop neatly positioned in the mid-center well inside white margins; NEVER full-width ground strips, full walls, ceilings, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading, simple cute anime dot nose, ZERO semi-realistic shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, standing tallest leaning eagerly beside the compact stone pillar as the clearly highest silhouette in the left half, earnest newbie tank Orc Warrior (fair peach skin, green plush orc hood with TWO curved ivory horns and tiny fangs, full black bangs and jet-black high ponytail with red hairband, focused determined crimson SD eyes with one tiny enthusiastic sweat drop, spiked red pauldrons, silver breastplate, red pleated skirt and cape, STRICTLY ZERO tail, EXACTLY TWO arms holding ONLY ONE simple single-bladed 1H steel sword gesturing toward the stone pillar and ONE single sturdy steel kite shield held firmly in her other hand, clean red cape on back with nothing strapped on her back) briefs the party like a textbook tactician. On the right, nodding attentively ready to follow orders, Night Elf Priest (fair peach skin, lavender half-up hair, gold crescent tiara, pointed elf ears, big lively lavender-silver SD eyes, purple gold-trimmed priest robe, waist mini Holy Book and gold Rosary, ONE gold cross staff stowed neatly on her back, STRICTLY ZERO angel halo and ZERO wings, clean empty hands giving a neat OK sign) steps smoothly toward the safe side of the stone pillar.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 2,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "나이트엘프 사제",
+        "오크 전사"
+      ],
+      "speaker": "나이트엘프 사제",
+      "dialogue": "Compris ! Bien collée au mur !\nUn pull d'école pour un tank débutant !",
+      "wordless": false,
+      "visual_prompt": "Side-profile cozy-hiding full-body head-to-boots (62 percent frame height) textbook-wall-tuck teamwork shot placed left-to-center well inside generous pure #FFFFFF margins on ALL 4 edges leaving the ENTIRE top-right corner completely open pure #FFFFFF for the tooltip card (ONLY tiny self-contained stone floor ovals under boots and ONE compact free-standing chibi gray stone dungeon pillar prop tucked neatly in the center well inside margins; NEVER full-width ground strips, walls, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading, simple cute anime dot nose, ZERO semi-realistic shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, tucked neatly shoulder-to-pillar in side-profile as the clearly tallest silhouette in the left half, obedient cheerful Night Elf Priest (fair peach skin, lavender half-up hair, gold crescent tiara, pointed elf ears, sparkling approving lavender-silver SD eyes, warm encouraging smile, purple gold-trimmed priest robe, waist mini Holy Book and gold Rosary, ONE gold cross staff stowed neatly on her back, STRICTLY ZERO angel halo and ZERO wings, clean empty hands tucked neatly against her chest) praises the pull. Right beside the stone pillar in the center (strictly keeping the entire top-right quadrant completely empty pure #FFFFFF), peeking carefully around the edge with proud sparkling eyes, newbie tank Orc Warrior (fair peach skin, green plush orc hood with TWO curved ivory horns and tiny fangs, jet-black high ponytail, thrilled proud crimson SD eyes, spiked red pauldrons, silver breastplate, red pleated skirt and cape, STRICTLY ZERO tail, EXACTLY TWO arms holding ONLY ONE simple single-bladed 1H steel sword and ONE single sturdy steel kite shield ready, clean red cape on back with nothing strapped on her back) beams with rookie tank confidence.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "Pull hors ligne de vue (LoS)",
+        "wowhead_item_id": null,
+        "quality": "uncommon",
+        "slot_left": "Base des donjons",
+        "slot_right": "Tout le groupe caché",
+        "lines": [
+          "Principe : Tout le monde derrière un mur",
+          "Résultat : Les casters avancent vers le tank"
+        ],
+        "equip_effects": [
+          "Échec : Un seul joueur à découvert bloque tout le pull."
+        ],
+        "icon_name": "ability_warrior_defensivestance",
+        "preferred_corner": "top_right",
+        "target_width": 288
+      }
+    },
+    {
+      "cut_index": 3,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "드워프 사냥꾼",
+        "오크 전사"
+      ],
+      "speaker": "드워프 사냥꾼",
+      "dialogue": "Oh, j'ai la portée depuis ici~\nOurson, attaque ! Je tire aussi !",
+      "wordless": false,
+      "visual_prompt": "High-angle dynamic disaster-pull full-body head-to-boots (64 percent frame height) oblivious-hunter-ruining-LoS shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white open space for bubble (ONLY tiny self-contained stone floor ovals under boots, cub paws, and a tiny distant chibi skeleton; NEVER full-width ground strips, walls, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading, simple cute anime dot nose, ZERO semi-realistic shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left standing wide out in the completely open floor space tallest as the clearly highest silhouette in the left half, blissfully oblivious Dwarf Hunter (smooth bare peach anime-girl face and chin with rosy cheeks, ZERO beard, ZERO facial hair, NEVER a 3rd chin braid, green fur-trimmed ranger hood and short cape, ONLY TWO thick ginger braided pigtails, carefree winking amber SD eyes, cheerful grin, brown fur-trimmed leather coat and boots) aims and fires her wooden blunderbuss rifle firing bright cartoon spark-puff shots across the gap while EXACTLY ONE cute round chubby brown baby bear cub (0.45x height, cream muzzle, excited smile, green scarf) dashes eagerly straight toward a tiny cute plump 2.5-head chibi SD skeleton mage mob (adorable round skull, tiny mage wand, STRICTLY 2D thin-ink chibi SD style, NEVER scary) standing far back trading tiny cyan magic bolts right back at her. Lower on the right tucked by the compact stone pillar, horrified newbie tank Orc Warrior (fair peach skin, green plush orc hood with TWO curved ivory horns, jet-black ponytail, wide devastated crimson SD eyes, spiked red pauldrons, silver breastplate, red skirt and cape, STRICTLY ZERO tail, holding ONLY ONE 1H steel sword and ONE sturdy steel kite shield, clean red cape on back) watches her textbook pull collapse in real time.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 4,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "오크 전사"
+      ],
+      "speaker": null,
+      "dialogue": null,
+      "wordless": true,
+      "visual_prompt": "SINGLE SOLO CHARACTER ONLY — NEVER a turnaround sheet or multiple copies; centered Dutch-tilt extreme big bust-up close-up (80 percent frame height) rookie-tank-blood-pressure-overload freeze-frame well inside generous pure #FFFFFF margins on ALL 4 edges (NO ground strips, NO walls, NO edge-touching effects) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading, simple cute anime dot nose, ZERO semi-realistic shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. Silently boiling over in absolute disbelief, solo newbie tank Orc Warrior (fair peach skin flushed comic-red across her cheeks with a tense forehead shadow, green plush orc hood with TWO curved ivory horns and tiny fangs, full black bangs and jet-black high ponytail bristling up, razor-wide twitching enraged crimson SD eyes, clenched gritting teeth, spiked red pauldrons, silver breastplate collar, upper rim of her ONE sturdy steel kite shield and ONE 1H steel sword hilt trembling tightly in front of her) freezes dead-center framed tightly by two compact cartoon red anger puffs and tiny sizzling steam curls well inside generous pure #FFFFFF margins.",
+      "tail_target": "center",
+      "bubble_side": null,
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 5,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "오크 전사",
+        "드워프 사냥꾼"
+      ],
+      "speaker": "오크 전사",
+      "dialogue": "J'AI DIT DERRIÈRE LE MUR !\nSi tu tires de là, ils bougeront JAMAIS !!",
+      "wordless": false,
+      "visual_prompt": "Over-the-shoulder explosive-rant full-body head-to-boots (64 percent frame height) tank-losing-it-over-LoS shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white open space for bubble (ONLY tiny self-contained stone floor ovals under boots and two tiny chibi melee skeletons; NEVER full-width ground strips, walls, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading, simple cute anime dot nose, ZERO semi-realistic shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left leaning furiously forward tallest as the clearly highest silhouette in the left half, exasperated shouting newbie tank Orc Warrior (fair peach skin, green plush orc hood with TWO curved ivory horns and tiny fangs, full black bangs and jet-black high ponytail swinging wildly, fiery furious crimson SD eyes with a tiny red comic anger mark, spiked red pauldrons, silver breastplate, red pleated skirt and cape, STRICTLY ZERO tail, EXACTLY TWO arms holding ONE sturdy steel kite shield blocking two tiny cute plump 2.5-head chibi SD melee skeleton mobs bonking harmlessly against it and waving her ONE simple 1H steel sword toward Hunter, clean red cape on back with nothing strapped on her back) roars in pure tank agony. On the right standing far out in the open blinking in total innocence, unbothered Dwarf Hunter (smooth bare peach anime-girl face and chin with rosy cheeks, ZERO beard, ZERO facial hair, NEVER a 3rd chin braid, green fur-trimmed ranger hood and short cape, ONLY TWO thick ginger braided pigtails, clueless blinking amber SD eyes, brown fur-trimmed leather coat and boots, holding her wooden blunderbuss rifle casually) turns halfway back while EXACTLY ONE cute round chubby brown baby bear cub (0.45x height, cream muzzle, happy smile, green scarf) sits proudly pawing at tiny harmless cyan magic sparkles.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 6,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "드워프 사냥꾼",
+        "오크 전사"
+      ],
+      "speaker": "드워프 사냥꾼",
+      "dialogue": "Hein ? On fait un super 1v1 avec\nle lanceur de sorts, pourquoi tu t'énerves ?",
+      "wordless": false,
+      "visual_prompt": "Back-view three-quarter oblivious-innocence finale full-body head-to-boots (64 percent frame height) happy-hunter-vs-defeated-tank punchline shot well inside generous pure #FFFFFF margins on ALL 4 edges with generous pure #FFFFFF bubble space at top-left (ONLY tiny self-contained stone floor ovals directly under boots and paws; NEVER full-width ground strips, walls, or edge-touching props) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading, simple cute anime dot nose, ZERO semi-realistic shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left standing casually tallest as the clearly highest silhouette in the left half, genuinely bewildered innocent Dwarf Hunter (smooth bare peach anime-girl face and chin with rosy cheeks, ZERO beard, ZERO facial hair, NEVER a 3rd chin braid, green fur-trimmed ranger hood and short cape, ONLY TWO thick ginger braided pigtails, wide innocent blinking amber SD eyes with one tiny question-curious tilt, brown fur-trimmed leather coat and boots, ONE wooden blunderbuss rifle stowed neatly on her back, clean empty hand gently scratching her cheek) truly cannot grasp the problem while EXACTLY ONE cute round chubby brown baby bear cub (0.45x height, cream muzzle, cute proud smile, green scarf) waves a little paw cheerfully beside her boots. On the right slumped face-down on the stone floor oval in three-quarter back-view with her ONE sturdy steel kite shield and ONE 1H steel sword resting right beside her, soul-drained newbie tank Orc Warrior (fair peach skin, green plush orc hood with TWO curved ivory horns drooping, full black bangs and jet-black ponytail, spiked red pauldrons, silver breastplate, red pleated skirt and cape, STRICTLY ZERO tail) gives up on humanity as a tiny comical white spirit wisp floats peacefully up from her hood.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "episode_id": "rd019",
+  "episode_number": 19,
+  "story_key": "forever_healer_strike",
+  "subreddit": "",
+  "title": "힐러님 딜하세요 만피 유지하세요 입찰은 마세요",
+  "subtitle": "딜·마나·만피·무입찰 다 요구하다가 결국 힐러 물탐 파업 맞은 파티.",
+  "created_at": "2026-12-08T02:30:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "나이트엘프 사제",
+    "오크 전사",
+    "스카이본 마법사"
+  ],
+  "full_image_rel": "data/reddit_kr/episodes/rd019/episode_full.jpg",
+  "thumb_image_rel": "data/reddit_kr/episodes/rd019/thumb.jpg",
+  "page_images_rel": [
+    "data/reddit_kr/episodes/rd019/page_1.jpg",
+    "data/reddit_kr/episodes/rd019/page_2.jpg",
+    "data/reddit_kr/episodes/rd019/page_3.jpg"
+  ],
+  "x_hook": "'힐러님 딜하고 만피 유지하고 마나 관리하고 주문력엔 입찰 마요!' 힐러: '차라리 탱·딜도 제가 혼자 다 해드릴까요?'"
+}

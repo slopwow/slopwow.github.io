@@ -1,15 +1,14 @@
 {
   "episode_id": "rd006",
   "episode_number": 6,
-  "story_key": "forever_mind_control_cliff",
+  "story_key": "forever_infinite_bread_glitch",
   "subreddit": "",
-  "title": "하루 2시간 낙사 출근에 렙업 포기한 정배 사제",
-  "subtitle": "낙사 영상 보고 입문해 매일 버섯구름·탄돌교각·무법항 배를 도는 정배 사제.",
-  "created_at": "2026-12-08T02:10:00Z",
+  "title": "법사 물빵 경매장에 팔면 무한 골드 아니냐던 뉴비",
+  "subtitle": "공짜 물빵을 무한 복사해 스톰윈드 부자가 되려던 뉴비 법사의 현실 자각.",
+  "created_at": "2026-12-04T11:00:00Z",
   "cut_count": 6,
   "cast_used": [
-    "나이트엘프 사제",
-    "오크 전사",
+    "스카이본 마법사",
     "드워프 사냥꾼"
   ],
   "full_image_rel": "data/reddit_kr/episodes/rd006/episode_full.jpg",
@@ -19,5 +18,5 @@
     "data/reddit_kr/episodes/rd006/page_2.jpg",
     "data/reddit_kr/episodes/rd006/page_3.jpg"
   ],
-  "x_hook": "낙사 영상 보고 입문해 매일 2시간 정배 로테이션 출근: '사람 빠지면 이 짓도 못 해! 렙업은 한 달 뒤에!'"
+  "x_hook": "뉴비 법사의 원대한 꿈: 공짜 물빵 무한 복사해서 경매장에 팔기 -> '경매 등록 불가 · 접속 종료 시 소멸'!"
 }

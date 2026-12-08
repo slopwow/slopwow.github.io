@@ -1,24 +1,24 @@
 {
   "episode_number": 17,
-  "source_post_no": "ep018",
-  "source_title": "Missed the Boat, Clung to the Hull",
+  "source_post_no": "ep059",
+  "source_title": "Quit Leveling to Mind-Control People Off Cliffs",
   "source_url": "",
-  "subtitle": "A Rogue jumps after a departing boat as a joke—and somehow rides first-class on the outside hull.",
+  "subtitle": "A Priest joined WoW for Mind Control cliff clips—and now works a daily 2-hour gravity shift.",
   "cuts": [
     {
       "cut_index": 1,
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "gnome_rogue",
-        "dwarf_hunter"
+        "나이트엘프 사제",
+        "오크 전사"
       ],
-      "speaker": "gnome_rogue",
-      "dialogue": "Aw, missed the boat again!\nJumping in anyway for the laughs!",
+      "speaker": "나이트엘프 사제",
+      "dialogue": "Joined WoW for cliff-drop clips...\nThousand Needles shift starts now!",
       "wordless": false,
-      "visual_prompt": "Dynamic harbor comedy leap on a tiny wooden pier edge well inside generous pure #FFFFFF margins. On the left, mischievous Gnome Rogue (green goggles, bare blonde-pink-blue twin pigtails, dark charcoal cloak, compact green daggers at waist) launches herself dramatically mid-air off the wooden dock toward the right with a cheeky winking grin and cartoon leap wind lines. Behind her on the dock, smooth-chinned beardless Dwarf Hunter (green fur-trimmed hood, ginger braided pigtails, blunderbuss on back) and her green-scarf Baby Bear stare in alarmed shock leaning forward.",
-      "tail_target": "right",
-      "bubble_side": "right",
+      "visual_prompt": "Low-angle cliff-edge ambush shot in cute 2.5-head chibi SD style on a pure #FFFFFF background with minimal sandy mesa ledge floor touch and zero panel borders, text, or speech bubbles. On the left, gleeful scheming Night Elf Priest (short purple pleated skirt, white stockings, purple boots, zero angel halo or wings, ONE single straight diagonal gold sun-ring cross staff with ONLY ONE bottom tip, never forked or X-shaped, stowed on back) crouches sneakily rubbing her empty hands with sparkling purple eyes and a wicked playful grin. On the right, oblivious Horde Orc Warrior (fair peach skin, never green skin, green plush orc hood with TWO curved ivory horns, jet-black ponytail, battle axe stowed on back) stands innocently near the rocky ledge admiring the view.",
+      "tail_target": "left",
+      "bubble_side": "left",
       "item_tooltip": null
     },
     {
@@ -26,31 +26,31 @@
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "dwarf_hunter",
-        "gnome_rogue"
+        "나이트엘프 사제",
+        "오크 전사"
       ],
-      "speaker": "dwarf_hunter",
-      "dialogue": "WAIT... YOU ACTUALLY LANDED\nON THE SIDE OF THE HULL?!",
+      "speaker": "오크 전사",
+      "dialogue": "MY FEET ARE WALKING OFF THE CLIFF!\nCANCEL MIND CONTROL, PRIEST!!",
       "wordless": false,
-      "visual_prompt": "Wide comedic maritime shot placed left-to-center inside generous pure #FFFFFF margins, leaving the entire top-right corner completely open pure #FFFFFF for the tooltip card. On a small wooden pier corner on the left, smooth-chinned beardless Dwarf Hunter and her green-scarf Baby Bear point out over tiny pastel-blue water ripples with jaw-dropped shock eyes. In the center, a compact cute wooden fantasy sailing boat hull floats on a tiny blue ripple patch—and Gnome Rogue is miraculously perched perched right on a tiny narrow wooden plank sticking out of the outside hull wall, posing proudly with sparkles!",
-      "tail_target": "left",
-      "bubble_side": "left",
+      "visual_prompt": "High-angle dramatic cliff-drop action shot in cute 2.5-head chibi SD style on a pure #FFFFFF background with minimal rocky mesa cliff edge and wide open pure #FFFFFF upper-left space (zero panel borders, text, or speech bubbles). On the lower-left, Night Elf Priest (short purple pleated skirt, white stockings, purple boots, zero angel halo or wings, ONE single straight diagonal gold sun-ring cross staff with ONLY ONE bottom tip, never forked or X-shaped, stowed on back) raises both empty hands channeling glowing violet Mind Control tendrils with a serene happy smile. On the right, panicked Horde Orc Warrior (fair peach skin, never green skin, green plush orc hood with TWO curved ivory horns, jet-black ponytail, battle axe stowed on back) has swirling purple hypnosis spirals around her head as her legs uncontrollably march straight off the cliff edge while she flails her arms.",
+      "tail_target": "right",
+      "bubble_side": "right",
       "item_tooltip": {
         "image_path": null,
-        "item_name": "Harbor Boat Hull Ledge",
+        "item_name": "Mind Control",
         "wowhead_item_id": null,
-        "quality": "uncommon",
-        "slot_left": "Transport Physics",
-        "slot_right": "1-Pixel Footing",
+        "quality": "common",
+        "slot_left": "Priest Spell",
+        "slot_right": "Shadow",
         "lines": [
-          "Intended Deck: 0%",
-          "Illegal Side-Hull Ride: 100%"
+          "3.0 sec cast",
+          "Up to 1 min duration"
         ],
         "equip_effects": [
-          "Passive: Somehow survives continent loading screens."
+          "Controls a humanoid target and politely walks them off cliffs."
         ],
-        "icon_name": "inv_misc_spyglass_02",
-        "preferred_corner": "top_right",
+        "icon_name": "spell_shadow_shadowworddominate",
+        "preferred_corner": "top_left",
         "target_width": 288
       }
     },
@@ -59,13 +59,14 @@
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "gnome_rogue"
+        "나이트엘프 사제",
+        "오크 전사"
       ],
-      "speaker": "gnome_rogue",
-      "dialogue": "First-class ocean view!\nBreeze feels amazing out here~",
+      "speaker": "나이트엘프 사제",
+      "dialogue": "Thandol Span next, then the Booty Bay\nboat! My daily 2-hour cliff tour!",
       "wordless": false,
-      "visual_prompt": "Hilarious side-profile luxury gag on a compact wooden ship-hull rail section well inside generous pure #FFFFFF margins. Solo Gnome Rogue lounges casually with legs crossed and arms folded behind her head on the ridiculously tiny 1-inch wooden ledge on the outside wall of the boat hull, smug peaceful smile, dark cloak fluttering stylishly in the sea breeze with tiny sparkling sea-spray droplets.",
-      "tail_target": "center",
+      "visual_prompt": "Side-profile harbor ship-railing slapstick shot in cute 2.5-head chibi SD style on a pure #FFFFFF background with minimal wooden ship deck planks and tiny water splash puffs (zero panel borders, text, or speech bubbles). On the left, cheerful Night Elf Priest (short purple pleated skirt, white stockings, purple boots, zero angel halo or wings, ONE single straight diagonal gold sun-ring cross staff with ONLY ONE bottom tip, never forked or X-shaped, stowed on back) casually wiggles her empty fingers channeling a faint violet Mind Control ribbon with rosy blissful cheeks. On the right, exasperated Horde Orc Warrior (fair peach skin, never green skin, green plush orc hood with TWO curved ivory horns, jet-black ponytail, battle axe stowed on back) tumbles headfirst over the wooden ship railing with wide panicked crimson eyes.",
+      "tail_target": "left",
       "bubble_side": "left",
       "item_tooltip": null
     },
@@ -74,12 +75,12 @@
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "dwarf_hunter"
+        "나이트엘프 사제"
       ],
       "speaker": null,
       "dialogue": null,
       "wordless": true,
-      "visual_prompt": "SINGLE SOLO CHARACTER extreme big bust-up close-up filling 80 percent of frame height centered on pure #FFFFFF margins (no companion pet). Smooth-chinned beardless Dwarf Hunter (green fur-trimmed hood, ginger braided pigtails, amber eyes, zero beard) squints through a tiny brass spyglass held to one eye with utter deadpan disbelief, one eyebrow raised high and a single huge comic sweatdrop on her temple.",
+      "visual_prompt": "Centered Dutch-tilt extreme big bust-up close-up filling 83 percent of frame height in cute 2.5-head chibi SD style on a pure #FFFFFF background with zero panel borders, text, or speech bubbles. Night Elf Priest (short purple pleated skirt, white stockings, purple boots, zero angel halo or wings, ONE single straight diagonal gold sun-ring cross staff with ONLY ONE bottom tip, never forked or X-shaped, stowed neatly behind her shoulder) clasps both empty hands under her chin with radiant rosy cheeks, blissfully evil glittering lavender-silver eyes, and tiny glowing violet shadow sparkles swirling softly around her.",
       "tail_target": "center",
       "bubble_side": null,
       "item_tooltip": null
@@ -89,13 +90,13 @@
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "dwarf_hunter",
-        "gnome_rogue"
+        "드워프 사냥꾼",
+        "나이트엘프 사제"
       ],
-      "speaker": "dwarf_hunter",
-      "dialogue": "Aren't you gonna drop straight into\nthe ocean on the loading screen?!",
+      "speaker": "드워프 사냥꾼",
+      "dialogue": "If you drop people all day,\nwhen do you actually quest or raid?",
       "wordless": false,
-      "visual_prompt": "Comedic deck-to-hull angle shot on a compact curved wooden ship railing prop inside generous pure #FFFFFF margins. On the left leaning over the upper wooden ship railing, worried smooth-chinned beardless Dwarf Hunter calls down waving one hand while her green-scarf Baby Bear peers nervously over the rail beside her. Just below outside the wooden hull ledge on the right, totally unfazed Gnome Rogue balances on one boot giving a breezy smug wink and finger-gun.",
+      "visual_prompt": "Over-the-shoulder disbelief confrontation shot from behind Night Elf Priest on the right looking at Dwarf Hunter on the left, in cute 2.5-head chibi SD style on a pure #FFFFFF background with minimal dusty road touch and zero panel borders, text, or speech bubbles. On the left, incredulous Dwarf Hunter (smooth clean beardless girl chin, zero beard, blunderbuss rifle stowed on back) waves an empty hand pointing at a rolled parchment quest scroll with exasperated amber eyes while EXACTLY ONE cute 2.5-head chibi SD round chubby brown baby bear wearing a green scarf tilts his head blinking in confusion beside her. On the right, unbothered Night Elf Priest (short purple pleated skirt, white stockings, purple boots, zero angel halo or wings, ONE single straight diagonal gold sun-ring cross staff with ONLY ONE bottom tip, never forked or X-shaped, stowed on back) shrugs innocently.",
       "tail_target": "left",
       "bubble_side": "left",
       "item_tooltip": null
@@ -105,15 +106,15 @@
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "gnome_rogue",
-        "dwarf_hunter"
+        "드워프 사냥꾼",
+        "나이트엘프 사제"
       ],
-      "speaker": "gnome_rogue",
-      "dialogue": "Not a scratch! Free VIP ride\nto the next continent, baby~",
+      "speaker": "나이트엘프 사제",
+      "dialogue": "Gotta do it while zones are packed!\nI'll level up next month maybe.",
       "wordless": false,
-      "visual_prompt": "Triumphant comedic arrival finale on a compact wooden destination dock edge inside generous pure #FFFFFF margins. On the left, smug triumphant Gnome Rogue hops cleanly onto the wooden dock with hands on her hips sparkling proudly like a VIP celebrity. On the right, exhausted speechless Dwarf Hunter and her green-scarf Baby Bear step off the boat behind her staring at her with flat deadpan half-lidded eyes and sweatdrops.",
-      "tail_target": "left",
-      "bubble_side": "left",
+      "visual_prompt": "Back-view smug walk-away comic finale in cute 2.5-head chibi SD style on a pure #FFFFFF background with minimal dusty trail touch and zero panel borders, text, or speech bubbles. On the left, drained Dwarf Hunter (smooth clean beardless girl chin, zero beard, blunderbuss rifle stowed on back) slumps speechless with a giant sweat drop while EXACTLY ONE cute 2.5-head chibi SD round chubby brown baby bear wearing a green scarf plops down covering his face with his paws beside her. On the right, carefree Night Elf Priest (short purple pleated skirt, white stockings, purple boots, zero angel halo or wings, ONE single straight diagonal gold sun-ring cross staff with ONLY ONE bottom tip, never forked or X-shaped, stowed on back) skips cheerfully back toward the cliffs waving goodbye over her shoulder with sparkling mischievous eyes.",
+      "tail_target": "right",
+      "bubble_side": "right",
       "item_tooltip": null
     }
   ]

@@ -1,16 +1,16 @@
 {
   "episode_id": "fr013",
   "episode_number": 13,
-  "story_key": "forever_boat_dance_battle",
+  "story_key": "forever_wall_skip",
   "subreddit": "",
-  "title": "Débutante sur le bateau : battle de danse avec la Horde",
-  "subtitle": "Tout juste sortie de la zone de départ au niv. 14, elle finit en battle /danser sur le bateau de Baie-du-Butin.",
-  "created_at": "2026-12-08T03:20:00Z",
+  "title": "Tournez-vous, je rate le saut sinon !",
+  "subtitle": "Une tank orque arrête tout le groupe devant un petit muret pour une raison bien connue.",
+  "created_at": "2026-12-07T08:00:00Z",
   "cut_count": 6,
   "cast_used": [
+    "Guerrière orque",
     "Prêtresse elfe de la nuit",
-    "Voleuse gnome",
-    "Guerrière orque"
+    "Voleuse gnome"
   ],
   "full_image_rel": "data/fr/episodes/fr013/episode_full.jpg",
   "thumb_image_rel": "data/fr/episodes/fr013/thumb.jpg",
@@ -19,5 +19,5 @@
     "data/fr/episodes/fr013/page_2.jpg",
     "data/fr/episodes/fr013/page_3.jpg"
   ],
-  "x_hook": "Une débutante prend son premier joueur Horde pour un boss -> le croise sur le bateau -> aucune langue commune, donc battle de /danser !"
+  "x_hook": "Le tank avant un skip de donjon : 'Tournez-vous tous. J'arrive littéralement pas à sauter si on me regarde.' *20 secondes de petits sauts* 'C'est bon, vous pouvez regarder.'"
 }

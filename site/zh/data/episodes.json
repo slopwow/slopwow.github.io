@@ -2,6 +2,492 @@
   {
     "episode_id": "zh001",
     "episode_number": 1,
+    "story_key": "forever_free_summons_end",
+    "subreddit": "",
+    "title": "免費拉人計程車，今天正式停業！",
+    "subtitle": "術士好心燒掉四顆靈魂碎片把全隊拉到副本門口，下一秒就被踢掉換法師。",
+    "created_at": "2026-12-04T06:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "獸人戰士",
+      "人類術士",
+      "地精盜賊"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "獸人戰士",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "human_warlock",
+        "name": "人類術士",
+        "color": "#6A1B9A"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "地精盜賊",
+        "color": "#FFC107"
+      }
+    ],
+    "full_image": "assets/episodes/zh001/episode_full.jpg?v=ec7a219b",
+    "thumb_image": "assets/episodes/zh001/thumb.jpg?v=f5e20308",
+    "page_images": [
+      "assets/episodes/zh001/page_1.jpg?v=b1603aa6",
+      "assets/episodes/zh001/page_2.jpg?v=22083ecc",
+      "assets/episodes/zh001/page_3.jpg?v=acb63ac0"
+    ],
+    "x_hook": "燒 4 顆靈魂碎片拉滿全隊 -> 兩秒後直接被踢換法師。術士的眼淚從沒停過。",
+    "canonical_url": "https://slopwow.github.io/zh/episodes/zh001.html"
+  },
+  {
+    "episode_id": "zh002",
+    "episode_number": 2,
+    "story_key": "forever_six_hours_brd",
+    "subreddit": "",
+    "title": "黑石深淵新手團一打六小時，補師直接厭世！",
+    "subtitle": "剛說副本超好玩的萌新補師，走進黑石深淵迷宮六小時後徹底崩潰。",
+    "created_at": "2026-12-04T07:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "牛頭人德魯伊",
+      "地精盜賊",
+      "人類術士"
+    ],
+    "cast_chips": [
+      {
+        "id": "tauren_druid",
+        "name": "牛頭人德魯伊",
+        "color": "#8D6E63"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "地精盜賊",
+        "color": "#FFC107"
+      },
+      {
+        "id": "human_warlock",
+        "name": "人類術士",
+        "color": "#6A1B9A"
+      }
+    ],
+    "full_image": "assets/episodes/zh002/episode_full.jpg?v=e5c18314",
+    "thumb_image": "assets/episodes/zh002/thumb.jpg?v=0052eb3c",
+    "page_images": [
+      "assets/episodes/zh002/page_1.jpg?v=0764f3a0",
+      "assets/episodes/zh002/page_2.jpg?v=e81500d9",
+      "assets/episodes/zh002/page_3.jpg?v=edb9a05b"
+    ],
+    "x_hook": "「副本好好玩！黑石深淵應該很快吧？」結果迷路兩小時加酒館全引，六小時打完直接人類厭惡！",
+    "canonical_url": "https://slopwow.github.io/zh/episodes/zh002.html"
+  },
+  {
+    "episode_id": "zh003",
+    "episode_number": 3,
+    "story_key": "forever_two_mice_duskwood",
+    "subreddit": "",
+    "title": "暮色森林大路巧遇縫合怪，帳篷裡擠著兩隻小老鼠",
+    "subtitle": "盜賊想溜進路邊空帳篷躲縫合怪，卻跟早就躲在裡面的獵人四目相交。",
+    "created_at": "2026-12-04T08:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "地精盜賊",
+      "矮人獵人"
+    ],
+    "cast_chips": [
+      {
+        "id": "gnome_rogue",
+        "name": "地精盜賊",
+        "color": "#FFC107"
+      },
+      {
+        "id": "dwarf_hunter",
+        "name": "矮人獵人",
+        "color": "#2E7D32"
+      }
+    ],
+    "full_image": "assets/episodes/zh003/episode_full.jpg?v=a29e842d",
+    "thumb_image": "assets/episodes/zh003/thumb.jpg?v=d5a8fb2a",
+    "page_images": [
+      "assets/episodes/zh003/page_1.jpg?v=efba55ec",
+      "assets/episodes/zh003/page_2.jpg?v=9140c175",
+      "assets/episodes/zh003/page_3.jpg?v=4b9172ad"
+    ],
+    "x_hook": "在暮色森林躲巡邏縫合怪溜進空帳篷 -> 發現獵人早就縮在裡面發抖了！兩隻老鼠一起祈禱牠快走！",
+    "canonical_url": "https://slopwow.github.io/zh/episodes/zh003.html"
+  },
+  {
+    "episode_id": "zh004",
+    "episode_number": 4,
+    "story_key": "forever_chest_steal_thanks",
+    "subreddit": "",
+    "title": "謝啦幫清怪！潛行盜賊當面摸走任務寶箱！",
+    "subtitle": "德魯伊辛苦打完看守寶箱的豺狼人，旁邊的盜賊趁亂摸走箱子還揮手道謝。",
+    "created_at": "2026-12-04T09:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "牛頭人德魯伊",
+      "地精盜賊"
+    ],
+    "cast_chips": [
+      {
+        "id": "tauren_druid",
+        "name": "牛頭人德魯伊",
+        "color": "#8D6E63"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "地精盜賊",
+        "color": "#FFC107"
+      }
+    ],
+    "full_image": "assets/episodes/zh004/episode_full.jpg?v=bbadde9c",
+    "thumb_image": "assets/episodes/zh004/thumb.jpg?v=676c9838",
+    "page_images": [
+      "assets/episodes/zh004/page_1.jpg?v=2194646e",
+      "assets/episodes/zh004/page_2.jpg?v=50f661e3",
+      "assets/episodes/zh004/page_3.jpg?v=1c70c556"
+    ],
+    "x_hook": "汗流浹背幫清寶箱守衛 -> 潛行盜賊順手摸走還揮手說「謝啦幫清怪！」然後開疾跑溜走。",
+    "canonical_url": "https://slopwow.github.io/zh/episodes/zh004.html"
+  },
+  {
+    "episode_id": "zh005",
+    "episode_number": 5,
+    "story_key": "forever_wrong_bubble_bop",
+    "subreddit": "",
+    "title": "按錯無敵啦！聖騎士開自己聖盾術原地落跑！",
+    "subtitle": "影牙城堡門口遭滿等部落偷襲，聖騎士找不到保護祝福，慌亂中開自己無敵拔腿就跑。",
+    "created_at": "2026-12-04T10:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "天裔法師",
+      "不死族聖騎士",
+      "獸人戰士"
+    ],
+    "cast_chips": [
+      {
+        "id": "skyborne_mage",
+        "name": "天裔法師",
+        "color": "#29B6F6"
+      },
+      {
+        "id": "undead_paladin",
+        "name": "不死族聖騎士",
+        "color": "#9E9E9E"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "獸人戰士",
+        "color": "#4CAF50"
+      }
+    ],
+    "full_image": "assets/episodes/zh005/episode_full.jpg?v=b0d46ed9",
+    "thumb_image": "assets/episodes/zh005/thumb.jpg?v=b3d4d561",
+    "page_images": [
+      "assets/episodes/zh005/page_1.jpg?v=8677222d",
+      "assets/episodes/zh005/page_2.jpg?v=f6e380fb",
+      "assets/episodes/zh005/page_3.jpg?v=fd9b8881"
+    ],
+    "x_hook": "「滿等部落偷襲！聖騎快給保護祝福！」-> 聖騎手忙腳亂開自己聖盾術拔腿狂奔：「兩個按鍵排在一起嘛…」",
+    "canonical_url": "https://slopwow.github.io/zh/episodes/zh005.html"
+  },
+  {
+    "episode_id": "zh006",
+    "episode_number": 6,
+    "story_key": "forever_infinite_bread_glitch",
+    "subreddit": "",
+    "title": "無限造麵包致富計畫？萌新法師想靠拍賣場發大財！",
+    "subtitle": "剛創角的新手法師發現能免費造水造麵包，興奮衝去拍賣場才發現無法上架。",
+    "created_at": "2026-12-04T11:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "天裔法師",
+      "矮人獵人"
+    ],
+    "cast_chips": [
+      {
+        "id": "skyborne_mage",
+        "name": "天裔法師",
+        "color": "#29B6F6"
+      },
+      {
+        "id": "dwarf_hunter",
+        "name": "矮人獵人",
+        "color": "#2E7D32"
+      }
+    ],
+    "full_image": "assets/episodes/zh006/episode_full.jpg?v=e655e6a1",
+    "thumb_image": "assets/episodes/zh006/thumb.jpg?v=b2896b5d",
+    "page_images": [
+      "assets/episodes/zh006/page_1.jpg?v=8f46eea7",
+      "assets/episodes/zh006/page_2.jpg?v=a3715aa8",
+      "assets/episodes/zh006/page_3.jpg?v=e9ec0ed2"
+    ],
+    "x_hook": "每個新手法師的第一個商業計畫：免費無限造水麵包 -> 丟拍賣場 -> 今晚買下暴風城！",
+    "canonical_url": "https://slopwow.github.io/zh/episodes/zh006.html"
+  },
+  {
+    "episode_id": "zh007",
+    "episode_number": 7,
+    "story_key": "forever_tank_tax_green_loot",
+    "subreddit": "",
+    "title": "綠裝也要收坦克稅？補師按貪婪直接被踢！",
+    "subtitle": "補師對路邊綠裝隨手按了貪婪，坦克立刻發飆宣布「所有綠裝都是坦克的」。",
+    "created_at": "2026-12-04T12:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "牛頭人德魯伊",
+      "獸人戰士",
+      "地精盜賊"
+    ],
+    "cast_chips": [
+      {
+        "id": "tauren_druid",
+        "name": "牛頭人德魯伊",
+        "color": "#8D6E63"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "獸人戰士",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "地精盜賊",
+        "color": "#FFC107"
+      }
+    ],
+    "full_image": "assets/episodes/zh007/episode_full.jpg?v=bbab14d8",
+    "thumb_image": "assets/episodes/zh007/thumb.jpg?v=4e26565b",
+    "page_images": [
+      "assets/episodes/zh007/page_1.jpg?v=d7a5c5b4",
+      "assets/episodes/zh007/page_2.jpg?v=a923b15f",
+      "assets/episodes/zh007/page_3.jpg?v=c783b6e1"
+    ],
+    "x_hook": "隨機綠裝按貪婪 -> 坦克爆氣「所有綠裝都歸坦克！」還把正準備退隊的稀有補師光速踢掉。",
+    "canonical_url": "https://slopwow.github.io/zh/episodes/zh007.html"
+  },
+  {
+    "episode_id": "zh008",
+    "episode_number": 8,
+    "story_key": "forever_lv30_mage_reality",
+    "subreddit": "",
+    "title": "人生第一次玩 30 級法師心得：被兩隻野豬教育再愛上副本！",
+    "subtitle": "以為能開無雙的新手法師慘死野豬腳下，熬到 30 級只學到寒冰箭 5 級，卻在首刷副本直接入坑。",
+    "created_at": "2026-12-04T13:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "天裔法師",
+      "獸人戰士",
+      "夜精靈牧師"
+    ],
+    "cast_chips": [
+      {
+        "id": "skyborne_mage",
+        "name": "天裔法師",
+        "color": "#29B6F6"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "獸人戰士",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "夜精靈牧師",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/zh008/episode_full.jpg?v=9efc3d26",
+    "thumb_image": "assets/episodes/zh008/thumb.jpg?v=8b86a69e",
+    "page_images": [
+      "assets/episodes/zh008/page_1.jpg?v=a34b3fcf",
+      "assets/episodes/zh008/page_2.jpg?v=8fb08487",
+      "assets/episodes/zh008/page_3.jpg?v=52961250"
+    ],
+    "x_hook": "被兩隻同級野豬打死 -> 苦等 30 級新大招結果是寒冰箭 5 級 -> 打完人生第一個副本直接愛上這神作！",
+    "canonical_url": "https://slopwow.github.io/zh/episodes/zh008.html"
+  },
+  {
+    "episode_id": "zh009",
+    "episode_number": 9,
+    "story_key": "forever_paladin_needs_cloth",
+    "subreddit": "",
+    "title": "能穿就全按需求！布甲職業最該避開的坦克聖騎",
+    "subtitle": "血色大教堂通關，防騎連近戰槌、治療槌加布甲法傷裝全部按需求通吃。",
+    "created_at": "2026-12-04T14:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "夜精靈牧師",
+      "不死族聖騎士",
+      "天裔法師"
+    ],
+    "cast_chips": [
+      {
+        "id": "nightelf_priest",
+        "name": "夜精靈牧師",
+        "color": "#7E57C2"
+      },
+      {
+        "id": "undead_paladin",
+        "name": "不死族聖騎士",
+        "color": "#9E9E9E"
+      },
+      {
+        "id": "skyborne_mage",
+        "name": "天裔法師",
+        "color": "#29B6F6"
+      }
+    ],
+    "full_image": "assets/episodes/zh009/episode_full.jpg?v=a2ac66f1",
+    "thumb_image": "assets/episodes/zh009/thumb.jpg?v=1742d294",
+    "page_images": [
+      "assets/episodes/zh009/page_1.jpg?v=55c68ffb",
+      "assets/episodes/zh009/page_2.jpg?v=fbdc15da",
+      "assets/episodes/zh009/page_3.jpg?v=ff2d888b"
+    ],
+    "x_hook": "坦聖騎把近戰槌、治療槌、法傷布甲全都按需求：「聖騎士什麼甲都能穿，能裝就按需求啊！」",
+    "canonical_url": "https://slopwow.github.io/zh/episodes/zh009.html"
+  },
+  {
+    "episode_id": "zh010",
+    "episode_number": 10,
+    "story_key": "forever_six_stacks_water",
+    "subreddit": "",
+    "title": "一次跟法師要六組水？120 瓶批發訂單嚇傻法師！",
+    "subtitle": "法師熱心問開打前誰要水，補師竟然直接開口要 6 組共 120 瓶。",
+    "created_at": "2026-12-04T15:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "天裔法師",
+      "牛頭人德魯伊",
+      "矮人獵人"
+    ],
+    "cast_chips": [
+      {
+        "id": "skyborne_mage",
+        "name": "天裔法師",
+        "color": "#29B6F6"
+      },
+      {
+        "id": "tauren_druid",
+        "name": "牛頭人德魯伊",
+        "color": "#8D6E63"
+      },
+      {
+        "id": "dwarf_hunter",
+        "name": "矮人獵人",
+        "color": "#2E7D32"
+      }
+    ],
+    "full_image": "assets/episodes/zh010/episode_full.jpg?v=2f19eefe",
+    "thumb_image": "assets/episodes/zh010/thumb.jpg?v=703e70b7",
+    "page_images": [
+      "assets/episodes/zh010/page_1.jpg?v=0bdbf9eb",
+      "assets/episodes/zh010/page_2.jpg?v=8f56beae",
+      "assets/episodes/zh010/page_3.jpg?v=ff654733"
+    ],
+    "x_hook": "「出發前有人要水嗎？」補師：「我補師，給我 6 組就好，120 瓶比較安心！」法師當場靈魂出竅。",
+    "canonical_url": "https://slopwow.github.io/zh/episodes/zh010.html"
+  },
+  {
+    "episode_id": "zh011",
+    "episode_number": 11,
+    "story_key": "forever_reset_damage_meter",
+    "subreddit": "",
+    "title": "傷害統計沒重置就在嘴隊友，按完歸零瞬間變墊底！",
+    "subtitle": "愛炫耀的術士嘲笑獵人輸出墊底，被提醒沒清上個副本紀錄後一按重置立刻光速退隊。",
+    "created_at": "2026-12-04T16:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "人類術士",
+      "矮人獵人",
+      "食人妖薩滿"
+    ],
+    "cast_chips": [
+      {
+        "id": "human_warlock",
+        "name": "人類術士",
+        "color": "#6A1B9A"
+      },
+      {
+        "id": "dwarf_hunter",
+        "name": "矮人獵人",
+        "color": "#2E7D32"
+      },
+      {
+        "id": "troll_shaman",
+        "name": "食人妖薩滿",
+        "color": "#00ACC1"
+      }
+    ],
+    "full_image": "assets/episodes/zh011/episode_full.jpg?v=e1a55b65",
+    "thumb_image": "assets/episodes/zh011/thumb.jpg?v=3cce51fe",
+    "page_images": [
+      "assets/episodes/zh011/page_1.jpg?v=aa6429f1",
+      "assets/episodes/zh011/page_2.jpg?v=f8d9c9e3",
+      "assets/episodes/zh011/page_3.jpg?v=b4cd54fd"
+    ],
+    "x_hook": "術士嗆獵人輸出墊底 -> 「欸妳沒重置上一場的傷害統計喔。」-> 按下重置瞬間變最後一名，一聲不吭直接退組！",
+    "canonical_url": "https://slopwow.github.io/zh/episodes/zh011.html"
+  },
+  {
+    "episode_id": "zh012",
+    "episode_number": 12,
+    "story_key": "forever_newbie_tank_pep_talk",
+    "subreddit": "",
+    "title": "新手坦克信心喊話！順便把旁邊的輸出全掃射了一輪",
+    "subtitle": "老手戰士熱情鼓勵第一次當坦克的萌新，最後一句卻讓旁邊的輸出中槍倒地。",
+    "created_at": "2026-12-04T17:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "不死族聖騎士",
+      "獸人戰士",
+      "矮人獵人"
+    ],
+    "cast_chips": [
+      {
+        "id": "undead_paladin",
+        "name": "不死族聖騎士",
+        "color": "#9E9E9E"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "獸人戰士",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "dwarf_hunter",
+        "name": "矮人獵人",
+        "color": "#2E7D32"
+      }
+    ],
+    "full_image": "assets/episodes/zh012/episode_full.jpg?v=306e5b3c",
+    "thumb_image": "assets/episodes/zh012/thumb.jpg?v=24f7abe3",
+    "page_images": [
+      "assets/episodes/zh012/page_1.jpg?v=3b0dcb93",
+      "assets/episodes/zh012/page_2.jpg?v=b0b368c2",
+      "assets/episodes/zh012/page_3.jpg?v=c0c044de"
+    ],
+    "x_hook": "老手坦鼓勵萌新：「別怕當坦克！反正膽小鬼全都跑去玩輸出了。」旁邊路過的獵人：「欸幹嘛突然掃射我們？！」",
+    "canonical_url": "https://slopwow.github.io/zh/episodes/zh012.html"
+  },
+  {
+    "episode_id": "zh013",
+    "episode_number": 13,
     "story_key": "forever_wall_skip",
     "subreddit": "",
     "title": "大家先轉過去，被看我就跳不上去！",
@@ -31,19 +517,19 @@
         "color": "#FFC107"
       }
     ],
-    "full_image": "assets/episodes/zh001/episode_full.jpg?v=3a98752c",
-    "thumb_image": "assets/episodes/zh001/thumb.jpg?v=88d01401",
+    "full_image": "assets/episodes/zh013/episode_full.jpg?v=6bf1f0ff",
+    "thumb_image": "assets/episodes/zh013/thumb.jpg?v=63209417",
     "page_images": [
-      "assets/episodes/zh001/page_1.jpg?v=7d11e1a2",
-      "assets/episodes/zh001/page_2.jpg?v=96c34c10",
-      "assets/episodes/zh001/page_3.jpg?v=f305bbf7"
+      "assets/episodes/zh013/page_1.jpg?v=7d11e1a2",
+      "assets/episodes/zh013/page_2.jpg?v=96c34c10",
+      "assets/episodes/zh013/page_3.jpg?v=f305bbf7"
     ],
     "x_hook": "副本跳牆捷徑前坦克突然喊停：「大家先轉過去，有人看我根本跳不上去！」（尷尬連跳 20 秒後）「好了，可以回頭了。」",
-    "canonical_url": "https://slopwow.github.io/zh/episodes/zh001.html"
+    "canonical_url": "https://slopwow.github.io/zh/episodes/zh013.html"
   },
   {
-    "episode_id": "zh002",
-    "episode_number": 2,
+    "episode_id": "zh014",
+    "episode_number": 14,
     "story_key": "forever_fake_bear_tank",
     "subreddit": "",
     "title": "假熊坦現形記（只有補師看得出來！）",
@@ -67,19 +553,19 @@
         "color": "#7E57C2"
       }
     ],
-    "full_image": "assets/episodes/zh002/episode_full.jpg?v=691edd2b",
-    "thumb_image": "assets/episodes/zh002/thumb.jpg?v=bcafee8e",
+    "full_image": "assets/episodes/zh014/episode_full.jpg?v=83c86064",
+    "thumb_image": "assets/episodes/zh014/thumb.jpg?v=0985616b",
     "page_images": [
-      "assets/episodes/zh002/page_1.jpg?v=ab93c5e6",
-      "assets/episodes/zh002/page_2.jpg?v=ac570374",
-      "assets/episodes/zh002/page_3.jpg?v=63b8568d"
+      "assets/episodes/zh014/page_1.jpg?v=ab93c5e6",
+      "assets/episodes/zh014/page_2.jpg?v=ac570374",
+      "assets/episodes/zh014/page_3.jpg?v=63b8568d"
     ],
     "x_hook": "貓德偷排坦克：「我一直都這樣坦啊，從沒人抱怨過！」滿地空藍水的補師：「因為整團只有補師發現你零坦克天賦！」",
-    "canonical_url": "https://slopwow.github.io/zh/episodes/zh002.html"
+    "canonical_url": "https://slopwow.github.io/zh/episodes/zh014.html"
   },
   {
-    "episode_id": "zh003",
-    "episode_number": 3,
+    "episode_id": "zh015",
+    "episode_number": 15,
     "story_key": "forever_pvp_ganker_karma",
     "subreddit": "",
     "title": "高十級偷襲反被單殺的野外 PvP 奇觀",
@@ -103,19 +589,19 @@
         "color": "#29B6F6"
       }
     ],
-    "full_image": "assets/episodes/zh003/episode_full.jpg?v=3b14d5dc",
-    "thumb_image": "assets/episodes/zh003/thumb.jpg?v=5aef4d93",
+    "full_image": "assets/episodes/zh015/episode_full.jpg?v=306f162e",
+    "thumb_image": "assets/episodes/zh015/thumb.jpg?v=71e802b4",
     "page_images": [
-      "assets/episodes/zh003/page_1.jpg?v=fd7a6e42",
-      "assets/episodes/zh003/page_2.jpg?v=fa47fdb8",
-      "assets/episodes/zh003/page_3.jpg?v=586c60d3"
+      "assets/episodes/zh015/page_1.jpg?v=fd7a6e42",
+      "assets/episodes/zh015/page_2.jpg?v=fa47fdb8",
+      "assets/episodes/zh015/page_3.jpg?v=586c60d3"
     ],
     "x_hook": "高 10 級盜賊偷襲滿血法師，結果被變羊反殺，邊逃邊喊：「下次我等你殘血拉三隻怪再偷襲！」",
-    "canonical_url": "https://slopwow.github.io/zh/episodes/zh003.html"
+    "canonical_url": "https://slopwow.github.io/zh/episodes/zh015.html"
   },
   {
-    "episode_id": "zh004",
-    "episode_number": 4,
+    "episode_id": "zh016",
+    "episode_number": 16,
     "story_key": "forever_hunter_weapon",
     "subreddit": "",
     "title": "全需獵人：所有武器都是獵人武器！",
@@ -139,55 +625,19 @@
         "color": "#7E57C2"
       }
     ],
-    "full_image": "assets/episodes/zh004/episode_full.jpg?v=c20b9500",
-    "thumb_image": "assets/episodes/zh004/thumb.jpg?v=57ca7d80",
+    "full_image": "assets/episodes/zh016/episode_full.jpg?v=ae3860bd",
+    "thumb_image": "assets/episodes/zh016/thumb.jpg?v=ec02604f",
     "page_images": [
-      "assets/episodes/zh004/page_1.jpg?v=b4bd7423",
-      "assets/episodes/zh004/page_2.jpg?v=fc22b431",
-      "assets/episodes/zh004/page_3.jpg?v=e1cbe3f8"
+      "assets/episodes/zh016/page_1.jpg?v=b4bd7423",
+      "assets/episodes/zh016/page_2.jpg?v=fc22b431",
+      "assets/episodes/zh016/page_3.jpg?v=e1cbe3f8"
     ],
     "x_hook": "開王前獵人拍胸保證：「我只骰獵人畢業裝！」結果噴了 +22 治療法杖秒骰 99 需求：「這是治療寵物神裝啊！」",
-    "canonical_url": "https://slopwow.github.io/zh/episodes/zh004.html"
+    "canonical_url": "https://slopwow.github.io/zh/episodes/zh016.html"
   },
   {
-    "episode_id": "zh005",
-    "episode_number": 5,
-    "story_key": "forever_boat_hull_ride",
-    "subreddit": "",
-    "title": "錯過船隨手一跳，竟然掛在船身頭等艙！",
-    "subtitle": "錯過港口渡輪的盜賊想搞笑跳海，結果奇蹟似地卡在船身外側免費搭霸王船。",
-    "created_at": "2026-12-08T02:00:00Z",
-    "date_short": "2026-12-08",
-    "cut_count": 6,
-    "cast_used": [
-      "地精盜賊",
-      "矮人獵人"
-    ],
-    "cast_chips": [
-      {
-        "id": "gnome_rogue",
-        "name": "地精盜賊",
-        "color": "#FFC107"
-      },
-      {
-        "id": "dwarf_hunter",
-        "name": "矮人獵人",
-        "color": "#2E7D32"
-      }
-    ],
-    "full_image": "assets/episodes/zh005/episode_full.jpg?v=2f5daf2a",
-    "thumb_image": "assets/episodes/zh005/thumb.jpg?v=c8163aef",
-    "page_images": [
-      "assets/episodes/zh005/page_1.jpg?v=00631cad",
-      "assets/episodes/zh005/page_2.jpg?v=bc22dfae",
-      "assets/episodes/zh005/page_3.jpg?v=9354c46a"
-    ],
-    "x_hook": "沒趕上船想搞笑跳水，結果穩穩站上船身 1 像素木板：「這裡是頭等海景座欸，風超涼～」",
-    "canonical_url": "https://slopwow.github.io/zh/episodes/zh005.html"
-  },
-  {
-    "episode_id": "zh006",
-    "episode_number": 6,
+    "episode_id": "zh017",
+    "episode_number": 17,
     "story_key": "forever_mind_control_cliff",
     "subreddit": "",
     "title": "為了把人推下懸崖入坑，每天打卡兩小時放棄練級",
@@ -217,19 +667,19 @@
         "color": "#2E7D32"
       }
     ],
-    "full_image": "assets/episodes/zh006/episode_full.jpg?v=38f5285a",
-    "thumb_image": "assets/episodes/zh006/thumb.jpg?v=af2c5c50",
+    "full_image": "assets/episodes/zh017/episode_full.jpg?v=a8724245",
+    "thumb_image": "assets/episodes/zh017/thumb.jpg?v=d31ea639",
     "page_images": [
-      "assets/episodes/zh006/page_1.jpg?v=d743b00b",
-      "assets/episodes/zh006/page_2.jpg?v=60c95110",
-      "assets/episodes/zh006/page_3.jpg?v=7a53d551"
+      "assets/episodes/zh017/page_1.jpg?v=d743b00b",
+      "assets/episodes/zh017/page_2.jpg?v=60c95110",
+      "assets/episodes/zh017/page_3.jpg?v=7a53d551"
     ],
     "x_hook": "看心控摔人影片入坑，每天打卡兩小時：「趁人多不推以後就推不到了！練等下個月再說！」",
-    "canonical_url": "https://slopwow.github.io/zh/episodes/zh006.html"
+    "canonical_url": "https://slopwow.github.io/zh/episodes/zh017.html"
   },
   {
-    "episode_id": "zh007",
-    "episode_number": 7,
+    "episode_id": "zh018",
+    "episode_number": 18,
     "story_key": "forever_veteran_hunter_pull",
     "subreddit": "",
     "title": "二十年老手狂衝開三波怪：沒我你們推不動！",
@@ -259,19 +709,19 @@
         "color": "#2E7D32"
       }
     ],
-    "full_image": "assets/episodes/zh007/episode_full.jpg?v=28cff382",
-    "thumb_image": "assets/episodes/zh007/thumb.jpg?v=bd33701c",
+    "full_image": "assets/episodes/zh018/episode_full.jpg?v=03cc2b5e",
+    "thumb_image": "assets/episodes/zh018/thumb.jpg?v=d0994eb6",
     "page_images": [
-      "assets/episodes/zh007/page_1.jpg?v=fef8c3ec",
-      "assets/episodes/zh007/page_2.jpg?v=6359ef2b",
-      "assets/episodes/zh007/page_3.jpg?v=1e1aa7a6"
+      "assets/episodes/zh018/page_1.jpg?v=fef8c3ec",
+      "assets/episodes/zh018/page_2.jpg?v=6359ef2b",
+      "assets/episodes/zh018/page_3.jpg?v=1e1aa7a6"
     ],
     "x_hook": "「我玩二十年了聽我的！」搶開多重射擊拉來三群怪：「沒我這團根本推不動吧！」",
-    "canonical_url": "https://slopwow.github.io/zh/episodes/zh007.html"
+    "canonical_url": "https://slopwow.github.io/zh/episodes/zh018.html"
   },
   {
-    "episode_id": "zh008",
-    "episode_number": 8,
+    "episode_id": "zh019",
+    "episode_number": 19,
     "story_key": "forever_healer_strike",
     "subreddit": "",
     "title": "補師要輸出、控魔、滿血還不准骰裝？直接罷工！",
@@ -301,19 +751,19 @@
         "color": "#29B6F6"
       }
     ],
-    "full_image": "assets/episodes/zh008/episode_full.jpg?v=ba0c2f7b",
-    "thumb_image": "assets/episodes/zh008/thumb.jpg?v=00a15378",
+    "full_image": "assets/episodes/zh019/episode_full.jpg?v=6e1d5ee9",
+    "thumb_image": "assets/episodes/zh019/thumb.jpg?v=b4a121c4",
     "page_images": [
-      "assets/episodes/zh008/page_1.jpg?v=3a7b5279",
-      "assets/episodes/zh008/page_2.jpg?v=f69853b6",
-      "assets/episodes/zh008/page_3.jpg?v=690d300a"
+      "assets/episodes/zh019/page_1.jpg?v=3a7b5279",
+      "assets/episodes/zh019/page_2.jpg?v=f69853b6",
+      "assets/episodes/zh019/page_3.jpg?v=690d300a"
     ],
     "x_hook": "「補師抽空打傷害、全團維持滿血、自己控魔、法傷裝不准骰！」補師：「乾脆坦跟輸出我也全包了好不好？」",
-    "canonical_url": "https://slopwow.github.io/zh/episodes/zh008.html"
+    "canonical_url": "https://slopwow.github.io/zh/episodes/zh019.html"
   },
   {
-    "episode_id": "zh009",
-    "episode_number": 9,
+    "episode_id": "zh020",
+    "episode_number": 20,
     "story_key": "forever_quit_at_59_ding_60",
     "subreddit": "",
     "title": "悲壯宣告今天退坑…結果是 60 級滿等轉生釣魚！",
@@ -343,19 +793,19 @@
         "color": "#8D6E63"
       }
     ],
-    "full_image": "assets/episodes/zh009/episode_full.jpg?v=28dd1f7a",
-    "thumb_image": "assets/episodes/zh009/thumb.jpg?v=b2f19213",
+    "full_image": "assets/episodes/zh020/episode_full.jpg?v=c64cf778",
+    "thumb_image": "assets/episodes/zh020/thumb.jpg?v=e8892c09",
     "page_images": [
-      "assets/episodes/zh009/page_1.jpg?v=fc80d03f",
-      "assets/episodes/zh009/page_2.jpg?v=937aae85",
-      "assets/episodes/zh009/page_3.jpg?v=b46f4a03"
+      "assets/episodes/zh020/page_1.jpg?v=fc80d03f",
+      "assets/episodes/zh020/page_2.jpg?v=937aae85",
+      "assets/episodes/zh020/page_3.jpg?v=b46f4a03"
     ],
     "x_hook": "戰士沉重宣言：「我今天起退坑。」隊友急挽留：「都快 60 級了！」戰士：「過去軟弱的 59 級退坑，現在以滿等重生！」",
-    "canonical_url": "https://slopwow.github.io/zh/episodes/zh009.html"
+    "canonical_url": "https://slopwow.github.io/zh/episodes/zh020.html"
   },
   {
-    "episode_id": "zh010",
-    "episode_number": 10,
+    "episode_id": "zh021",
+    "episode_number": 21,
     "story_key": "forever_delay_the_raid",
     "subreddit": "",
     "title": "認真建言：團本應該延期開放！（理由超誠實）",
@@ -379,19 +829,19 @@
         "color": "#4CAF50"
       }
     ],
-    "full_image": "assets/episodes/zh010/episode_full.jpg?v=23362bfa",
-    "thumb_image": "assets/episodes/zh010/thumb.jpg?v=7cfdfa9f",
+    "full_image": "assets/episodes/zh021/episode_full.jpg?v=9481ee31",
+    "thumb_image": "assets/episodes/zh021/thumb.jpg?v=7d5cd229",
     "page_images": [
-      "assets/episodes/zh010/page_1.jpg?v=7dd525af",
-      "assets/episodes/zh010/page_2.jpg?v=12246e92",
-      "assets/episodes/zh010/page_3.jpg?v=f8248730"
+      "assets/episodes/zh021/page_1.jpg?v=7dd525af",
+      "assets/episodes/zh021/page_2.jpg?v=12246e92",
+      "assets/episodes/zh021/page_3.jpg?v=f8248730"
     ],
     "x_hook": "嚴肅發言：「我真心覺得團本該延期開放！」隊友：「是有 Bug 嗎？」聖騎士：「因為我還沒練到滿等。」",
-    "canonical_url": "https://slopwow.github.io/zh/episodes/zh010.html"
+    "canonical_url": "https://slopwow.github.io/zh/episodes/zh021.html"
   },
   {
-    "episode_id": "zh011",
-    "episode_number": 11,
+    "episode_id": "zh022",
+    "episode_number": 22,
     "story_key": "forever_mage_water_rank",
     "subreddit": "",
     "title": "一秒讓法師原地爆炸的究極教學",
@@ -415,19 +865,19 @@
         "color": "#29B6F6"
       }
     ],
-    "full_image": "assets/episodes/zh011/episode_full.jpg?v=4b039106",
-    "thumb_image": "assets/episodes/zh011/thumb.jpg?v=80ac4216",
+    "full_image": "assets/episodes/zh022/episode_full.jpg?v=243c98ed",
+    "thumb_image": "assets/episodes/zh022/thumb.jpg?v=b0a036cd",
     "page_images": [
-      "assets/episodes/zh011/page_1.jpg?v=912a02b0",
-      "assets/episodes/zh011/page_2.jpg?v=1bbb241b",
-      "assets/episodes/zh011/page_3.jpg?v=c4f51c21"
+      "assets/episodes/zh022/page_1.jpg?v=912a02b0",
+      "assets/episodes/zh022/page_2.jpg?v=1bbb241b",
+      "assets/episodes/zh022/page_3.jpg?v=c4f51c21"
     ],
     "x_hook": "「法師能給點免費水嗎？」遞上頂級魔法晶水 -> 「不是這個，給我等級高一點的。」法師秒插決鬥旗！",
-    "canonical_url": "https://slopwow.github.io/zh/episodes/zh011.html"
+    "canonical_url": "https://slopwow.github.io/zh/episodes/zh022.html"
   },
   {
-    "episode_id": "zh012",
-    "episode_number": 12,
+    "episode_id": "zh023",
+    "episode_number": 23,
     "story_key": "forever_lone_wolf_bear",
     "subreddit": "",
     "title": "需求藍裝拿去賣商店…還點了「獨行俠」卻帶著熊寶寶！",
@@ -457,19 +907,19 @@
         "color": "#6A1B9A"
       }
     ],
-    "full_image": "assets/episodes/zh012/episode_full.jpg?v=1d60a7b9",
-    "thumb_image": "assets/episodes/zh012/thumb.jpg?v=154f31eb",
+    "full_image": "assets/episodes/zh023/episode_full.jpg?v=c1278312",
+    "thumb_image": "assets/episodes/zh023/thumb.jpg?v=8528a8be",
     "page_images": [
-      "assets/episodes/zh012/page_1.jpg?v=b7df63b0",
-      "assets/episodes/zh012/page_2.jpg?v=c749e4bd",
-      "assets/episodes/zh012/page_3.jpg?v=706efae9"
+      "assets/episodes/zh023/page_1.jpg?v=b7df63b0",
+      "assets/episodes/zh023/page_2.jpg?v=c749e4bd",
+      "assets/episodes/zh023/page_3.jpg?v=706efae9"
     ],
     "x_hook": "需求搶藍裝拿去賣商店 -> 隊友檢查天賦傻眼：點了無寵物增傷 20% 的「獨行俠」，身邊還跟著一隻小熊！",
-    "canonical_url": "https://slopwow.github.io/zh/episodes/zh012.html"
+    "canonical_url": "https://slopwow.github.io/zh/episodes/zh023.html"
   },
   {
-    "episode_id": "zh013",
-    "episode_number": 13,
+    "episode_id": "zh024",
+    "episode_number": 24,
     "story_key": "forever_boat_dance_battle",
     "subreddit": "",
     "title": "新手初體驗：離開新手村在藏寶海灣渡輪跟部落尬舞！",
@@ -499,19 +949,19 @@
         "color": "#4CAF50"
       }
     ],
-    "full_image": "assets/episodes/zh013/episode_full.jpg?v=27bb500f",
-    "thumb_image": "assets/episodes/zh013/thumb.jpg?v=ee3cd050",
+    "full_image": "assets/episodes/zh024/episode_full.jpg?v=fb48571b",
+    "thumb_image": "assets/episodes/zh024/thumb.jpg?v=1576a0da",
     "page_images": [
-      "assets/episodes/zh013/page_1.jpg?v=3605bbe3",
-      "assets/episodes/zh013/page_2.jpg?v=095533ac",
-      "assets/episodes/zh013/page_3.jpg?v=e709bf6f"
+      "assets/episodes/zh024/page_1.jpg?v=3605bbe3",
+      "assets/episodes/zh024/page_2.jpg?v=095533ac",
+      "assets/episodes/zh024/page_3.jpg?v=e709bf6f"
     ],
     "x_hook": "萌新剛出新手村把部落當菁英怪 -> 在藏寶海灣船上相遇 -> 語言不通直接尬舞，人多的 MMO 就是好玩！",
-    "canonical_url": "https://slopwow.github.io/zh/episodes/zh013.html"
+    "canonical_url": "https://slopwow.github.io/zh/episodes/zh024.html"
   },
   {
-    "episode_id": "zh014",
-    "episode_number": 14,
+    "episode_id": "zh025",
+    "episode_number": 25,
     "story_key": "forever_full_demo_warlock",
     "subreddit": "",
     "title": "痛苦 0、毀滅 0、惡魔 44！純度 100% 真硬漢術士",
@@ -535,19 +985,19 @@
         "color": "#6A1B9A"
       }
     ],
-    "full_image": "assets/episodes/zh014/episode_full.jpg?v=4c2da309",
-    "thumb_image": "assets/episodes/zh014/thumb.jpg?v=d1fd13e6",
+    "full_image": "assets/episodes/zh025/episode_full.jpg?v=877f8b41",
+    "thumb_image": "assets/episodes/zh025/thumb.jpg?v=e3bf3a1d",
     "page_images": [
-      "assets/episodes/zh014/page_1.jpg?v=3f753ae0",
-      "assets/episodes/zh014/page_2.jpg?v=8db87e2e",
-      "assets/episodes/zh014/page_3.jpg?v=85ea9f6d"
+      "assets/episodes/zh025/page_1.jpg?v=3f753ae0",
+      "assets/episodes/zh025/page_2.jpg?v=8db87e2e",
+      "assets/episodes/zh025/page_3.jpg?v=85ea9f6d"
     ],
     "x_hook": "「術士妳是痛苦還是毀滅？」術士：「都不是！痛苦 0 毀滅 0，惡魔學識 44 點全滿！」戰士：「這純度我服了。」",
-    "canonical_url": "https://slopwow.github.io/zh/episodes/zh014.html"
+    "canonical_url": "https://slopwow.github.io/zh/episodes/zh025.html"
   },
   {
-    "episode_id": "zh015",
-    "episode_number": 15,
+    "episode_id": "zh026",
+    "episode_number": 26,
     "story_key": "forever_hunter_ignores_los",
     "subreddit": "",
     "title": "新手坦克卡視角拉怪，獵人站空地直接跟法系怪單挑！",
@@ -577,14 +1027,14 @@
         "color": "#2E7D32"
       }
     ],
-    "full_image": "assets/episodes/zh015/episode_full.jpg?v=0287d03d",
-    "thumb_image": "assets/episodes/zh015/thumb.jpg?v=556a2897",
+    "full_image": "assets/episodes/zh026/episode_full.jpg?v=82c0ad9b",
+    "thumb_image": "assets/episodes/zh026/thumb.jpg?v=7a6733e0",
     "page_images": [
-      "assets/episodes/zh015/page_1.jpg?v=ef0c4196",
-      "assets/episodes/zh015/page_2.jpg?v=62ccab5f",
-      "assets/episodes/zh015/page_3.jpg?v=1184536f"
+      "assets/episodes/zh026/page_1.jpg?v=ef0c4196",
+      "assets/episodes/zh026/page_2.jpg?v=62ccab5f",
+      "assets/episodes/zh026/page_3.jpg?v=1184536f"
     ],
     "x_hook": "新手坦：「大家躲牆後卡視角！」獵人站大廳中央：「欸我這射得到！熊上！」->「我跟法怪 1v1 打超順，幹嘛生氣？」",
-    "canonical_url": "https://slopwow.github.io/zh/episodes/zh015.html"
+    "canonical_url": "https://slopwow.github.io/zh/episodes/zh026.html"
   }
 ]

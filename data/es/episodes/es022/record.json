@@ -1,0 +1,22 @@
+{
+  "episode_id": "es022",
+  "episode_number": 22,
+  "story_key": "forever_mage_water_rank",
+  "subreddit": "",
+  "title": "Cómo hacer estallar a un Mago en 1 segundo",
+  "subtitle": "Pedir agua gratis, recibir Agua cristalina de rango máximo… y exigir «la de más nivel».",
+  "created_at": "2026-12-08T03:00:00Z",
+  "cut_count": 5,
+  "cast_used": [
+    "Pícara gnoma",
+    "Maga celeste"
+  ],
+  "full_image_rel": "data/es/episodes/es022/episode_full.jpg",
+  "thumb_image_rel": "data/es/episodes/es022/thumb.jpg",
+  "page_images_rel": [
+    "data/es/episodes/es022/page_1.jpg",
+    "data/es/episodes/es022/page_2.jpg",
+    "data/es/episodes/es022/page_3.jpg"
+  ],
+  "x_hook": "'Mago, ¿me das agua gratis?' -> Le da Agua cristalina de rango máximo -> 'No, dame la de nivel más alto.' -> Bandera de duelo al instante."
+}

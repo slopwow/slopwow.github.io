@@ -1,0 +1,22 @@
+{
+  "episode_id": "de022",
+  "episode_number": 22,
+  "story_key": "forever_mage_water_rank",
+  "subreddit": "",
+  "title": "Wie man jeden Magier in 1 Sekunde auf die Palme bringt",
+  "subtitle": "Gratis-Wasser schnorren, Max-Rang Kristallwasser bekommen – und sofort nach 'dem besseren' fragen.",
+  "created_at": "2026-12-08T03:00:00Z",
+  "cut_count": 5,
+  "cast_used": [
+    "Gnom-Schurkin",
+    "Himmels-Magierin"
+  ],
+  "full_image_rel": "data/de/episodes/de022/episode_full.jpg",
+  "thumb_image_rel": "data/de/episodes/de022/thumb.jpg",
+  "page_images_rel": [
+    "data/de/episodes/de022/page_1.jpg",
+    "data/de/episodes/de022/page_2.jpg",
+    "data/de/episodes/de022/page_3.jpg"
+  ],
+  "x_hook": "'Magier, hast du gratis Wasser?' -> Gibt Max-Rang Kristallwasser -> 'Nee, gib mal das für höheres Level.' -> Duellflagge knallt in den Boden."
+}

@@ -1,15 +1,15 @@
 {
   "episode_id": "en018",
   "episode_number": 18,
-  "story_key": "forever_mind_control_cliff",
+  "story_key": "forever_veteran_hunter_pull",
   "subreddit": "",
-  "title": "Quit Leveling to Mind-Control People Off Cliffs",
-  "subtitle": "A Priest joined WoW for Mind Control cliff clips—and now works a daily 2-hour gravity shift.",
-  "created_at": "2026-12-08T02:10:00Z",
+  "title": "The 20-Year Veteran Who Multi-Shots 3 Packs",
+  "subtitle": "A '20-year veteran' Hunter sprints ahead of the tank, Multi-Shots 3 rooms, and expects applause.",
+  "created_at": "2026-12-08T02:20:00Z",
   "cut_count": 6,
   "cast_used": [
-    "Night Elf Priest",
     "Orc Warrior",
+    "Tauren Druid",
     "Dwarf Hunter"
   ],
   "full_image_rel": "data/en/episodes/en018/episode_full.jpg",
@@ -19,5 +19,5 @@
     "data/en/episodes/en018/page_2.png",
     "data/en/episodes/en018/page_3.png"
   ],
-  "x_hook": "Joined WoW after seeing Mind Control cliff clips -> clocks in 2 hours daily at Thousand Needles, Thandol Span, and the Booty Bay boat. 'I'll level next month!'"
+  "x_hook": "'I've played 20 years, watch!' -> Multi-Shots 3 dungeon packs onto the tank -> 'See? You'd never clear without me!'"
 }

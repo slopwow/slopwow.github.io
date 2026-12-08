@@ -1,16 +1,16 @@
 {
   "episode_id": "fr009",
   "episode_number": 9,
-  "story_key": "forever_quit_at_59_ding_60",
+  "story_key": "forever_paladin_needs_cloth",
   "subreddit": "",
-  "title": "J'arrête WoW aujourd'hui... (Ding 60 !)",
-  "subtitle": "Une Guerrière annonce solennellement qu'elle arrête le jeu — pour piéger son amie avec son Ding 60.",
-  "created_at": "2026-12-08T02:40:00Z",
+  "title": "Si je peux l'équiper, je fais Besoin",
+  "subtitle": "Au Monastère écarlate, une Paladine tank fait Besoin sur la mêlée, le soin ET le tissu.",
+  "created_at": "2026-12-04T14:00:00Z",
   "cut_count": 6,
   "cast_used": [
-    "Guerrière orque",
-    "Chamane trolle",
-    "Druidesse taurène"
+    "Prêtresse elfe de la nuit",
+    "Paladine mort-vivante",
+    "Mage céleste"
   ],
   "full_image_rel": "data/fr/episodes/fr009/episode_full.jpg",
   "thumb_image_rel": "data/fr/episodes/fr009/thumb.jpg",
@@ -19,5 +19,5 @@
     "data/fr/episodes/fr009/page_2.jpg",
     "data/fr/episodes/fr009/page_3.jpg"
   ],
-  "x_hook": "Guerrière : 'J'arrête ce jeu aujourd'hui.' Amie paniquée : 'T'es presque 60 !' Guerrière : 'Mon faible moi niveau 59 arrête... je renais NIVEAU MAX !'"
+  "x_hook": "Paladin tank fait Besoin sur la masse mêlée, le marteau heal ET le tissu mage. 'Si je peux l'équiper, c'est Besoin.'"
 }

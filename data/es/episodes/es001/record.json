@@ -1,15 +1,15 @@
 {
   "episode_id": "es001",
   "episode_number": 1,
-  "story_key": "forever_wall_skip",
+  "story_key": "forever_free_summons_end",
   "subreddit": "",
-  "title": "¡Daos la vuelta, no puedo saltar si miráis!",
-  "subtitle": "Una orgullosa tanque orca frena a todo el grupo antes de un pequeño salto de mazmorra.",
-  "created_at": "2026-12-07T08:00:00Z",
+  "title": "Hoy se acabaron las invocaciones gratis",
+  "subtitle": "Una Bruja gasta cuatro fragmentos de alma invocando al grupo y la expulsan justo antes del pull.",
+  "created_at": "2026-12-04T06:00:00Z",
   "cut_count": 6,
   "cast_used": [
     "Guerrera orca",
-    "Sacerdotisa elfa de la noche",
+    "Bruja humana",
     "Pícara gnoma"
   ],
   "full_image_rel": "data/es/episodes/es001/episode_full.jpg",
@@ -19,5 +19,5 @@
     "data/es/episodes/es001/page_2.jpg",
     "data/es/episodes/es001/page_3.jpg"
   ],
-  "x_hook": "El tanque antes de un atajo: 'Todos de espaldas. Literalmente no puedo saltar si me miran.' *20 segundos de saltitos* 'Listo, ya podéis mirar.'"
+  "x_hook": "Gastas 4 fragmentos de alma invocando a todos -> te echan a los 2 segundos para meter un Mago. El dolor eterno del Brujo."
 }

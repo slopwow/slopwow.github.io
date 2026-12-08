@@ -1,22 +1,22 @@
 {
   "episode_number": 9,
-  "source_post_no": "ep111",
-  "source_title": "Ich hör heute mit WoW auf... (Ding 60!)",
+  "source_post_no": "ep065",
+  "source_title": "Wenn ich's anlegen kann, würfel ich Bedarf",
   "source_url": "",
-  "subtitle": "Eine Kriegerin verkündet feierlich ihren Abschied – nur um ihren Freund mit Level 60 zu trollen.",
+  "subtitle": "Eine Schutz-Paladina würfelt im Scharlachroten Kloster Bedarf auf Nahkampf-, Heil- UND Stoff-Loot.",
   "cuts": [
     {
       "cut_index": 1,
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "오크 전사",
-        "트롤 주술사"
+        "나이트엘프 사제",
+        "언데드 성기사"
       ],
-      "speaker": "오크 전사",
-      "dialogue": "Hey... ich muss dir was sagen.\nIch höre heute mit dem Spiel auf.",
+      "speaker": "나이트엘프 사제",
+      "dialogue": "Kathedrale geschafft! Mograines Macht\nund Hand der Rechtschaffenheit!",
       "wordless": false,
-      "visual_prompt": "Low-angle dramatic farewell full-body head-to-boots (66 percent frame height) solemn fake-quit announcement shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white open space for bubble (ONLY tiny self-contained stone path ovals under boots; NEVER full-width ground strips, walls, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, standing dramatically shadowed and tallest as the clearly highest silhouette in the left half, overly solemn melodramatic Orc Warrior (fair peach skin with dramatic anime brow shadow, green plush orc hood with ivory horns and tiny fangs, high black ponytail with red hairband, intensely grave half-closed crimson SD eyes, serious clenched mouth, spiked red pauldrons, silver breastplate, red pleated skirt and red cape billowing dramatically, STRICTLY ZERO tail, ONE two-handed battleaxe stowed neatly on her back, clean empty hands resting solemnly over her heart) strikes a tragic movie-farewell stance. On the right, jolting backward in instant shock, alarmed Troll Shaman (fair peach skin, sky-blue plush troll hood with TWO dark charcoal hood eyes, red mohawk, pierced hood ears and tiny tusks, mint bob, huge wide horrified emerald SD eyes with flying panic sweat drops, sky-blue tunic, tribal scarf, mini waist totems, brown tattered skirt and black leggings, STRICTLY ZERO spiked tail, ONE wooden totem staff stowed neatly on her back, clean empty hands thrown up in shock) freezes gasping in alarm.",
+      "visual_prompt": "Low-angle full-body head-to-boots Scarlet Monastery Cathedral loot drop shot framed inside generous pure #FFFFFF margins on all 4 edges (ONLY tiny self-contained stone tile floor ovals under boots and chest; NEVER full-width ground strips, walls, doorways, or edge-touching columns) in cute 2.5-head chibi SD style on a pure #FFFFFF background with zero panel borders, text, letters, SFX, or speech bubbles. On the left, beaming Night Elf Priest (lavender half-up hair, gold crescent tiara, elf ears, big lively lavender-silver SD eyes, short purple pleated skirt, white stockings, purple boots, waist mini Holy Book and gold Rosary, zero angel halo or wings, ONE single straight diagonal gold sun-ring cross staff with ONLY ONE bottom tip (never forked or X-shaped) stowed neatly on her back) clasps both empty hands happily over a compact freestanding glowing loot chest displaying both a spiked melee mace and a radiant golden healer hammer. On the right, deadpan Undead Paladin protection tank (prominently wearing round white skull cap with black skull eye sockets, never bare head or beret, silver bob, bright golden tired eyes, white-gold paladin cape with neck bow, tunic and boots, ONLY ONE 1H mace and ONE sturdy gold shield stowed neatly on her back) leans in intently eyeing both weapons.",
       "tail_target": "left",
       "bubble_side": "left",
       "item_tooltip": null
@@ -26,29 +26,46 @@
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "트롤 주술사",
-        "오크 전사"
+        "나이트엘프 사제",
+        "언데드 성기사"
       ],
-      "speaker": "트롤 주술사",
-      "dialogue": "WAS, WARUM?! Du bist fast 60!\nKein Loot-Glück? Ich helf dir!",
+      "speaker": "언데드 성기사",
+      "dialogue": "Ich tanke, also Bedarf auf beides.\nOh, schick. Beide gewonnen.",
       "wordless": false,
-      "visual_prompt": "Side-profile desperate pleading full-body head-to-boots (64 percent frame height) panicked friend-begging-not-to-quit shot well inside generous pure #FFFFFF margins on ALL 4 edges with generous pure #FFFFFF bubble space at top-left (ONLY tiny self-contained stone path ovals under boots; NEVER full-width ground strips, walls, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, lunging forward frantically in side-profile as the clearly tallest silhouette in the left half, teary panicked Troll Shaman (fair peach skin, sky-blue plush troll hood with TWO dark charcoal hood eyes, red mohawk, pierced hood ears and tiny tusks, mint bob, huge watery frantic emerald SD eyes bursting with dramatic anime tears, sky-blue tunic, tribal scarf, mini waist totems, brown tattered skirt and black leggings, STRICTLY ZERO spiked tail, ONE wooden totem staff stowed neatly on her back, clean empty hands clasping Warrior's armored arm pleadingly) begs desperately trying to talk her friend out of quitting. On the right, staring solemnly off into the middle distance unmoved by tears, melodramatic Orc Warrior (fair peach skin, green plush orc hood with ivory horns and tiny fangs, high black ponytail with red hairband, noble closed crimson SD eyes with a faint mysterious smirk, spiked red pauldrons, silver breastplate, red pleated skirt and red cape, STRICTLY ZERO tail, ONE two-handed battleaxe stowed neatly on her back, clean empty hand gently patting Shaman's shoulder in solemn reassurance) keeps up the dramatic act.",
-      "tail_target": "left",
-      "bubble_side": "left",
-      "item_tooltip": null
+      "visual_prompt": "Side-profile full-body head-to-boots double-need loot sweep shot framed inside generous pure #FFFFFF margins on all 4 edges (ONLY tiny self-contained stone tile floor ovals under boots; wide open pure #FFFFFF upper-left space for tooltip overlay; NEVER full-width ground strips, walls, doorways, or edge-touching props) in cute 2.5-head chibi SD style on a pure #FFFFFF background with zero panel borders, text, letters, SFX, or speech bubbles. Toward the lower-left (keeping the upper-left completely open pure #FFFFFF), stunned Night Elf Priest (short purple pleated skirt, white stockings, purple boots, waist mini Holy Book and gold Rosary, zero angel halo or wings, ONE single straight diagonal gold sun-ring cross staff with ONLY ONE bottom tip (never forked or X-shaped) stowed neatly on her back) freezes with wide shocked lavender-silver eyes and raised trembling empty hands. On the right, totally nonchalant Undead Paladin protection tank (prominently wearing round white skull cap with black skull eye sockets, never bare head or beret, silver bob, bright golden tired eyes, white-gold paladin cape with neck bow, tunic and boots, her tank 1H mace and sturdy gold shield stowed neatly on her back) casually scoops up BOTH the spiked melee mace and golden healer hammer as two chunky 6-sided white-and-gold loot die cubes with round dot pips only (zero digits) tumble near her boots.",
+      "tail_target": "right",
+      "bubble_side": "right",
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "Hand der Rechtschaffenheit",
+        "wowhead_item_id": null,
+        "quality": "rare",
+        "slot_left": "Einhandstreitkolben",
+        "slot_right": "Heilung",
+        "lines": [
+          "Beim Aufheben gebunden",
+          "+8 Intelligenz · +7 Willenskraft"
+        ],
+        "equip_effects": [
+          "Anlegen: Erhöht durch Zauber verursachte Heilung um bis zu 20."
+        ],
+        "icon_name": "inv_hammer_07",
+        "preferred_corner": "top_left",
+        "target_width": 288
+      }
     },
     {
       "cut_index": 3,
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "오크 전사",
-        "타우렌 드루이드"
+        "스카이본 마법사",
+        "나이트엘프 사제"
       ],
-      "speaker": "오크 전사",
-      "dialogue": "Mein bisheriges schwaches Ich...\nhört ab heute für immer auf...",
+      "speaker": "스카이본 마법사",
+      "dialogue": "Auf meinen Zaubermacht-Stoff hast du\nauch Bedarf gewürfelt! Nur verloren!",
       "wordless": false,
-      "visual_prompt": "High-angle theatrical speech full-body head-to-boots (64 percent frame height) tragic-monologue suspense shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white open space for bubble (ONLY tiny self-contained stone path ovals under boots; NEVER full-width ground strips, walls, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, raising one fist dramatically toward the heavens tallest as the clearly highest silhouette in the left half, grandly declaiming Orc Warrior (fair peach skin, green plush orc hood with ivory horns and tiny fangs, high black ponytail with red hairband, blazing dramatic crimson SD eyes gazing skyward, spiked red pauldrons, silver breastplate, red pleated skirt and red cape sweeping heroically, STRICTLY ZERO tail, ONE two-handed battleaxe stowed neatly on her back, clean empty hands) begins glowing softly at her boots with the first faint golden sparks of a classic WoW level-up aura. On the right, totally fooled and bawling sympathetically, sweet soft-hearted Tauren Druid (fair peach skin, brown plush cow hood with ivory horns and gold plush hood nose ring on the hood muzzle, STRICTLY ZERO human nose ring on her own nose, brown bangs, big tear-filled sobbing warm brown SD eyes dabbing her cheek with a tiny white handkerchief, leafy-green shoulder mantle, suede tunic, herb pouch and boots, STRICTLY ZERO cow tail, ONE simple single-shaft leafy wooden staff stowed neatly on her back) sniffles sadly believing her friend is really quitting.",
+      "visual_prompt": "High-angle full-body head-to-boots outraged caster rant shot framed inside generous pure #FFFFFF margins on all 4 edges (ONLY tiny self-contained stone tile floor ovals under boots; NEVER full-width ground strips, walls, doorways, or edge-touching props) in cute 2.5-head chibi SD style on a pure #FFFFFF background with zero panel borders, text, letters, SFX, or speech bubbles. On the left, furious Skyborne Mage (sky-blue high side-ponytail, elf ears, star-pupil eyes, tilted blue wizard hat with smiling cloud-wing hat badge, cloud capelet, blue-white tunic, waist Polymorph Sheep charm, ONE single straight diagonal blue crystal staff with ONLY ONE bottom tip (never forked or X-shaped) stowed neatly on her back) points an accusing empty finger toward a floating daydream puff showing a glowing blue cloth caster robe beside a chunky 6-sided white-and-gold loot die cube with round dot pips only (zero digits). On the right, horrified Night Elf Priest (short purple pleated skirt, white stockings, purple boots, waist mini Holy Book and gold Rosary, zero angel halo or wings, ONE single straight diagonal gold sun-ring cross staff with ONLY ONE bottom tip (never forked or X-shaped) stowed neatly on her back) clutches her cheeks with empty hands in pure disbelief.",
       "tail_target": "left",
       "bubble_side": "left",
       "item_tooltip": null
@@ -58,12 +75,12 @@
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "오크 전사"
+        "나이트엘프 사제"
       ],
       "speaker": null,
       "dialogue": null,
       "wordless": true,
-      "visual_prompt": "SINGLE SOLO CHARACTER ONLY — NEVER a turnaround sheet or multiple copies; centered Dutch-tilt big bust-up extreme close-up (76 percent frame height) blinding-golden-level-60-ding awakening freeze-frame well inside generous pure #FFFFFF margins on ALL 4 edges (NO ground strips, NO walls, NO edge-touching rays) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. Suddenly erupting in dazzling golden WoW level-up radiance, gloriously hyped solo Orc Warrior (fair peach skin bathed in warm golden glow, green plush orc hood with ivory horns and tiny fangs, high black ponytail with red hairband fluttering upward in the light burst, HUGE blazing triumphant crimson SD eyes gleaming with radiant four-point golden star highlights, fierce ecstatic roaring grin, spiked red pauldrons, silver breastplate collar, top axehead of her ONE two-handed battleaxe peeking neatly behind her shoulder) shines dead-center framed tightly by a compact rising swirl of shimmering golden level-up sparkles and crisp warm sunburst glints well inside generous pure #FFFFFF margins.",
+      "visual_prompt": "Centered Dutch-tilt extreme big bust-up close-up filling 83 percent of frame height in cute 2.5-head chibi SD style on a pure #FFFFFF background with zero panel borders, text, letters, SFX, or speech bubbles. Utterly stunned Night Elf Priest (lavender half-up hair, gold crescent tiara, elf ears, short purple pleated skirt, white stockings, purple boots, waist mini Holy Book and gold Rosary, zero angel halo or wings, ONE single straight diagonal gold sun-ring cross staff with ONLY ONE bottom tip (never forked or X-shaped) angled behind her back, both hands empty) stares dead ahead with huge hollow pale lavender-silver eyes, a tiny frozen open mouth, cold sweat drops, and jagged pale shock lines radiating behind her.",
       "tail_target": "center",
       "bubble_side": null,
       "item_tooltip": null
@@ -73,15 +90,15 @@
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "오크 전사",
-        "트롤 주술사"
+        "나이트엘프 사제",
+        "언데드 성기사"
       ],
-      "speaker": "오크 전사",
-      "dialogue": "UND ICH WERDE ALS LEVEL 60 NEU\nGEBOREN! Auf in die End-Dungeons!!",
+      "speaker": "언데드 성기사",
+      "dialogue": "Paladine können jede Rüstung tragen.\nWas ich anlegen kann, wird Bedarf.",
       "wordless": false,
-      "visual_prompt": "Over-the-shoulder dynamic victorious-reveal full-body head-to-boots (66 percent frame height) max-level-rebirth twist shot well inside generous pure #FFFFFF margins on ALL 4 edges with top 30 percent pure white open space for bubble (ONLY tiny self-contained stone path ovals under boots; NEVER full-width ground strips, walls, or edge-touching rocks) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, leaping heroically high as the clearly tallest silhouette in the left half, beaming triumphant Orc Warrior (fair peach skin, green plush orc hood with ivory horns and tiny fangs, high black ponytail with red hairband, dazzling proud sparkling crimson SD eyes, huge pumped-up victory grin, spiked red pauldrons, silver breastplate, red pleated skirt and red cape billowing proudly, STRICTLY ZERO tail) brandishes her chunky two-handed battleaxe skyward ringed tightly by glittering golden level-up sparkles fading cleanly around her boots. On the right, mid-cry suddenly freezing dead in her tracks with tears halting mid-air, utterly bamboozled Troll Shaman (fair peach skin, sky-blue plush troll hood with TWO dark charcoal hood eyes, red mohawk, pierced hood ears and tiny tusks, mint bob, blank wide-open dumbfounded emerald SD eyes with tiny comic shock sweat drops, sky-blue tunic, tribal scarf, mini waist totems, brown tattered skirt and black leggings, STRICTLY ZERO spiked tail, ONE wooden totem staff stowed neatly on her back, clean empty hands frozen wide) stares in total speechless realization that she got baited.",
-      "tail_target": "left",
-      "bubble_side": "left",
+      "visual_prompt": "Over-the-shoulder three-quarter full-body head-to-boots deadpan excuse shot framed inside generous pure #FFFFFF margins on all 4 edges (ONLY tiny self-contained stone tile floor ovals under boots; NEVER full-width ground strips, walls, doorways, or edge-touching props) seen past stunned Night Elf Priest on the left (short purple pleated skirt, white stockings, purple boots, waist mini Holy Book and gold Rosary, zero angel halo or wings, ONE single straight diagonal gold sun-ring cross staff with ONLY ONE bottom tip (never forked or X-shaped) stowed neatly on her back, empty hands frozen in disbelief) looking at Undead Paladin on the right, in cute 2.5-head chibi SD style on a pure #FFFFFF background with zero panel borders, text, letters, SFX, or speech bubbles. On the right, shamelessly deadpan Undead Paladin protection tank (prominently wearing round white skull cap with black skull eye sockets, never bare head or beret, silver bob, bright golden tired eyes, white-gold paladin cape with neck bow, tunic and boots, ONLY ONE 1H mace and ONE sturdy gold shield stowed neatly on her back) shrugs both empty hands lazily as bright loot sparkles glint around her bulging brown loot bag.",
+      "tail_target": "right",
+      "bubble_side": "right",
       "item_tooltip": null
     },
     {
@@ -89,33 +106,16 @@
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "트롤 주술사",
-        "타우렌 드루이드"
+        "나이트엘프 사제",
+        "스카이본 마법사"
       ],
-      "speaker": "트롤 주술사",
-      "dialogue": "ICH HÄTTE FAST GEWEINT UND ES\nWAR NUR EIN LEVEL-60-TROLL?!",
+      "speaker": "스카이본 마법사",
+      "dialogue": "Neue Regel für jede Stoff-Gruppe:\nNie wieder einen Paladin einladen.",
       "wordless": false,
-      "visual_prompt": "Back-view three-quarter exasperated-friends finale full-body head-to-boots (62 percent frame height) baited-by-ding-60 punchline shot placed left-to-center well inside generous pure #FFFFFF margins on ALL 4 edges leaving the ENTIRE top-right corner completely open pure #FFFFFF for the tooltip card (ONLY tiny self-contained stone path ovals under boots; NEVER full-width ground strips, walls, or edge-touching props) in 2D hand-drawn delicate thin-ink 2-to-2.5 head Korean anime SD chibi style with soft 2-tier cel shading (STRICTLY NO 3D CGI or clay) on a pure #FFFFFF background with zero panel borders, text, letters, digits, SFX, or speech bubbles. On the left, standing tallest shaking her fist furiously as the clearly highest silhouette in the left half, thoroughly pranked Troll Shaman (fair peach skin flushed annoyed, sky-blue plush troll hood with TWO dark charcoal hood eyes, red mohawk, pierced hood ears and tiny tusks, mint bob, glaring exasperated emerald SD eyes with tear streaks still drying on her cheeks and a tiny red comic anger puff near her hood, sky-blue tunic, tribal scarf, mini waist totems, brown tattered skirt and black leggings, STRICTLY ZERO spiked tail, ONE wooden totem staff stowed neatly on her back, clean empty hands waving indignantly) yells after the hyped new level-60 warrior. In the center (strictly keeping the entire top-right quadrant completely empty pure #FFFFFF), slowly lowering her wet handkerchief with a hilariously bewildered deadpan blink, sweet Tauren Druid (fair peach skin, brown plush cow hood with ivory horns and gold plush hood nose ring on the hood muzzle, STRICTLY ZERO human nose ring on her own nose, brown bangs, exhausted deadpan half-lidded warm brown SD eyes with a big comic sweat drop, leafy-green shoulder mantle, suede tunic, herb pouch and boots, STRICTLY ZERO cow tail, ONE simple single-shaft leafy wooden staff stowed neatly on her back) sighs deeply over the dramatic fake-out.",
-      "tail_target": "left",
-      "bubble_side": "left",
-      "item_tooltip": {
-        "image_path": null,
-        "item_name": "Level-60-Wiedergeburt(?)",
-        "wowhead_item_id": null,
-        "quality": "epic",
-        "slot_left": "Erfolg(?)",
-        "slot_right": "Lv.59 abgelegt",
-        "lines": [
-          "Effekt: Das schwache Lv.59-Ich hört auf",
-          "Ergebnis: Glorreiche Maxlevel-Kriegerin"
-        ],
-        "equip_effects": [
-          "Nebeneffekt: Verrät das Mitgefühl der Gruppe in einer Sekunde."
-        ],
-        "icon_name": "inv_helmet_03",
-        "preferred_corner": "top_right",
-        "target_width": 288
-      }
+      "visual_prompt": "Back-view full-body head-to-boots cloth-caster pact finale framed inside generous pure #FFFFFF margins on all 4 edges (ONLY tiny self-contained stone tile floor ovals under boots; NEVER full-width ground strips, walls, doorways, or edge-touching props) in cute 2.5-head chibi SD style on a pure #FFFFFF background with zero panel borders, text, letters, SFX, or speech bubbles. On the left, grimly nodding Night Elf Priest (short purple pleated skirt, white stockings, purple boots, waist mini Holy Book and gold Rosary, zero angel halo or wings, ONE single straight diagonal gold sun-ring cross staff with ONLY ONE bottom tip (never forked or X-shaped) stowed neatly on her back) scribbles firmly onto a small medieval parchment party-roster note with a feather quill. On the right, resolute Skyborne Mage (sky-blue high side-ponytail, elf ears, star-pupil eyes, tilted blue wizard hat with smiling cloud-wing hat badge, cloud capelet, blue-white tunic, waist Polymorph Sheep charm, ONE single straight diagonal blue crystal staff with ONLY ONE bottom tip (never forked or X-shaped) stowed neatly on her back) glances back over her shoulder with stern narrowed star-pupil eyes thumping an empty clenched fist into her open palm in solemn vow.",
+      "tail_target": "right",
+      "bubble_side": "right",
+      "item_tooltip": null
     }
   ]
 }
