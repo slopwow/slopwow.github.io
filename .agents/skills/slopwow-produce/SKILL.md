@@ -95,10 +95,13 @@ python -m wow_sloptoon.cli publish-x --queue-json
 ```
 - `pytest -v` 100% 통과(6개국 편수·순서·번호·겹침 `0px`·금지어 0건·광고 준비 페이지 검증) 후 배포합니다.
 - `status == "built"` 확인 뒤 `/`, `/en/`, `/de/`, `/fr/`, `/es/`, `/zh/`, `/ko/` 및 신규 `#N` 에피소드 페이지의 **HTTP 200**을 실측 검증합니다.
-- **X (`@slopwowtoon`) 자동 업로드**:
-  - `python -m wow_sloptoon.cli publish-x --queue-json`으로 미게시 에피소드 텍스트(<=280자)와 4장 이미지 경로를 조회합니다.
-  - X API 키가 설정된 환경은 `python -m wow_sloptoon.cli publish-x --backend api`로 바로 게시합니다.
-  - 로컬 Antigravity 채팅은 `chrome-devtools` MCP로 `https://x.com/compose/post`에 접속해 텍스트 입력(`type_text` + `Escape`) → `Add photos or video` → `Upload` 클릭 후, Windows 파일 열기 창(`열기`)에서 `agent-desktop` MCP `desktop_batch`(`stop_on_error: true`) 4단계(폴더 경로 `set-value` → `열기(O)` `click` → `"1_page_1.jpg" "2_page_2.jpg" "3_page_3.jpg" "4_follow_cta.png"` `set-value` → `열기(O)` `click`)로 4장 첨부 → 4장 확인 후 `Post` 클릭 → 토스트의 라이브 URL을 `python -m wow_sloptoon.cli publish-x --record enNNN <live_tweet_url>`로 원장(`data/x_kit/published_x.json`)에 영구 기록하고 커밋·푸시합니다. (로그인 만료·CAPTCHA·인증 팝업 시 절대 우회하지 않고 즉시 중단 보고)
+- **X (`@slopwowtoon`) 세로 스크롤 웹툰 스레드 자동 업로드 (기본 모드 `mode=thread`)**:
+  - `python -m wow_sloptoon.cli publish-x --queue-json`으로 미게시 에피소드의 **`thread_tweets` 배열**(트윗 1: 제목+후크+`(1/N) 🧵👇`+`1_page_1.jpg` 링크 없음 → 중간 트윗: `(k/N) 👇`+`k_page_k.jpg` → 마지막 트윗: `(N/N)`+6개국 링크+해시태그+`N_page_N.jpg`, 모든 트윗 `<=280` 가중 글자)을 조회합니다. (구형 4장 그리드가 필요할 때만 `--mode single` 지정)
+  - X API 키가 설정된 환경은 `python -m wow_sloptoon.cli publish-x --backend api`로 자동 답글 체인 스레드를 바로 게시합니다.
+  - 로컬 Antigravity 채팅은 `chrome-devtools` MCP로 `https://x.com/compose/post`에 접속해 각 `thread_tweets[i]`를 순서대로 조립합니다:
+    1. `i > 0`이면 `Add post` 버튼(`[data-testid="addButton"]`)을 클릭해 다음 스레드 칸(`tweetTextarea_{i}`)을 추가합니다.
+    2. 해당 칸에 `type_text`로 텍스트 입력(해시태그가 끝이면 `press_key("Escape")`로 자동완성 닫기) → 해당 트윗의 `Add photos or video` → `Upload` 클릭 → Windows `열기` 창에서 `agent-desktop` MCP `desktop_batch`(`stop_on_error: true`)로 **해당 `image_path` 1장 경로를 `파일 이름(N):`에 `set-value` 후 `열기(O)` `click`**합니다.
+    3. 모든 `N`개 트윗에 이미지 1장씩(`총 N장`) 첨부 완료 및 `Post all` 활성화를 확인한 뒤 `Post all` 클릭 → 토스트(또는 프로필 최상단 루트 트윗)의 라이브 URL을 `python -m wow_sloptoon.cli publish-x --record enNNN <live_root_tweet_url>`로 원장(`data/x_kit/published_x.json`)에 영구 기록하고 커밋·푸시합니다. (로그인 만료·CAPTCHA·인증 팝업 시 절대 우회하지 않고 즉시 중단 보고)
 
 ---
 

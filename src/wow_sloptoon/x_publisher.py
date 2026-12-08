@@ -1,13 +1,22 @@
 """Idempotent X (`@slopwowtoon`) episode publisher & persistent posting ledger.
 
+Default publishing format — **Vertical-Scroll Webtoon Thread (`mode="thread"`)**:
+- Tweet 1: Title + punchy hook + `(1/N) 🧵👇` + `page_1` (`900x1320`, uncropped full-size,
+  ZERO external links for optimal X timeline reach).
+- Middle tweet(s) `2..N-1`: `(k/N) 👇` + `page_k` (`900x1320`, seamless vertical scroll).
+- Final tweet `N`: `(N/N)` + 6-language archive link + hashtags + final comic page `page_N`.
+
+Also supports legacy single-post 4-image grid (`mode="single"`).
+
 Supports three clean, policy-compliant publishing paths:
 1. Official X API (`--backend api` using OAuth 1.0a env credentials `X_API_KEY`,
    `X_API_SECRET`, `X_ACCESS_TOKEN`, `X_ACCESS_TOKEN_SECRET` — works headlessly in CI).
 2. Local Chrome CDP (`--backend cdp` connecting to an already-authenticated Chrome
    remote-debugging endpoint at `SLOPTOON_X_CDP_URL`, default `http://127.0.0.1:9222`,
-   0 paid API cost; immediately aborts on login wall or anti-bot challenge).
-3. Agent `chrome-devtools` MCP workflow (`--queue-json` to fetch pending payloads and
-   `--record <ep_id> <tweet_url>` to commit each verified live tweet to the ledger).
+   0 paid API cost; uses X's native `+ Add post` / `Post all` thread composer and
+   immediately aborts on login wall or anti-bot challenge).
+3. Agent `chrome-devtools` + `agent-desktop` MCP workflow (`--queue-json` to fetch pending
+   thread payloads and `--record <ep_id> <tweet_url>` to commit each verified live root URL).
 
 All paths share a single atomic ledger at `data/x_kit/published_x.json` so re-runs
 never double-post an episode.
@@ -38,11 +47,33 @@ from wow_sloptoon.en_edition import EnEpisodeRecord, load_en_episodes
 X_MAX_WEIGHTED_CHARS = 280
 X_TCO_URL_WEIGHT = 23
 DEFAULT_X_HASHTAGS = "#WorldOfWarcraft #WoWClassic #Webcomic"
+DEFAULT_X_MODE: Literal["thread", "single"] = "thread"
 _URL_RE = re.compile(r"https?://\S+")
+_PAGE_FILE_RE = re.compile(r"(?:^|\d+_)page_\d+\.(?:png|jpe?g|webp)$", re.IGNORECASE)
 _CHALLENGE_RE = re.compile(
     r"(?:verify\s+your\s+identity|are\s+you\s+human|arkose|captcha|unusual\s+login|account\s+locked|suspicious\s+activity)",
     re.IGNORECASE,
 )
+
+
+@dataclass(frozen=True)
+class XThreadTweet:
+    """One tweet inside a vertical-scroll webtoon thread on X."""
+
+    index: int
+    total: int
+    text: str
+    weighted_chars: int
+    image_path: Path | None = None
+
+    def to_dict(self) -> dict[str, Any]:
+        return {
+            "index": self.index,
+            "total": self.total,
+            "text": self.text,
+            "weighted_chars": self.weighted_chars,
+            "image_path": str(self.image_path) if self.image_path else None,
+        }
 
 
 @dataclass(frozen=True)
@@ -54,29 +85,82 @@ class XPostPayload:
     weighted_chars: int
     episode_url: str
     image_paths: tuple[Path, ...]
+    mode: Literal["thread", "single"] = DEFAULT_X_MODE
+    thread_tweets: tuple[XThreadTweet, ...] = ()
 
     def to_dict(self) -> dict[str, Any]:
         return {
             "episode_id": self.episode_id,
             "episode_number": self.episode_number,
             "title": self.title,
+            "mode": self.mode,
             "text": self.text,
             "weighted_chars": self.weighted_chars,
             "episode_url": self.episode_url,
             "image_paths": [str(p) for p in self.image_paths],
+            "thread_tweets": [t.to_dict() for t in self.thread_tweets],
         }
 
 
+_PAGE_NUM_RE = re.compile(r"page_(\d+)\.(?:png|jpe?g|webp)$", re.IGNORECASE)
+
+
+def _x_char_weight(ch: str) -> int:
+    """Official X weighted char length: Latin/punctuation=1, emoji/CJK/wide=2."""
+    cp = ord(ch)
+    if (
+        cp <= 0x10FF
+        or 0x2000 <= cp <= 0x200D
+        or 0x2010 <= cp <= 0x201F
+        or 0x2032 <= cp <= 0x2037
+    ):
+        return 1
+    return 2
+
+
 def x_weighted_length(text: str) -> int:
-    """Compute X weighted character length (URLs count as 23 chars via t.co)."""
+    """Compute X weighted character length (URLs=23 via t.co, emojis/CJK=2)."""
     total = 0
     pos = 0
     for m in _URL_RE.finditer(text):
-        total += len(text[pos : m.start()])
+        total += sum(_x_char_weight(ch) for ch in text[pos : m.start()])
         total += X_TCO_URL_WEIGHT
         pos = m.end()
-    total += len(text[pos:])
+    total += sum(_x_char_weight(ch) for ch in text[pos:])
     return total
+
+
+def _fit_hook_to_budget(
+    header: str,
+    hook: str,
+    tail: str,
+    *,
+    max_chars: int = X_MAX_WEIGHTED_CHARS,
+) -> str:
+    """Assemble `header + hook + tail` within `max_chars` weighted X length."""
+    def _assemble(body: str) -> str:
+        return f"{header}\n\n{body}{tail}" if body else f"{header}{tail}"
+
+    candidate = _assemble(hook)
+    if x_weighted_length(candidate) <= max_chars:
+        return candidate
+
+    budget = max_chars - x_weighted_length(_assemble(""))
+    if budget <= 10:
+        trimmed = header[: max(20, max_chars - x_weighted_length(tail) - 2)].rstrip()
+        return f"{trimmed}{tail}"
+
+    words = hook.split()
+    kept: list[str] = []
+    for word in words:
+        probe = (" ".join(kept + [word]) + "…").strip()
+        if x_weighted_length(_assemble(probe)) <= max_chars:
+            kept.append(word)
+        else:
+            break
+    if kept:
+        return _assemble(" ".join(kept).rstrip(".,;:- ") + "…")
+    return _assemble(hook[: max(1, budget - 3)].rstrip() + "…")
 
 
 def format_x_post_text(
@@ -85,39 +169,84 @@ def format_x_post_text(
     base_url: str = DEFAULT_ARCHIVE_BASE_URL,
     hashtags: str = DEFAULT_X_HASHTAGS,
 ) -> str:
-    """Format a crisp <=280 weighted-char X post matching `@slopwowtoon`'s house style."""
+    """Format a crisp <=280 weighted-char single X post matching `@slopwowtoon`'s house style."""
     clean_base = (base_url or DEFAULT_ARCHIVE_BASE_URL).strip().rstrip("/")
     ep_url = f"{clean_base}/en/episodes/{ep.episode_id}.html"
     header = f"EP.{ep.episode_number:02d} - {ep.title.strip()}"
     tail = f"\n\n{ep_url}\n{hashtags.strip()}" if hashtags.strip() else f"\n\n{ep_url}"
     hook = (ep.x_hook or ep.subtitle or "").strip()
+    return _fit_hook_to_budget(header, hook, tail)
 
-    def _assemble(body: str) -> str:
-        return f"{header}\n\n{body}{tail}" if body else f"{header}{tail}"
 
-    candidate = _assemble(hook)
-    if x_weighted_length(candidate) <= X_MAX_WEIGHTED_CHARS:
-        return candidate
+def format_x_thread(
+    ep: EnEpisodeRecord,
+    page_images: Sequence[Path],
+    *,
+    base_url: str = DEFAULT_ARCHIVE_BASE_URL,
+    hashtags: str = DEFAULT_X_HASHTAGS,
+) -> tuple[XThreadTweet, ...]:
+    """Build a vertical-scroll webtoon thread (1 uncropped page per tweet; link only on final tweet)."""
+    clean_base = (base_url or DEFAULT_ARCHIVE_BASE_URL).strip().rstrip("/")
+    ep_url = f"{clean_base}/en/episodes/{ep.episode_id}.html"
+    imgs = list(page_images)
 
-    budget = X_MAX_WEIGHTED_CHARS - x_weighted_length(_assemble(""))
-    if budget <= 10:
-        # Extreme title fallback: drop extra hashtags if needed
-        short_tail = f"\n\n{ep_url}"
-        trimmed_header = header[: max(20, X_MAX_WEIGHTED_CHARS - X_TCO_URL_WEIGHT - 4)].rstrip()
-        return f"{trimmed_header}{short_tail}"
+    # Single-page edge fallback
+    if len(imgs) <= 1:
+        txt = format_x_post_text(ep, base_url=base_url, hashtags=hashtags)
+        return (
+            XThreadTweet(
+                index=1,
+                total=1,
+                text=txt,
+                weighted_chars=x_weighted_length(txt),
+                image_path=imgs[0] if imgs else None,
+            ),
+        )
 
-    # Trim hook cleanly at word boundary to fit budget with trailing ellipsis
-    words = hook.split()
-    kept: list[str] = []
-    for word in words:
-        probe = (" ".join(kept + [word]) + "…").strip()
-        if x_weighted_length(_assemble(probe)) <= X_MAX_WEIGHTED_CHARS:
-            kept.append(word)
-        else:
-            break
-    if kept:
-        return _assemble(" ".join(kept).rstrip(".,;:- ") + "…")
-    return _assemble(hook[: max(1, budget - 3)].rstrip() + "…")
+    total = len(imgs)
+    header = f"EP.{ep.episode_number:02d} - {ep.title.strip()}"
+    hook = (ep.x_hook or ep.subtitle or "").strip()
+    # Tweet 1: Hook + Page 1, ZERO external links for maximum timeline reach
+    t1_text = _fit_hook_to_budget(header, hook, f"\n\n(1/{total}) 🧵👇")
+
+    tweets: list[XThreadTweet] = [
+        XThreadTweet(
+            index=1,
+            total=total,
+            text=t1_text,
+            weighted_chars=x_weighted_length(t1_text),
+            image_path=imgs[0],
+        )
+    ]
+
+    # Middle pages: minimal scroll cue so pages flow vertically like a webtoon
+    for pos in range(2, total):
+        mid_txt = f"({pos}/{total}) 👇"
+        tweets.append(
+            XThreadTweet(
+                index=pos,
+                total=total,
+                text=mid_txt,
+                weighted_chars=x_weighted_length(mid_txt),
+                image_path=imgs[pos - 1],
+            )
+        )
+
+    # Final page: finale panel + 6-language archive link + hashtags
+    tag_line = f"\n\n{hashtags.strip()}" if hashtags.strip() else ""
+    fin_txt = f"({total}/{total}) Read free in 6 languages (EN/DE/FR/ES/ZH/KO):\n{ep_url}{tag_line}"
+    if x_weighted_length(fin_txt) > X_MAX_WEIGHTED_CHARS:
+        fin_txt = f"({total}/{total}) Read all strips:\n{ep_url}{tag_line}"
+    tweets.append(
+        XThreadTweet(
+            index=total,
+            total=total,
+            text=fin_txt,
+            weighted_chars=x_weighted_length(fin_txt),
+            image_path=imgs[-1],
+        )
+    )
+    return tuple(tweets)
 
 
 def ledger_path(project_root: Path) -> Path:
@@ -164,9 +293,10 @@ def record_published_x_episode(
     episode_number: int | None = None,
     title: str = "",
     method: str = "chrome-devtools",
+    mode: Literal["thread", "single"] = DEFAULT_X_MODE,
     published_at: str | None = None,
 ) -> dict[str, Any]:
-    """Record a verified live X post URL in `data/x_kit/published_x.json`."""
+    """Record a verified live X post/thread root URL in `data/x_kit/published_x.json`."""
     root = Path(project_root)
     posts = load_x_ledger(root)
     if episode_number is None or not title:
@@ -183,14 +313,41 @@ def record_published_x_episode(
         "tweet_url": tweet_url.strip(),
         "published_at": published_at or datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"),
         "method": method,
+        "mode": mode,
     }
     posts[episode_id] = entry
     save_x_ledger(root, posts)
     return entry
 
 
+def _page_sort_key(path: Path) -> tuple[int, str]:
+    m = _PAGE_NUM_RE.search(path.name)
+    return (int(m.group(1)) if m else 9999, path.name.lower())
+
+
+def resolve_x_thread_pages(project_root: Path, ep: EnEpisodeRecord) -> tuple[Path, ...]:
+    """Return ordered comic page images only (`1_page_1.*` .. `N_page_N.*`, excluding CTA card)."""
+    root = Path(project_root)
+    pack_dir = root / "data" / "x_kit" / "posts" / ep.episode_id
+    if pack_dir.exists():
+        pages = sorted(
+            (
+                p for p in pack_dir.iterdir()
+                if p.is_file() and _PAGE_FILE_RE.match(p.name)
+            ),
+            key=_page_sort_key,
+        )
+        if pages:
+            return tuple(pages)
+
+    fallback = [root / rel for rel in ep.page_images_rel if (root / rel).exists()]
+    if not fallback and (root / ep.full_image_rel).exists():
+        fallback = [root / ep.full_image_rel]
+    return tuple(fallback)
+
+
 def resolve_x_pack_images(project_root: Path, ep: EnEpisodeRecord) -> tuple[Path, ...]:
-    """Return up to 4 ordered swipe images for an English episode (`1_page_1.*` .. `4_follow_cta.png`)."""
+    """Return up to 4 ordered swipe images for legacy single-post mode (`1_page_1.*` .. `4_follow_cta.png`)."""
     root = Path(project_root)
     pack_dir = root / "data" / "x_kit" / "posts" / ep.episode_id
     if pack_dir.exists():
@@ -212,10 +369,19 @@ def build_x_post_payload(
     ep: EnEpisodeRecord,
     *,
     base_url: str = DEFAULT_ARCHIVE_BASE_URL,
+    mode: Literal["thread", "single"] = DEFAULT_X_MODE,
 ) -> XPostPayload:
-    text = format_x_post_text(ep, base_url=base_url)
-    images = resolve_x_pack_images(project_root, ep)
     clean_base = (base_url or DEFAULT_ARCHIVE_BASE_URL).strip().rstrip("/")
+    page_images = resolve_x_thread_pages(project_root, ep)
+    thread_tweets = format_x_thread(ep, page_images, base_url=base_url)
+
+    if mode == "thread":
+        images = page_images
+        text = thread_tweets[0].text
+    else:
+        images = resolve_x_pack_images(project_root, ep)
+        text = format_x_post_text(ep, base_url=base_url)
+
     return XPostPayload(
         episode_id=ep.episode_id,
         episode_number=ep.episode_number,
@@ -224,6 +390,8 @@ def build_x_post_payload(
         weighted_chars=x_weighted_length(text),
         episode_url=f"{clean_base}/en/episodes/{ep.episode_id}.html",
         image_paths=images,
+        mode=mode,
+        thread_tweets=thread_tweets,
     )
 
 
@@ -233,6 +401,7 @@ def pending_x_episodes(
     episode_ids: Sequence[str] | None = None,
     include_published: bool = False,
     base_url: str = DEFAULT_ARCHIVE_BASE_URL,
+    mode: Literal["thread", "single"] = DEFAULT_X_MODE,
 ) -> list[XPostPayload]:
     """Return unposted English episodes in ascending episode_number order."""
     root = Path(project_root)
@@ -249,7 +418,7 @@ def pending_x_episodes(
             continue
         if rec.episode_id in published:
             continue
-        queue.append(build_x_post_payload(root, rec, base_url=base_url))
+        queue.append(build_x_post_payload(root, rec, base_url=base_url, mode=mode))
     return queue
 
 
@@ -301,8 +470,31 @@ def has_x_api_credentials() -> bool:
     )
 
 
-def post_via_x_api(payload: XPostPayload) -> str:
-    """Upload up to 4 images and publish a tweet via official X API OAuth 1.0a."""
+def _upload_media_v1(
+    client: httpx.Client,
+    img_path: Path,
+    *,
+    ck: str,
+    cs: str,
+    tk: str,
+    ts: str,
+) -> str:
+    upload_url = "https://upload.twitter.com/1.1/media/upload.json"
+    auth = _oauth1_header(
+        "POST", upload_url, consumer_key=ck, consumer_secret=cs, token=tk, token_secret=ts
+    )
+    with img_path.open("rb") as fh:
+        resp = client.post(
+            upload_url,
+            headers={"Authorization": auth},
+            files={"media": (img_path.name, fh, "application/octet-stream")},
+        )
+    resp.raise_for_status()
+    return str(resp.json()["media_id_string"])
+
+
+def post_via_x_api(payload: XPostPayload, *, client: httpx.Client | None = None) -> str:
+    """Publish a vertical-scroll thread (or legacy single post) via official X API OAuth 1.0a."""
     ck = (os.environ.get("X_API_KEY") or "").strip()
     cs = (os.environ.get("X_API_SECRET") or "").strip()
     tk = (os.environ.get("X_ACCESS_TOKEN") or "").strip()
@@ -312,45 +504,64 @@ def post_via_x_api(payload: XPostPayload) -> str:
             "Missing X API credentials (X_API_KEY, X_API_SECRET, X_ACCESS_TOKEN, X_ACCESS_TOKEN_SECRET)."
         )
 
-    media_ids: list[str] = []
-    upload_url = "https://upload.twitter.com/1.1/media/upload.json"
     tweet_url_ep = "https://api.x.com/2/tweets"
 
-    with httpx.Client(timeout=45.0) as client:
-        for img_path in payload.image_paths[:4]:
-            auth = _oauth1_header(
-                "POST", upload_url, consumer_key=ck, consumer_secret=cs, token=tk, token_secret=ts
-            )
-            with img_path.open("rb") as fh:
-                resp = client.post(
-                    upload_url,
-                    headers={"Authorization": auth},
-                    files={"media": (img_path.name, fh, "application/octet-stream")},
+    def _run(http_client: httpx.Client) -> str:
+        if payload.mode == "thread" and payload.thread_tweets:
+            root_id = ""
+            prev_id = ""
+            for item in payload.thread_tweets:
+                body: dict[str, Any] = {"text": item.text}
+                if item.image_path and item.image_path.exists():
+                    mid = _upload_media_v1(http_client, item.image_path, ck=ck, cs=cs, tk=tk, ts=ts)
+                    body["media"] = {"media_ids": [mid]}
+                if prev_id:
+                    body["reply"] = {"in_reply_to_tweet_id": prev_id}
+                auth_t = _oauth1_header(
+                    "POST", tweet_url_ep, consumer_key=ck, consumer_secret=cs, token=tk, token_secret=ts
                 )
-            resp.raise_for_status()
-            media_ids.append(str(resp.json()["media_id_string"]))
+                t_resp = http_client.post(
+                    tweet_url_ep,
+                    headers={"Authorization": auth_t, "Content-Type": "application/json"},
+                    json=body,
+                )
+                t_resp.raise_for_status()
+                cur_id = str(t_resp.json()["data"]["id"])
+                if not root_id:
+                    root_id = cur_id
+                prev_id = cur_id
+            return f"https://x.com/slopwowtoon/status/{root_id}"
 
-        body: dict[str, Any] = {"text": payload.text}
+        media_ids = [
+            _upload_media_v1(http_client, img_path, ck=ck, cs=cs, tk=tk, ts=ts)
+            for img_path in payload.image_paths[:4]
+        ]
+        body_single: dict[str, Any] = {"text": payload.text}
         if media_ids:
-            body["media"] = {"media_ids": media_ids}
+            body_single["media"] = {"media_ids": media_ids}
         auth_t = _oauth1_header(
             "POST", tweet_url_ep, consumer_key=ck, consumer_secret=cs, token=tk, token_secret=ts
         )
-        t_resp = client.post(
+        t_resp = http_client.post(
             tweet_url_ep,
             headers={"Authorization": auth_t, "Content-Type": "application/json"},
-            json=body,
+            json=body_single,
         )
         t_resp.raise_for_status()
         tweet_id = str(t_resp.json()["data"]["id"])
         return f"https://x.com/slopwowtoon/status/{tweet_id}"
+
+    if client is not None:
+        return _run(client)
+    with httpx.Client(timeout=45.0) as owned_client:
+        return _run(owned_client)
 
 
 # ---------------------------------------------------------------------------
 # Backend 2: Zero-Cost Local Chrome CDP Automation (`websockets` + `httpx`)
 # ---------------------------------------------------------------------------
 
-async def _cdp_post_single(payload: XPostPayload, cdp_http_url: str) -> str:
+async def _cdp_post_payload(payload: XPostPayload, cdp_http_url: str) -> str:
     import websockets  # installed in project environment
 
     base = cdp_http_url.rstrip("/")
@@ -391,6 +602,37 @@ async def _cdp_post_single(payload: XPostPayload, cdp_http_url: str) -> str:
             )
             return res.get("result", {}).get("value")
 
+        async def attach_files_to_last_input(files: list[Path], expected_total_imgs: int) -> None:
+            doc = await send("DOM.getDocument", {"depth": -1})
+            root_id = doc["root"]["nodeId"]
+            q_dialog = await send(
+                "DOM.querySelectorAll",
+                {"nodeId": root_id, "selector": '[role="dialog"] input[data-testid="fileInput"]'},
+            )
+            node_ids = q_dialog.get("nodeIds") or []
+            if not node_ids:
+                q_all = await send(
+                    "DOM.querySelectorAll",
+                    {"nodeId": root_id, "selector": 'input[data-testid="fileInput"]'},
+                )
+                node_ids = q_all.get("nodeIds") or []
+            if not node_ids:
+                raise RuntimeError("Could not locate X media file input element.")
+            await send(
+                "DOM.setFileInputFiles",
+                {
+                    "nodeId": node_ids[-1],
+                    "files": [str(p.resolve()) for p in files],
+                },
+            )
+            for _ in range(30):
+                await asyncio.sleep(0.5)
+                attached = await eval_js(
+                    "document.querySelectorAll('[role=\"dialog\"] [data-testid=\"attachments\"] img').length"
+                )
+                if isinstance(attached, int) and attached >= expected_total_imgs:
+                    break
+
         await send("Page.enable")
         await send("DOM.enable")
         await send("Runtime.enable")
@@ -415,45 +657,51 @@ async def _cdp_post_single(payload: XPostPayload, cdp_http_url: str) -> str:
         else:
             raise RuntimeError("Timed out waiting for X compose box on https://x.com/compose/post.")
 
-        # Attach up to 4 images via DOM.setFileInputFiles
-        if payload.image_paths:
-            doc = await send("DOM.getDocument", {"depth": -1})
-            root_id = doc["root"]["nodeId"]
-            q = await send(
-                "DOM.querySelector",
-                {"nodeId": root_id, "selector": 'input[data-testid="fileInput"]'},
-            )
-            input_id = q.get("nodeId")
-            if not input_id:
-                raise RuntimeError("Could not locate X media file input element.")
-            await send(
-                "DOM.setFileInputFiles",
-                {
-                    "nodeId": input_id,
-                    "files": [str(p.resolve()) for p in payload.image_paths[:4]],
-                },
-            )
-            # Wait for media previews to finish uploading
-            expected_n = len(payload.image_paths[:4])
-            for _ in range(30):
-                await asyncio.sleep(0.5)
-                attached = await eval_js(
-                    "document.querySelectorAll('[data-testid=\"attachments\"] img').length"
+        if payload.mode == "thread" and payload.thread_tweets:
+            total_attached = 0
+            for idx, item in enumerate(payload.thread_tweets):
+                if idx > 0:
+                    added = await eval_js(
+                        """(() => {
+                          const addBtn = document.querySelector('[role="dialog"] [data-testid="addButton"]')
+                            || document.querySelector('[data-testid="addButton"]');
+                          if (!addBtn) return false;
+                          addBtn.click();
+                          return true;
+                        })()"""
+                    )
+                    if not added:
+                        raise RuntimeError(f"Could not find X '+ Add post' button for thread item {idx + 1}.")
+                    for _ in range(16):
+                        await asyncio.sleep(0.25)
+                        ready_next = await eval_js(
+                            f"Boolean(document.querySelector('[data-testid=\"tweetTextarea_{idx}\"]'))"
+                        )
+                        if ready_next:
+                            break
+
+                await eval_js(
+                    f"(() => {{ const el = document.querySelector('[data-testid=\"tweetTextarea_{idx}\"]'); if (el) el.focus(); }})()"
                 )
-                if isinstance(attached, int) and attached >= expected_n:
-                    break
+                await send("Input.insertText", {"text": item.text})
+                await asyncio.sleep(0.4)
+                if item.image_path and item.image_path.exists():
+                    total_attached += 1
+                    await attach_files_to_last_input([item.image_path], total_attached)
+        else:
+            if payload.image_paths:
+                await attach_files_to_last_input(list(payload.image_paths[:4]), len(payload.image_paths[:4]))
+            await eval_js(
+                "(() => { const el = document.querySelector('[data-testid=\"tweetTextarea_0\"]'); if (el) el.focus(); })()"
+            )
+            await send("Input.insertText", {"text": payload.text})
+            await asyncio.sleep(0.8)
 
-        # Insert tweet text into Draft.js composer via Input.insertText
-        await eval_js(
-            "(() => { const el = document.querySelector('[data-testid=\"tweetTextarea_0\"]'); if (el) el.focus(); })()"
-        )
-        await send("Input.insertText", {"text": payload.text})
-        await asyncio.sleep(0.8)
-
-        # Click Post button
+        # Click Post / Post all button
         clicked = await eval_js(
             """(() => {
-              const btn = document.querySelector('[data-testid="tweetButton"]');
+              const btn = document.querySelector('[role="dialog"] [data-testid="tweetButton"]')
+                || document.querySelector('[data-testid="tweetButton"]');
               if (!btn || btn.disabled || btn.getAttribute('aria-disabled') === 'true') return false;
               btn.click();
               return true;
@@ -462,8 +710,18 @@ async def _cdp_post_single(payload: XPostPayload, cdp_http_url: str) -> str:
         if not clicked:
             raise RuntimeError("X Post button was disabled or missing after filling text and media.")
 
-        # Wait for post confirmation and capture live status URL from profile
-        await asyncio.sleep(4.0)
+        # Capture toast link or profile root post URL
+        for _ in range(16):
+            await asyncio.sleep(0.5)
+            toast_url = await eval_js(
+                """(() => {
+                  const a = document.querySelector('[data-testid="toast"] a[href*="/status/"]');
+                  return a ? 'https://x.com' + a.getAttribute('href') : null;
+                })()"""
+            )
+            if toast_url:
+                return str(toast_url)
+
         await send("Page.navigate", {"url": "https://x.com/slopwowtoon"})
         for _ in range(16):
             await asyncio.sleep(0.6)
@@ -488,22 +746,23 @@ async def _cdp_post_single(payload: XPostPayload, cdp_http_url: str) -> str:
 
 def post_via_cdp(payload: XPostPayload, *, cdp_url: str | None = None) -> str:
     endpoint = (cdp_url or os.environ.get("SLOPTOON_X_CDP_URL") or "http://127.0.0.1:9222").strip()
-    return asyncio.run(_cdp_post_single(payload, endpoint))
+    return asyncio.run(_cdp_post_payload(payload, endpoint))
 
 
 def publish_pending_to_x(
     project_root: Path,
     *,
     backend: Literal["auto", "api", "cdp"] = "auto",
+    mode: Literal["thread", "single"] = DEFAULT_X_MODE,
     episode_ids: Sequence[str] | None = None,
     limit: int | None = None,
     delay_seconds: float = 15.0,
     dry_run: bool = False,
     cdp_url: str | None = None,
 ) -> list[dict[str, Any]]:
-    """Publish pending English episodes to `@slopwowtoon` and persist each URL to `published_x.json`."""
+    """Publish pending English episodes to `@slopwowtoon` and persist each root URL to `published_x.json`."""
     root = Path(project_root)
-    queue = pending_x_episodes(root, episode_ids=episode_ids)
+    queue = pending_x_episodes(root, episode_ids=episode_ids, mode=mode)
     if limit is not None and limit >= 0:
         queue = queue[:limit]
 
@@ -532,6 +791,7 @@ def publish_pending_to_x(
             episode_number=payload.episode_number,
             title=payload.title,
             method=chosen,
+            mode=mode,
         )
         results.append({"episode_id": payload.episode_id, **entry})
     return results

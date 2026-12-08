@@ -676,6 +676,7 @@ def cmd_publish_global(args: argparse.Namespace, settings: Settings) -> int:
         x_res = publish_pending_to_x(
             settings.project_root,
             backend=getattr(args, "x_backend", "auto"),
+            mode=getattr(args, "x_mode", "thread"),
             episode_ids=[en_ep_id] if en_ep_id else None,
         )
         res["x_published"] = x_res
@@ -706,16 +707,22 @@ def cmd_publish_x(args: argparse.Namespace, settings: Settings) -> int:
             ep_id,
             tweet_url,
             method=args.method,
+            mode=args.mode,
         )
         if args.json:
             print(json.dumps({"episode_id": ep_id, **entry}, ensure_ascii=False, indent=2))
         else:
-            print(f"[OK] Recorded X post {ep_id} -> {entry['tweet_url']}")
+            print(f"[OK] Recorded X {args.mode} {ep_id} -> {entry['tweet_url']}")
         return 0
 
     ep_ids = [e.strip() for e in args.episode.split(",") if e.strip()] if args.episode else None
     if args.queue_json or args.dry_run:
-        queue = pending_x_episodes(settings.project_root, episode_ids=ep_ids)
+        queue = pending_x_episodes(
+            settings.project_root,
+            episode_ids=ep_ids,
+            include_published=args.include_published,
+            mode=args.mode,
+        )
         if args.limit is not None and args.limit >= 0:
             queue = queue[: args.limit]
         if args.queue_json or args.json:
@@ -724,14 +731,19 @@ def cmd_publish_x(args: argparse.Namespace, settings: Settings) -> int:
         if not queue:
             print("[OK] All English episodes are already published to @slopwowtoon.")
             return 0
-        print(f"[DRY-RUN] {len(queue)} pending episode(s) for @slopwowtoon:")
+        print(f"[DRY-RUN] {len(queue)} pending episode(s) for @slopwowtoon (mode={args.mode}):")
         for q in queue:
-            print(f"  - {q.episode_id} (EP.{q.episode_number:02d}, {q.weighted_chars}/280 chars, {len(q.image_paths)} imgs): {q.title}")
+            if args.mode == "thread":
+                parts = ", ".join(f"#{t.index}:{t.weighted_chars}/280" for t in q.thread_tweets)
+                print(f"  - {q.episode_id} (EP.{q.episode_number:02d}, {len(q.thread_tweets)}-part thread [{parts}]): {q.title}")
+            else:
+                print(f"  - {q.episode_id} (EP.{q.episode_number:02d}, {q.weighted_chars}/280 chars, {len(q.image_paths)} imgs): {q.title}")
         return 0
 
     posted = publish_pending_to_x(
         settings.project_root,
         backend=args.backend,
+        mode=args.mode,
         episode_ids=ep_ids,
         limit=args.limit,
         delay_seconds=args.delay,
@@ -934,16 +946,19 @@ def build_parser() -> argparse.ArgumentParser:
     p_pub.add_argument("--skip-site", action="store_true", help="Skip rebuilding site/.")
     p_pub.add_argument("--post-x", action="store_true", help="Also auto-publish the new episode to @slopwowtoon on X.")
     p_pub.add_argument("--x-backend", choices=["auto", "api", "cdp"], default="auto", help="Backend used with --post-x.")
+    p_pub.add_argument("--x-mode", choices=["thread", "single"], default="thread", help="X format for --post-x (default: thread).")
     p_pub.add_argument("--json", action="store_true", help="Output structured JSON result.")
     p_pub.set_defaults(func=cmd_publish_global)
 
     # publish-x (idempotent @slopwowtoon X upload & ledger)
     p_px = subparsers.add_parser(
         "publish-x",
-        help="Upload pending episodes to @slopwowtoon on X or inspect/record the idempotent posting ledger.",
+        help="Upload pending episodes to @slopwowtoon on X (default: vertical-scroll webtoon thread) or inspect/record the ledger.",
     )
     p_px.add_argument("--backend", choices=["auto", "api", "cdp"], default="auto", help="Posting backend (default: auto).")
-    p_px.add_argument("--episode", type=str, default=None, help="Optional comma-separated episode IDs (e.g. en013,en014).")
+    p_px.add_argument("--mode", choices=["thread", "single"], default="thread", help="Post format: vertical-scroll 'thread' (default) or legacy 4-image 'single'.")
+    p_px.add_argument("--episode", type=str, default=None, help="Optional comma-separated episode IDs (e.g. en027).")
+    p_px.add_argument("--include-published", action="store_true", help="Include already-published episodes when using --dry-run / --queue-json.")
     p_px.add_argument("--limit", type=int, default=None, help="Maximum pending episodes to publish in this run.")
     p_px.add_argument("--delay", type=float, default=15.0, help="Seconds between consecutive posts (default: 15).")
     p_px.add_argument("--cdp-url", type=str, default=None, help="Chrome CDP HTTP URL (default: http://127.0.0.1:9222).")

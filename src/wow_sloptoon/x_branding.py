@@ -477,7 +477,9 @@ def build_x_launch_kit(
     branding_dir: Path,
     x_kit_dir: Path,
 ) -> Path:
-    """Export local X upload-ready 4-image post packs and copy-paste launch guide into `data/x_kit/`."""
+    """Export local X upload-ready page packs and vertical-scroll thread guide into `data/x_kit/`."""
+    from wow_sloptoon.x_publisher import format_x_thread
+
     x_kit_dir.mkdir(parents=True, exist_ok=True)
     assets_dir = project_root / "assets"
     posts_root = x_kit_dir / "posts"
@@ -497,53 +499,58 @@ def build_x_launch_kit(
         "| :--- | :--- |",
         "| **Handle (Username)** | `@slopwowtoon` (Backup: `@slopwowtoons`, `@slopwow_comics`) |",
         "| **Display Name** | `SlopWowToon` |",
-        "| **Bio (121 chars)** | `Original six-panel fantasy MMO comedy strips. Nine chibi adventurers, pure white panels. Archive: slopwow.github.io/en` |",
+        "| **Bio (123 chars)** | `Original fantasy MMO comedy webtoons in 6 languages (EN/DE/FR/ES/ZH/KO). Nine chibi adventurers. Archive: slopwow.github.io` |",
         "| **Location** | `Azeroth` |",
-        "| **Website** | `https://slopwow.github.io/en/` |",
+        "| **Website** | `https://slopwow.github.io/` |",
         "| **Profile Photo (800×800)** | `assets/x_branding/profile_avatar_800x800.png` (Alt: `profile_avatar_alt_dice_800x800.png`) |",
         "| **Header Banner (1500×500)** | `assets/x_branding/header_banner_1500x500.png` |",
         "",
         "## 2. Pinned Intro Post",
         "",
         "```text",
-        "SlopWowToon: original six-panel fantasy MMO comedy strips.",
+        "SlopWowToon: original six-panel fantasy MMO comedy webtoons in 6 languages (EN/DE/FR/ES/ZH/KO).",
         "",
-        f"Nine chibi adventurers, pure white panels, zero filler. Read all {ep_count} strips free in your browser:",
-        "https://slopwow.github.io/en/",
+        f"Nine chibi adventurers, pure white panels, zero filler. Read all {ep_count} strips free:",
+        "https://slopwow.github.io/",
         "",
         "#WorldOfWarcraft #WoWClassic #Webcomic #MMORPG",
         "```",
         "",
-        f"*(Attach `assets/x_branding/og_card_1200x630.png` or `data/x_kit/posts/{top_ep_id}/1_page_1.png`~`4_follow_cta.png`)*",
+        f"*(Attach `assets/x_branding/og_card_1200x630.png` or `data/x_kit/posts/{top_ep_id}/1_page_1.jpg`)*",
         "",
-        "## 3. Ready-to-Post Episode Packs (Recommended Launch Order: Strongest First)",
+        "## 3. Ready-to-Post Vertical-Scroll Webtoon Threads (Default Mode: `mode=thread`)",
         "",
-        "Attach all 4 images in each folder in numeric order (`1_page_1.*` -> `4_follow_cta.png`).",
+        "Post each episode as an N-part X thread (`+ Add post` -> `Post all`) with **1 uncropped `900×1320` page per tweet** so readers scroll vertically like a webtoon (zero external link in Tweet 1; archive link + hashtags in the final tweet).",
         "",
     ]
 
     for ep in ordered_desc:
         ep_pack_dir = posts_root / ep.episode_id
         ep_pack_dir.mkdir(parents=True, exist_ok=True)
-        for idx, p_rel in enumerate(ep.page_images_rel[:3], start=1):
+        copied_pages: list[Path] = []
+        for idx, p_rel in enumerate(ep.page_images_rel, start=1):
             src = project_root / p_rel
             if src.exists():
                 ext = src.suffix.lower() or ".png"
-                shutil.copy2(src, ep_pack_dir / f"{idx}_page_{idx}{ext}")
+                dst = ep_pack_dir / f"{idx}_page_{idx}{ext}"
+                shutil.copy2(src, dst)
+                copied_pages.append(dst)
+        # Keep legacy 4_follow_cta.png for optional `--mode single` fallback
         render_x_end_cta_card(ep, assets_dir, ep_pack_dir / "4_follow_cta.png")
 
-        hook = ep.x_hook or f"EP.{ep.episode_number}: {ep.title}"
-        ep_url = f"https://slopwow.github.io/en/episodes/{ep.episode_id}.html"
-        guide_lines.extend([
-            f"### EP.{ep.episode_number:02d} — {ep.title} (`data/x_kit/posts/{ep.episode_id}/`)",
-            "```text",
-            hook,
-            "",
-            f"Read full strip: {ep_url}",
-            "#WorldOfWarcraft #WoWClassic #Webcomic #MMORPG",
-            "```",
-            "",
-        ])
+        thread_tweets = format_x_thread(ep, copied_pages)
+        guide_lines.append(
+            f"### EP.{ep.episode_number:02d} — {ep.title} (`data/x_kit/posts/{ep.episode_id}/`, {len(thread_tweets)}-part thread)"
+        )
+        for item in thread_tweets:
+            img_label = item.image_path.name if item.image_path else "(none)"
+            guide_lines.extend([
+                f"- **Tweet {item.index}/{item.total}** (attach `{img_label}`, {item.weighted_chars}/280 chars):",
+                "```text",
+                item.text,
+                "```",
+            ])
+        guide_lines.append("")
 
     guide_path = x_kit_dir / "X_SETUP_AND_POSTS.md"
     guide_path.write_text("\n".join(guide_lines), encoding="utf-8")
