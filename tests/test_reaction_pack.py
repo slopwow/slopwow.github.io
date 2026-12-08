@@ -12,6 +12,7 @@ from wow_sloptoon.reaction_pack import (
     CURATED_STICKERS,
     STICKER_LOCALE_ORDER,
     STICKER_SIZE,
+    STICKER_WATERMARK_TEXT,
     STICKERS_UI,
     build_reaction_packs,
     render_sticker_png,
@@ -69,12 +70,17 @@ def test_render_sticker_png_captioned_and_clean(tmp_path: Path) -> None:
         accent_rgb=(14, 165, 233),
     )
 
+    assert STICKER_WATERMARK_TEXT == ""
     assert cap_path.exists() and clean_path.exists()
     with Image.open(cap_path) as im_cap, Image.open(clean_path) as im_clean:
         assert im_cap.size == (STICKER_SIZE, STICKER_SIZE)
         assert im_clean.size == (STICKER_SIZE, STICKER_SIZE)
         diff = ImageChops.difference(im_cap.convert("RGB"), im_clean.convert("RGB"))
         assert diff.getbbox() is not None
+        # Verify bottom-right inner corner has ZERO watermark pixels (pure white #FFFFFF)
+        corner_box = im_cap.convert("RGB").crop((380, 470, 488, 492))
+        extrema = corner_box.getextrema()
+        assert all(lo >= 250 for lo, _ in extrema), f"Unexpected watermark/ink in bottom-right: {extrema}"
 
 
 def test_build_reaction_packs_from_repo_archive(tmp_path: Path) -> None:

@@ -814,6 +814,95 @@ def cmd_publish_x(args: argparse.Namespace, settings: Settings) -> int:
     return 0
 
 
+def cmd_x_social(args: argparse.Namespace, settings: Settings) -> int:
+    from wow_sloptoon.x_publisher import build_x_campaign_payload, build_x_image_only_reply_payload
+    from wow_sloptoon.x_social import (
+        ACCENT_PALETTE,
+        build_x_social_kit,
+        render_reply_meme_png,
+        resolve_base_art,
+    )
+
+    action = args.x_social_action
+    if action == "build":
+        res = build_x_social_kit(settings.project_root)
+        if args.json:
+            print(json.dumps(res, ensure_ascii=False, indent=2))
+            return 0
+        rm = res["reply_memes"]
+        camps = res["campaigns"]
+        print(
+            f"[OK] Built X social kit: {rm['count']} zero-watermark reply memes "
+            f"(sheet: {rm['contact_sheet']}) + {len(camps)} campaigns"
+        )
+        for cid, c in camps.items():
+            print(f"  - {cid} ({c['kind']}, {len(c['image_paths'])} img): {c['title']}")
+        return 0
+
+    if action == "reply-meme":
+        art, default_accent = resolve_base_art(
+            settings.project_root,
+            base_id=args.base,
+            image_path=args.image,
+        )
+        accent = ACCENT_PALETTE.get((args.accent or "").strip().lower(), default_accent)
+        slug = "".join(ch if ch.isalnum() else "_" for ch in args.caption.lower()).strip("_")[:36] or "custom"
+        out_path = (
+            Path(args.out).expanduser().resolve()
+            if args.out
+            else (settings.project_root / "data" / "x_kit" / "reply_memes" / "custom" / f"{slug}.png")
+        )
+        rendered = render_reply_meme_png(
+            art,
+            args.caption,
+            out_path,
+            accent_rgb=accent,
+            locale_code=args.locale,
+        )
+        payload = build_x_image_only_reply_payload(
+            rendered,
+            reply_to=args.reply_to or "",
+            label=f"reply_{slug}",
+        )
+        if args.json:
+            print(json.dumps(payload.to_dict(), ensure_ascii=False, indent=2))
+        else:
+            print(f"[REPLY MEME READY] text='' (0 chars, 0 watermark) -> {rendered}")
+        return 0
+
+    if action == "campaign":
+        camp_json = settings.project_root / "data" / "x_kit" / "campaigns" / "campaigns.json"
+        if not camp_json.exists():
+            build_x_social_kit(settings.project_root)
+        data = json.loads(camp_json.read_text(encoding="utf-8"))
+        camps = data.get("campaigns", {})
+        if args.campaign_id not in camps:
+            avail = ", ".join(sorted(camps.keys()))
+            print(f"[ERROR] Unknown campaign '{args.campaign_id}'. Available: {avail}", file=sys.stderr)
+            return 1
+        c = camps[args.campaign_id]
+        payload = build_x_campaign_payload(
+            c["campaign_id"],
+            c["title"],
+            c["text"],
+            [Path(p) for p in c["image_paths"]],
+            reply_text=c.get("reply_text", ""),
+            kind=c.get("kind", "campaign"),
+        )
+        if args.json:
+            print(json.dumps(payload.to_dict(), ensure_ascii=False, indent=2))
+        else:
+            print(f"[CAMPAIGN READY] {payload.episode_id} ({payload.kind}, {payload.weighted_chars}/280 chars)")
+            print(payload.text)
+            if payload.reply_text:
+                print(f"\n[SELF-REPLY] {payload.reply_text}")
+            for p in payload.image_paths:
+                print(f"  img: {p}")
+        return 0
+
+    return 1
+
+
 def cmd_build_site(args: argparse.Namespace, settings: Settings) -> int:
     built = _run_build_site(settings)
     print(f"Built static web archive: {built}")
@@ -1046,6 +1135,33 @@ def build_parser() -> argparse.ArgumentParser:
     p_px.add_argument("--method", type=str, default="chrome-devtools", help="Method label stored with --record.")
     p_px.add_argument("--json", action="store_true", help="Output structured JSON.")
     p_px.set_defaults(func=cmd_publish_x)
+
+    # x-social (Pillar 1 sticker drop, Pillar 5 fandom cards, Pillar 6 zero-text reply memes)
+    p_xs = subparsers.add_parser(
+        "x-social",
+        help="Build zero-watermark X reply memes (0 text), Discord sticker drops, and fandom engagement cards.",
+    )
+    xs_sub = p_xs.add_subparsers(dest="x_social_action", required=True)
+
+    p_xs_build = xs_sub.add_parser("build", help="Render all 28 reply memes, contact sheet, sticker drops, and fandom cards.")
+    p_xs_build.add_argument("--json", action="store_true", help="Output structured JSON.")
+    p_xs_build.set_defaults(func=cmd_x_social)
+
+    p_xs_rm = xs_sub.add_parser("reply-meme", help="Render 1 custom zero-watermark reply meme with strictly empty tweet text.")
+    p_xs_rm.add_argument("--base", type=str, default=None, help="Sticker/reply/turnaround ID (e.g. who_pulled, oom, hunter_bear).")
+    p_xs_rm.add_argument("--image", type=Path, default=None, help="Optional raw image path instead of --base.")
+    p_xs_rm.add_argument("--caption", type=str, required=True, help="Bold caption baked inside the image (supports \\n for 2 lines).")
+    p_xs_rm.add_argument("--accent", type=str, default=None, help="Accent color name (red/blue/purple/green/gold/orange/pink/dark).")
+    p_xs_rm.add_argument("--locale", type=str, default="en", help="Caption font locale (default: en).")
+    p_xs_rm.add_argument("--reply-to", type=str, default=None, help="Optional target X status URL/ID.")
+    p_xs_rm.add_argument("--out", type=Path, default=None, help="Optional output PNG path.")
+    p_xs_rm.add_argument("--json", action="store_true", help="Output image-only XPostPayload JSON.")
+    p_xs_rm.set_defaults(func=cmd_x_social)
+
+    p_xs_camp = xs_sub.add_parser("campaign", help="Inspect a ready-to-post sticker drop or fandom campaign payload.")
+    p_xs_camp.add_argument("campaign_id", type=str, help="Campaign ID (e.g. sticker_drop_01, fandom_pet_battle, fandom_cast_grid).")
+    p_xs_camp.add_argument("--json", action="store_true", help="Output XPostPayload JSON.")
+    p_xs_camp.set_defaults(func=cmd_x_social)
 
     # scout
     p_scout = subparsers.add_parser(

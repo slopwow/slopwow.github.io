@@ -56,9 +56,11 @@ class XPostPayload:
     image_paths: tuple[Path, ...]
     kind: str = "grid"
     meme_caption: str = ""
+    reply_text: str = ""
+    reply_to_tweet_id: str = ""
 
     def to_dict(self) -> dict[str, Any]:
-        return {
+        data: dict[str, Any] = {
             "episode_id": self.episode_id,
             "episode_number": self.episode_number,
             "title": self.title,
@@ -69,6 +71,85 @@ class XPostPayload:
             "episode_url": self.episode_url,
             "image_paths": [str(p) for p in self.image_paths],
         }
+        if self.reply_text:
+            data["reply_text"] = self.reply_text
+            data["reply_weighted_chars"] = x_weighted_length(self.reply_text)
+        if self.reply_to_tweet_id:
+            data["reply_to_tweet_id"] = self.reply_to_tweet_id
+        return data
+
+
+def extract_x_tweet_id(tweet_url_or_id: str) -> str:
+    """Extract a numeric X status ID from a full URL or raw ID string."""
+    raw = (tweet_url_or_id or "").strip()
+    if not raw:
+        return ""
+    if raw.isdigit():
+        return raw
+    m = re.search(r"/status/(\d+)", raw)
+    return m.group(1) if m else ""
+
+
+def build_x_image_only_reply_payload(
+    image_path: Path,
+    *,
+    reply_to: str = "",
+    label: str = "reply_meme",
+) -> XPostPayload:
+    """Build a strictly ZERO-text image-only X reply payload (Pillar 6 viral meme reply).
+
+    Enforces `text == ""` and `weighted_chars == 0` so zero promo/commentary leaks outside the image.
+    """
+    img = Path(image_path).resolve()
+    if not img.exists():
+        raise FileNotFoundError(f"Reply meme image not found: {img}")
+    return XPostPayload(
+        episode_id=label.strip() or "reply_meme",
+        episode_number=0,
+        title=img.stem,
+        text="",
+        weighted_chars=0,
+        episode_url="",
+        image_paths=(img,),
+        kind="reply_meme",
+        meme_caption="",
+        reply_text="",
+        reply_to_tweet_id=extract_x_tweet_id(reply_to),
+    )
+
+
+def build_x_campaign_payload(
+    campaign_id: str,
+    title: str,
+    text: str,
+    image_paths: Sequence[Path],
+    *,
+    reply_text: str = "",
+    kind: str = "campaign",
+    episode_url: str = "",
+) -> XPostPayload:
+    """Build a non-episode X campaign payload (Sticker Drop / Fandom) with optional Link-in-Reply."""
+    resolved = tuple(Path(p).resolve() for p in image_paths[:4])
+    for p in resolved:
+        if not p.exists():
+            raise FileNotFoundError(f"Campaign image not found: {p}")
+    clean_text = (text or "").strip()
+    clean_reply = (reply_text or "").strip()
+    if x_weighted_length(clean_text) > X_MAX_WEIGHTED_CHARS:
+        raise ValueError(f"Campaign main text exceeds {X_MAX_WEIGHTED_CHARS} X weighted chars.")
+    if clean_reply and x_weighted_length(clean_reply) > X_MAX_WEIGHTED_CHARS:
+        raise ValueError(f"Campaign reply text exceeds {X_MAX_WEIGHTED_CHARS} X weighted chars.")
+    return XPostPayload(
+        episode_id=campaign_id.strip(),
+        episode_number=0,
+        title=title.strip(),
+        text=clean_text,
+        weighted_chars=x_weighted_length(clean_text),
+        episode_url=episode_url.strip(),
+        image_paths=resolved,
+        kind=kind.strip() or "campaign",
+        reply_text=clean_reply,
+    )
 
 
 def _x_char_weight(ch: str) -> int:
@@ -464,9 +545,15 @@ def post_via_x_api(payload: XPostPayload) -> str:
             resp.raise_for_status()
             media_ids.append(str(resp.json()["media_id_string"]))
 
-        body: dict[str, Any] = {"text": payload.text}
+        body: dict[str, Any] = {}
+        if payload.text:
+            body["text"] = payload.text
         if media_ids:
             body["media"] = {"media_ids": media_ids}
+        if payload.reply_to_tweet_id:
+            body["reply"] = {"in_reply_to_tweet_id": payload.reply_to_tweet_id}
+        if not body:
+            raise ValueError("Cannot publish an empty X post with neither text nor media.")
         auth_t = _oauth1_header(
             "POST", tweet_url_ep, consumer_key=ck, consumer_secret=cs, token=tk, token_secret=ts
         )
@@ -477,6 +564,23 @@ def post_via_x_api(payload: XPostPayload) -> str:
         )
         t_resp.raise_for_status()
         tweet_id = str(t_resp.json()["data"]["id"])
+
+        # Optional Link-in-Reply self-reply (keeps main post link-free for higher X reach)
+        if payload.reply_text:
+            reply_body = {
+                "text": payload.reply_text,
+                "reply": {"in_reply_to_tweet_id": tweet_id},
+            }
+            auth_r = _oauth1_header(
+                "POST", tweet_url_ep, consumer_key=ck, consumer_secret=cs, token=tk, token_secret=ts
+            )
+            r_resp = client.post(
+                tweet_url_ep,
+                headers={"Authorization": auth_r, "Content-Type": "application/json"},
+                json=reply_body,
+            )
+            r_resp.raise_for_status()
+
         return f"https://x.com/slopwowtoon/status/{tweet_id}"
 
 

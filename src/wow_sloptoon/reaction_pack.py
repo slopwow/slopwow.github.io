@@ -5,7 +5,7 @@ Extracts 20 curated, wordless high-expression chibi SD cuts from the existing ar
 - 6 localized captioned editions (`en`, `de`, `fr`, `es`, `zh`, `ko`) with bold
   double-outlined comic typography tailored for Discord, X reply memes, and guild chat
 - 1 shared textless `clean` edition (ideal for tiny Discord custom emojis)
-- Subtle bottom-right `slopwow.github.io` micro-watermark for organic stealth discovery
+- Zero watermarks — crisp, ad-free chibi reaction art ready for guild Discords & textless X replies
 - Ready-to-upload `.zip` packs + localized `stickers.html` pages with 1-click Copy Image
 """
 
@@ -34,7 +34,7 @@ from wow_sloptoon.composer import (
 
 STICKER_SIZE: int = 512
 STICKER_SUPERSAMPLE: int = 2
-STICKER_WATERMARK_TEXT: str = "slopwow.github.io"
+STICKER_WATERMARK_TEXT: str = ""
 STICKER_LOCALE_ORDER: tuple[str, ...] = ("en", "de", "fr", "es", "zh", "ko")
 
 
@@ -1061,7 +1061,7 @@ def _file_qs(path: Path) -> str:
 def _pack_signature(locales: Sequence[str]) -> str:
     """Deterministic digest of sticker specs, captions, size, and renderer version."""
     payload = {
-        "v": "dccon_v2",
+        "v": "dccon_v3_nowm",
         "size": STICKER_SIZE,
         "watermark": STICKER_WATERMARK_TEXT,
         "locales": list(locales),
