@@ -22,7 +22,7 @@
     { "handle": "Warcraft_FR", "locale": "fr", "tier": "S" },
     { "handle": "Warcraft_ES", "locale": "es", "tier": "S" }
   ],
-  "updated_at": "2026-12-08T05:52:06Z",
+  "updated_at": "2026-12-08T06:28:22Z",
   "replies": {
     "2130044683300577639": {
       "target_handle": "Warcraft",
@@ -32,6 +32,15 @@
       "sticker_file": "data/reaction_pack/clean/slopwow_clean_14_seriously.png",
       "text": "",
       "sent_at": "2026-12-08T05:52:06Z"
+    },
+    "2130075746756616528": {
+      "target_handle": "Wowhead",
+      "locale": "en",
+      "target_url": "https://x.com/Wowhead/status/2130075746756616528",
+      "reply_url": "https://x.com/slopwowtoon/status/2130187711558643965",
+      "sticker_file": "data/reaction_pack/en/slopwow_en_08_excuse_me.png",
+      "text": "",
+      "sent_at": "2026-12-08T06:28:22Z"
     }
   }
 }
