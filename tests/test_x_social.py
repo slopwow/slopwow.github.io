@@ -1,4 +1,4 @@
-"""Unit & integration tests for SlopWowToon X social growth kit (Pillars 1, 5, and 6)."""
+"""Unit & integration tests for SlopWowToon X social growth kit (reply memes & sticker drops)."""
 
 from __future__ import annotations
 
@@ -17,19 +17,13 @@ from wow_sloptoon.x_publisher import (
 from wow_sloptoon.x_social import (
     EXTRA_REPLY_MEMES,
     REPLY_MEME_SIZE,
-    render_caption_this_card,
-    render_cast_crime_grid_card,
-    render_pet_battle_card,
     render_reply_meme_png,
 )
 
-PROJECT_ROOT = Path(__file__).resolve().parents[1]
-
 
 def test_reply_meme_is_zero_watermark_and_image_only_payload(tmp_path: Path) -> None:
-    """Pillar 6: reply memes must have ZERO watermark and strictly empty tweet text."""
+    """Viral reply memes must have ZERO watermark and strictly empty tweet text."""
     sample = Image.new("RGB", (500, 460), (255, 255, 255))
-    # Narrow central figure so the bottom-right inner corner stays pure white unless a watermark leaks
     for y in range(60, 400):
         for x in range(190, 310):
             sample.putpixel((x, y), (140, 90, 230))
@@ -43,7 +37,6 @@ def test_reply_meme_is_zero_watermark_and_image_only_payload(tmp_path: Path) -> 
     assert out_png.exists()
     with Image.open(out_png) as im:
         assert im.size == (REPLY_MEME_SIZE, REPLY_MEME_SIZE)
-        # Bottom-right inner corner must remain pure white (zero watermark!)
         corner = im.convert("RGB").crop((590, 705, 735, 740))
         extrema = corner.getextrema()
         assert all(lo >= 250 for lo, _ in extrema), f"Watermark leaked in bottom-right: {extrema}"
@@ -71,30 +64,8 @@ def test_extra_reply_memes_unique_and_non_empty() -> None:
         assert m.sources
 
 
-def test_fandom_cards_render_clean_dimensions(tmp_path: Path) -> None:
-    """Pillar 5: Pet Battle, Caption This, and 9-Cast Crime Grid render cleanly at $0."""
-    pet_img = render_pet_battle_card(PROJECT_ROOT, tmp_path / "pet_battle.png")
-    assert pet_img.exists()
-    with Image.open(pet_img) as im:
-        assert im.size == (1200, 900)
-
-    sample = Image.new("RGB", (600, 500), (255, 255, 255))
-    for y in range(100, 480):
-        for x in range(140, 460):
-            sample.putpixel((x, y), (90, 120, 220))
-    cap_img = render_caption_this_card(sample, tmp_path / "caption_this.png")
-    assert cap_img.exists()
-    with Image.open(cap_img) as im:
-        assert im.size == (1080, 1080)
-
-    grid_img = render_cast_crime_grid_card(PROJECT_ROOT, tmp_path / "cast_grid.png")
-    assert grid_img.exists()
-    with Image.open(grid_img) as im:
-        assert im.size == (1080, 1260)
-
-
 def test_campaign_payload_link_in_reply_and_cli_reply_meme(tmp_path: Path, capsys) -> None:
-    """Pillar 1/5 campaign payloads enforce Link-in-Reply limits, and CLI emits text='' JSON."""
+    """Sticker drop campaigns enforce Link-in-Reply limits, and CLI emits text='' JSON."""
     img1 = tmp_path / "a.png"
     Image.new("RGB", (128, 128), (255, 255, 255)).save(img1)
 

@@ -1136,14 +1136,14 @@ def build_parser() -> argparse.ArgumentParser:
     p_px.add_argument("--json", action="store_true", help="Output structured JSON.")
     p_px.set_defaults(func=cmd_publish_x)
 
-    # x-social (Pillar 1 sticker drop, Pillar 5 fandom cards, Pillar 6 zero-text reply memes)
+    # x-social (zero-text reply memes & watermark-free Discord sticker drops)
     p_xs = subparsers.add_parser(
         "x-social",
-        help="Build zero-watermark X reply memes (0 text), Discord sticker drops, and fandom engagement cards.",
+        help="Build zero-watermark X reply memes (0 text) and Discord sticker drops.",
     )
     xs_sub = p_xs.add_subparsers(dest="x_social_action", required=True)
 
-    p_xs_build = xs_sub.add_parser("build", help="Render all 28 reply memes, contact sheet, sticker drops, and fandom cards.")
+    p_xs_build = xs_sub.add_parser("build", help="Render all 28 reply memes, contact sheet, and Discord sticker drops.")
     p_xs_build.add_argument("--json", action="store_true", help="Output structured JSON.")
     p_xs_build.set_defaults(func=cmd_x_social)
 
@@ -1158,8 +1158,8 @@ def build_parser() -> argparse.ArgumentParser:
     p_xs_rm.add_argument("--json", action="store_true", help="Output image-only XPostPayload JSON.")
     p_xs_rm.set_defaults(func=cmd_x_social)
 
-    p_xs_camp = xs_sub.add_parser("campaign", help="Inspect a ready-to-post sticker drop or fandom campaign payload.")
-    p_xs_camp.add_argument("campaign_id", type=str, help="Campaign ID (e.g. sticker_drop_01, fandom_pet_battle, fandom_cast_grid).")
+    p_xs_camp = xs_sub.add_parser("campaign", help="Inspect a ready-to-post Discord sticker drop campaign payload.")
+    p_xs_camp.add_argument("campaign_id", type=str, help="Campaign ID (e.g. sticker_drop_01, sticker_drop_02).")
     p_xs_camp.add_argument("--json", action="store_true", help="Output XPostPayload JSON.")
     p_xs_camp.set_defaults(func=cmd_x_social)
 

@@ -1,8 +1,7 @@
 """Zero-watermark X (`@slopwowtoon`) social growth kit:
-1. Pillar 6 (Main): Image-only viral reply memes (strictly ZERO tweet text — the caption inside
+1. Main (Pillar 6): Image-only viral reply memes (strictly ZERO tweet text — the caption inside
    the reaction image says everything, zero watermarks).
-2. Pillar 1: Watermark-free Discord reaction sticker drops (4-image waves + Link-in-Reply).
-3. Pillar 5: 9-cast & 2-pet fandom engagement cards (Pet VS Battle, Caption This, 3x3 Cast Grid).
+2. Support (Pillar 1): Watermark-free Discord reaction sticker drops (4-image waves + Link-in-Reply).
 
 All assets are rendered locally at $0 cost via PIL in SlopWowToon's crisp pure-#FFFFFF
 Sheet & Ink manga style, reusing existing comic cuts and 2.5-head chibi turnarounds.
@@ -23,7 +22,6 @@ from wow_sloptoon.composer import (
     INK_BLACK,
     PURE_WHITE,
     clean_white_bg,
-    draw_4x_rect_border,
     extract_art_bbox,
 )
 from wow_sloptoon.reaction_pack import (
@@ -35,11 +33,8 @@ from wow_sloptoon.reaction_pack import (
 )
 from wow_sloptoon.ref_composer import _crop_front_view
 from wow_sloptoon.x_branding import (
-    EDITORIAL_BLUE,
     EDITORIAL_INK,
     EDITORIAL_MUTED,
-    EDITORIAL_SURFACE,
-    _crop_art_tight,
     _load_editorial_font,
 )
 
@@ -139,19 +134,6 @@ EXTRA_REPLY_MEMES: tuple[ExtraReplyMemeSpec, ...] = (
         accent_rgb=(220, 38, 38),
         when_to_use="Raid disaster clips, bad boss pulls, or patch-day chaos.",
     ),
-)
-
-
-CAST_GRID_SPECS: tuple[tuple[str, str, str], ...] = (
-    ("orc_warrior", "WARRIOR", "RAGE PULLS"),
-    ("undead_paladin", "PALADIN", "BUBBLE HEARTH"),
-    ("tauren_druid", "DRUID", "NEED 100"),
-    ("dwarf_hunter", "HUNTER", "HUNTER LOOT"),
-    ("gnome_rogue", "ROGUE", "VANISHES FIRST"),
-    ("nightelf_priest", "PRIEST", "NO HEALS :)"),
-    ("skyborne_mage", "MAGE", "ALWAYS OOM"),
-    ("troll_shaman", "SHAMAN", "FORGOT TOTEM"),
-    ("human_warlock", "WARLOCK", "NO SUMMONS"),
 )
 
 
@@ -362,7 +344,6 @@ def resolve_base_art(project_root: Path, *, base_id: str | None = None, image_pa
             if art is not None:
                 return art, extra.accent_rgb
 
-    # Allow referencing any cast/pet turnaround ID directly (front-view cropped)
     turnaround = root / "assets" / "turnarounds" / f"{key}.jpg"
     if turnaround.exists():
         with Image.open(turnaround) as raw:
@@ -475,301 +456,14 @@ def build_reply_meme_arsenal(project_root: Path, *, out_dir: Path | None = None)
     return manifest
 
 
-# ---------------------------------------------------------------------------
-# Pillar 5: Fandom Engagement Cards (9 Cast + 2 Pets — 0 Watermark, $0 PIL)
-# ---------------------------------------------------------------------------
-
-def _paste_contain_clean(
-    canvas: Image.Image,
-    art: Image.Image,
-    rect: tuple[int, int, int, int],
-    *,
-    pad_px: int = 16,
-    bottom_anchor: bool = False,
-) -> None:
-    x0, y0, x1, y1 = rect
-    pw, ph = x1 - x0, y1 - y0
-    cleaned = _crop_art_tight(art, pad_ratio=0.02)
-    avail_w = max(16, pw - pad_px * 2)
-    avail_h = max(16, ph - pad_px * 2)
-    scale = min(avail_w / max(1, cleaned.width), avail_h / max(1, cleaned.height))
-    nw = max(1, int(round(cleaned.width * scale)))
-    nh = max(1, int(round(cleaned.height * scale)))
-    resized = clean_white_bg(cleaned.resize((nw, nh), Image.Resampling.LANCZOS))
-    px = x0 + (pw - nw) // 2
-    py = (y1 - nh - pad_px // 2) if bottom_anchor else (y0 + (ph - nh) // 2)
-    canvas.paste(resized, (px, py))
-
-
-def render_pet_battle_card(project_root: Path, out_path: Path) -> Path:
-    """Render a 1200x900 (4:3) Raid Pocket Pet Battle card: Baby Bear vs Voidwalker (zero watermark)."""
-    root = Path(project_root)
-    bear_path = root / "assets" / "turnarounds" / "hunter_bear.jpg"
-    void_path = root / "assets" / "turnarounds" / "warlock_voidwalker.jpg"
-    if not bear_path.exists() or not void_path.exists():
-        raise FileNotFoundError("Missing companion turnarounds (hunter_bear.jpg / warlock_voidwalker.jpg).")
-
-    with Image.open(bear_path) as rb:
-        bear_art = _crop_front_view(rb)
-    with Image.open(void_path) as rv:
-        void_art = _crop_front_view(rv)
-
-    w, h = 1200, 900
-    pad = 48
-    gap = 26
-    canvas = Image.new("RGB", (w, h), PURE_WHITE)
-    d = ImageDraw.Draw(canvas)
-
-    f_kicker = _load_editorial_font(18, style="mono")
-    f_title = _load_editorial_font(52, style="black")
-    f_name = _load_editorial_font(30, style="black")
-    f_sub = _load_editorial_font(20, style="regular")
-    f_vs = _load_editorial_font(38, style="black")
-
-    kicker = "RAID POCKET PET SHOWDOWN"
-    kw = d.textlength(kicker, font=f_kicker)
-    d.text((round((w - kw) / 2), 36), kicker, font=f_kicker, fill=EDITORIAL_MUTED)
-
-    title = "WHO HOLDS AGGRO BETTER?"
-    tw = d.textlength(title, font=f_title)
-    d.text((round((w - tw) / 2), 68), title, font=f_title, fill=EDITORIAL_INK)
-
-    panel_top = 158
-    panel_bot = h - 54
-    panel_w = (w - pad * 2 - gap) // 2
-    left_rect = (pad, panel_top, pad + panel_w, panel_bot)
-    right_rect = (pad + panel_w + gap, panel_top, w - pad, panel_bot)
-
-    label_band_h = 124
-    # Left panel: Baby Bear
-    _paste_contain_clean(
-        canvas,
-        bear_art,
-        (left_rect[0] + 12, left_rect[1] + 16, left_rect[2] - 12, left_rect[3] - label_band_h),
-        pad_px=18,
-    )
-    d.rectangle([left_rect[0], left_rect[3] - label_band_h, left_rect[2], left_rect[3]], fill=EDITORIAL_SURFACE)
-    d.line([(left_rect[0], left_rect[3] - label_band_h), (left_rect[2], left_rect[3] - label_band_h)], fill=EDITORIAL_INK, width=2)
-    lcx = (left_rect[0] + left_rect[2]) / 2
-    n1 = "BABY BEAR"
-    d.text((round(lcx - d.textlength(n1, font=f_name) / 2), left_rect[3] - label_band_h + 22), n1, font=f_name, fill=(21, 128, 61))
-    s1 = "Hunter · Pulls extra packs with love"
-    d.text((round(lcx - d.textlength(s1, font=f_sub) / 2), left_rect[3] - label_band_h + 68), s1, font=f_sub, fill=EDITORIAL_MUTED)
-    draw_4x_rect_border(canvas, left_rect, stroke_px=3.0, color=EDITORIAL_INK)
-
-    # Right panel: Voidwalker
-    _paste_contain_clean(
-        canvas,
-        void_art,
-        (right_rect[0] + 12, right_rect[1] + 16, right_rect[2] - 12, right_rect[3] - label_band_h),
-        pad_px=18,
-    )
-    d.rectangle([right_rect[0], right_rect[3] - label_band_h, right_rect[2], right_rect[3]], fill=EDITORIAL_SURFACE)
-    d.line([(right_rect[0], right_rect[3] - label_band_h), (right_rect[2], right_rect[3] - label_band_h)], fill=EDITORIAL_INK, width=2)
-    rcx = (right_rect[0] + right_rect[2]) / 2
-    n2 = "VOIDWALKER"
-    d.text((round(rcx - d.textlength(n2, font=f_name) / 2), right_rect[3] - label_band_h + 22), n2, font=f_name, fill=(124, 58, 237))
-    s2 = "Warlock · Sweats louder than the tank"
-    d.text((round(rcx - d.textlength(s2, font=f_sub) / 2), right_rect[3] - label_band_h + 68), s2, font=f_sub, fill=EDITORIAL_MUTED)
-    draw_4x_rect_border(canvas, right_rect, stroke_px=3.0, color=EDITORIAL_INK)
-
-    # Crisp 4x supersampled circular VS badge centered between panels
-    cx = w // 2
-    cy = panel_top + (panel_bot - label_band_h - panel_top) // 2
-    r = 46
-    ss = 4
-    badge_sz = (r * 2 + 24) * ss
-    badge = Image.new("RGBA", (badge_sz, badge_sz), (0, 0, 0, 0))
-    bd = ImageDraw.Draw(badge)
-    bc = badge_sz // 2
-    outer_r = (r + 5) * ss
-    inner_r = r * ss
-    bd.ellipse([bc - outer_r, bc - outer_r, bc + outer_r, bc + outer_r], fill=(*PURE_WHITE, 255))
-    bd.ellipse([bc - inner_r, bc - inner_r, bc + inner_r, bc + inner_r], fill=(*EDITORIAL_INK, 255))
-    badge_ds = badge.resize((badge_sz // ss, badge_sz // ss), Image.Resampling.LANCZOS)
-    canvas.paste(badge_ds, (cx - badge_ds.width // 2, cy - badge_ds.height // 2), mask=badge_ds)
-
-    vb = d.textbbox((0, 0), "VS", font=f_vs)
-    vw, vh = vb[2] - vb[0], vb[3] - vb[1]
-    d.text((round(cx - vw / 2 - vb[0]), round(cy - vh / 2 - vb[1])), "VS", font=f_vs, fill=PURE_WHITE)
-
-    out_path.parent.mkdir(parents=True, exist_ok=True)
-    canvas.save(out_path, format="PNG", optimize=True)
-    return out_path
-
-
-def render_caption_this_card(
-    art: Image.Image,
-    out_path: Path,
-    *,
-    header: str = "CAPTION THIS",
-    subline: str = "BEST REPLY BECOMES THE REAL PANEL",
-    bubble_prompt: str = "?",
-) -> Path:
-    """Render a 1080x1080 square 'Caption This' comic card with a crisp empty speech bubble (zero watermark)."""
-    w, h = 1080, 1080
-    pad = 48
-    canvas = Image.new("RGB", (w, h), PURE_WHITE)
-    d = ImageDraw.Draw(canvas)
-
-    f_sub = _load_editorial_font(18, style="mono")
-    f_hdr = _load_editorial_font(54, style="black")
-    f_q = _load_editorial_font(66, style="black")
-
-    sw = d.textlength(subline, font=f_sub)
-    d.text((round((w - sw) / 2), 36), subline, font=f_sub, fill=EDITORIAL_MUTED)
-    hw = d.textlength(header, font=f_hdr)
-    d.text((round((w - hw) / 2), 68), header, font=f_hdr, fill=EDITORIAL_INK)
-
-    panel_rect = (pad, 152, w - pad, h - pad)
-    px0, py0, px1, py1 = panel_rect
-    pw, ph = px1 - px0, py1 - py0
-
-    # Place chibi art large in lower 62% of the panel, flush cleanly to bottom border
-    cleaned = _crop_art_tight(art, pad_ratio=0.01)
-    art_max_w = int(pw * 0.88)
-    art_max_h = int(ph * 0.62)
-    scale = min(art_max_w / max(1, cleaned.width), art_max_h / max(1, cleaned.height))
-    nw = max(1, int(round(cleaned.width * scale)))
-    nh = max(1, int(round(cleaned.height * scale)))
-    resized = clean_white_bg(cleaned.resize((nw, nh), Image.Resampling.LANCZOS))
-    ax = px0 + (pw - nw) // 2
-    ay = py1 - nh - 6
-    canvas.paste(resized, (ax, ay))
-
-    # Draw 4x supersampled crisp manga speech bubble above character with downward pointer tail
-    ss = 4
-    b_layer = Image.new("RGBA", (w * ss, h * ss), (0, 0, 0, 0))
-    bd = ImageDraw.Draw(b_layer)
-
-    bx0, by0 = px0 + 110, py0 + 36
-    bx1, by1 = px1 - 110, min(ay - 28, py0 + 270)
-    if by1 - by0 < 150:
-        by1 = by0 + 165
-    bcx = (bx0 + bx1) // 2
-    tail_tip_y = min(ay + 18, by1 + 64)
-    tail_poly = [
-        ((bcx - 24) * ss, (by1 - 14) * ss),
-        ((bcx + 28) * ss, (by1 - 14) * ss),
-        ((bcx - 6) * ss, tail_tip_y * ss),
-    ]
-    stroke = 4 * ss
-    # Outer stroke for tail + oval
-    bd.polygon(tail_poly, fill=(*PURE_WHITE, 255), outline=(*INK_BLACK, 255))
-    # Thicker clean border on tail sides
-    bd.line([tail_poly[0], tail_poly[2]], fill=(*INK_BLACK, 255), width=stroke)
-    bd.line([tail_poly[1], tail_poly[2]], fill=(*INK_BLACK, 255), width=stroke)
-    bd.ellipse([bx0 * ss, by0 * ss, bx1 * ss, by1 * ss], fill=(*PURE_WHITE, 255), outline=(*INK_BLACK, 255), width=stroke)
-    # Erase interior seam where tail meets oval
-    bd.polygon(
-        [
-            ((bcx - 19) * ss, (by1 - 18) * ss),
-            ((bcx + 22) * ss, (by1 - 18) * ss),
-            ((bcx - 5) * ss, (tail_tip_y - 10) * ss),
-        ],
-        fill=(*PURE_WHITE, 255),
-    )
-
-    b_ds = b_layer.resize((w, h), Image.Resampling.LANCZOS)
-    canvas.paste(b_ds, (0, 0), mask=b_ds)
-
-    if bubble_prompt:
-        qb = d.textbbox((0, 0), bubble_prompt, font=f_q)
-        qw, qh = qb[2] - qb[0], qb[3] - qb[1]
-        qx = round((bx0 + bx1) / 2 - qw / 2 - qb[0])
-        qy = round((by0 + by1) / 2 - qh / 2 - qb[1])
-        d.text((qx, qy), bubble_prompt, font=f_q, fill=(205, 208, 214))
-
-    draw_4x_rect_border(canvas, panel_rect, stroke_px=3.5, color=EDITORIAL_INK)
-
-    out_path.parent.mkdir(parents=True, exist_ok=True)
-    canvas.save(out_path, format="PNG", optimize=True)
-    return out_path
-
-
-def render_cast_crime_grid_card(project_root: Path, out_path: Path) -> Path:
-    """Render a 1080x1260 3x3 all-9-cast 'Which Dungeon Crime Are You?' fandom grid (zero watermark)."""
-    root = Path(project_root)
-    turn_dir = root / "assets" / "turnarounds"
-
-    w, h = 1080, 1260
-    pad_x = 44
-    gap = 16
-    canvas = Image.new("RGB", (w, h), PURE_WHITE)
-    d = ImageDraw.Draw(canvas)
-
-    f_kicker = _load_editorial_font(17, style="mono")
-    f_title = _load_editorial_font(44, style="black")
-    f_role = _load_editorial_font(15, style="mono")
-    f_crime = _load_editorial_font(21, style="black")
-
-    kicker = "SLOPWOWTOON · 9-CLASS DUNGEON ARCHETYPES"
-    d.text((round((w - d.textlength(kicker, font=f_kicker)) / 2), 32), kicker, font=f_kicker, fill=EDITORIAL_MUTED)
-
-    title = "WHICH ONE ARE YOU IN A PUG?"
-    d.text((round((w - d.textlength(title, font=f_title)) / 2), 62), title, font=f_title, fill=EDITORIAL_INK)
-
-    grid_top = 138
-    grid_bot = h - 42
-    cell_w = (w - pad_x * 2 - gap * 2) // 3
-    cell_h = (grid_bot - grid_top - gap * 2) // 3
-    footer_h = 68
-
-    for idx, (cast_id, role_label, crime_label) in enumerate(CAST_GRID_SPECS):
-        r, c = divmod(idx, 3)
-        x0 = pad_x + c * (cell_w + gap)
-        y0 = grid_top + r * (cell_h + gap)
-        x1 = x0 + cell_w
-        y1 = y0 + cell_h
-
-        tpath = turn_dir / f"{cast_id}.jpg"
-        if tpath.exists():
-            with Image.open(tpath) as raw:
-                front = _crop_front_view(raw)
-            _paste_contain_clean(
-                canvas,
-                front,
-                (x0 + 8, y0 + 8, x1 - 8, y1 - footer_h - 4),
-                pad_px=6,
-                bottom_anchor=True,
-            )
-
-        d.rectangle([x0, y1 - footer_h, x1, y1], fill=EDITORIAL_SURFACE)
-        d.line([(x0, y1 - footer_h), (x1, y1 - footer_h)], fill=EDITORIAL_INK, width=2)
-        cx = (x0 + x1) / 2
-        d.text(
-            (round(cx - d.textlength(role_label, font=f_role) / 2), y1 - footer_h + 10),
-            role_label,
-            font=f_role,
-            fill=EDITORIAL_BLUE,
-        )
-        d.text(
-            (round(cx - d.textlength(crime_label, font=f_crime) / 2), y1 - footer_h + 34),
-            crime_label,
-            font=f_crime,
-            fill=EDITORIAL_INK,
-        )
-        draw_4x_rect_border(canvas, (x0, y0, x1, y1), stroke_px=2.5, color=EDITORIAL_INK)
-
-    out_path.parent.mkdir(parents=True, exist_ok=True)
-    canvas.save(out_path, format="PNG", optimize=True)
-    return out_path
-
-
-# ---------------------------------------------------------------------------
-# Pillar 1 & 5 Campaign Bundle Builder (`data/x_kit/campaigns/`)
-# ---------------------------------------------------------------------------
-
 def build_x_social_kit(project_root: Path) -> dict[str, Any]:
-    """Build all 3 approved X growth toolkits ($0 local PIL, zero watermarks):
+    """Build SlopWowToon's zero-watermark X social kit ($0 local PIL):
 
     - `data/x_kit/reply_memes/`: 28 zero-text image-only viral reply memes + contact sheet
     - `data/x_kit/campaigns/sticker_drop_01..02`: 4-image watermark-free Discord sticker drops (Link-in-Reply)
-    - `data/x_kit/campaigns/fandom_*`: Pet VS Battle, Caption This (Warlock/Paladin), 3x3 Cast Grid
     """
     root = Path(project_root)
 
-    # Ensure watermark-free stickers exist locally before copying into sticker_drop waves
     en_sticker_dir = root / "data" / "reaction_pack" / "en"
     if not (en_sticker_dir / "slopwow_en_01_oom.png").exists():
         build_reaction_packs(root, site_dir=None, locales=("en",), persist_local_pack=True)
@@ -778,10 +472,13 @@ def build_x_social_kit(project_root: Path) -> dict[str, Any]:
 
     camp_root = root / "data" / "x_kit" / "campaigns"
     camp_root.mkdir(parents=True, exist_ok=True)
+    # Clean retired fandom campaign folders if present
+    for stale in camp_root.glob("fandom_*"):
+        if stale.is_dir():
+            shutil.rmtree(stale, ignore_errors=True)
 
     campaigns: dict[str, dict[str, Any]] = {}
 
-    # --- Pillar 1: Discord Reaction Sticker Drop Wave 1 & Wave 2 (ZERO watermarks!) ---
     drop_waves = (
         (
             "sticker_drop_01",
@@ -841,68 +538,6 @@ def build_x_social_kit(project_root: Path) -> dict[str, Any]:
             "image_paths": copied,
         }
 
-    # --- Pillar 5: Fandom Engagement Campaigns (0 links in main post, 0 watermarks!) ---
-    pet_path = render_pet_battle_card(root, camp_root / "fandom_pet_battle" / "pet_battle.png")
-    campaigns["fandom_pet_battle"] = {
-        "campaign_id": "fandom_pet_battle",
-        "kind": "fandom",
-        "title": "Raid Pocket Pet Battle: Baby Bear vs Voidwalker",
-        "text": (
-            "Be honest. Who are you trusting to hold aggro in a WoW Classic pug?\n\n"
-            "🐻 Baby Bear\n"
-            "🟣 Voidwalker"
-        ),
-        "reply_text": "",
-        "image_paths": [str(pet_path)],
-    }
-
-    warlock_src = root / "assets" / "x_branding" / "showcase_warlock.png"
-    if warlock_src.exists():
-        with Image.open(warlock_src) as rw:
-            cap_warlock_path = render_caption_this_card(
-                rw,
-                camp_root / "fandom_caption_warlock" / "caption_this_warlock.png",
-                header="CAPTION THIS",
-                subline="WHAT DID PARTY CHAT JUST SAY?",
-            )
-        campaigns["fandom_caption_warlock"] = {
-            "campaign_id": "fandom_caption_warlock",
-            "kind": "fandom",
-            "title": "Caption This: Panicked Warlock & Voidwalker",
-            "text": "What did party chat just say?\n\nBest reply gets turned into the real speech bubble.",
-            "reply_text": "",
-            "image_paths": [str(cap_warlock_path)],
-        }
-
-    paladin_src = root / "assets" / "style_master_ep077.jpg"
-    if paladin_src.exists():
-        with Image.open(paladin_src) as rp:
-            cap_paladin_path = render_caption_this_card(
-                rp,
-                camp_root / "fandom_caption_paladin" / "caption_this_paladin.png",
-                header="CAPTION THIS",
-                subline="WRONG ANSWERS ONLY",
-            )
-        campaigns["fandom_caption_paladin"] = {
-            "campaign_id": "fandom_caption_paladin",
-            "kind": "fandom",
-            "title": "Caption This: Sparkling Undead Paladin",
-            "text": "Caption this WoW Classic face. Wrong answers only.",
-            "reply_text": "",
-            "image_paths": [str(cap_paladin_path)],
-        }
-
-    grid_path = render_cast_crime_grid_card(root, camp_root / "fandom_cast_grid" / "cast_dungeon_crimes.png")
-    campaigns["fandom_cast_grid"] = {
-        "campaign_id": "fandom_cast_grid",
-        "kind": "fandom",
-        "title": "9-Class Dungeon Archetypes Grid",
-        "text": "Tag your WoW Classic main. Which dungeon crime are you guilty of?",
-        "reply_text": "",
-        "image_paths": [str(grid_path)],
-    }
-
-    # Write campaign manifest + quick copy-paste playbook markdown
     summary = {
         "reply_memes": reply_manifest,
         "campaigns": campaigns,
@@ -915,7 +550,7 @@ def build_x_social_kit(project_root: Path) -> dict[str, Any]:
     md_lines = [
         "# SlopWowToon (`@slopwowtoon`) X Social Playbook",
         "",
-        "## Pillar 6 (MAIN): Image-Only Viral Replies (0 Text · 0 Watermark)",
+        "## Main: Image-Only Viral Replies (0 Text · 0 Watermark)",
         "",
         "- **Rule**: When replying under `@Warcraft`, `@Wowhead`, or viral WoW Classic clips, leave the reply text **100% EMPTY (`\"\"`)** and attach **1 PNG** from `data/x_kit/reply_memes/`.",
         "- Visual cheat sheet: `data/x_kit/reply_memes/CONTACT_SHEET.png` (28 ready-to-throw memes).",
@@ -924,7 +559,7 @@ def build_x_social_kit(project_root: Path) -> dict[str, Any]:
         '  python -m wow_sloptoon.cli x-social reply-meme --base who_pulled --caption "AVERAGE\\nPUG RUN" --accent purple',
         "  ```",
         "",
-        "## Pillar 1 & 5: Ready-to-Post Campaigns (Link-in-Reply, 0 Watermark)",
+        "## Discord Reaction Sticker Drops (0 Watermark · Link-in-Reply)",
         "",
     ]
     for cid, c in campaigns.items():
