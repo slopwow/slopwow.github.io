@@ -2,10 +2,10 @@
   {
     "episode_id": "rd001",
     "episode_number": 1,
-    "story_key": "reddit_wall_skip",
-    "subreddit": "r/classicwow",
+    "story_key": "forever_wall_skip",
+    "subreddit": "",
     "title": "님들 잠깐 뒤돌아 계세요, 쳐다보면 점프 못 함",
-    "subtitle": "던전 벽점프 스킵 앞에서 파티원 전원에게 뒤돌아 서 달라고 부탁한 북미 레딧 탱커 실화.",
+    "subtitle": "던전 벽점프 스킵 앞에서 파티원 전원에게 뒤돌아 서 달라고 부탁한 오크 탱커 실화.",
     "created_at": "2026-12-07T08:00:00Z",
     "cut_count": 6,
     "cast_used": [
@@ -20,20 +20,20 @@
       "data/reddit_kr/episodes/rd001/page_2.jpg",
       "data/reddit_kr/episodes/rd001/page_3.jpg"
     ],
-    "x_hook": "북미 레딧 실화) 던전 스킵 앞에서 탱커가 갑자기 '님들 전원 뒤돌아 계세요, 쳐다보면 점프 못 함' -> 20초간 낑낑대는 소리 -> '자 이제 보셔도 됩니다.'"
+    "x_hook": "북미 글로벌 실화) 던전 스킵 앞에서 탱커가 갑자기 '님들 전원 뒤돌아 계세요, 쳐다보면 점프 못 함' -> 20초간 낑낑대는 소리 -> '자 이제 보셔도 됩니다.'"
   },
   {
     "episode_id": "rd002",
     "episode_number": 2,
-    "story_key": "reddit_warlock_drown",
-    "subreddit": "r/wowhardcore",
-    "title": "52렙 하드코어 흑마가 익사한 레전드 썰",
-    "subtitle": "온갖 인던과 정예를 다 뚫고 52렙을 찍은 흑마법사가 마법책 속 스킬 하나를 까먹은 최후.",
-    "created_at": "2026-12-07T08:20:00Z",
+    "story_key": "forever_fake_bear_tank",
+    "subreddit": "",
+    "title": "가짜 곰탱 드루 다 보인다 (힐러만 아는 고통)",
+    "subtitle": "탱커 특성은 하나도 안 찍고 야성 딜템으로 탱 신청한 드루와 물약을 들이붓는 힐러.",
+    "created_at": "2026-12-08T00:00:00Z",
     "cut_count": 6,
     "cast_used": [
-      "인간 흑마법사",
-      "드워프 사냥꾼"
+      "타우렌 드루이드",
+      "나이트엘프 사제"
     ],
     "full_image_rel": "data/reddit_kr/episodes/rd002/episode_full.jpg",
     "thumb_image_rel": "data/reddit_kr/episodes/rd002/thumb.jpg",
@@ -42,21 +42,20 @@
       "data/reddit_kr/episodes/rd002/page_2.jpg",
       "data/reddit_kr/episodes/rd002/page_3.jpg"
     ],
-    "x_hook": "북미 레딧 하드코어 실화) 52렙까지 무사히 키워놓고 물속 상자 까다 익사... 정작 직업이 '영원한 숨결' 있는 흑마법사. 1렙부터 다시 갑니다."
+    "x_hook": "야딜 드루: '저 맨날 이렇게 탱하는데 아무도 뭐라 안 하던데요?' 빈 물약병에 파묻힌 힐러: '그건 힐러만 알거든요.'"
   },
   {
     "episode_id": "rd003",
     "episode_number": 3,
-    "story_key": "reddit_uc_elevator",
-    "subreddit": "r/wowhardcore",
-    "title": "언더시티 엘리베이터 시체 스샷 찍으려다 같이 간 썰",
-    "subtitle": "엘리베이터 사망자를 비웃으며 스샷 찍으려다 문에 껴 추락한 하드코어 레딧 실화.",
-    "created_at": "2026-12-07T08:40:00Z",
+    "story_key": "forever_pvp_ganker_karma",
+    "subreddit": "",
+    "title": "10렙 낮은 유저 선빵 쳤다가 역관광 당한 썰",
+    "subtitle": "물 마시던 10렙 낮은 스카이본 법사를 덥친 고렙 도적이 1:1 정면승부에서 참교육당했다.",
+    "created_at": "2026-12-08T01:00:00Z",
     "cut_count": 6,
     "cast_used": [
-      "트롤 주술사",
-      "언데드 성기사",
-      "오크 전사"
+      "노움 도적",
+      "스카이본 마법사"
     ],
     "full_image_rel": "data/reddit_kr/episodes/rd003/episode_full.jpg",
     "thumb_image_rel": "data/reddit_kr/episodes/rd003/thumb.jpg",
@@ -65,13 +64,13 @@
       "data/reddit_kr/episodes/rd003/page_2.jpg",
       "data/reddit_kr/episodes/rd003/page_3.jpg"
     ],
-    "x_hook": "북미 레딧 하드코어 실화) 언더시티 엘리베이터 사망자 비웃으며 스샷 찍다 같이 추락 -> '아팠어?' '...영혼만 좀 아파.'"
+    "x_hook": "10렙 높은 도적이 풀피 법사한테 선빵 쳤다가 양변 맞고 역관광: '다음엔 몹 3마리 몰고 딸피일 때만 칠 거야!'"
   },
   {
     "episode_id": "rd004",
     "episode_number": 4,
-    "story_key": "de_roll_need_everything",
-    "subreddit": "Blizzard EU-DE Forums",
+    "story_key": "forever_hunter_weapon",
+    "subreddit": "",
     "title": "모든 무기는 냥꾼 무기다 (+22 치증 지팡이 입찰 썰)",
     "subtitle": "진짜 냥꾼 업글만 입찰한다던 사냥꾼이 치증 +22 힐러 지팡이에 99 주사위를 굴렸다.",
     "created_at": "2026-12-07T11:00:00Z",

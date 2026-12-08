@@ -1,24 +1,24 @@
 {
   "episode_number": 3,
-  "source_post_no": "en015",
-  "source_title": "Le Boss Ascenseur de Fossoyeuse",
-  "source_url": "",
-  "subtitle": "Une Chamane trolle se moque des victimes de l'ascenseur juste avant de prendre une capture d'écran.",
+  "source_post_no": "fr135966",
+  "source_title": "10 niveaux de plus… et tu perds quand même ?",
+  "source_url": "https://eu.forums.blizzard.com/fr/wow/t/pourquoi-attaquer-un-joueur-7-%C3%A0-10-niveaux-en-dessous%E2%80%A6-pour-finir-par-perdre/135966",
+  "subtitle": "Une voleuse saute sur une Mage céleste 10 niveaux en dessous — et se fait humilier en 1v1 réglo.",
   "cuts": [
     {
       "cut_index": 1,
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "트롤 주술사",
-        "언데드 성기사"
+        "gnome_rogue",
+        "skyborne_mage"
       ],
-      "speaker": "트롤 주술사",
-      "dialogue": "Haha, ENCORE un mort dans l'ascenseur\nde Fossoyeuse ? Faut le vouloir !",
+      "speaker": "gnome_rogue",
+      "dialogue": "Dix niveaux en dessous ET en train\nde boire ? Héhé, honneur gratuit !",
       "wordless": false,
-      "visual_prompt": "High-angle full-body comedy setup on compact stone floor patches inside generous pure #FFFFFF margins. On the left, loud cocky Troll Shaman (sky-blue plush troll hood with dark eye-holes and red mohawk crest, mint bob hair, long-sleeved sky-blue hoodie, mini totem at waist, zero tail) leans forward laughing hysterically pointing down toward a tiny comic dungeon ledge edge with one hand on her knee. On the right, deadpan exhausted Undead Paladin (round white skull cap with black eye sockets, silver bob, golden tired eyes, white-gold paladin cape with neck bow, mace and shield stowed neatly) watches her with flat unimpressed half-lidded eyes.",
+      "visual_prompt": "Playful outdoor world PvP ambush setup on tiny grass ovals inside generous pure #FFFFFF margins. On the left, sneaky cocky Gnome Rogue (green goggles, bare blonde-pink-blue twin pigtails, dark charcoal cloak, compact green daggers at waist) peeks slyly from behind a small round green bush rubbing her gloved hands with a mischievous winking grin. On the right, serene Skyborne Mage (sky-blue high side-ponytail, blue cloud-badge wizard hat, cloud cape, mini sheep charm at waist, blue crystal staff resting beside her) sits peacefully sipping from a corked blue glass water flask.",
       "tail_target": "left",
-      "bubble_side": "left",
+      "bubble_side": null,
       "item_tooltip": null
     },
     {
@@ -26,30 +26,30 @@
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "언데드 성기사",
-        "트롤 주술사"
+        "gnome_rogue",
+        "skyborne_mage"
       ],
-      "speaker": "언데드 성기사",
-      "dialogue": "Porte pas la poisse. Prends juste\nles égouts comme tout le monde.",
+      "speaker": "gnome_rogue",
+      "dialogue": "SURPRISE ! Bon retour au\ncimetière, petite low-level—",
       "wordless": false,
-      "visual_prompt": "Side-profile full-body warning shot placed left-to-center on tiny stone floor ovals inside generous pure #FFFFFF margins leaving the entire top-right corner completely open pure #FFFFFF for the tooltip card. On the left, deadpan Undead Paladin holds up one warning finger gesturing calmly away from a small ominous wrought-iron stone elevator gate prop beside their feet, solemn tired golden eyes. On the right, carefree Troll Shaman waves her hand dismissively with an overconfident grin and sparkles, completely ignoring the warning.",
+      "visual_prompt": "Dynamic comedic ambush leap placed left-to-center on tiny grass ovals inside generous pure #FFFFFF margins, leaving the entire top-right corner completely open pure #FFFFFF for the tooltip card. On the left-center, showy Gnome Rogue leaps dramatically through the air with flashy action sparkles brandishing her compact green dagger. In the center, utterly unbothered Skyborne Mage calmly sets down her blue water flask and looks up with cool half-lidded bright cyan star-pupil eyes.",
       "tail_target": "left",
-      "bubble_side": "left",
+      "bubble_side": null,
       "item_tooltip": {
         "image_path": null,
-        "item_name": "Boss Ascenseur de Fossoyeuse",
+        "item_name": "Embuscade PvP sauvage",
         "wowhead_item_id": null,
-        "quality": "epic",
-        "slot_left": "Boss de raid mondial",
-        "slot_right": "Invaincu",
+        "quality": "uncommon",
+        "slot_left": "Écart de niveau",
+        "slot_right": "+10 niveaux",
         "lines": [
-          "Victimes : 428 901+ héros Hardcore",
-          "Règle : Jamais quand la porte bouge"
+          "Ouverture : Coup bas furtif",
+          "Confiance : 100 %"
         ],
         "equip_effects": [
-          "Aura : Punit sur-le-champ quiconque rit d'un squelette voisin."
+          "Utiliser : Se retourne instantanément en 1v1 réglo."
         ],
-        "icon_name": "inv_misc_bone_humanskull_01",
+        "icon_name": "ability_cheapshot",
         "preferred_corner": "top_right",
         "target_width": 288
       }
@@ -59,14 +59,15 @@
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "트롤 주술사"
+        "skyborne_mage",
+        "gnome_rogue"
       ],
-      "speaker": "트롤 주술사",
-      "dialogue": "Relax ! Je fais juste un screen\nde son cadavre pour la guilde—",
+      "speaker": "skyborne_mage",
+      "dialogue": "Full vie, zéro mob, et tu claques\ntous tes CD dans le vide ?",
       "wordless": false,
-      "visual_prompt": "Dynamic three-quarter full-body perilous ledge shot on a compact broken stone cliff-ledge prop inside pure #FFFFFF margins. Solo Troll Shaman leans precariously tiptoeing right on the very lip of the stone elevator shaft ledge, happily framing a cute hand-gesture 'camera rectangle' with both fingers smiling smugly down below—completely oblivious as a dark wrought-iron elevator bar nudges her heel from behind with a tiny comic slip puff.",
+      "visual_prompt": "Hilarious magical counter-play shot on compact grass ovals inside pure #FFFFFF margins. On the left, poised Skyborne Mage calmly points her glowing blue crystal-orb staff creating a crisp swirl of pastel-blue frost sparkles with a cool deadpan smirk. On the right, the ferocious high-level Gnome Rogue has been polymorphed into a super round fluffy blushing white 2.5-head SD chibi sheep wearing her signature green goggles on its wooly forehead, flailing tiny hooves in pure panic.",
       "tail_target": "left",
-      "bubble_side": "left",
+      "bubble_side": null,
       "item_tooltip": null
     },
     {
@@ -74,13 +75,13 @@
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "트롤 주술사"
+        "gnome_rogue"
       ],
       "speaker": null,
       "dialogue": null,
       "wordless": true,
-      "visual_prompt": "SINGLE SOLO CHARACTER Dutch-tilt extreme big bust-up close-up filling 80 percent of frame height centered on pure #FFFFFF margins. Troll Shaman plummeting straight downward in utter comical terror—sky-blue troll hood and red mohawk blown wildly upward by falling wind, huge wide spiral anime shock eyes, mouth frozen open in a silent shriek, both stubby arms flailing desperately upward, with compact vertical pale-blue wind speedlines tightly around only her head well inside pure #FFFFFF margins.",
-      "tail_target": "center",
+      "visual_prompt": "SINGLE SOLO CHARACTER extreme big bust-up close-up filling 80 percent of frame height centered on pure #FFFFFF margins. Humiliated Gnome Rogue (green goggles tilted crookedly, bare blonde-pink-blue twin pigtails frizzed wildly upward, black face scarf, dark cloak collar) stares straight ahead with huge dizzy spiral shock eyes, a quivering stunned frown, tiny spinning comic stars, and a cute translucent pale-blue chibi ghost soul drifting out from between her pigtails.",
+      "tail_target": "left",
       "bubble_side": null,
       "item_tooltip": null
     },
@@ -89,15 +90,15 @@
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "언데드 성기사",
-        "트롤 주술사"
+        "skyborne_mage",
+        "gnome_rogue"
       ],
-      "speaker": "언데드 성기사",
-      "dialogue": "Ça a fait mal ?",
+      "speaker": "skyborne_mage",
+      "dialogue": "Dix niveaux de plus, meilleur stuff,\nl'engage… et tu perds quand même ?",
       "wordless": false,
-      "visual_prompt": "High-angle comedic contrast full-body shot on compact stone floor patches inside pure #FFFFFF margins. On the left, utterly deadpan Undead Paladin stands calmly leaning slightly over a small stone ledge peering down with emotionless tired golden eyes and hands tucked neatly behind her white-gold cape. On the right on a lower stone oval, Troll Shaman lies dramatically face-down splatted flat as a pancake with a tiny glowing pastel-blue chibi ghost soul floating lazily above her red mohawk and dizzy comic stars.",
+      "visual_prompt": "Deadpan post-duel reality check on tiny grass ovals inside generous pure #FFFFFF margins. On the left, Skyborne Mage stands serenely brushing imaginary dust off her blue cloud cape peering down with amused bright cyan star-pupil eyes and a polite smile. On the right, utterly defeated Gnome Rogue sits slumped cross-legged on the grass hiding her crimson-blushing face behind her dark cloak with tiny embarrassment steam puffs.",
       "tail_target": "left",
-      "bubble_side": "left",
+      "bubble_side": null,
       "item_tooltip": null
     },
     {
@@ -105,15 +106,15 @@
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "트롤 주술사",
-        "오크 전사"
+        "gnome_rogue",
+        "skyborne_mage"
       ],
-      "speaker": "트롤 주술사",
-      "dialogue": "...Juste à mon âme.\nDis à la guilde que je reroll niveau 1.",
+      "speaker": "gnome_rogue",
+      "dialogue": "La prochaine fois j'attends que\nt'aies 10 % PV sur trois mobs !",
       "wordless": false,
-      "visual_prompt": "Wide comedic finale full-body shot on tiny stone floor patches inside generous pure #FFFFFF margins. On the left, defeated pale-blue translucent ghost-tint Troll Shaman sits slumped cross-legged on the stone floor holding up one weak shaky thumbs-up with hollow spiral eyes and tiny tears. On the right, smart Orc Warrior briskly jogs past in the opposite direction pinching her nose with one hand (taking the smelly safe sewer path instead of the elevator) shooting a knowing amused side-glance back.",
+      "visual_prompt": "Wide comedic finale shot on tiny grass ovals inside generous pure #FFFFFF margins. On the left, mortified Gnome Rogue sprints frantically away toward the left edge waving a tiny white surrender flag with comic dust puffs behind her boots shouting back over her shoulder with teary angry eyes. On the right, completely unbothered Skyborne Mage sits calmly back down on the grass oval peacefully sipping her corked blue glass water flask again.",
       "tail_target": "left",
-      "bubble_side": "left",
+      "bubble_side": null,
       "item_tooltip": null
     }
   ]

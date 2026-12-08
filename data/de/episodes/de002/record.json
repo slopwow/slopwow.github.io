@@ -1,15 +1,15 @@
 {
   "episode_id": "de002",
   "episode_number": 2,
-  "story_key": "reddit_warlock_drown",
-  "subreddit": "r/wowhardcore",
-  "title": "Mit Level 52 ertrunken (als Hexenmeisterin)",
-  "subtitle": "Eine Hardcore-Hexenmeisterin überlebt 52 Level und vergisst genau einen Zauber im Zauberbuch.",
-  "created_at": "2026-12-07T08:20:00Z",
+  "story_key": "forever_fake_bear_tank",
+  "subreddit": "",
+  "title": "Fake-Bärtank (Nur der Heiler merkt's!)",
+  "subtitle": "Eine Katzen-Druidin meldet als Tank an und schwört, es klappt immer – auf Kosten aller Manatränke.",
+  "created_at": "2026-12-08T00:00:00Z",
   "cut_count": 6,
   "cast_used": [
-    "Menschen-Hexenmeisterin",
-    "Zwergen-Jägerin"
+    "Tauren-Druidin",
+    "Nachtelf-Priesterin"
   ],
   "full_image_rel": "data/de/episodes/de002/episode_full.jpg",
   "thumb_image_rel": "data/de/episodes/de002/thumb.jpg",
@@ -18,5 +18,5 @@
     "data/de/episodes/de002/page_2.jpg",
     "data/de/episodes/de002/page_3.jpg"
   ],
-  "x_hook": "52 Level WoW Hardcore überlebt. Dungeons und Elites besiegt. Am Ende ertrunken — als Hexenmeisterin mit 'Unendlicher Atem' im Zauberbuch. We go agane."
+  "x_hook": "Katzen-Druidin meldet als Tank: 'Es hat sich noch nie jemand beschwert!' Heilerin umgeben von leeren Manatränken: 'Weil NUR der Heiler deine 0 Tank-Talente merkt!'"
 }

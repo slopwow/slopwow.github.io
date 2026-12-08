@@ -1,16 +1,15 @@
 {
   "episode_id": "zh003",
   "episode_number": 3,
-  "story_key": "reddit_uc_elevator",
-  "subreddit": "r/wowhardcore",
-  "title": "幽暗城電梯魔王",
-  "subtitle": "大笑別人在幽暗城電梯摔死的食人妖薩滿，下一秒就為了截圖站上門邊。",
-  "created_at": "2026-12-07T08:40:00Z",
+  "story_key": "forever_pvp_ganker_karma",
+  "subreddit": "",
+  "title": "高十級偷襲反被單殺的野外 PvP 奇觀",
+  "subtitle": "自負盜賊高出十級偷襲正在喝水的天裔法師，結果正面單挑被變羊打到懷疑人生。",
+  "created_at": "2026-12-08T01:00:00Z",
   "cut_count": 6,
   "cast_used": [
-    "食人妖薩滿",
-    "不死族聖騎士",
-    "獸人戰士"
+    "地精盜賊",
+    "天裔法師"
   ],
   "full_image_rel": "data/zh/episodes/zh003/episode_full.jpg",
   "thumb_image_rel": "data/zh/episodes/zh003/thumb.jpg",
@@ -19,5 +18,5 @@
     "data/zh/episodes/zh003/page_2.jpg",
     "data/zh/episodes/zh003/page_3.jpg"
   ],
-  "x_hook": "才剛嘲笑別人在幽暗城電梯摔死，走去門邊想幫公會拍屍體截圖，結果被關門擠下去。「痛嗎？」「…只有靈魂在痛。」"
+  "x_hook": "高 10 級盜賊偷襲滿血法師，結果被變羊反殺，邊逃邊喊：「下次我等你殘血拉三隻怪再偷襲！」"
 }

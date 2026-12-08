@@ -275,8 +275,8 @@
   {
     "episode_id": "en013",
     "episode_number": 13,
-    "story_key": "reddit_wall_skip",
-    "subreddit": "r/classicwow",
+    "story_key": "forever_wall_skip",
+    "subreddit": "",
     "title": "Turn Around, I Can't Jump If You Watch",
     "subtitle": "A proud Orc tank halts the whole dungeon group before a tiny wall skip for a deeply relatable reason.",
     "created_at": "2026-12-07T08:00:00Z",
@@ -298,15 +298,15 @@
   {
     "episode_id": "en014",
     "episode_number": 14,
-    "story_key": "reddit_warlock_drown",
-    "subreddit": "r/wowhardcore",
-    "title": "Drowned at Level 52 (As a Warlock)",
-    "subtitle": "A Hardcore Warlock conquers fifty-two levels of Azeroth only to forget one spell in her spellbook.",
-    "created_at": "2026-12-07T08:20:00Z",
+    "story_key": "forever_fake_bear_tank",
+    "subreddit": "",
+    "title": "Fake Bear Tank (Only the Healer Notices)",
+    "subtitle": "A cat-spec Druid queues as tank swearing it 'always works'—while the healer burns every potion alive.",
+    "created_at": "2026-12-08T00:00:00Z",
     "cut_count": 6,
     "cast_used": [
-      "Human Warlock",
-      "Dwarf Hunter"
+      "Tauren Druid",
+      "Night Elf Priest"
     ],
     "full_image_rel": "data/en/episodes/en014/episode_full.jpg",
     "thumb_image_rel": "data/en/episodes/en014/thumb.jpg",
@@ -315,21 +315,20 @@
       "data/en/episodes/en014/page_2.png",
       "data/en/episodes/en014/page_3.png"
     ],
-    "x_hook": "Survived 52 levels of WoW Hardcore. Beat dungeons, elites, and world bosses. Died by drowning—while playing a Warlock with Unending Breath sitting in her spellbook. We go agane."
+    "x_hook": "Cat-spec Druid queueing as tank: 'Nobody has ever complained about my tanking!' Healer surrounded by 8 empty mana pots: 'Because ONLY the healer notices you have 0 tank talents.'"
   },
   {
     "episode_id": "en015",
     "episode_number": 15,
-    "story_key": "reddit_uc_elevator",
-    "subreddit": "r/wowhardcore",
-    "title": "The Undercity Elevator Boss",
-    "subtitle": "A cocky Troll Shaman mocks Hardcore elevator victims—right before stepping onto the ledge for a screenshot.",
-    "created_at": "2026-12-07T08:40:00Z",
+    "story_key": "forever_pvp_ganker_karma",
+    "subreddit": "",
+    "title": "10 Levels Higher... and Still Lost",
+    "subtitle": "A cocky Rogue ambushes a Skyborne Mage 10 levels below her—only to get humiliated in a fair 1v1.",
+    "created_at": "2026-12-08T01:00:00Z",
     "cut_count": 6,
     "cast_used": [
-      "Troll Shaman",
-      "Undead Paladin",
-      "Orc Warrior"
+      "Gnome Rogue",
+      "Skyborne Mage"
     ],
     "full_image_rel": "data/en/episodes/en015/episode_full.jpg",
     "thumb_image_rel": "data/en/episodes/en015/thumb.jpg",
@@ -338,13 +337,13 @@
       "data/en/episodes/en015/page_2.png",
       "data/en/episodes/en015/page_3.png"
     ],
-    "x_hook": "Mocked people dying to the Undercity Elevator Boss. Stepped onto the ledge to screenshot a corpse for guild chat. Clipped the closing door and plummeted. 'Did it hurt?' '...Just my soul.'"
+    "x_hook": "World PvP ganker 10 levels higher: jumps a full-HP Mage, gets sheeped, loses the 1v1, sprints away yelling 'Next time I'll wait till you're at 10% HP fighting 3 mobs!'"
   },
   {
     "episode_id": "en016",
     "episode_number": 16,
-    "story_key": "de_roll_need_everything",
-    "subreddit": "Blizzard EU-DE Forums",
+    "story_key": "forever_hunter_weapon",
+    "subreddit": "",
     "title": "Every Weapon Is a Hunter Weapon",
     "subtitle": "A polite Hunter swears she only rolls Need on real upgrades—until a +22 Healing staff drops.",
     "created_at": "2026-12-07T11:00:00Z",

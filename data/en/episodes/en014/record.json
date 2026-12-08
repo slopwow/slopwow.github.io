@@ -1,15 +1,15 @@
 {
   "episode_id": "en014",
   "episode_number": 14,
-  "story_key": "reddit_warlock_drown",
-  "subreddit": "r/wowhardcore",
-  "title": "Drowned at Level 52 (As a Warlock)",
-  "subtitle": "A Hardcore Warlock conquers fifty-two levels of Azeroth only to forget one spell in her spellbook.",
-  "created_at": "2026-12-07T08:20:00Z",
+  "story_key": "forever_fake_bear_tank",
+  "subreddit": "",
+  "title": "Fake Bear Tank (Only the Healer Notices)",
+  "subtitle": "A cat-spec Druid queues as tank swearing it 'always works'—while the healer burns every potion alive.",
+  "created_at": "2026-12-08T00:00:00Z",
   "cut_count": 6,
   "cast_used": [
-    "Human Warlock",
-    "Dwarf Hunter"
+    "Tauren Druid",
+    "Night Elf Priest"
   ],
   "full_image_rel": "data/en/episodes/en014/episode_full.jpg",
   "thumb_image_rel": "data/en/episodes/en014/thumb.jpg",
@@ -18,5 +18,5 @@
     "data/en/episodes/en014/page_2.png",
     "data/en/episodes/en014/page_3.png"
   ],
-  "x_hook": "Survived 52 levels of WoW Hardcore. Beat dungeons, elites, and world bosses. Died by drowning—while playing a Warlock with Unending Breath sitting in her spellbook. We go agane."
+  "x_hook": "Cat-spec Druid queueing as tank: 'Nobody has ever complained about my tanking!' Healer surrounded by 8 empty mana pots: 'Because ONLY the healer notices you have 0 tank talents.'"
 }

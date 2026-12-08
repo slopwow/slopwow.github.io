@@ -1,16 +1,15 @@
 {
   "episode_id": "fr003",
   "episode_number": 3,
-  "story_key": "reddit_uc_elevator",
-  "subreddit": "r/wowhardcore",
-  "title": "Le Boss Ascenseur de Fossoyeuse",
-  "subtitle": "Une Chamane trolle se moque des victimes de l'ascenseur juste avant de prendre une capture d'écran.",
-  "created_at": "2026-12-07T08:40:00Z",
+  "story_key": "forever_pvp_ganker_karma",
+  "subreddit": "",
+  "title": "10 niveaux de plus… et tu perds quand même ?",
+  "subtitle": "Une voleuse saute sur une Mage céleste 10 niveaux en dessous — et se fait humilier en 1v1 réglo.",
+  "created_at": "2026-12-08T01:00:00Z",
   "cut_count": 6,
   "cast_used": [
-    "Chamane trolle",
-    "Paladine mort-vivante",
-    "Guerrière orque"
+    "Voleuse gnome",
+    "Mage céleste"
   ],
   "full_image_rel": "data/fr/episodes/fr003/episode_full.jpg",
   "thumb_image_rel": "data/fr/episodes/fr003/thumb.jpg",
@@ -19,5 +18,5 @@
     "data/fr/episodes/fr003/page_2.jpg",
     "data/fr/episodes/fr003/page_3.jpg"
   ],
-  "x_hook": "S'est moquée des morts de l'ascenseur de Fossoyeuse. S'est avancée pour un screenshot. A pris la porte. 'Ça a fait mal ?' '...Juste à mon âme.'"
+  "x_hook": "Ganker PvP avec 10 niveaux d'avance : engage de face une Mage full vie, finit en mouton et fuit en criant 'La prochaine fois j'attends que t'aies 10% PV !'"
 }

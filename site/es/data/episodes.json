@@ -2,8 +2,8 @@
   {
     "episode_id": "es001",
     "episode_number": 1,
-    "story_key": "reddit_wall_skip",
-    "subreddit": "r/classicwow",
+    "story_key": "forever_wall_skip",
+    "subreddit": "",
     "title": "¡Daos la vuelta, no puedo saltar si miráis!",
     "subtitle": "Una orgullosa tanque orca frena a todo el grupo antes de un pequeño salto de mazmorra.",
     "created_at": "2026-12-07T08:00:00Z",
@@ -44,86 +44,80 @@
   {
     "episode_id": "es002",
     "episode_number": 2,
-    "story_key": "reddit_warlock_drown",
-    "subreddit": "r/wowhardcore",
-    "title": "Ahogada a nivel 52 (siendo Bruja)",
-    "subtitle": "Una Bruja Hardcore sobrevive 52 niveles y olvida exactamente un hechizo de su libro.",
-    "created_at": "2026-12-07T08:20:00Z",
-    "date_short": "2026-12-07",
+    "story_key": "forever_fake_bear_tank",
+    "subreddit": "",
+    "title": "¡Druida tanque falso (solo el healer lo nota)!",
+    "subtitle": "Una druida en rama gato se apunta de tanque jurando que «siempre funciona» mientras el healer suda sangre.",
+    "created_at": "2026-12-08T00:00:00Z",
+    "date_short": "2026-12-08",
     "cut_count": 6,
     "cast_used": [
-      "Bruja humana",
-      "Cazadora enana"
+      "Druida tauren",
+      "Sacerdotisa elfa de la noche"
     ],
     "cast_chips": [
       {
-        "id": "human_warlock",
-        "name": "Bruja humana",
-        "color": "#6A1B9A"
+        "id": "tauren_druid",
+        "name": "Druida tauren",
+        "color": "#8D6E63"
       },
       {
-        "id": "dwarf_hunter",
-        "name": "Cazadora enana",
-        "color": "#2E7D32"
+        "id": "nightelf_priest",
+        "name": "Sacerdotisa elfa de la noche",
+        "color": "#7E57C2"
       }
     ],
-    "full_image": "assets/episodes/es002/episode_full.jpg?v=9f308e67",
-    "thumb_image": "assets/episodes/es002/thumb.jpg?v=eef5de56",
+    "full_image": "assets/episodes/es002/episode_full.jpg?v=d0f24896",
+    "thumb_image": "assets/episodes/es002/thumb.jpg?v=a24d2d2c",
     "page_images": [
-      "assets/episodes/es002/page_1.jpg?v=0f79c281",
-      "assets/episodes/es002/page_2.jpg?v=699d4d15",
-      "assets/episodes/es002/page_3.jpg?v=7a06dde9"
+      "assets/episodes/es002/page_1.jpg?v=4b18abdf",
+      "assets/episodes/es002/page_2.jpg?v=5b10f269",
+      "assets/episodes/es002/page_3.jpg?v=b6f6c135"
     ],
-    "x_hook": "Sobrevivió 52 niveles en WoW Hardcore. Venció mazmorras y élites. Murió ahogada... jugando Bruja con Aliento inagotable en el libro. We go agane.",
+    "x_hook": "Druida gato apuntándose de tanque: '¡Nunca nadie se ha quejado!' Healer rodeada de frascos vacíos: '¡Porque SOLO el healer nota tus 0 talentos de tanque!'",
     "canonical_url": "https://slopwow.github.io/es/episodes/es002.html"
   },
   {
     "episode_id": "es003",
     "episode_number": 3,
-    "story_key": "reddit_uc_elevator",
-    "subreddit": "r/wowhardcore",
-    "title": "El Jefe Ascensor de Entrañas",
-    "subtitle": "Una Chamana trol se burla de las víctimas del ascensor justo antes de sacar una captura.",
-    "created_at": "2026-12-07T08:40:00Z",
-    "date_short": "2026-12-07",
+    "story_key": "forever_pvp_ganker_karma",
+    "subreddit": "",
+    "title": "10 niveles por encima… ¡y aún así pierde!",
+    "subtitle": "Una Pícara engreída embosca a una Maga celeste 10 niveles menor y acaba humillada en un 1v1 justo.",
+    "created_at": "2026-12-08T01:00:00Z",
+    "date_short": "2026-12-08",
     "cut_count": 6,
     "cast_used": [
-      "Chamana trol",
-      "Paladina no-muerta",
-      "Guerrera orca"
+      "Pícara gnoma",
+      "Maga celeste"
     ],
     "cast_chips": [
       {
-        "id": "troll_shaman",
-        "name": "Chamana trol",
-        "color": "#00ACC1"
+        "id": "gnome_rogue",
+        "name": "Pícara gnoma",
+        "color": "#FFC107"
       },
       {
-        "id": "undead_paladin",
-        "name": "Paladina no-muerta",
-        "color": "#9E9E9E"
-      },
-      {
-        "id": "orc_warrior",
-        "name": "Guerrera orca",
-        "color": "#4CAF50"
+        "id": "skyborne_mage",
+        "name": "Maga celeste",
+        "color": "#29B6F6"
       }
     ],
-    "full_image": "assets/episodes/es003/episode_full.jpg?v=1e6b01cf",
-    "thumb_image": "assets/episodes/es003/thumb.jpg?v=bef8e070",
+    "full_image": "assets/episodes/es003/episode_full.jpg?v=787c90a5",
+    "thumb_image": "assets/episodes/es003/thumb.jpg?v=3da69e82",
     "page_images": [
-      "assets/episodes/es003/page_1.jpg?v=0e182d59",
-      "assets/episodes/es003/page_2.jpg?v=ddecf35e",
-      "assets/episodes/es003/page_3.jpg?v=23d6191c"
+      "assets/episodes/es003/page_1.jpg?v=0a2e1279",
+      "assets/episodes/es003/page_2.jpg?v=fd36e4df",
+      "assets/episodes/es003/page_3.jpg?v=59a90870"
     ],
-    "x_hook": "Se burló de los caídos en el ascensor de Entrañas. Se asomó para sacar captura. Le cerró la puerta. '¿Dolió?' '...Solo en el alma.'",
+    "x_hook": "Ganker con 10 niveles de ventaja ataca a una Maga con vida llena, acaba en oveja y huye gritando: '¡La próxima espero a que estés al 10% de vida!'",
     "canonical_url": "https://slopwow.github.io/es/episodes/es003.html"
   },
   {
     "episode_id": "es004",
     "episode_number": 4,
-    "story_key": "de_roll_need_everything",
-    "subreddit": "Blizzard EU-DE Forums",
+    "story_key": "forever_hunter_weapon",
+    "subreddit": "",
     "title": "¡Toda arma es arma de Cazador!",
     "subtitle": "Una Cazadora jura tirar Necesidad solo a sus mejoras reales… hasta que cae el bastón +22 Sanación.",
     "created_at": "2026-12-07T11:00:00Z",

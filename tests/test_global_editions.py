@@ -204,3 +204,9 @@ def test_unified_slopwowtoon_brand_lock_across_all_locales() -> None:
         assert 'class="hero-lead"' not in idx_html
         assert "@slopwowtoon_" not in idx_html
         assert "https://x.com/slopwowtoon" in idx_html
+        low_html = idx_html.lower()
+        for bad_term in ("hardcore", "wowhardcore", "하드코어", "專家模式"):
+            assert bad_term not in low_html, f"Unreleased Hardcore term {bad_term!r} leaked into {loc.route_dir}/index.html"
+        if code == "ko_reddit":
+            for kr_bad in ("역수출", "레딧"):
+                assert kr_bad not in idx_html, f"Forbidden KR label {kr_bad!r} leaked into reddit/index.html"

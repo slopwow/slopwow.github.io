@@ -2,10 +2,10 @@
 
 Evaluates public posts across all 6 target cultural spheres (`en`, `de`, `fr`, `es`, `zh`, `ko_reddit`)
 for zero-context comic readiness:
-- Rewards universal WoW comedy archetypes (loot greed, role friction, class shenanigans, Hardcore
-  tragicomedy, dungeon chaos, wholesome newbie moments) plus narrative turns & engagement.
-- Rejects balance/patch rants, billing/ban/login-error tickets, guild recruiting/trade, dev drama,
-  class-design wishlists, and mechanics Q&A posts.
+- Rewards universal WoW Forever comedy archetypes (loot greed, role friction, fake tanks, world PvP
+  karma, class shenanigans, dungeon chaos, wholesome newbie moments) plus narrative turns & engagement.
+- Rejects Hardcore-only stories (Hardcore is not released in WoW Forever), balance/patch rants,
+  billing/ban/login-error tickets, guild recruiting/trade, dev drama, class-design wishlists, and Q&A.
 """
 
 from __future__ import annotations
@@ -101,14 +101,15 @@ UNIVERSAL_ARCHETYPES: tuple[tuple[str, re.Pattern[str], float], ...] = (
         15.0,
     ),
     (
-        "hardcore_tragicomedy",
+        "forever_pvp_and_spec",
         compile_multilingual_terms((
-            "hardcore", "drowned", "drown", "fell to my death", "we go agane", "self found", "mak'gora",
-            "ertrunken", "gestürzt", "tod",
-            "noyé", "noyée", "chute",
-            "ahogado", "ahogada", "caída",
-            "專家模式", "淹死", "摔死", "重練", "陣亡",
-            "하드코어", "익사", "낙사", "캐삭", "1렙",
+            "world pvp", "gank", "ganker", "ganked", "camped", "corpse camp", "fake tank", "cat spec",
+            "offspec", "off-spec", "battleground", "forever", "skyborne", "alterac", "warsong",
+            "pvp", "ehre", "katze", "bär",
+            "spé chat", "fakes drood", "drood tank", "serveur pvp", "niveaux en dessous",
+            "tryhard", "campo de batalla",
+            "野外pvp", "偷襲", "反殺", "假坦", "貓德", "戰場",
+            "필드쟁", "선빵", "역관광", "가짜탱", "야드", "전장", "포에버", "스카이본",
         )),
         14.0,
     ),
@@ -142,6 +143,17 @@ UNIVERSAL_ARCHETYPES: tuple[tuple[str, re.Pattern[str], float], ...] = (
 # (name, pattern, weight, mode) — mode="always" triggers in title OR body (never bypassed by extra themes);
 # mode="title_or_heavy_body" triggers in title, or in body if <=1 themes OR >=2 distinct term hits.
 DISQUALIFIERS: tuple[tuple[str, re.Pattern[str], float, Literal["always", "title_or_heavy_body"]], ...] = (
+    (
+        "hardcore_unreleased_in_forever",
+        compile_multilingual_terms((
+            "hardcore", "wowhardcore", "self found", "self-found", "mak'gora", "makgora",
+            "we go agane", "go agane", "1-life", "permadeath",
+            "專家模式", "專家服", "一命",
+            "하드코어", "하코", "캐삭",
+        )),
+        -45.0,
+        "always",
+    ),
     (
         "billing_support_ban",
         compile_multilingual_terms(

@@ -6,7 +6,7 @@ Supports simultaneous single-draw multi-language publishing ("1 draw -> 6 langua
 - `fr`        (`site/fr/`,     `data/fr/`)        — Français (`@slopwowtoon`)
 - `es`        (`site/es/`,     `data/es/`)        — Español (`@slopwowtoon`)
 - `zh`        (`site/zh/`,     `data/zh/`)        — 繁體中文 (`@slopwowtoon`)
-- `ko_reddit` (`site/reddit/`, `data/reddit_kr/`) — 한국어 글로벌 역수출관 (`@slopwowtoon`)
+- `ko_reddit` (`site/reddit/`, `data/reddit_kr/`) — 한국어 글로벌판 (`@slopwowtoon`)
 
 Follows tasteskill 2.5.1 Sheet & Ink editorial design discipline:
 - Pure `#FFFFFF` manga paper, `#F5F5F3` subtle step, `#141414` crisp ink, `#1A4BE0` link accent
@@ -97,7 +97,7 @@ class GlobalEpisodeRecord(BaseModel):
     )
     subreddit: str = Field(
         default="",
-        description="Optional source community tag such as 'r/classicwow' or 'r/wowhardcore'.",
+        description="Optional internal source tag (not displayed in public reader cards).",
     )
     title: str = Field(..., description="Localized comic strip title.")
     subtitle: str = Field(..., description="Short localized comic strip summary.")
@@ -441,8 +441,7 @@ GLOBAL_LOCALES: dict[str, GlobalLocaleConfig] = {
             "hero_meta_soon": "Deutsche Edition · {handle}",
             "hero_h1": "Sechs-Panel-MMO-Comics auf Deutsch.",
             "hero_lead": (
-                "Kurze Dungeon- und Hardcore-Comedy mit neun Chibi-Abenteurerinnen und zwei Begleitern. "
-                "Direkt im Browser lesen, neue Folgen erscheinen regelmäßig auf X."
+                "Kurze Dungeon- und PvP-Comedy aus WoW Forever mit neun Chibi-Abenteurerinnen."
             ),
             "cta_latest": "Neuesten Strip lesen",
             "cta_cast": "Charaktere ansehen",
@@ -456,11 +455,10 @@ GLOBAL_LOCALES: dict[str, GlobalLocaleConfig] = {
             "tab_all": "Alle",
             "empty_msg": "Keine Strips für diese Suche oder Figur gefunden.",
             "empty_reset": "Filter zurücksetzen",
-            "coming_title": "Neue Reddit-Originale auf Deutsch starten in Kürze.",
+            "coming_title": "Neue WoW-Forever-Originale auf Deutsch starten in Kürze.",
             "coming_body": (
-                "Jede neue globale Reddit-Folge wird zeitgleich auf Englisch, Deutsch, Französisch, "
-                "Spanisch, Chinesisch (繁體) und Koreanisch veröffentlicht. Bis zum ersten Drop kannst du das englische Archiv "
-                "oder alle neun Charakterbögen ansehen."
+                "Jede neue Folge wird zeitgleich auf Englisch, Deutsch, Französisch, "
+                "Spanisch, Chinesisch (繁體) und Koreanisch veröffentlicht."
             ),
             "read_mark": "Gelesen",
             "panels_unit": "Panels",
@@ -546,8 +544,7 @@ GLOBAL_LOCALES: dict[str, GlobalLocaleConfig] = {
             "hero_meta_soon": "Édition française · {handle}",
             "hero_h1": "BD humoristiques MMO en six cases.",
             "hero_lead": (
-                "Comédie de donjon et de Hardcore avec neuf aventurières chibi et deux compagnons. "
-                "Lisez gratuitement dans votre navigateur, avec de nouvelles sorties sur X."
+                "Comédie de donjon et de PvP sur WoW Forever avec neuf aventurières chibi."
             ),
             "cta_latest": "Lire le dernier épisode",
             "cta_cast": "Voir les personnages",
@@ -561,11 +558,10 @@ GLOBAL_LOCALES: dict[str, GlobalLocaleConfig] = {
             "tab_all": "Tous",
             "empty_msg": "Aucune planche ne correspond à cette recherche.",
             "empty_reset": "Réinitialiser les filtres",
-            "coming_title": "Les nouvelles BD Reddit en français arrivent bientôt.",
+            "coming_title": "Les nouvelles BD WoW Forever en français arrivent bientôt.",
             "coming_body": (
-                "Chaque nouvel épisode original inspiré de Reddit est publié simultanément en anglais, "
-                "allemand, français, espagnol, chinois traditionnel et coréen. En attendant la première sortie, découvrez "
-                "les fiches personnages ou l'édition anglaise."
+                "Chaque nouvel épisode original est publié simultanément en anglais, "
+                "allemand, français, espagnol, chinois traditionnel et coréen."
             ),
             "read_mark": "Lu",
             "panels_unit": "cases",
@@ -651,8 +647,7 @@ GLOBAL_LOCALES: dict[str, GlobalLocaleConfig] = {
             "hero_meta_soon": "Edición en español · {handle}",
             "hero_h1": "Tiras cómicas MMO de seis viñetas.",
             "hero_lead": (
-                "Comedia de mazmorras y Hardcore con nueve aventureras chibi y dos compañeros. "
-                "Léelas gratis en el navegador y sigue los nuevos estrenos en X."
+                "Comedia de mazmorras y PvP en WoW Forever con nueve aventureras chibi."
             ),
             "cta_latest": "Leer última tira",
             "cta_cast": "Ver personajes",
@@ -666,11 +661,10 @@ GLOBAL_LOCALES: dict[str, GlobalLocaleConfig] = {
             "tab_all": "Todos",
             "empty_msg": "No hay tiras que coincidan con esa búsqueda.",
             "empty_reset": "Restablecer filtros",
-            "coming_title": "Las nuevas tiras originales de Reddit en español llegan muy pronto.",
+            "coming_title": "Las nuevas tiras de WoW Forever en español llegan muy pronto.",
             "coming_body": (
-                "Cada nuevo episodio basado en historias de Reddit se publica a la vez en inglés, "
-                "alemán, francés, español, chino tradicional y coreano. Mientras llega el primer estreno, explora "
-                "las fichas de personajes o la edición en inglés."
+                "Cada nuevo episodio original se publica a la vez en inglés, "
+                "alemán, francés, español, chino tradicional y coreano."
             ),
             "read_mark": "Leído",
             "panels_unit": "viñetas",
@@ -739,7 +733,7 @@ GLOBAL_LOCALES: dict[str, GlobalLocaleConfig] = {
         ),
         x_handle="@slopwowtoon",
         x_profile_url="https://x.com/slopwowtoon",
-        x_hashtags="#魔獸世界 #經典版 #專家模式 #原創漫畫",
+        x_hashtags="#魔獸世界 #WoWForever #經典版 #原創漫畫",
         x_location="艾澤拉斯 (台服 / 亞服)",
         x_bio="原創六格魔獸喜劇漫畫繁體中文版。九位 Q 版冒險者與兩隻寵物，免費閱讀：slopwow.github.io/zh",
         header_kicker="TRADITIONAL CHINESE EDITION",
@@ -756,8 +750,7 @@ GLOBAL_LOCALES: dict[str, GlobalLocaleConfig] = {
             "hero_meta_soon": "繁體中文版 · {handle}",
             "hero_h1": "艾澤拉斯六格原創魔獸喜劇漫畫。",
             "hero_lead": (
-                "集結九位二頭身 Q 版冒險者與兩隻萌寵的副本・專家模式爆笑日常。"
-                "瀏覽器免費看，與全球六語同步更新於 X。"
+                "集結九位二頭身 Q 版冒險者與兩隻萌寵的副本・野外 PvP 爆笑日常。"
             ),
             "cta_latest": "閱讀最新一話",
             "cta_cast": "查看角色圖鑑",
@@ -771,10 +764,9 @@ GLOBAL_LOCALES: dict[str, GlobalLocaleConfig] = {
             "tab_all": "全部",
             "empty_msg": "找不到符合搜尋或角色條件的集數。",
             "empty_reset": "重設篩選",
-            "coming_title": "全新 Reddit 原創六語同步連載即將上線。",
+            "coming_title": "全新六語同步連載即將上線。",
             "coming_body": (
-                "每一話全新 Reddit 經典真實故事都會同步推出英文、德文、法文、西文、繁體中文與韓文版。"
-                "首話發布前，歡迎先瀏覽角色設定或英文原版。"
+                "每一話全新故事都會同步推出英文、德文、法文、西文、繁體中文與韓文版。"
             ),
             "read_mark": "已讀",
             "panels_unit": "格",
@@ -827,15 +819,15 @@ GLOBAL_LOCALES: dict[str, GlobalLocaleConfig] = {
         og_locale="ko_KR",
         hreflang="ko",
         native_label="한국어",
-        region_hint="레딧 역수출",
+        region_hint="한국어",
         route_dir="reddit",
         data_dir_name="reddit_kr",
         ep_prefix="rd",
         site_name="SlopWowToon",
-        site_tagline="글로벌 와우 실화 6컷 역수출관",
+        site_tagline="와우 포에버 6컷 웹툰",
         site_description=(
-            "북미·유럽 레딧(r/classicwow, r/wowhardcore) 실화를 2~2.5등신 SD 고정 9인 캐스트로 "
-            "제작해 6개국어로 동시 발행하는 역수출 웹툰 아카이브입니다."
+            "와우 포에버(WoW Forever) 글로벌 실화를 2~2.5등신 SD 고정 9인 캐스트로 "
+            "6개국어 동시 연재하는 6컷 웹툰 아카이브입니다."
         ),
         legal_notice=(
             "SlopWowToon은 클래식 아제로스 모험담에서 영감을 얻은 비공식 팬 패러디 웹툰입니다. "
@@ -843,12 +835,12 @@ GLOBAL_LOCALES: dict[str, GlobalLocaleConfig] = {
         ),
         x_handle="@slopwowtoon",
         x_profile_url="https://x.com/slopwowtoon",
-        x_hashtags="#월드오브워크래프트 #와우클래식 #와우하드코어 #웹툰",
-        x_location="아제로스 (KR 역수출)",
-        x_bio="북미·유럽 레딧 와우 실화를 6컷 순백 SD 웹툰으로 역수출. 6개국어 동시 연재 아카이브: slopwow.github.io/reddit",
-        header_kicker="REDDIT REVERSE-EXPORT KR",
-        header_line1="북미·유럽 레딧 와우 실화 역수출관.",
-        header_line2="9인 SD 캐스트, 6컷 순백 웹툰.",
+        x_hashtags="#월드오브워크래프트 #와우포에버 #와우클래식 #웹툰",
+        x_location="아제로스",
+        x_bio="와우 포에버 글로벌 실화 6컷 SD 웹툰. 6개국어 동시 연재 아카이브: slopwow.github.io/reddit",
+        header_kicker="KOREAN EDITION",
+        header_line1="와우 포에버 6컷 SD 웹툰.",
+        header_line2="9인 SD 캐스트, 순백 분량.",
         ui={
             "skip": "본문 바로가기",
             "nav_strips": "에피소드",
@@ -856,18 +848,15 @@ GLOBAL_LOCALES: dict[str, GlobalLocaleConfig] = {
             "nav_random": "랜덤 화",
             "nav_follow": "X 팔로우",
             "lang_aria": "언어 선택",
-            "hero_meta_count": "역수출 {n}화 공개 · {handle}",
-            "hero_meta_soon": "북미·유럽 레딧 역수출관 · {handle}",
-            "hero_h1": "북미·유럽 레딧 와우 실화 6컷 역수출.",
-            "hero_lead": (
-                "r/classicwow와 r/wowhardcore의 레전드 실화를 9인 SD 캐스트로 제작해 "
-                "영어·독일어·프랑스어·스페인어·번체중문·한국어 6개국어로 동시 연재합니다."
-            ),
-            "cta_latest": "최신 역수출 화 보기",
+            "hero_meta_count": "{n}화 공개 · {handle}",
+            "hero_meta_soon": "한국어판 · {handle}",
+            "hero_h1": "SlopWowToon",
+            "hero_lead": "와우 포에버 6컷 SD 웹툰.",
+            "cta_latest": "최신 화 보기",
             "cta_cast": "캐스트 도감 보기",
             "cta_en_fallback": "영문판 아카이브 보기",
             "cta_follow": "{handle} 팔로우",
-            "archive_h2": "전체 레딧 역수출 에피소드",
+            "archive_h2": "전체 에피소드",
             "archive_count": "총 {t}화 중 {v}화 표시",
             "search_ph": "제목 또는 직업 검색",
             "sort_newest": "최신순",
@@ -875,10 +864,10 @@ GLOBAL_LOCALES: dict[str, GlobalLocaleConfig] = {
             "tab_all": "전체",
             "empty_msg": "검색어 또는 캐스트 조건에 맞는 화가 없습니다.",
             "empty_reset": "필터 초기화",
-            "coming_title": "첫 레딧 오리지널 6개국어 동시 연재가 곧 공개됩니다.",
+            "coming_title": "신규 6개국어 동시 연재가 곧 공개됩니다.",
             "coming_body": (
-                "신규 레딧 실화 에피소드는 원화 1회 제작 후 영어·독일어·프랑스어·스페인어·번체중문·한국어로 "
-                "동시 조판됩니다. 첫 공개 전까지 상단 언어 스위처로 영문판이나 캐스트 도감을 둘러보세요."
+                "신규 와우 포에버 에피소드는 원화 1회 제작 후 영어·독일어·프랑스어·스페인어·번체중문·한국어로 "
+                "동시 조판됩니다."
             ),
             "read_mark": "읽음",
             "panels_unit": "컷",
@@ -890,12 +879,12 @@ GLOBAL_LOCALES: dict[str, GlobalLocaleConfig] = {
             "copied_toast": "링크를 클립보드에 복사했습니다",
             "share_x": "X에 공유",
             "random_strip": "랜덤 화 보기",
-            "action_follow": "{handle} 팔로우하고 최신 레딧 역수출 화를 받아보세요.",
+            "action_follow": "{handle} 팔로우하고 최신 화를 받아보세요.",
             "prev_strip": "이전 화",
             "next_strip": "다음 화",
             "ep01_label": "1화",
             "latest_reached": "최신 화입니다",
-            "more_strips": "다른 역수출 화 보기",
+            "more_strips": "다른 에피소드 보기",
             "cast_meta": "고정 9인 캐스트 · 동행 펫 2종",
             "cast_h1": "2.5등신 SD 캐스트 도감.",
             "cast_lead": (
@@ -911,14 +900,11 @@ GLOBAL_LOCALES: dict[str, GlobalLocaleConfig] = {
             "faction_skyborne": "스카이본",
             "ep_count_unit": "{n}화 출연",
             "view_strips": "출연 화 보기",
-            "footer_desc": (
-                "북미·유럽 레딧 와우 실화를 6개국어로 동시 발행하는 6컷 SD 웹툰 아카이브. "
-                "현재 한국어 역수출관에 {n}화가 공개되어 있습니다."
-            ),
+            "footer_desc": "와우 포에버 6컷 SD 웹툰.",
             "footer_all": "전체 에피소드",
             "footer_cast": "캐스트 도감",
             "footer_langs": "언어 선택",
-            "cta_card_sub": "북미·유럽 레딧 와우 실화 6컷 역수출 웹툰.",
+            "cta_card_sub": "와우 포에버 6컷 SD 웹툰.",
             "cta_card_follow": "X에서 {handle} 팔로우",
             "cta_card_foot": "브라우저에서 전편 무료 정주행.",
         },
@@ -1731,7 +1717,6 @@ def _locale_episode_card(
         )
     href = f"{root_to_loc}episodes/{html.escape(ep['episode_id'])}.html"
     cast_text = " · ".join(ep["cast_used"])
-    sub_tag = f'<span class="sub-badge">{html.escape(ep["subreddit"])}</span>' if ep.get("subreddit") else ""
     return f"""
             <article class="strip-card"{filter_attrs}>
               <a class="strip-card-link" href="{href}">
@@ -1740,7 +1725,7 @@ def _locale_episode_card(
                 </div>
                 <div class="strip-body">
                   <div class="strip-meta">
-                    <span>EP.{ep['episode_number']:02d} · {ep['cut_count']} {html.escape(ui['panels_unit'])}{sub_tag}</span>
+                    <span>EP.{ep['episode_number']:02d} · {ep['cut_count']} {html.escape(ui['panels_unit'])}</span>
                     <span class="strip-read-mark" hidden>{html.escape(ui['read_mark'])}</span>
                   </div>
                   <h3 class="strip-title">{html.escape(ep['title'])}</h3>

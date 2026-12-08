@@ -45,12 +45,11 @@ CULTURE_PROFILES: dict[str, CultureProfile] = {
         region_name="North America & EU-English",
         language_name="English",
         flagship_communities=(
+            "Blizzard US/EU-EN Forums (WoW Forever)",
             "r/classicwow",
-            "r/wowhardcore",
             "r/wow",
-            "Blizzard US/EU-EN Forums",
         ),
-        humor_dna="Dry deadpan setups, blunt party-chat escalations, Hardcore tragicomedy ('we go agane').",
+        humor_dna="Dry deadpan setups, blunt party-chat escalations, Classic+ dungeon & world PvP karma.",
         voice_rule="Sound like live dungeon/Discord banter — crisp, punchy, zero stiff exposition.",
         wow_glossary={
             "need_greed": "Need / Greed",
@@ -62,7 +61,7 @@ CULTURE_PROFILES: dict[str, CultureProfile] = {
             "hearthstone": "hearth / bubble-hearth",
             "dungeon": "dungeon / pug",
             "ninja": "ninja loot",
-            "hardcore_restart": "we go agane",
+            "pvp_gank": "world PvP gank / reverse-killed",
             "vanish_feign": "Vanish / Feign Death",
         },
         max_bubble_chars=78,
@@ -88,7 +87,7 @@ CULTURE_PROFILES: dict[str, CultureProfile] = {
             "hearthstone": "Ruhestein",
             "dungeon": "Instanz / Dungeon / Random-Gruppe",
             "ninja": "Ninja-Loot",
-            "hardcore_restart": "ab auf Level 1 / we go agane",
+            "pvp_gank": "Open-PvP Gank / zerlegt",
             "vanish_feign": "Verschwinden / Totstellen",
         },
         max_bubble_chars=84,
@@ -115,7 +114,7 @@ CULTURE_PROFILES: dict[str, CultureProfile] = {
             "hearthstone": "Pierre de foyer / Bulle-Pierre",
             "dungeon": "donjon / PU",
             "ninja": "ninja loot",
-            "hardcore_restart": "reroll niveau 1",
+            "pvp_gank": "gank PvP sauvage / retourné",
             "vanish_feign": "Disparition / Feindre la mort",
         },
         max_bubble_chars=84,
@@ -142,7 +141,7 @@ CULTURE_PROFILES: dict[str, CultureProfile] = {
             "hearthstone": "Piedra de hogar / Pompa-Piedra",
             "dungeon": "mazmorra",
             "ninja": "ninja / ninjeo",
-            "hardcore_restart": "de vuelta a nivel 1",
+            "pvp_gank": "gankeo PvP / humillado",
             "vanish_feign": "Esfumarse / Fingir muerte",
         },
         max_bubble_chars=82,
@@ -157,10 +156,10 @@ CULTURE_PROFILES: dict[str, CultureProfile] = {
             "Bahamut 巴哈姆特",
             "Blizzard TW Forums",
         ),
-        humor_dna="Crisp roast-style gamer humor, deadpan realization, and classic dungeon/Hardcore pain.",
+        humor_dna="Crisp roast-style gamer humor, deadpan realization, and classic WoW Forever dungeon/PvP pain.",
         voice_rule=(
             "Write natural Traditional Chinese (繁體中文) using standard Blizzard TW terms that Mainland WoW players "
-            "also understand instantly (滅團, 沒魔, 需求/貪婪, 爐石, 黑裝, 專家模式, 小藍胖); avoid hyper-obscure local puns."
+            "also understand instantly (滅團, 沒魔, 需求/貪婪, 爐石, 黑裝, 野外PvP, 小藍胖); avoid hyper-obscure local puns."
         ),
         wow_glossary={
             "need_greed": "需求 / 貪婪",
@@ -172,7 +171,7 @@ CULTURE_PROFILES: dict[str, CultureProfile] = {
             "hearthstone": "爐石 / 無敵爐石",
             "dungeon": "副本 / 野團",
             "ninja": "黑裝 / 忍者",
-            "hardcore_restart": "專家模式 1 級重練",
+            "pvp_gank": "野外偷襲反殺",
             "vanish_feign": "消失 / 假死",
         },
         max_bubble_chars=34,
@@ -180,26 +179,25 @@ CULTURE_PROFILES: dict[str, CultureProfile] = {
     ),
     "ko_reddit": CultureProfile(
         code="ko_reddit",
-        region_name="Korea (Global Reverse-Export)",
+        region_name="Korea (WoW Forever Global Edition)",
         language_name="한국어",
         flagship_communities=(
             "DCInside wowforever",
             "Blizzard KR Forums",
-            "Global Reverse-Export",
         ),
         humor_dna="2-second party-chat sarcasm, sudden reality checks (현타), and blunt deadpan punchlines.",
-        voice_rule="Sound like real Korean WoW party chat — crisp 1–2 line banter, zero translationese, zero robotic narration.",
+        voice_rule="Sound like real Korean WoW Forever party chat — crisp 1–2 line banter, zero translationese, zero robotic narration.",
         wow_glossary={
             "need_greed": "입찰 / 차비 (주특입)",
             "wipe": "전멸",
             "oom": "마나 오링",
             "aggro": "어글 / 풀링",
-            "tank": "탱커 (전탱 / 보기)",
+            "tank": "탱커 (전탱 / 보기 / 곰탱)",
             "healer": "힐러",
             "hearthstone": "귀환석 / 무적귀환",
             "dungeon": "인던 / 막공",
             "ninja": "닌자",
-            "hardcore_restart": "하드코어 1렙부터 다시",
+            "pvp_gank": "필드 선빵 역관광",
             "vanish_feign": "칼소멸 / 죽척",
         },
         max_bubble_chars=38,
@@ -212,7 +210,7 @@ CULTURE_PROFILES: dict[str, CultureProfile] = {
 # Lean, High-Freedom Creative Prompts (Core Principles Only — Zero Rule Walls)
 # ---------------------------------------------------------------------------
 
-GLOBAL_STORY_PRINCIPLES = """Adapt a real WoW community moment into a 4–6 panel chibi comedy webtoon (`SlopWowToon`) for players worldwide. Keep creative freedom high — direct story & acting, not rigid checklists:
+GLOBAL_STORY_PRINCIPLES = """Adapt a real WoW Forever (Classic+) community moment into a 4–6 panel chibi comedy webtoon (`SlopWowToon`) for players worldwide (NO Hardcore / 1-life / 專家模式 / 하드코어 — Hardcore is not released in WoW Forever). Keep creative freedom high — direct story & acting, not rigid checklists:
 
 1. **Zero-Context God-Story (Original Sloptoon Boomerang Arc)**: A reader who never saw the thread must laugh in 10 seconds:
    Casual Hook (innocent boast/expectation) → Absurd Escalation → Tonal Whiplash (deadpan drop/betrayal) → Silent Freeze-Frame (`wordless=True`, 1-second pause) → Boomerang Punchline (callback to Cut 1 + dry zinger).

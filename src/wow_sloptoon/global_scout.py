@@ -3,7 +3,7 @@
 Discovers public WoW stories across all 6 target cultural spheres (`en`, `de`, `fr`, `es`, `zh`, `ko_reddit`):
 - Blizzard Official Regional Discourse Forums (`US`, `EU-EN`, `EU-DE`, `EU-FR`, `EU-ES`, `LATAM-ES`, `TW-ZH`, `KR`)
 - Taiwan PTT WOW board (`ptt.cc/bbs/WOW`)
-- Reddit JSON / Atom feeds (`r/classicwow`, `r/wowhardcore`, `r/wow`) + offline snapshot JSON loading
+- Reddit JSON / Atom feeds (`r/classicwow`, `r/wow`) + offline snapshot JSON loading (WoW Forever / Classic+ only; Hardcore excluded)
 - DCInside `wowforever` adapter (`from_gallery_post`)
 
 Policy note:
@@ -162,15 +162,6 @@ GLOBAL_COMMUNITY_SOURCES: tuple[CommunitySource, ...] = (
         source_lang="en",
         kind="reddit_json",
         list_url="https://www.reddit.com/r/classicwow/top.json?t=week&limit=25",
-        base_url="https://www.reddit.com",
-    ),
-    CommunitySource(
-        id="reddit_wowhardcore",
-        community="r/wowhardcore",
-        culture_code="en",
-        source_lang="en",
-        kind="reddit_json",
-        list_url="https://www.reddit.com/r/wowhardcore/top.json?t=week&limit=25",
         base_url="https://www.reddit.com",
     ),
     CommunitySource(

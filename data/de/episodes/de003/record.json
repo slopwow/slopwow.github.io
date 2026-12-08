@@ -1,16 +1,15 @@
 {
   "episode_id": "de003",
   "episode_number": 3,
-  "story_key": "reddit_uc_elevator",
-  "subreddit": "r/wowhardcore",
-  "title": "Der Unterstadt-Aufzugsboss",
-  "subtitle": "Eine vorlaute Troll-Schamanin lacht über Aufzugsopfer — kurz vor ihrem eigenen Screenshot.",
-  "created_at": "2026-12-07T08:40:00Z",
+  "story_key": "forever_pvp_ganker_karma",
+  "subreddit": "",
+  "title": "10 Level drüber… und trotzdem verloren!",
+  "subtitle": "Eine überhebliche Schurkin greift eine 10 Level niedrigere Himmels-Magierin an – und kassiert.",
+  "created_at": "2026-12-08T01:00:00Z",
   "cut_count": 6,
   "cast_used": [
-    "Troll-Schamanin",
-    "Untote Paladina",
-    "Ork-Kriegerin"
+    "Gnom-Schurkin",
+    "Himmels-Magierin"
   ],
   "full_image_rel": "data/de/episodes/de003/episode_full.jpg",
   "thumb_image_rel": "data/de/episodes/de003/thumb.jpg",
@@ -19,5 +18,5 @@
     "data/de/episodes/de003/page_2.jpg",
     "data/de/episodes/de003/page_3.jpg"
   ],
-  "x_hook": "Machte sich über Tote am Unterstadt-Aufzug lustig. Ging für einen Screenshot an die Kante. Tür klappte zu. 'Hat es wehgetan?' '...Nur meiner Seele.'"
+  "x_hook": "Open-PvP-Ganker 10 Level höher springt eine Magierin mit vollem Leben an, wird gesheept und verliert: 'Nächstes Mal warte ich bis du bei 10% HP bist!'"
 }

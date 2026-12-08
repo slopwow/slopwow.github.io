@@ -1,16 +1,15 @@
 {
   "episode_id": "en015",
   "episode_number": 15,
-  "story_key": "reddit_uc_elevator",
-  "subreddit": "r/wowhardcore",
-  "title": "The Undercity Elevator Boss",
-  "subtitle": "A cocky Troll Shaman mocks Hardcore elevator victims—right before stepping onto the ledge for a screenshot.",
-  "created_at": "2026-12-07T08:40:00Z",
+  "story_key": "forever_pvp_ganker_karma",
+  "subreddit": "",
+  "title": "10 Levels Higher... and Still Lost",
+  "subtitle": "A cocky Rogue ambushes a Skyborne Mage 10 levels below her—only to get humiliated in a fair 1v1.",
+  "created_at": "2026-12-08T01:00:00Z",
   "cut_count": 6,
   "cast_used": [
-    "Troll Shaman",
-    "Undead Paladin",
-    "Orc Warrior"
+    "Gnome Rogue",
+    "Skyborne Mage"
   ],
   "full_image_rel": "data/en/episodes/en015/episode_full.jpg",
   "thumb_image_rel": "data/en/episodes/en015/thumb.jpg",
@@ -19,5 +18,5 @@
     "data/en/episodes/en015/page_2.png",
     "data/en/episodes/en015/page_3.png"
   ],
-  "x_hook": "Mocked people dying to the Undercity Elevator Boss. Stepped onto the ledge to screenshot a corpse for guild chat. Clipped the closing door and plummeted. 'Did it hurt?' '...Just my soul.'"
+  "x_hook": "World PvP ganker 10 levels higher: jumps a full-HP Mage, gets sheeped, loses the 1v1, sprints away yelling 'Next time I'll wait till you're at 10% HP fighting 3 mobs!'"
 }

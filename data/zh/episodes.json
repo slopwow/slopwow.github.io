@@ -2,8 +2,8 @@
   {
     "episode_id": "zh001",
     "episode_number": 1,
-    "story_key": "reddit_wall_skip",
-    "subreddit": "r/classicwow",
+    "story_key": "forever_wall_skip",
+    "subreddit": "",
     "title": "大家先轉過去，被看我就跳不上去！",
     "subtitle": "自尊心超強的獸人坦克在副本跳牆捷徑前，突然要求全隊通通背對她。",
     "created_at": "2026-12-07T08:00:00Z",
@@ -25,15 +25,15 @@
   {
     "episode_id": "zh002",
     "episode_number": 2,
-    "story_key": "reddit_warlock_drown",
-    "subreddit": "r/wowhardcore",
-    "title": "專家模式 52 級術士竟然淹死了",
-    "subtitle": "撐過 52 級無數副本與精英的專家模式術士，最後忘了技能書裡某個招牌法術。",
-    "created_at": "2026-12-07T08:20:00Z",
+    "story_key": "forever_fake_bear_tank",
+    "subreddit": "",
+    "title": "假熊坦現形記（只有補師看得出來！）",
+    "subtitle": "為了秒排副本用貓德天賦硬排坦克，還自信滿滿說「每次都過得了」，補師藍水喝到見底。",
+    "created_at": "2026-12-08T00:00:00Z",
     "cut_count": 6,
     "cast_used": [
-      "人類術士",
-      "矮人獵人"
+      "牛頭人德魯伊",
+      "夜精靈牧師"
     ],
     "full_image_rel": "data/zh/episodes/zh002/episode_full.jpg",
     "thumb_image_rel": "data/zh/episodes/zh002/thumb.jpg",
@@ -42,21 +42,20 @@
       "data/zh/episodes/zh002/page_2.jpg",
       "data/zh/episodes/zh002/page_3.jpg"
     ],
-    "x_hook": "撐過魔獸專家模式 52 級、打過無數副本與精英，結果淹死在水裡——而且她是技能書裡躺著「魔息術」的術士。1 級重練吧。"
+    "x_hook": "貓德偷排坦克：「我一直都這樣坦啊，從沒人抱怨過！」滿地空藍水的補師：「因為整團只有補師發現你零坦克天賦！」"
   },
   {
     "episode_id": "zh003",
     "episode_number": 3,
-    "story_key": "reddit_uc_elevator",
-    "subreddit": "r/wowhardcore",
-    "title": "幽暗城電梯魔王",
-    "subtitle": "大笑別人在幽暗城電梯摔死的食人妖薩滿，下一秒就為了截圖站上門邊。",
-    "created_at": "2026-12-07T08:40:00Z",
+    "story_key": "forever_pvp_ganker_karma",
+    "subreddit": "",
+    "title": "高十級偷襲反被單殺的野外 PvP 奇觀",
+    "subtitle": "自負盜賊高出十級偷襲正在喝水的天裔法師，結果正面單挑被變羊打到懷疑人生。",
+    "created_at": "2026-12-08T01:00:00Z",
     "cut_count": 6,
     "cast_used": [
-      "食人妖薩滿",
-      "不死族聖騎士",
-      "獸人戰士"
+      "地精盜賊",
+      "天裔法師"
     ],
     "full_image_rel": "data/zh/episodes/zh003/episode_full.jpg",
     "thumb_image_rel": "data/zh/episodes/zh003/thumb.jpg",
@@ -65,13 +64,13 @@
       "data/zh/episodes/zh003/page_2.jpg",
       "data/zh/episodes/zh003/page_3.jpg"
     ],
-    "x_hook": "才剛嘲笑別人在幽暗城電梯摔死，走去門邊想幫公會拍屍體截圖，結果被關門擠下去。「痛嗎？」「…只有靈魂在痛。」"
+    "x_hook": "高 10 級盜賊偷襲滿血法師，結果被變羊反殺，邊逃邊喊：「下次我等你殘血拉三隻怪再偷襲！」"
   },
   {
     "episode_id": "zh004",
     "episode_number": 4,
-    "story_key": "de_roll_need_everything",
-    "subreddit": "Blizzard EU-DE Forums",
+    "story_key": "forever_hunter_weapon",
+    "subreddit": "",
     "title": "全需獵人：所有武器都是獵人武器！",
     "subtitle": "保證絕不亂骰需求的獵人，看到 +22 治療法杖掉落的那一刻秒按需求。",
     "created_at": "2026-12-07T11:00:00Z",

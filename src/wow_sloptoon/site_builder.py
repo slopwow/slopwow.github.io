@@ -582,8 +582,8 @@ def _render_nav(active: str, root_prefix: str = "", *, has_en: bool = False) -> 
         return 'class="nav-link"'
 
     en_link = (
-        f'\n          <a class="nav-link" href="{root_prefix}reddit/index.html" title="북미·유럽 레딧 실화 역수출관">레딧 역수출</a>'
-        f'\n          <a class="nav-link" href="{root_prefix}en/index.html" title="Global Editions (EN · DE · FR · ES · ZH)">Global</a>'
+        f'\n          <a class="nav-link" href="{root_prefix}reddit/index.html" title="SlopWowToon 글로벌 한국어판">글로벌판</a>'
+        f'\n          <a class="nav-link" href="{root_prefix}en/index.html" title="SlopWowToon (EN · DE · FR · ES · ZH)">Global</a>'
         if has_en
         else ""
     )

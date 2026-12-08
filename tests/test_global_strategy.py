@@ -241,8 +241,8 @@ def test_universal_story_evaluator_separates_god_stories_from_rants_across_all_s
         ),
         GlobalCommunityPost(
             source_id="fr:1", community="Blizzard EU-FR Forums", culture_code="fr", source_lang="fr",
-            title="Noyée niveau 52 en Hardcore en jouant Démoniste...",
-            body='J\'ai survécu 52 niveaux en donjon et finalement je suis morte noyée pour un coffre vert alors que j\'avais le sort dans mon livre mdr.',
+            title="Les Fakes drood tank on vous voit !",
+            body='En donjon le drood spé chat tag tank sans aucun talent de tanking et dit "ça passe toujours !" Oui ça passe parce que le heal sue à grosses gouttes mdr.',
             likes=55, comments_count=24,
         ),
         GlobalCommunityPost(
@@ -253,8 +253,8 @@ def test_universal_story_evaluator_separates_god_stories_from_rants_across_all_s
         ),
         GlobalCommunityPost(
             source_id="zh:1", community="PTT WOW", culture_code="zh", source_lang="zh",
-            title="[心得] 專家模式 52 級術士開水下寶箱竟然淹死了笑死",
-            body="一路打過無數副本都沒滅團，結果為了撿一個綠裝寶箱在水底淹死。隊友在語音大喊「妳是術士不是有魔息術嗎！」我沒拉到快捷鍵只好重練 1 級。",
+            title="[心得] 副本全需獵人看到 +22 治療法杖秒按需求笑死",
+            body="開王前野團獵人說「我只骰獵人升級裝」，結果噴了 +22 治療法杖秒按需求骰到 99，補師問幹嘛需求居然回說「這是治療寵物畢業裝」全隊傻眼。",
             likes=92, comments_count=45,
         ),
         GlobalCommunityPost(
@@ -320,6 +320,18 @@ def test_universal_story_evaluator_separates_god_stories_from_rants_across_all_s
             body="Nach dem neuen Patch ist mein Heiler zu schwach.",
             likes=61, comments_count=22,
         ),
+        GlobalCommunityPost(
+            source_id="bad:9", community="r/wowhardcore", culture_code="en", source_lang="en",
+            title="Drowned at level 52 on Hardcore Warlock",
+            body="We go agane on a new 1-life character.",
+            likes=450, comments_count=90,
+        ),
+        GlobalCommunityPost(
+            source_id="bad:10", community="PTT WOW", culture_code="zh", source_lang="zh",
+            title="[閒聊] 專家模式 52 級術士淹死了",
+            body="專家服只好重練 1 級。",
+            likes=80, comments_count=30,
+        ),
     ]
     for bad in anti_stories:
         ev = evaluate_universal_story(bad)
@@ -382,24 +394,24 @@ def test_global_scout_parsers_block_isolation_and_cli_json_mode(
     ptt_list_html = """
     <div class="r-ent"><div class="nrec">10</div><div class="title"><a href="/bbs/WOW/M.1.A.html">[公告] 板規</a></div></div>
     <div class="r-ent"><div class="nrec">5</div><div class="title"><a href="/bbs/WOW/M.2.A.html">[徵人] 招募坦克</a></div></div>
-    <div class="r-ent"><div class="nrec">爆</div><div class="title"><a href="/bbs/WOW/M.3.A.html">[閒聊] 專家模式 52 級術士開寶箱竟然淹死笑死</a></div></div>
+    <div class="r-ent"><div class="nrec">爆</div><div class="title"><a href="/bbs/WOW/M.3.A.html">[閒聊] 副本全需獵人骰走補師法杖笑死</a></div></div>
     """
     ptt_detail_html = """
     <div id="main-content">
       <div class="article-metaline"><span>作者</span></div>
-      專家模式打副本都沒滅團，結果為了綠裝寶箱在水下淹死，忘了技能書裡有魔息術只好重練 1 級。
+      打副本噴了治療法杖，結果獵人秒按需求說這是治療寵物畢業裝，全野團補師跟坦克當場傻眼。
       --
       ※ 發信站: 批踢踢實業坊
-      <div class="push"><span class="push-content">: 術士淹死真的太經典笑死</span></div>
+      <div class="push"><span class="push-content">: 所有武器都是獵人武器笑死</span></div>
     </div>
     """
     ptt_posts = parse_ptt_board_list(ptt_list_html, ptt_src)
     assert len(ptt_posts) == 1
     assert ptt_posts[0].likes == 100
     ptt_full = parse_ptt_post_detail(ptt_detail_html, ptt_posts[0])
-    assert "魔息術" in ptt_full.body
+    assert "治療法杖" in ptt_full.body
     assert "發信站" not in ptt_full.body
-    assert ptt_full.comments == ["術士淹死真的太經典笑死"]
+    assert ptt_full.comments == ["所有武器都是獵人武器笑死"]
 
     # 3. Reddit JSON + Atom XML parsers + invalid XML error
     reddit_src = SOURCE_BY_ID["reddit_classicwow"]
@@ -411,9 +423,9 @@ def test_global_scout_parsers_block_isolation_and_cli_json_mode(
                     "data": {
                         "id": "abc123",
                         "subreddit": "classicwow",
-                        "title": "Drowned at Level 52 as a Hardcore Warlock",
-                        "selftext": 'Survived 52 levels of dungeons and drowned looting a chest with Unending Breath in my spellbook. "We go agane!"',
-                        "permalink": "/r/classicwow/comments/abc123/drowned/",
+                        "title": "Hunter rolled Need on our +22 Healing dungeon staff",
+                        "selftext": 'Right before the boss our Hunter swore "I only roll Need on real Hunter upgrades." Then she rolled 99 Need on the healer staff for her Mend Pet set!',
+                        "permalink": "/r/classicwow/comments/abc123/hunter_weapon/",
                         "ups": 1400,
                         "num_comments": 210,
                     }
@@ -743,7 +755,7 @@ def test_global_scout_anti_bypass_staff_filter_ptt_and_reddit_thread_json(tmp_pa
     ptt_src = SOURCE_BY_ID["ptt_wow_zh"]
     cjk_short = GlobalCommunityPost(
         source_id="ptt_wow_zh:M.9", community="PTT WOW", culture_code="zh", source_lang="zh",
-        title="[閒聊] 專家模式52級術士淹死了", body="", likes=40, comments_count=20,
+        title="[閒聊] 副本假坦貓德秒按需求笑死", body="", likes=40, comments_count=20,
     )
     ev_cjk = evaluate_universal_story(cjk_short)
     assert "title_only_stub" not in ev_cjk.disqualifiers
@@ -752,21 +764,21 @@ def test_global_scout_anti_bypass_staff_filter_ptt_and_reddit_thread_json(tmp_pa
     ptt_html = """
     <div class="r-ent"><div class="nrec">9</div><div class="title"><a href="/bbs/WOW/M.1.A.html">Re: [情報] 永恆 Hotfix</a></div></div>
     <div class="r-ent"><div class="nrec">4</div><div class="title"><a href="/bbs/WOW/M.2.A.html">[＄＄] 交易區</a></div></div>
-    <div class="r-ent"><div class="nrec">35</div><div class="title"><a href="/bbs/WOW/M.3.A.html">[閒聊] 專家模式術士淹死了</a></div></div>
+    <div class="r-ent"><div class="nrec">35</div><div class="title"><a href="/bbs/WOW/M.3.A.html">[閒聊] 副本全需獵人搶補師法杖</a></div></div>
     """
     assert [p.source_id for p in parse_ptt_board_list(ptt_html, ptt_src)] == ["ptt_wow_zh:M.3.A"]
 
     ptt_detail = """
     <div id="main-content">
       <div class="article-metaline"><span>作者</span></div>
-      專家模式52級術士淹死在水裡
+      打副本遇到假坦貓德補到沒魔
       --
       <span class="f2">※ 發信站: 批踢踢實業坊</span>
       <div class="push"><span class="push-content">: :D 笑死</span></div>
     </div>
     """
     detailed = parse_ptt_post_detail(ptt_detail, cjk_short)
-    assert detailed.body == "專家模式52級術士淹死在水裡"
+    assert detailed.body == "打副本遇到假坦貓德補到沒魔"
     assert detailed.comments == [":D 笑死"]
 
     with pytest.raises(CommunityAccessBlockedError):

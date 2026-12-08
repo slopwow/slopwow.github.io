@@ -1,23 +1,24 @@
 {
   "episode_number": 2,
-  "source_post_no": "en014",
-  "source_title": "Noyée niveau 52 (en jouant Démoniste)",
-  "source_url": "",
-  "subtitle": "Une Démoniste Hardcore survit jusqu'au niveau 52 avant d'oublier un sort de son grimoire.",
+  "source_post_no": "fr135960",
+  "source_title": "Les Fakes drood tank, on vous voit !",
+  "source_url": "https://eu.forums.blizzard.com/fr/wow/t/les-fakes-drood-tank-on-vous-voit/135960",
+  "subtitle": "Une druide spé chat tag en tank en jurant que « ça passe toujours »… grâce au heal en sueur.",
   "cuts": [
     {
       "cut_index": 1,
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "인간 흑마법사"
+        "tauren_druid",
+        "nightelf_priest"
       ],
-      "speaker": "인간 흑마법사",
-      "dialogue": "Niveau 52 Hardcore, zéro mort !\nPlus qu'un coffre sous l'eau !",
+      "speaker": "tauren_druid",
+      "dialogue": "T'inquiète, heal ! J'ai TOUJOURS\ntanké comme ça — ça passe crème !",
       "wordless": false,
-      "visual_prompt": "Heroic low-angle full-body shoreline shot on a tiny sandy pebble oval well inside generous pure #FFFFFF margins. Centered slightly left, overly confident Human Warlock (dark purple hood UP, black twin pigtails with purple highlights, bright violet eyes, purple gothic robe) pumps one fist excitedly while hugging her spellbook under her other arm, grinning boldly beside a small shimmering blue puddle edge. Right beside her, her round squishy floating purple Voidwalker companion (starry belly, glowing golden eyes, gold bracers, no mouth/legs) cheers happily waving both stubby arms.",
+      "visual_prompt": "Cheerful dungeon start shot on compact stone floor patches well inside generous pure #FFFFFF margins. On the left, overly confident Tauren Druid (brown fluffy tauren plush hood with curved horns and nose ring, leaf shoulder mantle, oak nature staff strapped on her back) puffs out her chest flexing both stubby arms proudly with bright sparkles and a beaming grin. On the right, gentle Night Elf Priest (lavender wavy half-up hair, golden cross staff on back, no halo/wings) smiles warmly clapping her hands in trusting relief.",
       "tail_target": "left",
-      "bubble_side": "left",
+      "bubble_side": null,
       "item_tooltip": null
     },
     {
@@ -25,29 +26,30 @@
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "인간 흑마법사"
+        "nightelf_priest",
+        "tauren_druid"
       ],
-      "speaker": "인간 흑마법사",
-      "dialogue": "Oh, du butin vert ! Attends,\njuste une seconde pour fouiller...",
+      "speaker": "nightelf_priest",
+      "dialogue": "ATTENDS — POURQUOI TA BARRE\nDE VIE FOND EN UN COUP ?!",
       "wordless": false,
-      "visual_prompt": "Dynamic underwater-feel comedic full-body shot placed left-to-center inside generous pure #FFFFFF margins leaving the entire top-right corner completely open pure #FFFFFF for the tooltip card (NO full-frame blue background—just cute translucent pastel-aqua water bubbles and a tiny sandy seabed oval under the chest). Human Warlock crouches eagerly prying open a wooden sunken treasure chest with sparkling eyes while her cheeks are puffed out holding her breath turning faintly blue, tiny air bubbles rising above her hood. Right beside her, her panicked round purple Voidwalker companion (starry belly, gold bracers) frantically tugs her purple cloak pointing upward toward the surface.",
+      "visual_prompt": "Chaotic comedic dungeon pull placed left-to-center on compact stone ovals inside generous pure #FFFFFF margins, leaving the entire top-right corner completely open pure #FFFFFF for the tooltip card. On the left, frantic panicked Night Elf Priest sweats huge anime drops chugging a corked blue glass mana flask in one hand while casting blazing golden emergency healing sparkles with the other hand. In the center, flimsy Tauren Druid crouches playfully swatting with cute kitty-paw hands while getting bonked with dizzy comic stars by a tiny grumpy 2.5-head SD chibi dungeon skeleton mob.",
       "tail_target": "left",
-      "bubble_side": "left",
+      "bubble_side": null,
       "item_tooltip": {
         "image_path": null,
-        "item_name": "Respiration interminable",
+        "item_name": "Build « Fake Tank »",
         "wowhead_item_id": null,
-        "quality": "common",
-        "slot_left": "Sort de démoniste",
-        "slot_right": "Affliction",
+        "quality": "rare",
+        "slot_left": "Tag Tank",
+        "slot_right": "Spé Chat DPS",
         "lines": [
-          "Instantané · 10 min",
-          "Permet de respirer sous l'eau"
+          "Talents Tank : 0 / 31",
+          "Dégâts subis : +240 %"
         ],
         "equip_effects": [
-          "Statut : Appris niveau 16. Absent de toutes les barres d'action."
+          "Passif : Seul le soigneur s'en rend compte."
         ],
-        "icon_name": "spell_shadow_demonbreath",
+        "icon_name": "ability_druid_catform",
         "preferred_corner": "top_right",
         "target_width": 288
       }
@@ -57,15 +59,15 @@
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "드워프 사냥꾼",
-        "인간 흑마법사"
+        "tauren_druid",
+        "nightelf_priest"
       ],
-      "speaker": "드워프 사냥꾼",
-      "dialogue": "ATTENDS... la Démoniste niveau 52\ns'est NOYÉE en Hardcore ?!",
+      "speaker": "tauren_druid",
+      "dialogue": "Tu vois ? Zéro wipe ! On ne m'a\njamais rien dit sur mon tanking !",
       "wordless": false,
-      "visual_prompt": "Three-quarter comedic full-body beach shot on tiny sand ovals inside pure #FFFFFF margins. On the left, smooth-chinned beardless Dwarf Hunter (green fur-trimmed hood, ginger braided pigtails, amber eyes, blunderbuss rifle stowed neatly on her back) holds up a blank cream parchment alert scroll in both hands with jaw dropped wide open in disbelief while her round brown Baby Bear wearing a green scarf stands beside her boots blinking in shock. On the right, soggy drenched Human Warlock stands dripping tiny water droplets with a strand of green seaweed flopped across her purple hood and empty dizzy eyes, her Voidwalker hovering sheepishly beside her holding a small white towel.",
+      "visual_prompt": "High-contrast post-fight comedy shot on compact stone floor patches inside pure #FFFFFF margins. On the left, proud Tauren Druid stands tall with hands on her hips beaming smugly surrounded by victory sparkles. On the right, utterly exhausted Night Elf Priest sits slumped flat on the stone floor surrounded by 6 empty tilted corked glass mana flasks, messy frizzy hair, dizzy hollow eyes, and a tiny pale chibi ghost puff drifting out of her head.",
       "tail_target": "left",
-      "bubble_side": "left",
+      "bubble_side": null,
       "item_tooltip": null
     },
     {
@@ -73,13 +75,13 @@
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "인간 흑마법사"
+        "nightelf_priest"
       ],
       "speaker": null,
       "dialogue": null,
       "wordless": true,
-      "visual_prompt": "SINGLE SOLO CHARACTER big bust-up extreme close-up filling 80 percent of frame height centered on pure #FFFFFF margins (no companion pet). Soggy humiliated Human Warlock (dark purple hood UP with one tiny drooping green seaweed leaf, black twin pigtails with purple tips, huge hollow blank shocked violet anime eyes, quivering mouth) holds her open purple spellbook up right in front of her face glowing with a tiny bright blue water-bubble icon (ZERO text/letters) as a tiny translucent chibi ghost soul drifts out from the top of her head with compact vertical gloom lines tightly framing only her hood.",
-      "tail_target": "center",
+      "visual_prompt": "SINGLE SOLO CHARACTER extreme big bust-up close-up filling 80 percent of frame height centered on pure #FFFFFF margins. Night Elf Priest (lavender hair, golden moon circlet, pointed elf ears, purple cape collar, no halo/wings) holds up an empty cracked blue glass mana flask in front of her chest with completely hollow lifeless eyes, a frozen twitching polite smile, one cold sweatdrop, and compact vertical dark gloom lines tightly framing only her head.",
+      "tail_target": "left",
       "bubble_side": null,
       "item_tooltip": null
     },
@@ -88,15 +90,15 @@
       "aspect_ratio": "4:3",
       "layout_slot": "top",
       "characters": [
-        "드워프 사냥꾼",
-        "인간 흑마법사"
+        "nightelf_priest",
+        "tauren_druid"
       ],
-      "speaker": "드워프 사냥꾼",
-      "dialogue": "Tu es DÉMONISTE ! Tu as littéralement\nRespiration interminable dans ton livre !",
+      "speaker": "nightelf_priest",
+      "dialogue": "Parce qu'il n'y a QUE le heal qui\nvoit que t'as ZÉRO talent tank.",
       "wordless": false,
-      "visual_prompt": "Side-profile exasperated full-body comedy shot on tiny sand ovals inside generous pure #FFFFFF margins. On the left, smooth-chinned beardless Dwarf Hunter (blunderbuss rifle stowed on back) leans forward pointing incredulously with one open hand while her round brown Baby Bear wearing a green scarf mimics her facepalming beside her boots. On the right, deeply mortified soggy Human Warlock curls her shoulders shrinking slightly with flushed embarrassed cheeks and watery eyes while her floating purple Voidwalker awkwardly looks away whistling.",
+      "visual_prompt": "Side-profile tense deadpan interrogation shot on compact stone floor patches inside generous pure #FFFFFF margins. On the left, terrifyingly calm Night Elf Priest leans forward holding out a blank cream talent-inspection parchment scroll with flat unblinking lavender eyes and tiny dark shadow aura wisps around her shoulders. On the right, caught-red-handed Tauren Druid shrinks back smiling sheepishly with wide nervous eyes and a big sweatdrop.",
       "tail_target": "left",
-      "bubble_side": "left",
+      "bubble_side": null,
       "item_tooltip": null
     },
     {
@@ -104,15 +106,15 @@
       "aspect_ratio": "16:9",
       "layout_slot": "bottom",
       "characters": [
-        "인간 흑마법사",
-        "드워프 사냥꾼"
+        "nightelf_priest",
+        "tauren_druid"
       ],
-      "speaker": "인간 흑마법사",
-      "dialogue": "Il était pas dans ma barre, ok ?!\nTais-toi, on repart niveau 1...",
+      "speaker": "nightelf_priest",
+      "dialogue": "Vas-y, pull le boss ! On va voir\nsi « ça passe toujours » tout seul !",
       "wordless": false,
-      "visual_prompt": "High-angle comic finale full-body shot on tiny dirt ovals inside generous pure #FFFFFF margins. On the left, pouting Human Warlock trudges stubbornly forward hugging a tiny humble level-1 tattered starter cloth tunic and a plain wooden novice wand with grumpy flushed cheeks and tiny comic anger puffs, while her round purple Voidwalker hovers loyally beside her patting her purple hood gently. On the right, smooth-chinned beardless Dwarf Hunter and her green-scarf Baby Bear wave a sympathetic cheeky farewell behind her.",
+      "visual_prompt": "Wide comedic finale shot on tiny stone floor patches inside generous pure #FFFFFF margins. On the left, utterly serene Night Elf Priest sits comfortably on a small wooden dungeon crate sipping calmly from a warm wooden mug with peaceful closed eyes (completely refusing to heal). On the right, panicked Tauren Druid sprints wildly in circles waving a tiny white surrender flag while chased by a tiny grumpy 2.5-head SD chibi dungeon boss.",
       "tail_target": "left",
-      "bubble_side": "left",
+      "bubble_side": null,
       "item_tooltip": null
     }
   ]

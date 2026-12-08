@@ -2,8 +2,8 @@
   {
     "episode_id": "de001",
     "episode_number": 1,
-    "story_key": "reddit_wall_skip",
-    "subreddit": "r/classicwow",
+    "story_key": "forever_wall_skip",
+    "subreddit": "",
     "title": "Dreht euch um, ich kann nicht springen!",
     "subtitle": "Eine stolze Ork-Tank stoppt die ganze Dungeon-Gruppe vor einem winzigen Mauer-Skip.",
     "created_at": "2026-12-07T08:00:00Z",
@@ -44,86 +44,80 @@
   {
     "episode_id": "de002",
     "episode_number": 2,
-    "story_key": "reddit_warlock_drown",
-    "subreddit": "r/wowhardcore",
-    "title": "Mit Level 52 ertrunken (als Hexenmeisterin)",
-    "subtitle": "Eine Hardcore-Hexenmeisterin überlebt 52 Level und vergisst genau einen Zauber im Zauberbuch.",
-    "created_at": "2026-12-07T08:20:00Z",
-    "date_short": "2026-12-07",
+    "story_key": "forever_fake_bear_tank",
+    "subreddit": "",
+    "title": "Fake-Bärtank (Nur der Heiler merkt's!)",
+    "subtitle": "Eine Katzen-Druidin meldet als Tank an und schwört, es klappt immer – auf Kosten aller Manatränke.",
+    "created_at": "2026-12-08T00:00:00Z",
+    "date_short": "2026-12-08",
     "cut_count": 6,
     "cast_used": [
-      "Menschen-Hexenmeisterin",
-      "Zwergen-Jägerin"
+      "Tauren-Druidin",
+      "Nachtelf-Priesterin"
     ],
     "cast_chips": [
       {
-        "id": "human_warlock",
-        "name": "Menschen-Hexenmeisterin",
-        "color": "#6A1B9A"
+        "id": "tauren_druid",
+        "name": "Tauren-Druidin",
+        "color": "#8D6E63"
       },
       {
-        "id": "dwarf_hunter",
-        "name": "Zwergen-Jägerin",
-        "color": "#2E7D32"
+        "id": "nightelf_priest",
+        "name": "Nachtelf-Priesterin",
+        "color": "#7E57C2"
       }
     ],
-    "full_image": "assets/episodes/de002/episode_full.jpg?v=3ac9b52c",
-    "thumb_image": "assets/episodes/de002/thumb.jpg?v=eef5de56",
+    "full_image": "assets/episodes/de002/episode_full.jpg?v=9fb85315",
+    "thumb_image": "assets/episodes/de002/thumb.jpg?v=a24d2d2c",
     "page_images": [
-      "assets/episodes/de002/page_1.jpg?v=b498690d",
-      "assets/episodes/de002/page_2.jpg?v=b82e2c4f",
-      "assets/episodes/de002/page_3.jpg?v=40ee2d73"
+      "assets/episodes/de002/page_1.jpg?v=efa0463e",
+      "assets/episodes/de002/page_2.jpg?v=75bd3f1b",
+      "assets/episodes/de002/page_3.jpg?v=0fb8ce55"
     ],
-    "x_hook": "52 Level WoW Hardcore überlebt. Dungeons und Elites besiegt. Am Ende ertrunken — als Hexenmeisterin mit 'Unendlicher Atem' im Zauberbuch. We go agane.",
+    "x_hook": "Katzen-Druidin meldet als Tank: 'Es hat sich noch nie jemand beschwert!' Heilerin umgeben von leeren Manatränken: 'Weil NUR der Heiler deine 0 Tank-Talente merkt!'",
     "canonical_url": "https://slopwow.github.io/de/episodes/de002.html"
   },
   {
     "episode_id": "de003",
     "episode_number": 3,
-    "story_key": "reddit_uc_elevator",
-    "subreddit": "r/wowhardcore",
-    "title": "Der Unterstadt-Aufzugsboss",
-    "subtitle": "Eine vorlaute Troll-Schamanin lacht über Aufzugsopfer — kurz vor ihrem eigenen Screenshot.",
-    "created_at": "2026-12-07T08:40:00Z",
-    "date_short": "2026-12-07",
+    "story_key": "forever_pvp_ganker_karma",
+    "subreddit": "",
+    "title": "10 Level drüber… und trotzdem verloren!",
+    "subtitle": "Eine überhebliche Schurkin greift eine 10 Level niedrigere Himmels-Magierin an – und kassiert.",
+    "created_at": "2026-12-08T01:00:00Z",
+    "date_short": "2026-12-08",
     "cut_count": 6,
     "cast_used": [
-      "Troll-Schamanin",
-      "Untote Paladina",
-      "Ork-Kriegerin"
+      "Gnom-Schurkin",
+      "Himmels-Magierin"
     ],
     "cast_chips": [
       {
-        "id": "troll_shaman",
-        "name": "Troll-Schamanin",
-        "color": "#00ACC1"
+        "id": "gnome_rogue",
+        "name": "Gnom-Schurkin",
+        "color": "#FFC107"
       },
       {
-        "id": "undead_paladin",
-        "name": "Untote Paladina",
-        "color": "#9E9E9E"
-      },
-      {
-        "id": "orc_warrior",
-        "name": "Ork-Kriegerin",
-        "color": "#4CAF50"
+        "id": "skyborne_mage",
+        "name": "Himmels-Magierin",
+        "color": "#29B6F6"
       }
     ],
-    "full_image": "assets/episodes/de003/episode_full.jpg?v=993f85ff",
-    "thumb_image": "assets/episodes/de003/thumb.jpg?v=bef8e070",
+    "full_image": "assets/episodes/de003/episode_full.jpg?v=d4a61fa0",
+    "thumb_image": "assets/episodes/de003/thumb.jpg?v=3da69e82",
     "page_images": [
-      "assets/episodes/de003/page_1.jpg?v=718b8db2",
-      "assets/episodes/de003/page_2.jpg?v=72d6a78a",
-      "assets/episodes/de003/page_3.jpg?v=aac3332c"
+      "assets/episodes/de003/page_1.jpg?v=130c3550",
+      "assets/episodes/de003/page_2.jpg?v=df29b44c",
+      "assets/episodes/de003/page_3.jpg?v=3abf2000"
     ],
-    "x_hook": "Machte sich über Tote am Unterstadt-Aufzug lustig. Ging für einen Screenshot an die Kante. Tür klappte zu. 'Hat es wehgetan?' '...Nur meiner Seele.'",
+    "x_hook": "Open-PvP-Ganker 10 Level höher springt eine Magierin mit vollem Leben an, wird gesheept und verliert: 'Nächstes Mal warte ich bis du bei 10% HP bist!'",
     "canonical_url": "https://slopwow.github.io/de/episodes/de003.html"
   },
   {
     "episode_id": "de004",
     "episode_number": 4,
-    "story_key": "de_roll_need_everything",
-    "subreddit": "Blizzard EU-DE Forums",
+    "story_key": "forever_hunter_weapon",
+    "subreddit": "",
     "title": "Ich würfel auf alles (Jägerwaffe!)",
     "subtitle": "Eine Jägerin schwört, nur auf echte Upgrades zu würfeln – bis der +22-Heilstab droppt.",
     "created_at": "2026-12-07T11:00:00Z",

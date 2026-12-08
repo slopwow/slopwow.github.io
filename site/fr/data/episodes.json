@@ -2,8 +2,8 @@
   {
     "episode_id": "fr001",
     "episode_number": 1,
-    "story_key": "reddit_wall_skip",
-    "subreddit": "r/classicwow",
+    "story_key": "forever_wall_skip",
+    "subreddit": "",
     "title": "Tournez-vous, je rate le saut sinon !",
     "subtitle": "Une tank orque arrête tout le groupe devant un petit muret pour une raison bien connue.",
     "created_at": "2026-12-07T08:00:00Z",
@@ -44,86 +44,80 @@
   {
     "episode_id": "fr002",
     "episode_number": 2,
-    "story_key": "reddit_warlock_drown",
-    "subreddit": "r/wowhardcore",
-    "title": "Noyée niveau 52 (en jouant Démoniste)",
-    "subtitle": "Une Démoniste Hardcore survit jusqu'au niveau 52 avant d'oublier un sort de son grimoire.",
-    "created_at": "2026-12-07T08:20:00Z",
-    "date_short": "2026-12-07",
+    "story_key": "forever_fake_bear_tank",
+    "subreddit": "",
+    "title": "Les Fakes drood tank, on vous voit !",
+    "subtitle": "Une druide spé chat tag en tank en jurant que « ça passe toujours »… grâce au heal en sueur.",
+    "created_at": "2026-12-08T00:00:00Z",
+    "date_short": "2026-12-08",
     "cut_count": 6,
     "cast_used": [
-      "Démoniste humaine",
-      "Chasseresse naine"
+      "Druidesse taurène",
+      "Prêtresse elfe de la nuit"
     ],
     "cast_chips": [
       {
-        "id": "human_warlock",
-        "name": "Démoniste humaine",
-        "color": "#6A1B9A"
+        "id": "tauren_druid",
+        "name": "Druidesse taurène",
+        "color": "#8D6E63"
       },
       {
-        "id": "dwarf_hunter",
-        "name": "Chasseresse naine",
-        "color": "#2E7D32"
+        "id": "nightelf_priest",
+        "name": "Prêtresse elfe de la nuit",
+        "color": "#7E57C2"
       }
     ],
-    "full_image": "assets/episodes/fr002/episode_full.jpg?v=26a63df6",
-    "thumb_image": "assets/episodes/fr002/thumb.jpg?v=eef5de56",
+    "full_image": "assets/episodes/fr002/episode_full.jpg?v=c26c6e5f",
+    "thumb_image": "assets/episodes/fr002/thumb.jpg?v=a24d2d2c",
     "page_images": [
-      "assets/episodes/fr002/page_1.jpg?v=e6344325",
-      "assets/episodes/fr002/page_2.jpg?v=1e698bb4",
-      "assets/episodes/fr002/page_3.jpg?v=ea50ce5a"
+      "assets/episodes/fr002/page_1.jpg?v=e0cf3847",
+      "assets/episodes/fr002/page_2.jpg?v=c5cc857a",
+      "assets/episodes/fr002/page_3.jpg?v=9cbd8309"
     ],
-    "x_hook": "52 niveaux survécus en WoW Hardcore. Donjons et élites validés. Morte noyée... en Démoniste avec Respiration interminable dans son grimoire. We go agane.",
+    "x_hook": "Drood spé chat qui tag tank : 'On m'a jamais rien dit, ça passe toujours !' Le heal au bord du malaise : 'Parce qu'il n'y a QUE le heal qui voit tes 0 talents tank !'",
     "canonical_url": "https://slopwow.github.io/fr/episodes/fr002.html"
   },
   {
     "episode_id": "fr003",
     "episode_number": 3,
-    "story_key": "reddit_uc_elevator",
-    "subreddit": "r/wowhardcore",
-    "title": "Le Boss Ascenseur de Fossoyeuse",
-    "subtitle": "Une Chamane trolle se moque des victimes de l'ascenseur juste avant de prendre une capture d'écran.",
-    "created_at": "2026-12-07T08:40:00Z",
-    "date_short": "2026-12-07",
+    "story_key": "forever_pvp_ganker_karma",
+    "subreddit": "",
+    "title": "10 niveaux de plus… et tu perds quand même ?",
+    "subtitle": "Une voleuse saute sur une Mage céleste 10 niveaux en dessous — et se fait humilier en 1v1 réglo.",
+    "created_at": "2026-12-08T01:00:00Z",
+    "date_short": "2026-12-08",
     "cut_count": 6,
     "cast_used": [
-      "Chamane trolle",
-      "Paladine mort-vivante",
-      "Guerrière orque"
+      "Voleuse gnome",
+      "Mage céleste"
     ],
     "cast_chips": [
       {
-        "id": "troll_shaman",
-        "name": "Chamane trolle",
-        "color": "#00ACC1"
+        "id": "gnome_rogue",
+        "name": "Voleuse gnome",
+        "color": "#FFC107"
       },
       {
-        "id": "undead_paladin",
-        "name": "Paladine mort-vivante",
-        "color": "#9E9E9E"
-      },
-      {
-        "id": "orc_warrior",
-        "name": "Guerrière orque",
-        "color": "#4CAF50"
+        "id": "skyborne_mage",
+        "name": "Mage céleste",
+        "color": "#29B6F6"
       }
     ],
-    "full_image": "assets/episodes/fr003/episode_full.jpg?v=c0893a40",
-    "thumb_image": "assets/episodes/fr003/thumb.jpg?v=bef8e070",
+    "full_image": "assets/episodes/fr003/episode_full.jpg?v=dc8c07ff",
+    "thumb_image": "assets/episodes/fr003/thumb.jpg?v=3da69e82",
     "page_images": [
-      "assets/episodes/fr003/page_1.jpg?v=623cf37d",
-      "assets/episodes/fr003/page_2.jpg?v=eec37f88",
-      "assets/episodes/fr003/page_3.jpg?v=2fa4289e"
+      "assets/episodes/fr003/page_1.jpg?v=9dcda7c3",
+      "assets/episodes/fr003/page_2.jpg?v=57432d9e",
+      "assets/episodes/fr003/page_3.jpg?v=1b376033"
     ],
-    "x_hook": "S'est moquée des morts de l'ascenseur de Fossoyeuse. S'est avancée pour un screenshot. A pris la porte. 'Ça a fait mal ?' '...Juste à mon âme.'",
+    "x_hook": "Ganker PvP avec 10 niveaux d'avance : engage de face une Mage full vie, finit en mouton et fuit en criant 'La prochaine fois j'attends que t'aies 10% PV !'",
     "canonical_url": "https://slopwow.github.io/fr/episodes/fr003.html"
   },
   {
     "episode_id": "fr004",
     "episode_number": 4,
-    "story_key": "de_roll_need_everything",
-    "subreddit": "Blizzard EU-DE Forums",
+    "story_key": "forever_hunter_weapon",
+    "subreddit": "",
     "title": "Tout est une arme de Chasseur !",
     "subtitle": "Une Chasseuse jure de ne faire Besoin que sur ses vrais upgrades… jusqu'au bâton +22 Soins.",
     "created_at": "2026-12-07T11:00:00Z",

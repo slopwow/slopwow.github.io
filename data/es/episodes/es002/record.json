@@ -1,15 +1,15 @@
 {
   "episode_id": "es002",
   "episode_number": 2,
-  "story_key": "reddit_warlock_drown",
-  "subreddit": "r/wowhardcore",
-  "title": "Ahogada a nivel 52 (siendo Bruja)",
-  "subtitle": "Una Bruja Hardcore sobrevive 52 niveles y olvida exactamente un hechizo de su libro.",
-  "created_at": "2026-12-07T08:20:00Z",
+  "story_key": "forever_fake_bear_tank",
+  "subreddit": "",
+  "title": "¡Druida tanque falso (solo el healer lo nota)!",
+  "subtitle": "Una druida en rama gato se apunta de tanque jurando que «siempre funciona» mientras el healer suda sangre.",
+  "created_at": "2026-12-08T00:00:00Z",
   "cut_count": 6,
   "cast_used": [
-    "Bruja humana",
-    "Cazadora enana"
+    "Druida tauren",
+    "Sacerdotisa elfa de la noche"
   ],
   "full_image_rel": "data/es/episodes/es002/episode_full.jpg",
   "thumb_image_rel": "data/es/episodes/es002/thumb.jpg",
@@ -18,5 +18,5 @@
     "data/es/episodes/es002/page_2.jpg",
     "data/es/episodes/es002/page_3.jpg"
   ],
-  "x_hook": "Sobrevivió 52 niveles en WoW Hardcore. Venció mazmorras y élites. Murió ahogada... jugando Bruja con Aliento inagotable en el libro. We go agane."
+  "x_hook": "Druida gato apuntándose de tanque: '¡Nunca nadie se ha quejado!' Healer rodeada de frascos vacíos: '¡Porque SOLO el healer nota tus 0 talentos de tanque!'"
 }
