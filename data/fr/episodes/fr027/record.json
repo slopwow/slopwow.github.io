@@ -1,0 +1,23 @@
+{
+  "episode_id": "fr027",
+  "episode_number": 27,
+  "story_key": "forever_brd_moira_quest_betrayal",
+  "subreddit": "",
+  "title": "2h de BRD full run : « Touchez pas à Moira ! »",
+  "subtitle": "Elle guide tout le PU dans les Profondeurs pendant 2 heures pour une seule quête — avant qu'un DPS ne la fume « pour le butin ».",
+  "created_at": "2026-12-08T08:13:43Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Druidesse taurène",
+    "Paladine mort-vivante",
+    "Voleuse gnome"
+  ],
+  "full_image_rel": "data/fr/episodes/fr027/episode_full.jpg",
+  "thumb_image_rel": "data/fr/episodes/fr027/thumb.jpg",
+  "page_images_rel": [
+    "data/fr/episodes/fr027/page_1.jpg",
+    "data/fr/episodes/fr027/page_2.jpg",
+    "data/fr/episodes/fr027/page_3.jpg"
+  ],
+  "x_hook": "2h à carry un PU en BRD avec UNE consigne : touchez pas à Moira ! Le DPS la fume « pour le butin » puis « ty a+++ » + pierre de foyer."
+}

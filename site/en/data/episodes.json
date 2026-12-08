@@ -1036,5 +1036,47 @@
     ],
     "x_hook": "Rookie tank: 'Hide behind the wall for LoS!' Hunter in the open: 'Oh I'm in range! Bear, go!' -> 'Huh? Me and the caster are having a great 1v1, why u mad?'",
     "canonical_url": "https://slopwow.github.io/en/episodes/en026.html"
+  },
+  {
+    "episode_id": "en027",
+    "episode_number": 27,
+    "story_key": "forever_brd_moira_quest_betrayal",
+    "subreddit": "",
+    "title": "Two-Hour BRD Full Run: \"Don't Touch Moira\"",
+    "subtitle": "She guided a clueless PUG through Blackrock Depths for two hours with one simple rule—until a Rogue spotted bonus loot.",
+    "created_at": "2026-12-08T08:13:43Z",
+    "date_short": "2026-12-08",
+    "cut_count": 6,
+    "cast_used": [
+      "Tauren Druid",
+      "Undead Paladin",
+      "Gnome Rogue"
+    ],
+    "cast_chips": [
+      {
+        "id": "tauren_druid",
+        "name": "Tauren Druid",
+        "color": "#8D6E63"
+      },
+      {
+        "id": "undead_paladin",
+        "name": "Undead Paladin",
+        "color": "#9E9E9E"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "Gnome Rogue",
+        "color": "#FFC107"
+      }
+    ],
+    "full_image": "assets/episodes/en027/episode_full.jpg?v=65404726",
+    "thumb_image": "assets/episodes/en027/thumb.jpg?v=cda70aca",
+    "page_images": [
+      "assets/episodes/en027/page_1.jpg?v=c42618d8",
+      "assets/episodes/en027/page_2.jpg?v=545db460",
+      "assets/episodes/en027/page_3.jpg?v=eb993bb9"
+    ],
+    "x_hook": "Guided a clueless BRD PUG for 2 hours with ONE rule: keep Moira alive. They nuked her \"for the loot\" and dropped a \"ty bb\" hearthstone.",
+    "canonical_url": "https://slopwow.github.io/en/episodes/en027.html"
   }
 ]

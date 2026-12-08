@@ -587,5 +587,28 @@
       "data/zh/episodes/zh026/page_3.jpg"
     ],
     "x_hook": "新手坦：「大家躲牆後卡視角！」獵人站大廳中央：「欸我這射得到！熊上！」->「我跟法怪 1v1 打超順，幹嘛生氣？」"
+  },
+  {
+    "episode_id": "zh027",
+    "episode_number": 27,
+    "story_key": "forever_brd_moira_quest_betrayal",
+    "subreddit": "",
+    "title": "帶野團打兩小時黑石深淵：「別碰公主！」",
+    "subtitle": "好心帶全通黑石深淵兩小時只求留公主一命，結果盜賊為了多摸裝直接秒掉還秒搓爐石。",
+    "created_at": "2026-12-08T08:13:43Z",
+    "cut_count": 6,
+    "cast_used": [
+      "牛頭人德魯伊",
+      "不死族聖騎士",
+      "地精盜賊"
+    ],
+    "full_image_rel": "data/zh/episodes/zh027/episode_full.jpg",
+    "thumb_image_rel": "data/zh/episodes/zh027/thumb.jpg",
+    "page_images_rel": [
+      "data/zh/episodes/zh027/page_1.jpg",
+      "data/zh/episodes/zh027/page_2.jpg",
+      "data/zh/episodes/zh027/page_3.jpg"
+    ],
+    "x_hook": "好心帶野團打兩小時黑石深淵，千叮萬囑「別碰茉艾拉」！結果為了多摸裝秒殺她，打完「謝啦88」直接搓爐石笑死。"
   }
 ]

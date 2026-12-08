@@ -1036,5 +1036,47 @@
     ],
     "x_hook": "Tank: 'Alle hinter die Wand für LoS!' Jägerin mitten im Raum: 'Hey, ich hab Reichweite! Bär, los!' -> 'Mein 1v1 läuft super, warum so sauer?'",
     "canonical_url": "https://slopwow.github.io/de/episodes/de026.html"
+  },
+  {
+    "episode_id": "de027",
+    "episode_number": 27,
+    "story_key": "forever_brd_moira_quest_betrayal",
+    "subreddit": "",
+    "title": "2 Stunden BRT-Fullrun: „Fasst Moira nicht an!“",
+    "subtitle": "Zwei Stunden lang führt sie die Random-Gruppe durch die Schwarzfelstiefen – bis ein DD Moira für den Extra-Loot umhaut.",
+    "created_at": "2026-12-08T08:13:43Z",
+    "date_short": "2026-12-08",
+    "cut_count": 6,
+    "cast_used": [
+      "Tauren-Druidin",
+      "Untote Paladina",
+      "Gnom-Schurkin"
+    ],
+    "cast_chips": [
+      {
+        "id": "tauren_druid",
+        "name": "Tauren-Druidin",
+        "color": "#8D6E63"
+      },
+      {
+        "id": "undead_paladin",
+        "name": "Untote Paladina",
+        "color": "#9E9E9E"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "Gnom-Schurkin",
+        "color": "#FFC107"
+      }
+    ],
+    "full_image": "assets/episodes/de027/episode_full.jpg?v=c0b7670c",
+    "thumb_image": "assets/episodes/de027/thumb.jpg?v=cda70aca",
+    "page_images": [
+      "assets/episodes/de027/page_1.jpg?v=104d7094",
+      "assets/episodes/de027/page_2.jpg?v=90f22488",
+      "assets/episodes/de027/page_3.jpg?v=900b56f8"
+    ],
+    "x_hook": "2 Stunden BRT-Fullrun gecarried mit EINER Bitte: Moira leben lassen! Der DD haut sie „für den Loot“ um und drückt direkt „ty bb“ + Ruhestein.",
+    "canonical_url": "https://slopwow.github.io/de/episodes/de027.html"
   }
 ]

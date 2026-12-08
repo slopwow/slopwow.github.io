@@ -1,0 +1,23 @@
+{
+  "episode_id": "de027",
+  "episode_number": 27,
+  "story_key": "forever_brd_moira_quest_betrayal",
+  "subreddit": "",
+  "title": "2 Stunden BRT-Fullrun: „Fasst Moira nicht an!“",
+  "subtitle": "Zwei Stunden lang führt sie die Random-Gruppe durch die Schwarzfelstiefen – bis ein DD Moira für den Extra-Loot umhaut.",
+  "created_at": "2026-12-08T08:13:43Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Tauren-Druidin",
+    "Untote Paladina",
+    "Gnom-Schurkin"
+  ],
+  "full_image_rel": "data/de/episodes/de027/episode_full.jpg",
+  "thumb_image_rel": "data/de/episodes/de027/thumb.jpg",
+  "page_images_rel": [
+    "data/de/episodes/de027/page_1.jpg",
+    "data/de/episodes/de027/page_2.jpg",
+    "data/de/episodes/de027/page_3.jpg"
+  ],
+  "x_hook": "2 Stunden BRT-Fullrun gecarried mit EINER Bitte: Moira leben lassen! Der DD haut sie „für den Loot“ um und drückt direkt „ty bb“ + Ruhestein."
+}

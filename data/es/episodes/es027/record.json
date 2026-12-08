@@ -1,0 +1,23 @@
+{
+  "episode_id": "es027",
+  "episode_number": 27,
+  "story_key": "forever_brd_moira_quest_betrayal",
+  "subreddit": "",
+  "title": "2 horas en BRD: «¡No toques a Moira!»",
+  "subtitle": "Guía al grupo durante dos horas con una sola condición, pero el pícaro la revienta «por el botín» y tira piedra.",
+  "created_at": "2026-12-08T08:13:43Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Druida tauren",
+    "Paladina no-muerta",
+    "Pícara gnoma"
+  ],
+  "full_image_rel": "data/es/episodes/es027/episode_full.jpg",
+  "thumb_image_rel": "data/es/episodes/es027/thumb.jpg",
+  "page_images_rel": [
+    "data/es/episodes/es027/page_1.jpg",
+    "data/es/episodes/es027/page_2.jpg",
+    "data/es/episodes/es027/page_3.jpg"
+  ],
+  "x_hook": "2 horas guiando una mazmo completa en BRD con UNA regla: no tocar a Moira. La matan \"por el botín\" y sueltan \"ty bb\" + piedra de hogar."
+}

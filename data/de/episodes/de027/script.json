@@ -1,0 +1,121 @@
+{
+  "episode_number": 27,
+  "source_post_no": "eu_fr_135995",
+  "source_title": "2 Stunden BRT-Fullrun: „Fasst Moira nicht an!“",
+  "source_url": "",
+  "subtitle": "Zwei Stunden lang führt sie die Random-Gruppe durch die Schwarzfelstiefen – bis ein DD Moira für den Extra-Loot umhaut.",
+  "cuts": [
+    {
+      "cut_index": 1,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "타우렌 드루이드",
+        "언데드 성기사"
+      ],
+      "speaker": "타우렌 드루이드",
+      "dialogue": "Neu in BRT? Kein Ding, ich führ uns durch!\nNur ein Wunsch am Ende: Moira lebt!",
+      "wordless": false,
+      "visual_prompt": "Lively three-quarter dungeon-guide walk shot on pure #FFFFFF margins with generous open #FFFFFF at top-left for bubble (only tiny self-contained stone ovals under boots). Left (tallest silhouette in left half): beaming sweet Tauren Druid (leafy staff stowed neatly on her back) happily holding a rolled blank dungeon parchment map in one hand and gesturing eagerly forward with the other, ringed by tiny warm sparkles. Right: perpetually tired Undead Paladin tank (holding her 1H gold mace and sturdy gold kite shield comfortably) trailing along with sleepy deadpan golden eyes and a tiny tired nod.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 2,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "타우렌 드루이드",
+        "노움 도적"
+      ],
+      "speaker": "타우렌 드루이드",
+      "dialogue": "Zwei Stunden später – endlich beim Boss!\nFokus Imperator, Moira NICHT hauen!",
+      "wordless": false,
+      "visual_prompt": "Side-profile serious boss-room briefing shot placed left-to-center leaving the ENTIRE top-right corner completely open pure #FFFFFF for the tooltip card (only tiny stone ovals under boots). Left (tallest silhouette in left half): sweaty, visibly tired after 2 hours Tauren Druid (leafy staff stowed on back) leaning firmly forward holding up ONE emphatic warning index finger while gesturing protectively over a small cute plump 2.5-head chibi Dwarf Princess Moira NPC (royal purple dress, dark braided pigtails, tiny gold crown, hugging herself nervously near bottom-center). Center (keeping top-right completely empty #FFFFFF): cheeky Gnome Rogue (daggers sheathed at waist) giving an innocent eager thumbs-up while peeking sideways at Princess Moira with sneaky golden loot-sparkle glints in her blue eyes.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "Die gerettete Prinzessin?",
+        "wowhead_item_id": null,
+        "quality": "rare",
+        "slot_left": "BRT-Endquest",
+        "slot_right": "Stufe 58",
+        "lines": [
+          "Imperator Thaurissan besiegen",
+          "Prinzessin Moira am Leben lassen"
+        ],
+        "equip_effects": [
+          "Fehlschlag: Stirbt Moira, waren 2 Stunden umsonst."
+        ],
+        "icon_name": "inv_crown_01",
+        "preferred_corner": "top_right",
+        "target_width": 288
+      }
+    },
+    {
+      "cut_index": 3,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "노움 도적",
+        "타우렌 드루이드"
+      ],
+      "speaker": "노움 도적",
+      "dialogue": "Moment, die Prinzessin droppt auch Loot?!\nGratis blaues Teil – erstmal umhauen!!",
+      "wordless": false,
+      "visual_prompt": "High-angle dynamic slapstick betrayal action shot on pure #FFFFFF margins with generous top #FFFFFF for bubble (only tiny stone ovals under boots). Left (highest mid-air leap in left half): gleeful loot-crazed Gnome Rogue with huge starry sparkling blue eyes leaping through the air slashing her twin compact green daggers into a cute cartoon puff-cloud bonk over dizzy chibi Dwarf Princess Moira (sitting comically on the floor oval with cartoon spiral dizzy eyes, crooked knocked-off tiny gold crown, and ONE shiny glowing blue magic loot orb popping out into the air). Right: horrified Tauren Druid (staff on back) stumbling backward with wide devastated eyes and empty hands thrown up in panic as her glowing golden blank quest parchment visibly rips in half mid-air.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 4,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "타우렌 드루이드"
+      ],
+      "speaker": null,
+      "dialogue": null,
+      "wordless": true,
+      "visual_prompt": "SINGLE SOLO CHARACTER ONLY — centered slight Dutch-tilt extreme big bust-up close-up (~78% frame height) well inside pure #FFFFFF margins. Completely soul-shattered Tauren Druid frozen dead-center with pale-blue comic gloom shadow over her forehead, huge blank lifeless empty white eyes, quivering frown, a tiny translucent smiling white ghost-soul floating peacefully up out of her brown plush cow hood, and two tiny ripped fragments of blank quest parchment drifting down beside her cheek.",
+      "tail_target": "center",
+      "bubble_side": null,
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 5,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "노움 도적",
+        "타우렌 드루이드"
+      ],
+      "speaker": "노움 도적",
+      "dialogue": "Geil, noch Extra-Loot! Muss los –\nty für den Carry, bb! Ruhestein läuft!!",
+      "wordless": false,
+      "visual_prompt": "Over-the-shoulder comedic abandon shot on pure #FFFFFF margins with generous open #FFFFFF at top-left for bubble (only tiny stone ovals under boots). Left (tallest in left half): utterly shameless winking Gnome Rogue (daggers sheathed at waist) hugging a sparkling blue loot gem in one hand and raising a smooth oval Hearthstone with a glowing cyan spiral rune in the other, already half-wrapped in swirling cyan teleport ribbons waving goodbye gleefully. Right foreground (seen three-quarters from behind/side): trembling, furious-yet-broken Tauren Druid (staff on back) staring in disbelief with giant comic shock sweatdrops and tiny white steam puffs rising from her cow hood.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 6,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "언데드 성기사",
+        "타우렌 드루이드"
+      ],
+      "speaker": "언데드 성기사",
+      "dialogue": "Also... Reset und nochmal 2 Stunden?\nIch brauch die Moira-Quest auch noch.",
+      "wordless": false,
+      "visual_prompt": "Three-quarter deadpan aftermath finale shot on pure #FFFFFF margins with generous open #FFFFFF at top-left for bubble (only tiny stone ovals under boots). Left (tallest in left half): perpetually tired deadpan Undead Paladin tank (gold shield and 1H mace neatly stowed on her back) standing calmly with lifeless half-lidded golden eyes, holding up her own fresh blank golden quest parchment in one hand and gesturing lazily toward the dungeon entrance with the other. Right: completely broken Tauren Druid slumped flat face-down on the stone oval floor with her leafy staff dropped beside her and a tiny white ghost wisp floating up from her cow hood, right beside dizzy chibi Princess Moira sitting sheepishly on the floor straightening her crooked tiny gold crown.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    }
+  ]
+}

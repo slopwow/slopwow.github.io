@@ -1036,5 +1036,47 @@
     ],
     "x_hook": "초보 탱: '시야 꺾을게요 벽 뒤로!' 냥꾼: '어 난 사거리 나오네~ 곰아 물어!' -> '캐스터랑 1대1 잘 싸우고 있는데 왜 화내?'",
     "canonical_url": "https://slopwow.github.io/ko/episodes/ko026.html"
+  },
+  {
+    "episode_id": "ko027",
+    "episode_number": 27,
+    "story_key": "forever_brd_moira_quest_betrayal",
+    "subreddit": "",
+    "title": "나락 풀코스 2시간 버스: \"공주만 건드리지 마!\"",
+    "subtitle": "초행 공팟을 2시간 동안 친절히 이끌고 딱 하나 부탁했더니, 파템 더 먹겠다고 공주부터 녹이고 칼귀환.",
+    "created_at": "2026-12-08T08:13:43Z",
+    "date_short": "2026-12-08",
+    "cut_count": 6,
+    "cast_used": [
+      "타우렌 드루이드",
+      "언데드 성기사",
+      "노움 도적"
+    ],
+    "cast_chips": [
+      {
+        "id": "tauren_druid",
+        "name": "타우렌 드루이드",
+        "color": "#8D6E63"
+      },
+      {
+        "id": "undead_paladin",
+        "name": "언데드 성기사",
+        "color": "#9E9E9E"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "노움 도적",
+        "color": "#FFC107"
+      }
+    ],
+    "full_image": "assets/episodes/ko027/episode_full.jpg?v=c6ebb0ea",
+    "thumb_image": "assets/episodes/ko027/thumb.jpg?v=cda70aca",
+    "page_images": [
+      "assets/episodes/ko027/page_1.jpg?v=8e671c40",
+      "assets/episodes/ko027/page_2.jpg?v=87fe3816",
+      "assets/episodes/ko027/page_3.jpg?v=f8010590"
+    ],
+    "x_hook": "나락 2시간 풀코스 길안내까지 해주고 딱 하나 부탁했다: 공주 건드리지 마! 파템 더 먹겠다고 녹이고 \"ㅅㄱㅂㅂ\" 칼귀환 엔딩.",
+    "canonical_url": "https://slopwow.github.io/ko/episodes/ko027.html"
   }
 ]

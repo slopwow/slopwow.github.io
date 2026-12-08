@@ -2,6 +2,8 @@
   {
     "episode_id": "en001",
     "episode_number": 1,
+    "story_key": "forever_free_summons_end",
+    "subreddit": "",
     "title": "Free Summons End Today",
     "subtitle": "A Warlock burns four Soul Shards summoning the group and gets kicked right before pull.",
     "created_at": "2026-12-04T06:00:00Z",
@@ -18,13 +20,13 @@
       "data/en/episodes/en001/page_2.jpg",
       "data/en/episodes/en001/page_3.jpg"
     ],
-    "x_hook": "Burn 4 Soul Shards summoning the entire party to the entrance, get kicked 2 seconds later for another DPS. Warlock pain is eternal.",
-    "story_key": "forever_free_summons_end",
-    "subreddit": ""
+    "x_hook": "Burn 4 Soul Shards summoning the entire party to the entrance, get kicked 2 seconds later for another DPS. Warlock pain is eternal."
   },
   {
     "episode_id": "en002",
     "episode_number": 2,
+    "story_key": "forever_six_hours_brd",
+    "subreddit": "",
     "title": "Six Hours in Blackrock Depths",
     "subtitle": "A cheerful first-time healer loves dungeons until a full Blackrock Depths run breaks her.",
     "created_at": "2026-12-04T07:00:00Z",
@@ -41,13 +43,13 @@
       "data/en/episodes/en002/page_2.jpg",
       "data/en/episodes/en002/page_3.jpg"
     ],
-    "x_hook": "'Dungeons are so fun! How long could Blackrock Depths take?' Famous last words before a 6-hour labyrinth run.",
-    "story_key": "forever_six_hours_brd",
-    "subreddit": ""
+    "x_hook": "'Dungeons are so fun! How long could Blackrock Depths take?' Famous last words before a 6-hour labyrinth run."
   },
   {
     "episode_id": "en003",
     "episode_number": 3,
+    "story_key": "forever_two_mice_duskwood",
+    "subreddit": "",
     "title": "Two Mice in Duskwood",
     "subtitle": "A Rogue ducks into a roadside tent to hide from Stitches and finds company already inside.",
     "created_at": "2026-12-04T08:00:00Z",
@@ -63,13 +65,13 @@
       "data/en/episodes/en003/page_2.jpg",
       "data/en/episodes/en003/page_3.jpg"
     ],
-    "x_hook": "Ducking into a tiny Duskwood tent to hide from roaming Stitches, only to lock eyes with the Hunter already hiding inside.",
-    "story_key": "forever_two_mice_duskwood",
-    "subreddit": ""
+    "x_hook": "Ducking into a tiny Duskwood tent to hide from roaming Stitches, only to lock eyes with the Hunter already hiding inside."
   },
   {
     "episode_id": "en004",
     "episode_number": 4,
+    "story_key": "forever_chest_steal_thanks",
+    "subreddit": "",
     "title": "Thanks for Clearing the Mob",
     "subtitle": "A Druid fights a Gnoll guarding a quest chest only for a stealthed Rogue to stroll off with it.",
     "created_at": "2026-12-04T09:00:00Z",
@@ -85,13 +87,13 @@
       "data/en/episodes/en004/page_2.jpg",
       "data/en/episodes/en004/page_3.jpg"
     ],
-    "x_hook": "Sweating through a Gnoll guarding a quest chest while a stealthed Rogue casually walks up, loots it, waves thanks, and Sprints away.",
-    "story_key": "forever_chest_steal_thanks",
-    "subreddit": ""
+    "x_hook": "Sweating through a Gnoll guarding a quest chest while a stealthed Rogue casually walks up, loots it, waves thanks, and Sprints away."
   },
   {
     "episode_id": "en005",
     "episode_number": 5,
+    "story_key": "forever_wrong_bubble_bop",
+    "subreddit": "",
     "title": "Wrong Bubble, Good Luck",
     "subtitle": "Under a sudden Horde ambush, a Paladin mixes up Blessing of Protection with Divine Shield.",
     "created_at": "2026-12-04T10:00:00Z",
@@ -108,13 +110,13 @@
       "data/en/episodes/en005/page_2.jpg",
       "data/en/episodes/en005/page_3.jpg"
     ],
-    "x_hook": "'Horde gank! Blessing of Protection, hurry!' -> Paladin panics, hits Divine Shield on HERSELF, and sprints away.",
-    "story_key": "forever_wrong_bubble_bop",
-    "subreddit": ""
+    "x_hook": "'Horde gank! Blessing of Protection, hurry!' -> Paladin panics, hits Divine Shield on HERSELF, and sprints away."
   },
   {
     "episode_id": "en006",
     "episode_number": 6,
+    "story_key": "forever_infinite_bread_glitch",
+    "subreddit": "",
     "title": "The Infinite Bread Glitch",
     "subtitle": "A brand-new Mage tries to fund her mount by auctioning free conjured food and water.",
     "created_at": "2026-12-04T11:00:00Z",
@@ -130,13 +132,13 @@
       "data/en/episodes/en006/page_2.jpg",
       "data/en/episodes/en006/page_3.jpg"
     ],
-    "x_hook": "Every brand-new Mage's first business plan: conjure infinite free bread and water, auction it all, buy Stormwind.",
-    "story_key": "forever_infinite_bread_glitch",
-    "subreddit": ""
+    "x_hook": "Every brand-new Mage's first business plan: conjure infinite free bread and water, auction it all, buy Stormwind."
   },
   {
     "episode_id": "en007",
     "episode_number": 7,
+    "story_key": "forever_tank_tax_green_loot",
+    "subreddit": "",
     "title": "Tank Tax on Green Loot",
     "subtitle": "A healer rolls Greed on a random green drop and learns about a brand-new dungeon rule.",
     "created_at": "2026-12-04T12:00:00Z",
@@ -153,13 +155,13 @@
       "data/en/episodes/en007/page_2.jpg",
       "data/en/episodes/en007/page_3.jpg"
     ],
-    "x_hook": "Rolled Greed on a random green drop. Tank yelled 'ALL GREENS ARE TANK TAX' and insta-kicked the healer who was already leaving.",
-    "story_key": "forever_tank_tax_green_loot",
-    "subreddit": ""
+    "x_hook": "Rolled Greed on a random green drop. Tank yelled 'ALL GREENS ARE TANK TAX' and insta-kicked the healer who was already leaving."
   },
   {
     "episode_id": "en008",
     "episode_number": 8,
+    "story_key": "forever_lv30_mage_reality",
+    "subreddit": "",
     "title": "Level 30 Mage Reality Check",
     "subtitle": "Two wild boars humble a cocky sprout Mage right before Frostbolt Rank 5 and her first dungeon.",
     "created_at": "2026-12-04T13:00:00Z",
@@ -176,13 +178,13 @@
       "data/en/episodes/en008/page_2.jpg",
       "data/en/episodes/en008/page_3.jpg"
     ],
-    "x_hook": "Dying to two same-level boars -> hitting Level 30 expecting an epic new spell -> getting Frostbolt Rank 5 -> falling in love with your first dungeon.",
-    "story_key": "forever_lv30_mage_reality",
-    "subreddit": ""
+    "x_hook": "Dying to two same-level boars -> hitting Level 30 expecting an epic new spell -> getting Frostbolt Rank 5 -> falling in love with your first dungeon."
   },
   {
     "episode_id": "en009",
     "episode_number": 9,
+    "story_key": "forever_paladin_needs_cloth",
+    "subreddit": "",
     "title": "If I Can Equip It, I Roll Need",
     "subtitle": "A Protection Paladin rolls Need on melee, healing, and cloth gear in one Scarlet Monastery run.",
     "created_at": "2026-12-04T14:00:00Z",
@@ -199,13 +201,13 @@
       "data/en/episodes/en009/page_2.jpg",
       "data/en/episodes/en009/page_3.jpg"
     ],
-    "x_hook": "Tank Paladin rolls Need on the melee mace, the healer hammer, AND the caster cloth earlier. 'If I can equip it, I roll Need.'",
-    "story_key": "forever_paladin_needs_cloth",
-    "subreddit": ""
+    "x_hook": "Tank Paladin rolls Need on the melee mace, the healer hammer, AND the caster cloth earlier. 'If I can equip it, I roll Need.'"
   },
   {
     "episode_id": "en010",
     "episode_number": 10,
+    "story_key": "forever_six_stacks_water",
+    "subreddit": "",
     "title": "Six Stacks of Mage Water",
     "subtitle": "A friendly Mage offers free dungeon water and gets hit with a wholesale order from the healer.",
     "created_at": "2026-12-04T15:00:00Z",
@@ -222,13 +224,13 @@
       "data/en/episodes/en010/page_2.jpg",
       "data/en/episodes/en010/page_3.jpg"
     ],
-    "x_hook": "'Need water before we pull?' -> Healer holds up 6 fingers: 'Just 6 stacks please, 120 bottles!' Mage's soul instantly leaves her body.",
-    "story_key": "forever_six_stacks_water",
-    "subreddit": ""
+    "x_hook": "'Need water before we pull?' -> Healer holds up 6 fingers: 'Just 6 stacks please, 120 bottles!' Mage's soul instantly leaves her body."
   },
   {
     "episode_id": "en011",
     "episode_number": 11,
+    "story_key": "forever_reset_damage_meter",
+    "subreddit": "",
     "title": "Reset Your Damage Meter",
     "subtitle": "A boastful Warlock flames the Hunter's DPS until someone points out the unreset meter.",
     "created_at": "2026-12-04T16:00:00Z",
@@ -245,13 +247,13 @@
       "data/en/episodes/en011/page_2.jpg",
       "data/en/episodes/en011/page_3.jpg"
     ],
-    "x_hook": "Cocky Warlock flames Hunter's DPS -> 'Uh, you forgot to reset your meter from last dungeon.' -> clicks reset -> drops to dead last and sprints out.",
-    "story_key": "forever_reset_damage_meter",
-    "subreddit": ""
+    "x_hook": "Cocky Warlock flames Hunter's DPS -> 'Uh, you forgot to reset your meter from last dungeon.' -> clicks reset -> drops to dead last and sprints out."
   },
   {
     "episode_id": "en012",
     "episode_number": 12,
+    "story_key": "forever_newbie_tank_pep_talk",
+    "subreddit": "",
     "title": "Newbie Tank Pep Talk",
     "subtitle": "A veteran Warrior cheers up a nervous first-time tank and accidentally roasts every DPS nearby.",
     "created_at": "2026-12-04T17:00:00Z",
@@ -268,13 +270,13 @@
       "data/en/episodes/en012/page_2.jpg",
       "data/en/episodes/en012/page_3.jpg"
     ],
-    "x_hook": "Veteran tank giving a wholesome pep talk to a nervous sprout tank... then casually obliterating every DPS standing in earshot.",
-    "story_key": "forever_newbie_tank_pep_talk",
-    "subreddit": ""
+    "x_hook": "Veteran tank giving a wholesome pep talk to a nervous sprout tank... then casually obliterating every DPS standing in earshot."
   },
   {
     "episode_id": "en013",
     "episode_number": 13,
+    "story_key": "forever_wall_skip",
+    "subreddit": "",
     "title": "Turn Around, I Can't Jump If You Watch",
     "subtitle": "A proud Orc tank halts the whole dungeon group before a tiny wall skip for a deeply relatable reason.",
     "created_at": "2026-12-07T08:00:00Z",
@@ -291,13 +293,13 @@
       "data/en/episodes/en013/page_2.jpg",
       "data/en/episodes/en013/page_3.jpg"
     ],
-    "x_hook": "Tank before a dungeon skip: 'Everyone turn around. I literally cannot make this jump if people are watching.' *20 seconds of awkward hopping noises* 'Okay, you can look now.'",
-    "story_key": "forever_wall_skip",
-    "subreddit": ""
+    "x_hook": "Tank before a dungeon skip: 'Everyone turn around. I literally cannot make this jump if people are watching.' *20 seconds of awkward hopping noises* 'Okay, you can look now.'"
   },
   {
     "episode_id": "en014",
     "episode_number": 14,
+    "story_key": "forever_fake_bear_tank",
+    "subreddit": "",
     "title": "Fake Bear Tank (Only the Healer Notices)",
     "subtitle": "A cat-spec Druid queues as tank swearing it 'always works'—while the healer burns every potion alive.",
     "created_at": "2026-12-08T00:00:00Z",
@@ -313,13 +315,13 @@
       "data/en/episodes/en014/page_2.jpg",
       "data/en/episodes/en014/page_3.jpg"
     ],
-    "x_hook": "Cat-spec Druid queueing as tank: 'Nobody has ever complained about my tanking!' Healer surrounded by 8 empty mana pots: 'Because ONLY the healer notices you have 0 tank talents.'",
-    "story_key": "forever_fake_bear_tank",
-    "subreddit": ""
+    "x_hook": "Cat-spec Druid queueing as tank: 'Nobody has ever complained about my tanking!' Healer surrounded by 8 empty mana pots: 'Because ONLY the healer notices you have 0 tank talents.'"
   },
   {
     "episode_id": "en015",
     "episode_number": 15,
+    "story_key": "forever_pvp_ganker_karma",
+    "subreddit": "",
     "title": "10 Levels Higher... and Still Lost",
     "subtitle": "A cocky Rogue ambushes a Skyborne Mage 10 levels below her—only to get humiliated in a fair 1v1.",
     "created_at": "2026-12-08T01:00:00Z",
@@ -335,13 +337,13 @@
       "data/en/episodes/en015/page_2.jpg",
       "data/en/episodes/en015/page_3.jpg"
     ],
-    "x_hook": "World PvP ganker 10 levels higher: jumps a full-HP Mage, gets sheeped, loses the 1v1, sprints away yelling 'Next time I'll wait till you're at 10% HP fighting 3 mobs!'",
-    "story_key": "forever_pvp_ganker_karma",
-    "subreddit": ""
+    "x_hook": "World PvP ganker 10 levels higher: jumps a full-HP Mage, gets sheeped, loses the 1v1, sprints away yelling 'Next time I'll wait till you're at 10% HP fighting 3 mobs!'"
   },
   {
     "episode_id": "en016",
     "episode_number": 16,
+    "story_key": "forever_hunter_weapon",
+    "subreddit": "",
     "title": "Every Weapon Is a Hunter Weapon",
     "subtitle": "A polite Hunter swears she only rolls Need on real upgrades—until a +22 Healing staff drops.",
     "created_at": "2026-12-07T11:00:00Z",
@@ -357,13 +359,13 @@
       "data/en/episodes/en016/page_2.jpg",
       "data/en/episodes/en016/page_3.jpg"
     ],
-    "x_hook": "Hunter before boss: 'I only roll Need on real Hunter upgrades.' *+22 Healing staff drops* Hunter rolls 99 Need: 'Best-in-slot for my Mend Pet set!'",
-    "story_key": "forever_hunter_weapon",
-    "subreddit": ""
+    "x_hook": "Hunter before boss: 'I only roll Need on real Hunter upgrades.' *+22 Healing staff drops* Hunter rolls 99 Need: 'Best-in-slot for my Mend Pet set!'"
   },
   {
     "episode_id": "en017",
     "episode_number": 17,
+    "story_key": "forever_mind_control_cliff",
+    "subreddit": "",
     "title": "Quit Leveling to Mind-Control People Off Cliffs",
     "subtitle": "A Priest joined WoW for Mind Control cliff clips—and now works a daily 2-hour gravity shift.",
     "created_at": "2026-12-08T02:10:00Z",
@@ -380,13 +382,13 @@
       "data/en/episodes/en017/page_2.jpg",
       "data/en/episodes/en017/page_3.jpg"
     ],
-    "x_hook": "Joined WoW after seeing Mind Control cliff clips -> clocks in 2 hours daily at Thousand Needles, Thandol Span, and the Booty Bay boat. 'I'll level next month!'",
-    "story_key": "forever_mind_control_cliff",
-    "subreddit": ""
+    "x_hook": "Joined WoW after seeing Mind Control cliff clips -> clocks in 2 hours daily at Thousand Needles, Thandol Span, and the Booty Bay boat. 'I'll level next month!'"
   },
   {
     "episode_id": "en018",
     "episode_number": 18,
+    "story_key": "forever_veteran_hunter_pull",
+    "subreddit": "",
     "title": "The 20-Year Veteran Who Multi-Shots 3 Packs",
     "subtitle": "A '20-year veteran' Hunter sprints ahead of the tank, Multi-Shots 3 rooms, and expects applause.",
     "created_at": "2026-12-08T02:20:00Z",
@@ -403,13 +405,13 @@
       "data/en/episodes/en018/page_2.jpg",
       "data/en/episodes/en018/page_3.jpg"
     ],
-    "x_hook": "'I've played 20 years, watch!' -> Multi-Shots 3 dungeon packs onto the tank -> 'See? You'd never clear without me!'",
-    "story_key": "forever_veteran_hunter_pull",
-    "subreddit": ""
+    "x_hook": "'I've played 20 years, watch!' -> Multi-Shots 3 dungeon packs onto the tank -> 'See? You'd never clear without me!'"
   },
   {
     "episode_id": "en019",
     "episode_number": 19,
+    "story_key": "forever_healer_strike",
+    "subreddit": "",
     "title": "DPS, Keep Us 100%, Save Mana, Don't Roll Loot",
     "subtitle": "A party piles impossible demands on their healer—until she calmly goes on a drinking strike.",
     "created_at": "2026-12-08T02:30:00Z",
@@ -426,13 +428,13 @@
       "data/en/episodes/en019/page_2.jpg",
       "data/en/episodes/en019/page_3.jpg"
     ],
-    "x_hook": "'Healer, Smite DPS, keep everyone 100%, manage mana, AND never roll spellpower!' Healer: 'Want me to tank and DPS solo too?' *sits down drinking*",
-    "story_key": "forever_healer_strike",
-    "subreddit": ""
+    "x_hook": "'Healer, Smite DPS, keep everyone 100%, manage mana, AND never roll spellpower!' Healer: 'Want me to tank and DPS solo too?' *sits down drinking*"
   },
   {
     "episode_id": "en020",
     "episode_number": 20,
+    "story_key": "forever_quit_at_59_ding_60",
+    "subreddit": "",
     "title": "I'm Quitting WoW Today... (To Reborn at 60)",
     "subtitle": "A Warrior gravely announces she's quitting the game—right before pulling a Level 60 ding bait.",
     "created_at": "2026-12-08T02:40:00Z",
@@ -449,13 +451,13 @@
       "data/en/episodes/en020/page_2.jpg",
       "data/en/episodes/en020/page_3.jpg"
     ],
-    "x_hook": "Warrior: 'I'm quitting this game today.' Friend in tears: 'You're almost 60!' Warrior: 'The weak Level 59 me quits today... and I'm REBORN as Max Level!'",
-    "story_key": "forever_quit_at_59_ding_60",
-    "subreddit": ""
+    "x_hook": "Warrior: 'I'm quitting this game today.' Friend in tears: 'You're almost 60!' Warrior: 'The weak Level 59 me quits today... and I'm REBORN as Max Level!'"
   },
   {
     "episode_id": "en021",
     "episode_number": 21,
+    "story_key": "forever_delay_the_raid",
+    "subreddit": "",
     "title": "Please Delay the Raid Launch (Serious Reason)",
     "subtitle": "A solemn Paladin demands Blizzard delay the raid opening—for one brutally honest reason.",
     "created_at": "2026-12-08T02:50:00Z",
@@ -471,13 +473,13 @@
       "data/en/episodes/en021/page_2.jpg",
       "data/en/episodes/en021/page_3.jpg"
     ],
-    "x_hook": "'Everyone listen, we MUST delay the raid launch.' 'Balance issue? Bug?' 'No—I'm just not max level yet. Have fun.'",
-    "story_key": "forever_delay_the_raid",
-    "subreddit": ""
+    "x_hook": "'Everyone listen, we MUST delay the raid launch.' 'Balance issue? Bug?' 'No—I'm just not max level yet. Have fun.'"
   },
   {
     "episode_id": "en022",
     "episode_number": 22,
+    "story_key": "forever_mage_water_rank",
+    "subreddit": "",
     "title": "How to Enrage Any Mage in 1 Second",
     "subtitle": "Ask for free water, get handed max-rank Crystal Water—and immediately demand 'the higher-level one.'",
     "created_at": "2026-12-08T03:00:00Z",
@@ -493,13 +495,13 @@
       "data/en/episodes/en022/page_2.jpg",
       "data/en/episodes/en022/page_3.jpg"
     ],
-    "x_hook": "'Mage, got free water?' -> Hands over max-rank Conjured Crystal Water -> 'Nah, gimme the higher-level one.' -> Mage slams a duel flag down.",
-    "story_key": "forever_mage_water_rank",
-    "subreddit": ""
+    "x_hook": "'Mage, got free water?' -> Hands over max-rank Conjured Crystal Water -> 'Nah, gimme the higher-level one.' -> Mage slams a duel flag down."
   },
   {
     "episode_id": "en023",
     "episode_number": 23,
+    "story_key": "forever_lone_wolf_bear",
+    "subreddit": "",
     "title": "Needed the Blue Neck to Vendor It... With Lone Wolf + Pet",
     "subtitle": "A Hunter wins a Need roll just to vendor it—then the party inspects her 'No-Pet' Lone Wolf build.",
     "created_at": "2026-12-08T03:10:00Z",
@@ -516,13 +518,13 @@
       "data/en/episodes/en023/page_2.jpg",
       "data/en/episodes/en023/page_3.jpg"
     ],
-    "x_hook": "Hunter wins Need roll -> vendors the blue neck -> party inspects her talents -> she specced 'Lone Wolf' (+20% dmg WITHOUT a pet) while dragging a bear cub around!",
-    "story_key": "forever_lone_wolf_bear",
-    "subreddit": ""
+    "x_hook": "Hunter wins Need roll -> vendors the blue neck -> party inspects her talents -> she specced 'Lone Wolf' (+20% dmg WITHOUT a pet) while dragging a bear cub around!"
   },
   {
     "episode_id": "en024",
     "episode_number": 24,
+    "story_key": "forever_boat_dance_battle",
+    "subreddit": "",
     "title": "First-Time Player's Boat Dance Battle With the Horde",
     "subtitle": "A brand-new player escapes the starter zone at Lv.14—and ends up in a silent /dance battle on the Booty Bay boat.",
     "created_at": "2026-12-08T03:20:00Z",
@@ -539,13 +541,13 @@
       "data/en/episodes/en024/page_2.jpg",
       "data/en/episodes/en024/page_3.jpg"
     ],
-    "x_hook": "Newbie mistakes first Horde player for a raid boss -> meets them on the Booty Bay boat -> no shared language, so they break into a full /dance battle!",
-    "story_key": "forever_boat_dance_battle",
-    "subreddit": ""
+    "x_hook": "Newbie mistakes first Horde player for a raid boss -> meets them on the Booty Bay boat -> no shared language, so they break into a full /dance battle!"
   },
   {
     "episode_id": "en025",
     "episode_number": 25,
+    "story_key": "forever_full_demo_warlock",
+    "subreddit": "",
     "title": "0 Affliction, 0 Destruction, 44 Demonology",
     "subtitle": "Ask a Warlock if she's Affliction or Destro—and witness the purest 0/44/0 talent tree in Azeroth.",
     "created_at": "2026-12-08T03:30:00Z",
@@ -561,13 +563,13 @@
       "data/en/episodes/en025/page_2.jpg",
       "data/en/episodes/en025/page_3.jpg"
     ],
-    "x_hook": "'Are you Affliction or Destruction?' Warlock: 'Neither—0/44/0, I clicked EVERY Demonology box from top to bottom.' Warrior: 'I respect the pure chad energy.'",
-    "story_key": "forever_full_demo_warlock",
-    "subreddit": ""
+    "x_hook": "'Are you Affliction or Destruction?' Warlock: 'Neither—0/44/0, I clicked EVERY Demonology box from top to bottom.' Warrior: 'I respect the pure chad energy.'"
   },
   {
     "episode_id": "en026",
     "episode_number": 26,
+    "story_key": "forever_hunter_ignores_los",
+    "subreddit": "",
     "title": "Rookie Tank's LoS Pull vs. One Oblivious Hunter",
     "subtitle": "The rookie tank begs everyone to hide behind the wall—so the Hunter stands mid-room trading 1v1 shots.",
     "created_at": "2026-12-08T03:40:00Z",
@@ -584,8 +586,29 @@
       "data/en/episodes/en026/page_2.jpg",
       "data/en/episodes/en026/page_3.jpg"
     ],
-    "x_hook": "Rookie tank: 'Hide behind the wall for LoS!' Hunter in the open: 'Oh I'm in range! Bear, go!' -> 'Huh? Me and the caster are having a great 1v1, why u mad?'",
-    "story_key": "forever_hunter_ignores_los",
-    "subreddit": ""
+    "x_hook": "Rookie tank: 'Hide behind the wall for LoS!' Hunter in the open: 'Oh I'm in range! Bear, go!' -> 'Huh? Me and the caster are having a great 1v1, why u mad?'"
+  },
+  {
+    "episode_id": "en027",
+    "episode_number": 27,
+    "story_key": "forever_brd_moira_quest_betrayal",
+    "subreddit": "",
+    "title": "Two-Hour BRD Full Run: \"Don't Touch Moira\"",
+    "subtitle": "She guided a clueless PUG through Blackrock Depths for two hours with one simple rule—until a Rogue spotted bonus loot.",
+    "created_at": "2026-12-08T08:13:43Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Tauren Druid",
+      "Undead Paladin",
+      "Gnome Rogue"
+    ],
+    "full_image_rel": "data/en/episodes/en027/episode_full.jpg",
+    "thumb_image_rel": "data/en/episodes/en027/thumb.jpg",
+    "page_images_rel": [
+      "data/en/episodes/en027/page_1.jpg",
+      "data/en/episodes/en027/page_2.jpg",
+      "data/en/episodes/en027/page_3.jpg"
+    ],
+    "x_hook": "Guided a clueless BRD PUG for 2 hours with ONE rule: keep Moira alive. They nuked her \"for the loot\" and dropped a \"ty bb\" hearthstone."
   }
 ]

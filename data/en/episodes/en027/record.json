@@ -1,0 +1,23 @@
+{
+  "episode_id": "en027",
+  "episode_number": 27,
+  "story_key": "forever_brd_moira_quest_betrayal",
+  "subreddit": "",
+  "title": "Two-Hour BRD Full Run: \"Don't Touch Moira\"",
+  "subtitle": "She guided a clueless PUG through Blackrock Depths for two hours with one simple rule—until a Rogue spotted bonus loot.",
+  "created_at": "2026-12-08T08:13:43Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Tauren Druid",
+    "Undead Paladin",
+    "Gnome Rogue"
+  ],
+  "full_image_rel": "data/en/episodes/en027/episode_full.jpg",
+  "thumb_image_rel": "data/en/episodes/en027/thumb.jpg",
+  "page_images_rel": [
+    "data/en/episodes/en027/page_1.jpg",
+    "data/en/episodes/en027/page_2.jpg",
+    "data/en/episodes/en027/page_3.jpg"
+  ],
+  "x_hook": "Guided a clueless BRD PUG for 2 hours with ONE rule: keep Moira alive. They nuked her \"for the loot\" and dropped a \"ty bb\" hearthstone."
+}
