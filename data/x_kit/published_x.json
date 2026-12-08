@@ -1,6 +1,6 @@
 {
   "handle": "@slopwowtoon",
-  "updated_at": "2026-12-08T04:16:40.854887Z",
+  "updated_at": "2026-12-08T04:57:13.928808Z",
   "posts": {
     "en001": {
       "episode_number": 1,
@@ -180,9 +180,10 @@
     "en026": {
       "episode_number": 26,
       "title": "Rookie Tank's LoS Pull vs. One Oblivious Hunter",
-      "tweet_url": "https://x.com/slopwowtoon/status/2130154491458752681",
-      "published_at": "2026-12-08T04:16:40.854887Z",
-      "method": "chrome-devtools"
+      "tweet_url": "https://x.com/slopwowtoon/status/2130164595885298133",
+      "published_at": "2026-12-08T04:57:13.928808Z",
+      "method": "chrome-devtools",
+      "mode": "thread"
     }
   }
 }
