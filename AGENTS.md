@@ -7,7 +7,7 @@
 ## 1. 글로벌 멀티문화 대전략 · 원조 슬롭툰 서사 구조 · 익명성 규칙
 - **글로벌 6개 문화권 대장 사이트(`SlopWowToon`) & 와우 포에버 보편 갓스토리 엄선 (`global_scout.py`, `global_culture.py`)** – 6개국 동시 연재 사이트([slopwow.github.io](https://slopwow.github.io/): 루트 `/` 언어 자동 라우팅 포털 + `/en/`, `/de/`, `/fr/`, `/es/`, `/zh/`, `/ko/`)가 프로젝트의 **단일 간판(대장) 사이트**이며, 기존 디시 포에버갤 파쿠리 웹페이지(`/` 구버전)와 `/reddit/` URL은 영구 폐쇄했습니다. **6대 문화권 와우 포에버 커뮤니티**(`EN` US/EU 포럼·Reddit, `DE` EU-DE 포럼, `FR` EU-FR 포럼, `ES` EU-ES/LATAM 포럼, `ZH` 繁體中文 PTT WOW·TW 포럼, `KO` 한국어 커뮤니티)에서 **어느 문화권 유저가 봐도 바로 빵 터지는 와우 포에버(Classic+) 보편 인간극 갓스토리**만 엄선합니다(`cli scout-global`, **미출시 하드코어 모드(`hardcore`/`하드코어`/`專家模式`)·밸런스 징징·패치노트·결제/정지·구인글·스트리머/개발진 분쟁 자동 컷**).
   - 원화 1회 제작 → 6개 언어(`en`, `de`, `fr`, `es`, `zh`, `ko`) **직역 금지·현지 와우 커뮤니티 실제 말투·은어·줄임말 초월 각색(Transcreation)**으로 동시 조판합니다. 전 6개국은 **동일 편수·동일 순서·동일 `episode_number`(`#01`~`#N`)·동일 `story_key`**를 영구 강제하며(`cli prep-cuts` + `cli publish-global` 원자적 실행), 브랜드·히어로 타이틀은 전 언어 **`SlopWowToon`** 단일 고정·X 링크는 **`@slopwowtoon`** 단일 계정을 사용합니다(한국어판 UI/대본에 `역수출`·`레딧` 금지, URL 내 `reddit` 영구 금지, 비한국어 툴팁 `wowhead_item_id=None`·한글 0글자, 공개 페이지 `r/...` 노출 금지; `audit_global_script` 통과 필수).
-  - **광고 준비 & X(`@slopwowtoon`) 세로 스크롤 웹툰 스레드 자동 업로드**: 모든 6개국 페이지에 `about.html`·`privacy.html`·에피소드 텍스트 노트·설정형 광고 슬롯(`data/ads_config.json`, `ads.txt` 자동 출력)을 내장하며, 신규 화 배포 직후 `cli publish-x`(`mode=thread` 기본값: 1페이지당 1트윗 무크롭 세로 스크롤 스레드 `1/N 🧵👇` → `N/N + 링크`, `data/x_kit/published_x.json` 중복 방지 원장)로 `@slopwowtoon` X 계정에 자동 업로드합니다(로그인·CAPTCHA 팝업 시 우회 금지·즉시 중단).
+  - **광고 준비 & X(`@slopwowtoon`) 자율 선별 1장 홍보 짤 자동 업로드**: 모든 6개국 페이지에 `about.html`·`privacy.html`·에피소드 텍스트 노트·설정형 광고 슬롯(`data/ads_config.json`, `ads.txt` 자동 출력)을 내장합니다. X(`@slopwowtoon`)에는 만화 전편을 매 화 연재하지 않고, 신규 화 제작 중 **단독 짤방/밈으로 쓰기 좋은 장면·컷이 있는 화만 에이전트가 자율 선별해 내장 `image-generator`(듀얼 마스터·턴어라운드 화풍 락) 또는 본편 베스트 클린 컷 밈 카드로 1장 홍보 짤을 자동 업로드**합니다(Google Flow 등 외부 생성기 금지, 애매한 화는 X 스킵, `data/x_kit/published_x.json` 기록; 로그인·CAPTCHA 팝업 시 우회 금지·즉시 중단).
   - **새 채팅 표준 제작 런북**: 글로벌 6개국 신규 제작 또는 로컬 보존 `data/episodes/epXXX` 이식은 워크스페이스 스킬 [`.agents/skills/slopwow-produce/SKILL.md`](./.agents/skills/slopwow-produce/SKILL.md)를 따라 실행합니다.
 - **원글 미독자 100% 이해 · 원조 슬롭툰 이야기 구성형식 (최우선 원칙)** – 원글을 **전혀 읽지 않은 독자**가 만화만 봐도 10초 안에 상황·반전·웃음을 100% 이해해야 합니다.
   - **원조 슬롭툰 5비트 수미상관(Boomerang) 구조**: ① **가벼운 도입·허세(Casual Hook)** → ② **황당 발단 & 시각 은유(Visual Metaphor — 말로 설명하지 말고 물리적·직관적 개그 장면으로 치환)** → ③ **톤 급반전(Tonal Whiplash — 정색/배신/현타)** → ④ **무언 대왕 클로즈업 정지 컷(`wordless=True`, 1초 침묵 타격)** → ⑤ **1컷과 맞물리는 부메랑 펀치라인 & 쿨데드팬 한마디**.
@@ -39,7 +39,7 @@ python -m pytest -v                                                             
 python -m wow_sloptoon.cli scout-global --limit 15                               # 글로벌 6대 문화권 와우 포에버 소재 정찰(중복 자동 제외)
 python -m wow_sloptoon.cli prep-cuts <bundle.json> [--anchor cut_01.png | --from-kr epXXX]  # 6개국 대본 감사 + 3-Ref 브리프/클린컷 준비
 python -m wow_sloptoon.cli publish-global <bundle.json> --raw-dir <dir>          # 6개국 동일 #N 원자적 조판 + @slopwowtoon X킷 + site/ 빌드
-python -m wow_sloptoon.cli publish-x [--mode thread|single] [--dry-run | --queue-json | --backend auto] # 미게시 신규 화 X 세로 스크롤 웹툰 스레드 자동 업로드
+python -m wow_sloptoon.cli publish-x --episode enNNN [--promo-image <img.jpg> | --promo-cut <cut.png> --caption "<영문 밈>"] [--render-only | --backend auto] # 선별된 화만 내장 화풍 1장 X 홍보 짤 게시
 python -m wow_sloptoon.cli build-site                                            # site/ 6개국 대장 정적 웹 아카이브 빌드
 powershell -ExecutionPolicy Bypass -File .\deploy-pages.ps1                      # main & gh-pages 원클릭 배포 (운영: .\run-factory.ps1)
 ```

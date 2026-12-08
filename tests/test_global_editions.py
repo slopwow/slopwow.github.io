@@ -575,98 +575,44 @@ def test_x_publisher_weighted_length_and_idempotent_ledger(tmp_path: Path) -> No
     )
     loaded = load_x_ledger(tmp_path)
     assert loaded["en099"]["tweet_url"] == "https://x.com/slopwowtoon/status/1234567890"
-    assert loaded["en099"]["mode"] == "thread"
+    assert loaded["en099"]["kind"] == "promo_meme"
 
 
-def test_x_publisher_vertical_scroll_thread_mode_and_api_chaining(tmp_path: Path, monkeypatch) -> None:
-    """Default thread mode must build <=280-char vertical-scroll threads (no URL in Tweet 1) and chain API replies."""
-    import httpx
+def test_x_promo_meme_card_renderer_and_payload_builder(tmp_path: Path) -> None:
+    """Curated 1-image X promo meme card must render 1080x1260 pure-white JPEG and <=280 weighted-char post."""
+    from PIL import Image
     from wow_sloptoon.en_edition import load_en_episodes
-    from wow_sloptoon.x_publisher import (
-        build_x_post_payload,
-        format_x_thread,
-        post_via_x_api,
-        resolve_x_thread_pages,
-        x_weighted_length,
-    )
+    from wow_sloptoon.x_publisher import build_x_promo_meme_payload, x_weighted_length
 
-    # Emoji weight check: "(1/3) 🧵👇" = 6 ASCII + 2 emojis * 2 = 10 weighted chars
-    assert x_weighted_length("(1/3) 🧵👇") == 10
+    assert x_weighted_length("POV 💀") == 6
     assert x_weighted_length("https://slopwow.github.io/en/episodes/en026.html") == 23
 
+    # Create a synthetic clean chibi cut image on pure white
+    cut_img = tmp_path / "cut_04.png"
+    sample = Image.new("RGB", (900, 600), (255, 255, 255))
+    for x in range(250, 650):
+        for y in range(120, 480):
+            sample.putpixel((x, y), (220, 80, 90))
+    sample.save(cut_img)
+
     en_recs = load_en_episodes(PROJECT_ROOT / "data" / "en" / "episodes.json")
-    assert len(en_recs) >= 26
-    for rec in en_recs:
-        pages = resolve_x_thread_pages(PROJECT_ROOT, rec)
-        assert len(pages) >= 2, f"{rec.episode_id} expected >=2 comic pages"
-        assert all("follow_cta" not in p.name.lower() for p in pages), f"{rec.episode_id} leaked CTA card into thread"
-        thread = format_x_thread(rec, pages)
-        assert len(thread) == len(pages)
-        for item in thread:
-            assert item.weighted_chars <= 280, f"{rec.episode_id} part {item.index} exceeded 280: {item.weighted_chars}"
-            assert item.image_path is not None and item.image_path.exists()
-        # Tweet 1 must have zero external links for X timeline reach
-        assert "http://" not in thread[0].text and "https://" not in thread[0].text
-        assert f"(1/{len(pages)})" in thread[0].text
-        # Middle tweets stay ultra-clean
-        for mid in thread[1:-1]:
-            assert f"({mid.index}/{len(pages)})" in mid.text
-            assert "https://" not in mid.text
-        # Final tweet carries the canonical 6-language archive link + hashtags
-        assert f"({len(pages)}/{len(pages)})" in thread[-1].text
-        assert f"https://slopwow.github.io/en/episodes/{rec.episode_id}.html" in thread[-1].text
-        assert "#WorldOfWarcraft" in thread[-1].text
-
-    # Test 4-page episode numeric sorting & CTA exclusion
-    fake_pack = tmp_path / "data" / "x_kit" / "posts" / "en026"
-    fake_pack.mkdir(parents=True)
-    for idx in (3, 1, 4, 2):
-        (fake_pack / f"{idx}_page_{idx}.jpg").write_bytes(b"img")
-    (fake_pack / "4_follow_cta.png").write_bytes(b"cta")
     ep26 = en_recs[-1]
-    resolved_fake = resolve_x_thread_pages(tmp_path, ep26)
-    assert [p.name for p in resolved_fake] == [
-        "1_page_1.jpg",
-        "2_page_2.jpg",
-        "3_page_3.jpg",
-        "4_page_4.jpg",
-    ]
-
-    # Mock Official X API thread chaining (upload 3 media + post 3 chained tweets)
-    monkeypatch.setenv("X_API_KEY", "k")
-    monkeypatch.setenv("X_API_SECRET", "s")
-    monkeypatch.setenv("X_ACCESS_TOKEN", "t")
-    monkeypatch.setenv("X_ACCESS_TOKEN_SECRET", "ts")
-
-    payload = build_x_post_payload(PROJECT_ROOT, ep26, mode="thread")
-    assert payload.mode == "thread"
-    assert len(payload.thread_tweets) == len(payload.image_paths)
-
-    media_calls = 0
-    tweet_bodies: list[dict] = []
-
-    def handler(request: httpx.Request) -> httpx.Response:
-        nonlocal media_calls
-        if "media/upload.json" in str(request.url):
-            media_calls += 1
-            return httpx.Response(200, json={"media_id_string": f"m{media_calls}"})
-        if str(request.url).endswith("/2/tweets"):
-            body = json.loads(request.content.decode("utf-8"))
-            tweet_bodies.append(body)
-            return httpx.Response(201, json={"data": {"id": str(1000 + len(tweet_bodies))}})
-        return httpx.Response(404)
-
-    with httpx.Client(transport=httpx.MockTransport(handler)) as mock_client:
-        root_url = post_via_x_api(payload, client=mock_client)
-
-    assert root_url == "https://x.com/slopwowtoon/status/1001"
-    assert media_calls == len(payload.thread_tweets)
-    assert len(tweet_bodies) == len(payload.thread_tweets)
-    assert "reply" not in tweet_bodies[0]
-    assert tweet_bodies[0]["media"] == {"media_ids": ["m1"]}
-    for i in range(1, len(tweet_bodies)):
-        assert tweet_bodies[i]["reply"] == {"in_reply_to_tweet_id": str(1000 + i)}
-        assert tweet_bodies[i]["media"] == {"media_ids": [f"m{i + 1}"]}
+    caption = "When you yell 'LoS pull behind the wall' and your Hunter opens fire in the middle of the room"
+    payload = build_x_promo_meme_payload(
+        tmp_path,
+        ep26,
+        cut_image_path=cut_img,
+        caption=caption,
+    )
+    assert payload.kind == "promo_meme"
+    assert len(payload.image_paths) == 1
+    assert payload.image_paths[0].exists()
+    assert payload.weighted_chars <= 280
+    assert f"https://slopwow.github.io/en/episodes/{ep26.episode_id}.html" in payload.text
+    with Image.open(payload.image_paths[0]) as im:
+        assert im.size == (1080, 1260)
+        # Pure white corner margin check
+        assert im.getpixel((10, 10))[0] >= 250
 
 
 

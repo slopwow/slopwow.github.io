@@ -470,6 +470,125 @@ def render_x_end_cta_card(
     return out_path
 
 
+def _wrap_editorial_lines(
+    draw: ImageDraw.ImageDraw,
+    text: str,
+    font: ImageFont.FreeTypeFont | ImageFont.ImageFont,
+    max_width: int,
+) -> list[str]:
+    """Word-wrap meme caption cleanly within `max_width` pixels, preserving explicit newlines."""
+    lines: list[str] = []
+    for para in (text or "").replace("\r\n", "\n").split("\n"):
+        words = para.split()
+        if not words:
+            continue
+        cur = words[0]
+        for w in words[1:]:
+            probe = f"{cur} {w}"
+            if draw.textlength(probe, font=font) <= max_width:
+                cur = probe
+            else:
+                lines.append(cur)
+                cur = w
+        lines.append(cur)
+    return lines or [""]
+
+
+def render_x_promo_meme_card(
+    cut_image_path: Path,
+    caption: str,
+    out_path: Path,
+    *,
+    episode_number: int | None = None,
+    badge_text: str = "SLOPWOWTOON · WOW CLASSIC+",
+    cta_url: str = "slopwow.github.io",
+) -> Path:
+    """Render a crisp 1080x1260 (~6:7 uncropped) single-image X promo meme card from a selected comic cut."""
+    cut_path = Path(cut_image_path)
+    if not cut_path.exists():
+        raise FileNotFoundError(f"Promo meme cut image not found: {cut_path}")
+
+    w, h = 1080, 1260
+    pad_x = 60
+    inner_w = w - pad_x * 2
+    canvas = Image.new("RGB", (w, h), PURE_WHITE)
+    d = ImageDraw.Draw(canvas)
+
+    # Top subtle eyebrow
+    eyebrow = (
+        f"SLOPWOWTOON  ·  EP.{int(episode_number):02d}"
+        if episode_number is not None and int(episode_number) > 0
+        else badge_text
+    )
+    f_eye = _load_editorial_font(20, style="mono")
+    d.text((pad_x, 42), eyebrow, font=f_eye, fill=EDITORIAL_MUTED)
+
+    # Bold punchy meme caption (auto-size 44 -> 32 so 1~3 lines fit cleanly)
+    clean_caption = " ".join((caption or "").strip().split()) or "Another totally normal WoW Classic dungeon run."
+    caption_top = 82
+    chosen_font = _load_editorial_font(42, style="black")
+    chosen_lines: list[str] = []
+    line_step = 54
+    for sz in (44, 40, 36, 32):
+        f_try = _load_editorial_font(sz, style="black")
+        wrapped = _wrap_editorial_lines(d, clean_caption, f_try, inner_w)
+        step = int(round(sz * 1.24))
+        if len(wrapped) <= 3 or sz == 32:
+            chosen_font = f_try
+            chosen_lines = wrapped[:4]
+            line_step = step
+            break
+
+    cur_y = caption_top
+    for line in chosen_lines:
+        d.text((pad_x, cur_y), line, font=chosen_font, fill=EDITORIAL_INK)
+        cur_y += line_step
+
+    # Hero artwork panel (centered, tight-cropped SD art inside crisp 3px manga frame)
+    footer_h = 98
+    panel_top = max(cur_y + 26, 224)
+    panel_bottom = h - footer_h - 14
+    panel_x0, panel_x1 = pad_x, w - pad_x
+    panel_w = panel_x1 - panel_x0
+    panel_h = max(320, panel_bottom - panel_top)
+
+    with Image.open(cut_path) as raw_im:
+        art = _crop_art_tight(raw_im, pad_ratio=0.04)
+
+    art_pad = 34
+    avail_w = max(120, panel_w - art_pad * 2)
+    avail_h = max(120, panel_h - art_pad * 2)
+    scale = min(avail_w / max(1, art.width), avail_h / max(1, art.height))
+    nw = max(1, int(round(art.width * scale)))
+    nh = max(1, int(round(art.height * scale)))
+    resized = art.resize((nw, nh), Image.Resampling.LANCZOS)
+    ax = panel_x0 + (panel_w - nw) // 2
+    ay = panel_top + (panel_h - nh) // 2
+    canvas.paste(resized, (ax, ay))
+    draw_4x_rect_border(canvas, (panel_x0, panel_top, panel_x1, panel_bottom), stroke_px=3.0, color=EDITORIAL_INK)
+
+    # Bottom clean minimal brand + site CTA strip
+    foot_y = panel_bottom + 34
+    f_brand = _load_editorial_font(26, style="black")
+    f_handle = _load_editorial_font(21, style="regular")
+    f_cta = _load_editorial_font(23, style="bold")
+    d.text((pad_x, foot_y), "SlopWowToon", font=f_brand, fill=EDITORIAL_INK)
+    bw = int(round(d.textlength("SlopWowToon", font=f_brand)))
+    d.text((pad_x + bw + 14, foot_y + 4), X_HANDLE, font=f_handle, fill=EDITORIAL_MUTED)
+
+    cta_text = f"Read full comic (6 langs) -> {cta_url}"
+    cw = int(round(d.textlength(cta_text, font=f_cta)))
+    d.text((w - pad_x - cw, foot_y + 3), cta_text, font=f_cta, fill=EDITORIAL_BLUE)
+
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    ext = out_path.suffix.lower()
+    if ext in {".jpg", ".jpeg"}:
+        canvas.save(out_path, format="JPEG", quality=92, subsampling=0, optimize=True)
+    else:
+        canvas.save(out_path, format="PNG", optimize=True)
+    return out_path
+
+
 def build_x_launch_kit(
     en_records: Sequence[EnEpisodeRecord],
     *,
@@ -477,9 +596,7 @@ def build_x_launch_kit(
     branding_dir: Path,
     x_kit_dir: Path,
 ) -> Path:
-    """Export local X upload-ready page packs and vertical-scroll thread guide into `data/x_kit/`."""
-    from wow_sloptoon.x_publisher import format_x_thread
-
+    """Export local X upload-ready 4-image post packs and copy-paste launch guide into `data/x_kit/`."""
     x_kit_dir.mkdir(parents=True, exist_ok=True)
     assets_dir = project_root / "assets"
     posts_root = x_kit_dir / "posts"
@@ -499,58 +616,53 @@ def build_x_launch_kit(
         "| :--- | :--- |",
         "| **Handle (Username)** | `@slopwowtoon` (Backup: `@slopwowtoons`, `@slopwow_comics`) |",
         "| **Display Name** | `SlopWowToon` |",
-        "| **Bio (123 chars)** | `Original fantasy MMO comedy webtoons in 6 languages (EN/DE/FR/ES/ZH/KO). Nine chibi adventurers. Archive: slopwow.github.io` |",
+        "| **Bio (121 chars)** | `Original six-panel fantasy MMO comedy strips. Nine chibi adventurers, pure white panels. Archive: slopwow.github.io/en` |",
         "| **Location** | `Azeroth` |",
-        "| **Website** | `https://slopwow.github.io/` |",
+        "| **Website** | `https://slopwow.github.io/en/` |",
         "| **Profile Photo (800×800)** | `assets/x_branding/profile_avatar_800x800.png` (Alt: `profile_avatar_alt_dice_800x800.png`) |",
         "| **Header Banner (1500×500)** | `assets/x_branding/header_banner_1500x500.png` |",
         "",
         "## 2. Pinned Intro Post",
         "",
         "```text",
-        "SlopWowToon: original six-panel fantasy MMO comedy webtoons in 6 languages (EN/DE/FR/ES/ZH/KO).",
+        "SlopWowToon: original six-panel fantasy MMO comedy strips.",
         "",
-        f"Nine chibi adventurers, pure white panels, zero filler. Read all {ep_count} strips free:",
-        "https://slopwow.github.io/",
+        f"Nine chibi adventurers, pure white panels, zero filler. Read all {ep_count} strips free in your browser:",
+        "https://slopwow.github.io/en/",
         "",
         "#WorldOfWarcraft #WoWClassic #Webcomic #MMORPG",
         "```",
         "",
-        f"*(Attach `assets/x_branding/og_card_1200x630.png` or `data/x_kit/posts/{top_ep_id}/1_page_1.jpg`)*",
+        f"*(Attach `assets/x_branding/og_card_1200x630.png` or `data/x_kit/posts/{top_ep_id}/1_page_1.png`~`4_follow_cta.png`)*",
         "",
-        "## 3. Ready-to-Post Vertical-Scroll Webtoon Threads (Default Mode: `mode=thread`)",
+        "## 3. Ready-to-Post Episode Packs (Recommended Launch Order: Strongest First)",
         "",
-        "Post each episode as an N-part X thread (`+ Add post` -> `Post all`) with **1 uncropped `900×1320` page per tweet** so readers scroll vertically like a webtoon (zero external link in Tweet 1; archive link + hashtags in the final tweet).",
+        "Attach all 4 images in each folder in numeric order (`1_page_1.*` -> `4_follow_cta.png`).",
         "",
     ]
 
     for ep in ordered_desc:
         ep_pack_dir = posts_root / ep.episode_id
         ep_pack_dir.mkdir(parents=True, exist_ok=True)
-        copied_pages: list[Path] = []
-        for idx, p_rel in enumerate(ep.page_images_rel, start=1):
+        for idx, p_rel in enumerate(ep.page_images_rel[:3], start=1):
             src = project_root / p_rel
             if src.exists():
                 ext = src.suffix.lower() or ".png"
-                dst = ep_pack_dir / f"{idx}_page_{idx}{ext}"
-                shutil.copy2(src, dst)
-                copied_pages.append(dst)
-        # Keep legacy 4_follow_cta.png for optional `--mode single` fallback
+                shutil.copy2(src, ep_pack_dir / f"{idx}_page_{idx}{ext}")
         render_x_end_cta_card(ep, assets_dir, ep_pack_dir / "4_follow_cta.png")
 
-        thread_tweets = format_x_thread(ep, copied_pages)
-        guide_lines.append(
-            f"### EP.{ep.episode_number:02d} — {ep.title} (`data/x_kit/posts/{ep.episode_id}/`, {len(thread_tweets)}-part thread)"
-        )
-        for item in thread_tweets:
-            img_label = item.image_path.name if item.image_path else "(none)"
-            guide_lines.extend([
-                f"- **Tweet {item.index}/{item.total}** (attach `{img_label}`, {item.weighted_chars}/280 chars):",
-                "```text",
-                item.text,
-                "```",
-            ])
-        guide_lines.append("")
+        hook = ep.x_hook or f"EP.{ep.episode_number}: {ep.title}"
+        ep_url = f"https://slopwow.github.io/en/episodes/{ep.episode_id}.html"
+        guide_lines.extend([
+            f"### EP.{ep.episode_number:02d} — {ep.title} (`data/x_kit/posts/{ep.episode_id}/`)",
+            "```text",
+            hook,
+            "",
+            f"Read full strip: {ep_url}",
+            "#WorldOfWarcraft #WoWClassic #Webcomic #MMORPG",
+            "```",
+            "",
+        ])
 
     guide_path = x_kit_dir / "X_SETUP_AND_POSTS.md"
     guide_path.write_text("\n".join(guide_lines), encoding="utf-8")

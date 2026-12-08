@@ -2,7 +2,9 @@
 name: slopwow-produce
 description: >-
   SlopWowToon 글로벌 6개국(EN/DE/FR/ES/ZH/KO) 와우 포에버 SD 4~7컷 웹툰을
-  새 채팅에서 0원(내장 image-generator)으로 처음부터 끝까지 제작·검수·배포·X 자동 업로드하는 표준 런북.
+  새 채팅에서 0원(내장 image-generator)으로 처음부터 끝까지 제작·검수·배포하고,
+  짤방/밈 가치가 높은 소재가 있을 때만 내장 image-generator(화풍 락) 또는 베스트 컷으로
+  X(@slopwowtoon) 전용 1장 홍보 짤을 자율 선별·자동 업로드하는 표준 런북.
   "슬롭툰 만들어줘", "신규 에피소드 제작", "글로벌 6개국 추가", "한국 에피 글로벌 이식",
   "slopwow-produce" 요청 시 사용한다.
 ---
@@ -19,7 +21,10 @@ description: >-
 1. **유료 API 0원 잠금**: `SLOPTOON_ALLOW_PAID_API=1` 명시 승인 전에는 `artist.py`/`writer.py` 유료 Gemini API를 절대 호출하지 않습니다. 원화는 반드시 내장 `image-generator` 서브에이전트(`Generate ONCE only`)로 생성합니다.
 2. **6개국 완전 동기화 락**: 신규 화는 반드시 `cli publish-global`로 `en`·`de`·`fr`·`es`·`zh`·`ko` 6개국 전체에 **동일 `episode_number`·동일 `story_key`·동일 순서**로 원자적 배포합니다. 글로벌 화에 `cli compose`나 `cli generate`를 사용하지 않습니다.
 3. **금지 콘텐츠**: 미출시 하드코어(`hardcore`/`wowhardcore`/`하드코어`/`專家模式`), 한국판(`/ko/`) `역수출`·`레딧`, URL 내 `reddit`, 비한국어 툴팁의 `wowhead_item_id`·한글·스크린샷 경로, 공개 페이지 `r/...`·닉네임·길드명, `@slopwowtoon` 외 서브 X 핸들을 금지합니다.
-4. **X 자동 업로드 정책 (사전 승인 완료)**: 신규 에피소드가 GitHub Pages에 라이브 배포(HTTP 200)된 직후 **`@slopwowtoon` X 계정에 자동 업로드**합니다(`data/x_kit/published_x.json` 중복 방지 원장 사용; 로그인 만료·CAPTCHA·인증 팝업 시 절대 우회하지 않고 즉시 중단 보고). 디시인사이드 등 기타 외부 커뮤니티 게시는 영구 중단 상태를 유지합니다.
+4. **X(`@slopwowtoon`) 자율 선별 1장 홍보 짤 자동 업로드 (전편 연재·외부 생성기 금지 — 내장 `image-generator` 단일 통일)**:
+   - X에 만화 전편(4장 그리드/스레드)을 매 화 기계적으로 도배하지 않으며, Google Flow 등 외부 이미지 생성기(화풍 이탈·`Made with AI` 라벨 위험)를 사용하지 않습니다.
+   - 대신 신규 화를 제작·배포하면서 **에이전트가 스스로 "이 장면/컷은 단독 짤방/밈으로 쓰면 와우 유저가 빵 터지고 퍼갈 만하다"고 판단되는 화만 자율 선별**해, **내장 `image-generator`(듀얼 스타일 마스터 `style_master_ep077.jpg` + 턴어라운드 화풍 락) 전용 1컷 홍보 짤** 또는 **본편 베스트 클린 컷 `1080×1260` 밈 카드**로 `@slopwowtoon`에 1장 자동 업로드합니다(사전 승인 완료; `data/x_kit/published_x.json` 기록; 로그인 만료·CAPTCHA·인증 팝업 시 절대 우회 금지·즉시 중단).
+   - 스토리 흐름형 에피소드처럼 단독 짤 매력이 약한 화는 억지로 만들지 않고 깔끔히 스킵합니다. 디시인사이드 등 기타 외부 커뮤니티 게시는 영구 중단 상태를 유지합니다.
 
 ---
 
@@ -86,29 +91,29 @@ python -m wow_sloptoon.cli publish-global data/raw_cuts/<story_key>/bundle.json 
   4. `site/` 정적 아카이브 재빌드 및 GitHub Pages 1 GB 여유 용량 출력.
 - **실물 렌더링 검수**: `data/en/episodes/enNNN/page_1.jpg`, `data/zh/episodes/zhNNN/page_1.jpg`(번체 두부 `□` 0건 확인), `data/ko/episodes/koNNN/page_1.jpg`를 `read_file`로 직접 확인합니다.
 
-### 6. 테스트·배포·라이브 실측 검증 & X (`@slopwowtoon`) 자동 업로드
+### 6. 테스트·배포·라이브 실측 검증
 ```powershell
 python -m pytest -v
 powershell -ExecutionPolicy Bypass -File .\deploy-pages.ps1 -SkipBuild
 gh api repos/slopwow/slopwow.github.io/pages/builds/latest --jq "{status, commit, updated_at, error}"
-python -m wow_sloptoon.cli publish-x --queue-json
 ```
 - `pytest -v` 100% 통과(6개국 편수·순서·번호·겹침 `0px`·금지어 0건·광고 준비 페이지 검증) 후 배포합니다.
 - `status == "built"` 확인 뒤 `/`, `/en/`, `/de/`, `/fr/`, `/es/`, `/zh/`, `/ko/` 및 신규 `#N` 에피소드 페이지의 **HTTP 200**을 실측 검증합니다.
-- **X (`@slopwowtoon`) 세로 스크롤 웹툰 스레드 자동 업로드 (기본 모드 `mode=thread`)**:
-  - `python -m wow_sloptoon.cli publish-x --queue-json`으로 미게시 에피소드의 **`thread_tweets` 배열**(트윗 1: 제목+후크+`(1/N) 🧵👇`+`1_page_1.jpg` 링크 없음 → 중간 트윗: `(k/N) 👇`+`k_page_k.jpg` → 마지막 트윗: `(N/N)`+6개국 링크+해시태그+`N_page_N.jpg`, 모든 트윗 `<=280` 가중 글자)을 조회합니다. (구형 4장 그리드가 필요할 때만 `--mode single` 지정)
-  - X API 키가 설정된 환경은 `python -m wow_sloptoon.cli publish-x --backend api`로 자동 답글 체인 스레드를 바로 게시합니다.
-  - 로컬 Antigravity 채팅은 `chrome-devtools` MCP로 `https://x.com/compose/post`에 접속해 각 `thread_tweets[i]`를 순서대로 조립합니다:
-    1. `i > 0`이면 `Add post` 버튼(`[data-testid="addButton"]`)을 클릭해 다음 스레드 칸(`tweetTextarea_{i}`)을 추가합니다.
-    2. 해당 칸에 `type_text`로 텍스트 입력(해시태그가 끝이면 `press_key("Escape")`로 자동완성 닫기) → 해당 트윗의 `Add photos or video` → `Upload` 클릭 → Windows `열기` 창에서 `agent-desktop` MCP `desktop_batch`(`stop_on_error: true`)로 **해당 `image_path` 1장 경로를 `파일 이름(N):`에 `set-value` 후 `열기(O)` `click`**합니다.
-    3. 모든 `N`개 트윗에 이미지 1장씩(`총 N장`) 첨부 완료 및 `Post all` 활성화를 확인한 뒤 `Post all` 클릭 → 토스트(또는 프로필 최상단 루트 트윗)의 라이브 URL을 `python -m wow_sloptoon.cli publish-x --record enNNN <live_root_tweet_url>`로 원장(`data/x_kit/published_x.json`)에 영구 기록하고 커밋·푸시합니다. (로그인 만료·CAPTCHA·인증 팝업 시 절대 우회하지 않고 즉시 중단 보고)
+- **X (`@slopwowtoon`) 자율 선별 1장 홍보 짤 자동 업로드 (내장 `image-generator` 단일 통일)**:
+  - **자율 선별 기준**: 이번 에피소드에서 **말풍선 없이 1장만 봐도 표정·상황이 빵 터지는 킬러 장면(대왕 클로즈업 리액션, 시각 개그, 길드/디스코드 짤방감)**이 있으면 자율 선별합니다. 애매하면 억지로 만들지 않고 X 업로드를 스킵합니다.
+  - **1장 홍보 짤 준비 (0원 — 두 방식 중 화에 맞는 쪽 자율 선택, Google Flow 등 외부 생성기 금지)**:
+    - **방식 1 (전용 1컷 생성 — `image-generator`)**: `assets/style_master_ep077.jpg` + 해당 캐스트 콤보 시트(`ref2`) + 확정된 `cut_01.png`를 레퍼런스로 내장 `image-generator`에 `4:5` 무텍스트 1컷 홍보 짤을 1회 생성(`Generate ONCE only`) → `data/x_kit/promo/enNNN_promo.jpg` 저장 및 `read_file` 화풍·캐스트 정합성 검수 → `cli publish-x --episode enNNN --promo-image data/x_kit/promo/enNNN_promo.jpg --tweet-text "<영문 1줄 POV 밈>" --kind promo_meme --render-only`
+    - **방식 2 (본편 베스트 클린 컷 밈 카드 — PIL 0원)**: 이미 완벽하게 뽑힌 본편 `wordless`/리액션 클린 컷을 `cli publish-x --episode enNNN --promo-cut <selected_cut.png> --caption "<영문 밈 캡션 1~2줄>" --render-only`로 `1080×1260` 순백 에디토리얼 밈 카드로 자동 합성 → `read_file` 시각 검수.
+  - **자동 업로드 & 원장 기록**:
+    - X API 키가 설정된 환경은 `--render-only`를 빼고 `--backend api`로 바로 게시합니다.
+    - 로컬 Antigravity 채팅은 `chrome-devtools` MCP로 `https://x.com/compose/post`에 접속해 JSON 출력의 `text` 입력(`type_text` + `Escape`) → `Add photos or video` → `Upload` 클릭 후 Windows `열기` 창에서 `agent-desktop` MCP `desktop_batch`(`stop_on_error: true`)로 **생성된 1장 이미지 경로를 `파일 이름(N):`에 `set-value` 후 `열기(O)` `click`** → 1장 확인 후 `Post` 클릭 → 라이브 URL을 `python -m wow_sloptoon.cli publish-x --record enNNN <live_tweet_url> --kind promo_meme`으로 원장에 기록하고 커밋·푸시합니다. (로그인 만료·CAPTCHA·인증 팝업 시 절대 우회 금지·즉시 중단 보고)
 
 ---
 
 ## 새 채팅 바로 실행용 마스터 프롬프트 (복사·붙여넣기)
 
 ```text
-slopwow-produce 스킬을 사용해 SlopWowToon 글로벌 6개국(EN/DE/FR/ES/ZH/KO) 신규 에피소드 1편을 처음부터 끝까지 0원 파이프라인으로 제작·검수·테스트·배포·X(@slopwowtoon) 자동 업로드까지 완료해줘.
+slopwow-produce 스킬을 사용해 SlopWowToon 글로벌 6개국(EN/DE/FR/ES/ZH/KO) 신규 에피소드 1편을 처음부터 끝까지 0원 파이프라인(내장 image-generator 단일 통일)으로 제작·검수·테스트·배포까지 완료하고, 이번 화에 짤방/밈으로 쓰기 좋은 장면·컷이 있으면 X(@slopwowtoon) 1장 홍보 짤로 자율 선별·자동 업로드해줘.
 말투 원칙: references/slang_bible.md를 참고해 각국 와우 커뮤니티 실제 말투·줄임말·은어·파티창 구어체를 적극 사용하고, 어색한 번역투·정중한 교과서체는 배제할 것.
 소재: scout-global로 와우 포에버 보편 갓스토리 자동 엄선 (직접 지정 시 여기에 주제/URL/한국 ep번호 입력)
 ```

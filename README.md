@@ -2,7 +2,7 @@
 
 > **SlopWowToon** 공식 6개국어 동시 연재 정적 웹 아카이브([slopwow.github.io](https://slopwow.github.io/))입니다. 루트 `/`에서 접속자 언어에 맞춰 `/en/`, `/de/`, `/fr/`, `/es/`, `/zh/`, `/ko/`로 자동 안내하며, 기존 디시 포에버갤 구버전 공개 페이지와 `/reddit/` 경로는 영구 폐쇄했습니다.
 
-> **운영 정책**: 디시인사이드 업로드는 영구 중단(자동 게시 금지·외부 글쓰기 링크 없음) 상태이며, 자체 정적 웹 아카이브([slopwow.github.io](https://slopwow.github.io/)) 배포 및 공식 X(`@slopwowtoon`) 신규 에피소드 자동 업로드(`cli publish-x`) 중심으로 운영합니다.
+> **운영 정책**: 디시인사이드 업로드는 영구 중단(자동 게시 금지·외부 글쓰기 링크 없음) 상태이며, 자체 정적 웹 아카이브([slopwow.github.io](https://slopwow.github.io/)) 배포를 중심으로 운영합니다. 공식 X(`@slopwowtoon`)에는 만화 전편을 매 화 도배하지 않고, **제작 중 짤방/밈으로 쓰기 좋은 장면·컷이 있는 화만 자율 선별해 내장 `image-generator`(단일 SD 화풍 락) 또는 베스트 컷 밈 카드로 1장 홍보 짤을 자동 업로드**합니다.
 
 - **단일 비주얼 정본 (노선 A — 2~2.5등신 귀염뽀짝 SD)**:
   - 듀얼 화풍 마스터: `assets/style_master_ep077.jpg` + `assets/style_master_ep025.jpg` (legacy fallback: `assets/diorama_style_ref.jpg` — 얇은 펜선, 2단 셀 채색, 순백 `#FFFFFF` 여백 감성)
@@ -12,10 +12,10 @@
 - **글로벌 6개국어 대장 사이트 (`SlopWowToon` · `@slopwowtoon`) & 광고 준비**:
   - 영어(`/en/`), 독일어(`/de/`), 프랑스어(`/fr/`), 스페인어(`/es/`), 번체중문(`/zh/`), 한국어(`/ko/`) 전 6개국이 **동일 편수·동일 순서·동일 번호(`#01`~`#N`)**로 동기화됩니다.
   - 전 6개국에 `about.html`·`privacy.html`·에피소드 텍스트 노트·설정형 광고 슬롯(`data/ads_config.json`, `ads.txt` 자동 생성)을 내장했습니다.
-  - 새 채팅에서 아래 프롬프트 한 줄만 입력하면 워크스페이스 스킬 [`.agents/skills/slopwow-produce/SKILL.md`](./.agents/skills/slopwow-produce/SKILL.md)로 0원 제작·검수·배포·X 자동 업로드까지 완료됩니다.
+  - 새 채팅에서 아래 프롬프트 한 줄만 입력하면 워크스페이스 스킬 [`.agents/skills/slopwow-produce/SKILL.md`](./.agents/skills/slopwow-produce/SKILL.md)로 0원 제작·검수·배포 및 선별 X 홍보 짤 자동 업로드까지 완료됩니다.
 
 ```text
-slopwow-produce 스킬을 사용해 SlopWowToon 글로벌 6개국(EN/DE/FR/ES/ZH/KO) 신규 에피소드 1편을 처음부터 끝까지 0원 파이프라인으로 제작·검수·테스트·배포·X(@slopwowtoon) 자동 업로드까지 완료해줘.
+slopwow-produce 스킬을 사용해 SlopWowToon 글로벌 6개국(EN/DE/FR/ES/ZH/KO) 신규 에피소드 1편을 처음부터 끝까지 0원 파이프라인(내장 image-generator 단일 통일)으로 제작·검수·테스트·배포까지 완료하고, 이번 화에 짤방/밈으로 쓰기 좋은 장면·컷이 있으면 X(@slopwowtoon) 1장 홍보 짤로 자율 선별·자동 업로드해줘.
 말투 원칙: references/slang_bible.md를 참고해 각국 와우 커뮤니티 실제 말투·줄임말·은어·파티창 구어체를 적극 사용하고, 어색한 번역투·정중한 교과서체는 배제할 것.
 소재: scout-global로 와우 포에버 보편 갓스토리 자동 엄선 (직접 지정 시 여기에 주제/URL/한국 ep번호 입력)
 ```
