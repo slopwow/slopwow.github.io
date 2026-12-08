@@ -1,6 +1,6 @@
 """Cross-cultural Universal God-Story scoring taxonomy for global WoW communities.
 
-Evaluates public posts across all 6 target cultural spheres (`en`, `de`, `fr`, `es`, `zh`, `ko_reddit`)
+Evaluates public posts across all 6 target cultural spheres (`en`, `de`, `fr`, `es`, `zh`, `ko`)
 for zero-context comic readiness:
 - Rewards universal WoW Forever comedy archetypes (loot greed, role friction, fake tanks, world PvP
   karma, class shenanigans, dungeon chaos, wholesome newbie moments) plus narrative turns & engagement.

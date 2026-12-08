@@ -1,0 +1,23 @@
+{
+  "episode_id": "ko008",
+  "episode_number": 8,
+  "story_key": "forever_lv30_mage_reality",
+  "subreddit": "",
+  "title": "생애 첫 와우 법사 30렙 후기 (얼화 5등급과 첫 인던 입덕)",
+  "subtitle": "무쌍을 기대했다가 동렙 몹 둘에 눕고 얼음 화살 5등급과 첫 던전에 입덕한 뉴비 법사.",
+  "created_at": "2026-12-04T13:00:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "스카이본 마법사",
+    "오크 전사",
+    "나이트엘프 사제"
+  ],
+  "full_image_rel": "data/ko/episodes/ko008/episode_full.jpg",
+  "thumb_image_rel": "data/ko/episodes/ko008/thumb.jpg",
+  "page_images_rel": [
+    "data/ko/episodes/ko008/page_1.jpg",
+    "data/ko/episodes/ko008/page_2.jpg",
+    "data/ko/episodes/ko008/page_3.jpg"
+  ],
+  "x_hook": "동렙 몹 둘에 사망 -> 30렙 새 스킬 기대했더니 얼음 화살 5등급 -> 첫 인던 클리어 후 '친추 가자, 와우 갓겜이네!'"
+}

@@ -1268,3 +1268,155 @@ a.manga-panel:hover img {
     padding: 26px 20px;
   }
 }
+
+
+/* ---------- Ad-Ready Slots, Editorial Episode Notes & Policy Pages ---------- */
+.slop-ad-slot {
+  margin: 28px auto;
+  max-width: 900px;
+}
+
+.slop-ad-slot[hidden] {
+  display: none !important;
+}
+
+.slop-ad-slot--active {
+  min-height: 110px;
+  padding: 12px 16px 16px;
+  border: 1px solid var(--border, #e5e5e2);
+  border-radius: var(--r-ctrl, 4px);
+  background: var(--surface, #f5f5f3);
+  text-align: center;
+}
+
+.slop-ad-label {
+  display: block;
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted, #5c5f66);
+  margin-bottom: 8px;
+}
+
+.sponsor-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 18px 22px;
+  border: 1.5px solid var(--ink, #141414);
+  border-radius: var(--r-ctrl, 4px);
+  background: #ffffff;
+  color: var(--ink, #141414);
+  text-decoration: none;
+  transition: background-color 0.15s ease;
+}
+
+.sponsor-card:hover {
+  background: var(--surface, #f5f5f3);
+}
+
+.sponsor-title {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.sponsor-body {
+  font-size: 14px;
+  color: var(--muted, #5c5f66);
+  line-height: 1.55;
+}
+
+.sponsor-cta {
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 13px;
+  color: var(--accent, #1a4be0);
+  margin-top: 2px;
+}
+
+.episode-notes-card {
+  margin: 24px 0 0;
+  padding: 20px 24px;
+  border: 1px solid var(--border, #e5e5e2);
+  border-radius: var(--r-panel, 2px);
+  background: var(--surface, #f5f5f3);
+}
+
+.episode-notes-kicker {
+  margin: 0 0 8px;
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted, #5c5f66);
+}
+
+.episode-notes-body {
+  margin: 0 0 10px;
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--ink, #141414);
+}
+
+.episode-notes-cast {
+  margin: 0;
+  font-size: 13px;
+  color: var(--muted, #5c5f66);
+}
+
+.policy-wrap {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 48px 20px 72px;
+}
+
+.policy-kicker {
+  margin: 0 0 10px;
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted, #5c5f66);
+}
+
+.policy-h1 {
+  margin: 0 0 18px;
+  font-family: var(--font-display, sans-serif);
+  font-size: clamp(28px, 4vw, 40px);
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  color: var(--ink, #141414);
+}
+
+.policy-lead {
+  margin: 0 0 32px;
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--muted, #5c5f66);
+}
+
+.policy-section {
+  padding-top: 22px;
+  margin-top: 22px;
+  border-top: 1px solid var(--border, #e5e5e2);
+}
+
+.policy-section h2 {
+  margin: 0 0 10px;
+  font-size: 19px;
+  font-weight: 600;
+  color: var(--ink, #141414);
+}
+
+.policy-section p {
+  margin: 0 0 12px;
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--ink, #141414);
+}
+
+.policy-section a {
+  color: var(--accent, #1a4be0);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

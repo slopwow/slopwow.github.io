@@ -1,0 +1,23 @@
+{
+  "episode_id": "ko001",
+  "episode_number": 1,
+  "story_key": "forever_free_summons_end",
+  "subreddit": "",
+  "title": "공짜 소환은 오늘로 끝이다 (4명 소환 후 칼추방)",
+  "subtitle": "흑마를 초대해 4명 전부 소환만 받아먹고 칼추방하는 악질 파티장 썰.",
+  "created_at": "2026-12-04T06:00:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "오크 전사",
+    "인간 흑마법사",
+    "노움 도적"
+  ],
+  "full_image_rel": "data/ko/episodes/ko001/episode_full.jpg",
+  "thumb_image_rel": "data/ko/episodes/ko001/thumb.jpg",
+  "page_images_rel": [
+    "data/ko/episodes/ko001/page_1.jpg",
+    "data/ko/episodes/ko001/page_2.jpg",
+    "data/ko/episodes/ko001/page_3.jpg"
+  ],
+  "x_hook": "영혼의 조각 4개 써서 파티원 전원 소환 -> 2초 뒤 딴 딜러 받겠다고 칼추방. 무료 소환 택시 오늘부로 파업!"
+}

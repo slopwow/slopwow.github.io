@@ -1,7 +1,7 @@
 """Cross-cultural WoW gaming culture registry, lean creative-freedom prompts, and locale-aware script audits.
 
 Designed around two non-negotiable comic pillars across all 6 global editions
-(`en`, `de`, `fr`, `es`, `zh`, `ko_reddit`):
+(`en`, `de`, `fr`, `es`, `zh`, `ko`):
 1. Zero-Context God-Story: A reader who never saw the original thread grasps the
    setup, escalation, twist, and punchline in seconds.
 2. Instant-Read Visual Storytelling: Pose, silhouette, eye-line, props, and chibi
@@ -189,8 +189,8 @@ CULTURE_PROFILES: dict[str, CultureProfile] = {
         community_slang=("打本/刷本", "野團", "OT", "沒魔", "卡視角", "拉人", "放生", "跳車", "黑裝", "小D", "藍胖", "無敵爐石", "笑死/傻眼"),
         avoid_formal_note="Use natural TW/HK spoken gamer Traditional Chinese (Mainland readable) with casual particles (欸/啦/喔/耶); never stiff literary honorifics.",
     ),
-    "ko_reddit": CultureProfile(
-        code="ko_reddit",
+    "ko": CultureProfile(
+        code="ko",
         region_name="Korea (WoW Forever Global Edition)",
         language_name="한국어",
         flagship_communities=(
@@ -276,6 +276,7 @@ def build_global_story_prompt(
     target_lang: str = "en",
 ) -> str:
     """Build a compact, creative-freedom prompt turning any global WoW post into a storyboard script."""
+    target_lang = normalize_locale_code(target_lang)
     if target_lang not in CULTURE_PROFILES:
         raise ValueError(f"Unsupported target_lang: {target_lang!r}")
     profile = CULTURE_PROFILES[target_lang]
@@ -304,7 +305,7 @@ def build_global_localization_prompt(
     target_locales: Sequence[str] | None = None,
 ) -> str:
     """Build a compact simultaneous multi-culture transcreation prompt for 1-draw -> N-language publishing."""
-    locales = list(target_locales or CULTURE_PROFILES.keys())
+    locales = [normalize_locale_code(c) for c in (target_locales or CULTURE_PROFILES.keys())]
     unknown = [c for c in locales if c not in CULTURE_PROFILES]
     if unknown:
         raise ValueError(f"Unsupported target locale(s): {unknown}")
@@ -384,14 +385,20 @@ _STIFF_FORMAL_TRANSLATIONESE_BY_LOCALE: dict[str, re.Pattern[str]] = {
     "fr": re.compile(r"\b(?:pourriez-vous|veuillez|auriez-vous\s+l'amabilité|je\s+vous\s+prie)\b", re.IGNORECASE),
     "es": re.compile(r"\b(?:usted|ustedes|disculpe|sería\s+tan\s+amable)\b", re.IGNORECASE),
     "zh": re.compile(r"(?:敬請|賜予|閣下|能否請您|請問您)"),
-    "ko_reddit": re.compile(r"(?:하였습니다|되었습니다|하는\s*상황입니다|말씀드리겠습니다)"),
+    "ko": re.compile(r"(?:하였습니다|되었습니다|하는\s*상황입니다|말씀드리겠습니다)"),
 }
+
+
+def normalize_locale_code(locale_code: str) -> str:
+    """Normalize legacy alias `'ko_reddit'` to canonical flagship code `'ko'`."""
+    cleaned = (locale_code or "").strip().lower()
+    return "ko" if cleaned == "ko_reddit" else cleaned
 
 
 def _bubble_effective_len(dialogue: str, locale_code: str) -> int:
     """Measure bubble length with East-Asian visual width awareness for CJK/Hangul scripts."""
     compact = dialogue.replace("\n", "").strip()
-    if locale_code not in ("zh", "ko_reddit"):
+    if normalize_locale_code(locale_code) not in ("zh", "ko"):
         return len(compact)
     units = 0.0
     for ch in compact:
@@ -418,7 +425,8 @@ def audit_global_script(
     locale_code: str = "en",
     forbidden_names: Sequence[str] | None = None,
 ) -> dict[str, Any]:
-    """Audit any localized `EpisodeScript` (`en`, `de`, `fr`, `es`, `zh`, `ko_reddit`) on core invariants."""
+    """Audit any localized `EpisodeScript` (`en`, `de`, `fr`, `es`, `zh`, `ko`) on core invariants."""
+    locale_code = normalize_locale_code(locale_code)
     if locale_code not in CULTURE_PROFILES:
         raise ValueError(f"Unsupported locale_code: {locale_code!r}")
     profile = CULTURE_PROFILES[locale_code]
@@ -475,7 +483,7 @@ def audit_global_script(
         if check_meta and _GLOBAL_FORBIDDEN_HARDCORE_RE.search(text):
             anonymity_ok = False
             errors.append(f"Unreleased Hardcore mode term leaked in {locale_code} {where}: {text!r}.")
-        if check_meta and locale_code == "ko_reddit" and _KO_GLOBAL_FORBIDDEN_LABEL_RE.search(text):
+        if check_meta and locale_code == "ko" and _KO_GLOBAL_FORBIDDEN_LABEL_RE.search(text):
             anonymity_ok = False
             errors.append(f"Forbidden KR global label ('역수출'/'레딧') leaked in {where}: {text!r}.")
 
@@ -556,7 +564,7 @@ def audit_global_script(
 
         if cut.item_tooltip:
             tip = cut.item_tooltip
-            if locale_code != "ko_reddit":
+            if locale_code != "ko":
                 if tip.wowhead_item_id is not None:
                     no_canon_conflict = False
                     errors.append(
@@ -578,7 +586,7 @@ def audit_global_script(
                     *tip.equip_effects,
                 ]
             ).strip()
-            if locale_code != "ko_reddit" and _HANGUL_RE.search(tip_blob):
+            if locale_code != "ko" and _HANGUL_RE.search(tip_blob):
                 no_canon_conflict = False
                 errors.append(f"{loc} [{locale_code}] item_tooltip contains untranslated Korean Hangul text.")
             _check_anonymity(tip_blob, f"{loc} item_tooltip", check_meta=True)

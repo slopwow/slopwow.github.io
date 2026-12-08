@@ -1,20 +1,21 @@
 # 와우 포에버 슬롭툰 (`wow-forever-sloptoon`)
 
-> 디시인사이드 **WOW 포에버 마이너 갤러리(`wowforever`, 2026-11 정식 출시 이후)** 실제 인게임 사건·사고 개념글을 **2~2.5등신 동글동글 말랑 귀염뽀짝 SD 4~7컷(권장 5~6컷) 완결 개그 웹툰**으로 제작하고, 순백색(`#FFFFFF`) 초고속 정적 웹 아카이브([slopwow.github.io](https://slopwow.github.io/)) 전용으로 연재하는 파이프라인입니다.
+> **SlopWowToon** 공식 6개국어 동시 연재 정적 웹 아카이브([slopwow.github.io](https://slopwow.github.io/))입니다. 루트 `/`에서 접속자 언어에 맞춰 `/en/`, `/de/`, `/fr/`, `/es/`, `/zh/`, `/ko/`로 자동 안내하며, 기존 디시 포에버갤 구버전 공개 페이지와 `/reddit/` 경로는 영구 폐쇄했습니다.
 
-> **운영 정책**: 디시인사이드 업로드는 영구 중단(자동 게시 금지·외부 글쓰기 링크 없음) 상태이며, 본 프로젝트는 정적 웹 아카이브([slopwow.github.io](https://slopwow.github.io/)) 전용으로 제작·배포합니다.
+> **운영 정책**: 디시인사이드 업로드는 영구 중단(자동 게시 금지·외부 글쓰기 링크 없음) 상태이며, 자체 정적 웹 아카이브([slopwow.github.io](https://slopwow.github.io/)) 배포 및 공식 X(`@slopwowtoon`) 신규 에피소드 자동 업로드(`cli publish-x`) 중심으로 운영합니다.
 
 - **단일 비주얼 정본 (노선 A — 2~2.5등신 귀염뽀짝 SD)**:
   - 듀얼 화풍 마스터: `assets/style_master_ep077.jpg` + `assets/style_master_ep025.jpg` (legacy fallback: `assets/diorama_style_ref.jpg` — 얇은 펜선, 2단 셀 채색, 순백 `#FFFFFF` 여백 감성)
   - 고정 9인 캐스트: `assets/turnarounds/<cast_id>.jpg` (2.5등신 3면 턴어라운드 정본)
   - 고정 동행 펫 2종: `드워프 사냥꾼` 동행 **아기 곰**(`assets/turnarounds/hunter_bear.jpg`), `인간 흑마법사` 동행 **공허방랑자**(`assets/turnarounds/warlock_voidwalker.jpg`)
   - 모든 몹·보스·NPC·엑스트라까지 동일한 2~2.5등신 SD 화풍으로 통일합니다.
-- **글로벌 6개국어 동시 연재 (`SlopWowToon` · `@slopwowtoon`)**:
-  - 영어(`/en/`), 독일어(`/de/`), 프랑스어(`/fr/`), 스페인어(`/es/`), 번체중문(`/zh/`), 한국어 글로벌(`/reddit/`) 전 6개국이 **동일 편수·동일 순서·동일 번호(`#01`~`#N`)**로 동기화됩니다.
-  - 새 채팅에서 아래 프롬프트 한 줄만 입력하면 워크스페이스 스킬 [`.agents/skills/slopwow-produce/SKILL.md`](./.agents/skills/slopwow-produce/SKILL.md)로 0원 제작·검수·배포까지 자동 진행됩니다.
+- **글로벌 6개국어 대장 사이트 (`SlopWowToon` · `@slopwowtoon`) & 광고 준비**:
+  - 영어(`/en/`), 독일어(`/de/`), 프랑스어(`/fr/`), 스페인어(`/es/`), 번체중문(`/zh/`), 한국어(`/ko/`) 전 6개국이 **동일 편수·동일 순서·동일 번호(`#01`~`#N`)**로 동기화됩니다.
+  - 전 6개국에 `about.html`·`privacy.html`·에피소드 텍스트 노트·설정형 광고 슬롯(`data/ads_config.json`, `ads.txt` 자동 생성)을 내장했습니다.
+  - 새 채팅에서 아래 프롬프트 한 줄만 입력하면 워크스페이스 스킬 [`.agents/skills/slopwow-produce/SKILL.md`](./.agents/skills/slopwow-produce/SKILL.md)로 0원 제작·검수·배포·X 자동 업로드까지 완료됩니다.
 
 ```text
-slopwow-produce 스킬을 사용해 SlopWowToon 글로벌 6개국(EN/DE/FR/ES/ZH/KR) 신규 에피소드 1편을 처음부터 끝까지 0원 파이프라인으로 제작·검수·테스트·배포해줘.
+slopwow-produce 스킬을 사용해 SlopWowToon 글로벌 6개국(EN/DE/FR/ES/ZH/KO) 신규 에피소드 1편을 처음부터 끝까지 0원 파이프라인으로 제작·검수·테스트·배포·X(@slopwowtoon) 자동 업로드까지 완료해줘.
 말투 원칙: references/slang_bible.md를 참고해 각국 와우 커뮤니티 실제 말투·줄임말·은어·파티창 구어체를 적극 사용하고, 어색한 번역투·정중한 교과서체는 배제할 것.
 소재: scout-global로 와우 포에버 보편 갓스토리 자동 엄선 (직접 지정 시 여기에 주제/URL/한국 ep번호 입력)
 ```

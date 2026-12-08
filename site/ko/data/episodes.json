@@ -1,0 +1,1040 @@
+[
+  {
+    "episode_id": "ko001",
+    "episode_number": 1,
+    "story_key": "forever_free_summons_end",
+    "subreddit": "",
+    "title": "공짜 소환은 오늘로 끝이다 (4명 소환 후 칼추방)",
+    "subtitle": "흑마를 초대해 4명 전부 소환만 받아먹고 칼추방하는 악질 파티장 썰.",
+    "created_at": "2026-12-04T06:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "오크 전사",
+      "인간 흑마법사",
+      "노움 도적"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "오크 전사",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "human_warlock",
+        "name": "인간 흑마법사",
+        "color": "#6A1B9A"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "노움 도적",
+        "color": "#FFC107"
+      }
+    ],
+    "full_image": "assets/episodes/ko001/episode_full.jpg?v=b7af2bb3",
+    "thumb_image": "assets/episodes/ko001/thumb.jpg?v=8265fac5",
+    "page_images": [
+      "assets/episodes/ko001/page_1.jpg?v=ffb01ebd",
+      "assets/episodes/ko001/page_2.jpg?v=211ba9da",
+      "assets/episodes/ko001/page_3.jpg?v=2d284374"
+    ],
+    "x_hook": "영혼의 조각 4개 써서 파티원 전원 소환 -> 2초 뒤 딴 딜러 받겠다고 칼추방. 무료 소환 택시 오늘부로 파업!",
+    "canonical_url": "https://slopwow.github.io/ko/episodes/ko001.html"
+  },
+  {
+    "episode_id": "ko002",
+    "episode_number": 2,
+    "story_key": "forever_six_hours_brd",
+    "subreddit": "",
+    "title": "검은바위 나락 초행 6시간 만에 인간 혐오 온 힐러",
+    "subtitle": "던전 재밌다던 초행 힐러가 검은바위 나락 6시간 풀코스 끝에 현타 온 썰.",
+    "created_at": "2026-12-04T07:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "타우렌 드루이드",
+      "노움 도적",
+      "인간 흑마법사"
+    ],
+    "cast_chips": [
+      {
+        "id": "tauren_druid",
+        "name": "타우렌 드루이드",
+        "color": "#8D6E63"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "노움 도적",
+        "color": "#FFC107"
+      },
+      {
+        "id": "human_warlock",
+        "name": "인간 흑마법사",
+        "color": "#6A1B9A"
+      }
+    ],
+    "full_image": "assets/episodes/ko002/episode_full.jpg?v=71c552b4",
+    "thumb_image": "assets/episodes/ko002/thumb.jpg?v=aa911ae1",
+    "page_images": [
+      "assets/episodes/ko002/page_1.jpg?v=d5b717df",
+      "assets/episodes/ko002/page_2.jpg?v=0a9e686a",
+      "assets/episodes/ko002/page_3.jpg?v=112d7a67"
+    ],
+    "x_hook": "'와우 인던 진짜 재밌다! 나락 초행도 금방 깨겠지?' -> 6시간 미로 지옥 완주 후: '인간 혐오에 걸려버렸어.'",
+    "canonical_url": "https://slopwow.github.io/ko/episodes/ko002.html"
+  },
+  {
+    "episode_id": "ko003",
+    "episode_number": 3,
+    "story_key": "forever_two_mice_duskwood",
+    "subreddit": "",
+    "title": "그늘숲 누더기 피해 텐트 숨었더니 이미 있던 두 쥐",
+    "subtitle": "그늘숲 도로에서 로밍 중인 누더기를 피해 텐트에 숨었다가 먼저 와 있던 냥꾼과 마주친 썰.",
+    "created_at": "2026-12-04T08:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "노움 도적",
+      "드워프 사냥꾼"
+    ],
+    "cast_chips": [
+      {
+        "id": "gnome_rogue",
+        "name": "노움 도적",
+        "color": "#FFC107"
+      },
+      {
+        "id": "dwarf_hunter",
+        "name": "드워프 사냥꾼",
+        "color": "#2E7D32"
+      }
+    ],
+    "full_image": "assets/episodes/ko003/episode_full.jpg?v=2eab932b",
+    "thumb_image": "assets/episodes/ko003/thumb.jpg?v=003fe7fa",
+    "page_images": [
+      "assets/episodes/ko003/page_1.jpg?v=f4c34993",
+      "assets/episodes/ko003/page_2.jpg?v=d49ba117",
+      "assets/episodes/ko003/page_3.jpg?v=87be1dc3"
+    ],
+    "x_hook": "그늘숲 누더기 피해 빈 텐트에 숨었는데 이미 냥꾼이 쭈그려 숨어 있음 -> 결국 쥐 두 마리처럼 지나가길 비는 중!",
+    "canonical_url": "https://slopwow.github.io/ko/episodes/ko003.html"
+  },
+  {
+    "episode_id": "ko004",
+    "episode_number": 4,
+    "story_key": "forever_chest_steal_thanks",
+    "subreddit": "",
+    "title": "몹 정리 고마워! 눈앞에서 퀘템 상자 낼름 도적",
+    "subtitle": "땀 뻘뻘 흘리며 몹을 정리했더니 눈앞에서 퀘스트 상자만 집어먹고 튄 얌체 도적.",
+    "created_at": "2026-12-04T09:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "타우렌 드루이드",
+      "노움 도적"
+    ],
+    "cast_chips": [
+      {
+        "id": "tauren_druid",
+        "name": "타우렌 드루이드",
+        "color": "#8D6E63"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "노움 도적",
+        "color": "#FFC107"
+      }
+    ],
+    "full_image": "assets/episodes/ko004/episode_full.jpg?v=6ef6ed47",
+    "thumb_image": "assets/episodes/ko004/thumb.jpg?v=54eb434b",
+    "page_images": [
+      "assets/episodes/ko004/page_1.jpg?v=3a1bd3bd",
+      "assets/episodes/ko004/page_2.jpg?v=1a2ac736",
+      "assets/episodes/ko004/page_3.jpg?v=01a168ad"
+    ],
+    "x_hook": "퀘템 상자 지키던 몹 정리하는 사이 도적이 낼름 집어먹고 '몹 정리 고마워! 수고해ㅋㅋ!' 하고 전력 질주!",
+    "canonical_url": "https://slopwow.github.io/ko/episodes/ko004.html"
+  },
+  {
+    "episode_id": "ko005",
+    "episode_number": 5,
+    "story_key": "forever_wrong_bubble_bop",
+    "subreddit": "",
+    "title": "보축 달라니까 본인 무적 켜고 튄 성기사",
+    "subtitle": "그림자송곳니 성채 앞 기습 상황에서 보호의 축복 대신 본인 천상의 보호막을 켜고 도망친 성기사.",
+    "created_at": "2026-12-04T10:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "스카이본 마법사",
+      "언데드 성기사",
+      "오크 전사"
+    ],
+    "cast_chips": [
+      {
+        "id": "skyborne_mage",
+        "name": "스카이본 마법사",
+        "color": "#29B6F6"
+      },
+      {
+        "id": "undead_paladin",
+        "name": "언데드 성기사",
+        "color": "#9E9E9E"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "오크 전사",
+        "color": "#4CAF50"
+      }
+    ],
+    "full_image": "assets/episodes/ko005/episode_full.jpg?v=1bd07a7c",
+    "thumb_image": "assets/episodes/ko005/thumb.jpg?v=2db4999c",
+    "page_images": [
+      "assets/episodes/ko005/page_1.jpg?v=09186f68",
+      "assets/episodes/ko005/page_2.jpg?v=d3a4194f",
+      "assets/episodes/ko005/page_3.jpg?v=e450a9cc"
+    ],
+    "x_hook": "'만렙 호드 기습! 보호의 축복 빨리!' -> 성기사 당황해서 본인 천상의 보호막 켜고 혼자 줄행랑!",
+    "canonical_url": "https://slopwow.github.io/ko/episodes/ko005.html"
+  },
+  {
+    "episode_id": "ko006",
+    "episode_number": 6,
+    "story_key": "forever_infinite_bread_glitch",
+    "subreddit": "",
+    "title": "법사 물빵 경매장에 팔면 무한 골드 아니냐던 뉴비",
+    "subtitle": "공짜 물빵을 무한 복사해 스톰윈드 부자가 되려던 뉴비 법사의 현실 자각.",
+    "created_at": "2026-12-04T11:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "스카이본 마법사",
+      "드워프 사냥꾼"
+    ],
+    "cast_chips": [
+      {
+        "id": "skyborne_mage",
+        "name": "스카이본 마법사",
+        "color": "#29B6F6"
+      },
+      {
+        "id": "dwarf_hunter",
+        "name": "드워프 사냥꾼",
+        "color": "#2E7D32"
+      }
+    ],
+    "full_image": "assets/episodes/ko006/episode_full.jpg?v=30def190",
+    "thumb_image": "assets/episodes/ko006/thumb.jpg?v=061021ab",
+    "page_images": [
+      "assets/episodes/ko006/page_1.jpg?v=8b6beccc",
+      "assets/episodes/ko006/page_2.jpg?v=943ed045",
+      "assets/episodes/ko006/page_3.jpg?v=b60d9ec7"
+    ],
+    "x_hook": "뉴비 법사의 원대한 꿈: 공짜 물빵 무한 복사해서 경매장에 팔기 -> '경매 등록 불가 · 접속 종료 시 소멸'!",
+    "canonical_url": "https://slopwow.github.io/ko/episodes/ko006.html"
+  },
+  {
+    "episode_id": "ko007",
+    "episode_number": 7,
+    "story_key": "forever_tank_tax_green_loot",
+    "subreddit": "",
+    "title": "녹템 잡템도 탱커 차비라는 대환장 파티",
+    "subtitle": "녹템에 가볍게 차비를 눌렀다가 '잡템은 탱커 몫'이라며 칼추방당한 힐러 썰.",
+    "created_at": "2026-12-04T12:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "타우렌 드루이드",
+      "오크 전사",
+      "노움 도적"
+    ],
+    "cast_chips": [
+      {
+        "id": "tauren_druid",
+        "name": "타우렌 드루이드",
+        "color": "#8D6E63"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "오크 전사",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "노움 도적",
+        "color": "#FFC107"
+      }
+    ],
+    "full_image": "assets/episodes/ko007/episode_full.jpg?v=06b2332d",
+    "thumb_image": "assets/episodes/ko007/thumb.jpg?v=16dc044c",
+    "page_images": [
+      "assets/episodes/ko007/page_1.jpg?v=ca3c5f75",
+      "assets/episodes/ko007/page_2.jpg?v=99be0b3d",
+      "assets/episodes/ko007/page_3.jpg?v=339435bb"
+    ],
+    "x_hook": "녹템에 차비 누름 -> 탱커: '잡템은 원래 탱 차비인데 왜 누름?' -> 나간다던 귀한 힐러를 굳이 칼추방!",
+    "canonical_url": "https://slopwow.github.io/ko/episodes/ko007.html"
+  },
+  {
+    "episode_id": "ko008",
+    "episode_number": 8,
+    "story_key": "forever_lv30_mage_reality",
+    "subreddit": "",
+    "title": "생애 첫 와우 법사 30렙 후기 (얼화 5등급과 첫 인던 입덕)",
+    "subtitle": "무쌍을 기대했다가 동렙 몹 둘에 눕고 얼음 화살 5등급과 첫 던전에 입덕한 뉴비 법사.",
+    "created_at": "2026-12-04T13:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "스카이본 마법사",
+      "오크 전사",
+      "나이트엘프 사제"
+    ],
+    "cast_chips": [
+      {
+        "id": "skyborne_mage",
+        "name": "스카이본 마법사",
+        "color": "#29B6F6"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "오크 전사",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "나이트엘프 사제",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/ko008/episode_full.jpg?v=2ff2ee76",
+    "thumb_image": "assets/episodes/ko008/thumb.jpg?v=e660c416",
+    "page_images": [
+      "assets/episodes/ko008/page_1.jpg?v=3495cc9e",
+      "assets/episodes/ko008/page_2.jpg?v=46b0a69e",
+      "assets/episodes/ko008/page_3.jpg?v=9dac92e2"
+    ],
+    "x_hook": "동렙 몹 둘에 사망 -> 30렙 새 스킬 기대했더니 얼음 화살 5등급 -> 첫 인던 클리어 후 '친추 가자, 와우 갓겜이네!'",
+    "canonical_url": "https://slopwow.github.io/ko/episodes/ko008.html"
+  },
+  {
+    "episode_id": "ko009",
+    "episode_number": 9,
+    "story_key": "forever_paladin_needs_cloth",
+    "subreddit": "",
+    "title": "쓸 수 있으면 다 입찰! 천직업 1순위 기피 성기사",
+    "subtitle": "대성당 근접·치유 무기에 주문력 천템까지 전부 입찰을 누르는 보호 성기사 탱.",
+    "created_at": "2026-12-04T14:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "나이트엘프 사제",
+      "언데드 성기사",
+      "스카이본 마법사"
+    ],
+    "cast_chips": [
+      {
+        "id": "nightelf_priest",
+        "name": "나이트엘프 사제",
+        "color": "#7E57C2"
+      },
+      {
+        "id": "undead_paladin",
+        "name": "언데드 성기사",
+        "color": "#9E9E9E"
+      },
+      {
+        "id": "skyborne_mage",
+        "name": "스카이본 마법사",
+        "color": "#29B6F6"
+      }
+    ],
+    "full_image": "assets/episodes/ko009/episode_full.jpg?v=7e524598",
+    "thumb_image": "assets/episodes/ko009/thumb.jpg?v=ee0ebe6b",
+    "page_images": [
+      "assets/episodes/ko009/page_1.jpg?v=445dbacb",
+      "assets/episodes/ko009/page_2.jpg?v=305c4ca0",
+      "assets/episodes/ko009/page_3.jpg?v=119afaa7"
+    ],
+    "x_hook": "보기 탱이 근접 철퇴, 치유 망치, 주문력 천템까지 전부 입찰: '성기사는 다 낄 수 있잖아? 쓸 수 있으면 다 입찰이지!'",
+    "canonical_url": "https://slopwow.github.io/ko/episodes/ko009.html"
+  },
+  {
+    "episode_id": "ko010",
+    "episode_number": 10,
+    "story_key": "forever_six_stacks_water",
+    "subreddit": "",
+    "title": "법사에게 생수 6덩이(120병) 주문한 힐러",
+    "subtitle": "출발 전 물 필요한지 물었다가 6덩이 120병 도매 주문을 받은 법사의 충격.",
+    "created_at": "2026-12-04T15:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "스카이본 마법사",
+      "타우렌 드루이드",
+      "드워프 사냥꾼"
+    ],
+    "cast_chips": [
+      {
+        "id": "skyborne_mage",
+        "name": "스카이본 마법사",
+        "color": "#29B6F6"
+      },
+      {
+        "id": "tauren_druid",
+        "name": "타우렌 드루이드",
+        "color": "#8D6E63"
+      },
+      {
+        "id": "dwarf_hunter",
+        "name": "드워프 사냥꾼",
+        "color": "#2E7D32"
+      }
+    ],
+    "full_image": "assets/episodes/ko010/episode_full.jpg?v=618b687d",
+    "thumb_image": "assets/episodes/ko010/thumb.jpg?v=55d3836a",
+    "page_images": [
+      "assets/episodes/ko010/page_1.jpg?v=abb4f550",
+      "assets/episodes/ko010/page_2.jpg?v=651e119c",
+      "assets/episodes/ko010/page_3.jpg?v=ccbb47f4"
+    ],
+    "x_hook": "'물 필요한 분?' -> 힐러: '저 물 6덩이만요! 120병이면 든든할 듯' -> 법사: '내가 정수기냐?!'",
+    "canonical_url": "https://slopwow.github.io/ko/episodes/ko010.html"
+  },
+  {
+    "episode_id": "ko011",
+    "episode_number": 11,
+    "story_key": "forever_reset_damage_meter",
+    "subreddit": "",
+    "title": "초기화 안 한 딜 미터기로 훈수 둔 흑마의 최후",
+    "subtitle": "이전 던전 누적 미터기로 냥꾼을 타박하다 리셋 누르고 꼴찌 찍자말자 탈주한 흑마.",
+    "created_at": "2026-12-04T16:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "인간 흑마법사",
+      "드워프 사냥꾼",
+      "트롤 주술사"
+    ],
+    "cast_chips": [
+      {
+        "id": "human_warlock",
+        "name": "인간 흑마법사",
+        "color": "#6A1B9A"
+      },
+      {
+        "id": "dwarf_hunter",
+        "name": "드워프 사냥꾼",
+        "color": "#2E7D32"
+      },
+      {
+        "id": "troll_shaman",
+        "name": "트롤 주술사",
+        "color": "#00ACC1"
+      }
+    ],
+    "full_image": "assets/episodes/ko011/episode_full.jpg?v=78687716",
+    "thumb_image": "assets/episodes/ko011/thumb.jpg?v=d4315725",
+    "page_images": [
+      "assets/episodes/ko011/page_1.jpg?v=ad03e808",
+      "assets/episodes/ko011/page_2.jpg?v=3fb77846",
+      "assets/episodes/ko011/page_3.jpg?v=fa65f65d"
+    ],
+    "x_hook": "'야 냥꾼 니 딜 왜 바닥이냐?' -> '이전 던전 초기화 안 하셨는데요?' -> 리셋 클릭 후 본인 꼴찌 뜨자 무언 파티 탈퇴!",
+    "canonical_url": "https://slopwow.github.io/ko/episodes/ko011.html"
+  },
+  {
+    "episode_id": "ko012",
+    "episode_number": 12,
+    "story_key": "forever_newbie_tank_pep_talk",
+    "subreddit": "",
+    "title": "뉴비 탱커 기 살려주다 딜러 뼈 때린 고인물 전탱",
+    "subtitle": "처음 탱커 서는 뉴비를 따뜻하게 응원하다가 주변 딜러들에게 광역 팩폭을 날린 전사.",
+    "created_at": "2026-12-04T17:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "언데드 성기사",
+      "오크 전사",
+      "드워프 사냥꾼"
+    ],
+    "cast_chips": [
+      {
+        "id": "undead_paladin",
+        "name": "언데드 성기사",
+        "color": "#9E9E9E"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "오크 전사",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "dwarf_hunter",
+        "name": "드워프 사냥꾼",
+        "color": "#2E7D32"
+      }
+    ],
+    "full_image": "assets/episodes/ko012/episode_full.jpg?v=0410106c",
+    "thumb_image": "assets/episodes/ko012/thumb.jpg?v=24effbbd",
+    "page_images": [
+      "assets/episodes/ko012/page_1.jpg?v=32e8eb0a",
+      "assets/episodes/ko012/page_2.jpg?v=80b567fb",
+      "assets/episodes/ko012/page_3.jpg?v=1521daf2"
+    ],
+    "x_hook": "고인물 전탱의 뉴비 응원: '겁먹지 말고 탱 해라! 겁쟁이들은 딜러 하러 갔으니까.' 옆에 있던 딜러: '가만히 있던 딜러는 왜 때려?!'",
+    "canonical_url": "https://slopwow.github.io/ko/episodes/ko012.html"
+  },
+  {
+    "episode_id": "ko013",
+    "episode_number": 13,
+    "story_key": "forever_wall_skip",
+    "subreddit": "",
+    "title": "님들 잠깐 뒤돌아 계세요, 쳐다보면 점프 못 함",
+    "subtitle": "던전 벽점프 스킵 앞에서 파티원 전원에게 뒤돌아 서 달라고 부탁한 오크 탱커 실화.",
+    "created_at": "2026-12-07T08:00:00Z",
+    "date_short": "2026-12-07",
+    "cut_count": 6,
+    "cast_used": [
+      "오크 전사",
+      "나이트엘프 사제",
+      "노움 도적"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "오크 전사",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "나이트엘프 사제",
+        "color": "#7E57C2"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "노움 도적",
+        "color": "#FFC107"
+      }
+    ],
+    "full_image": "assets/episodes/ko013/episode_full.jpg?v=6fbdd37c",
+    "thumb_image": "assets/episodes/ko013/thumb.jpg?v=c9cc612c",
+    "page_images": [
+      "assets/episodes/ko013/page_1.jpg?v=61dcfab7",
+      "assets/episodes/ko013/page_2.jpg?v=6878dc6f",
+      "assets/episodes/ko013/page_3.jpg?v=d7f39a7b"
+    ],
+    "x_hook": "북미 글로벌 실화) 던전 스킵 앞에서 탱커가 갑자기 '님들 전원 뒤돌아 계세요, 쳐다보면 점프 못 함' -> 20초간 낑낑대는 소리 -> '자 이제 보셔도 됩니다.'",
+    "canonical_url": "https://slopwow.github.io/ko/episodes/ko013.html"
+  },
+  {
+    "episode_id": "ko014",
+    "episode_number": 14,
+    "story_key": "forever_fake_bear_tank",
+    "subreddit": "",
+    "title": "가짜 곰탱 드루 다 보인다 (힐러만 아는 고통)",
+    "subtitle": "탱커 특성은 하나도 안 찍고 야성 딜템으로 탱 신청한 드루와 물약을 들이붓는 힐러.",
+    "created_at": "2026-12-08T00:00:00Z",
+    "date_short": "2026-12-08",
+    "cut_count": 6,
+    "cast_used": [
+      "타우렌 드루이드",
+      "나이트엘프 사제"
+    ],
+    "cast_chips": [
+      {
+        "id": "tauren_druid",
+        "name": "타우렌 드루이드",
+        "color": "#8D6E63"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "나이트엘프 사제",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/ko014/episode_full.jpg?v=17380631",
+    "thumb_image": "assets/episodes/ko014/thumb.jpg?v=7a8d1313",
+    "page_images": [
+      "assets/episodes/ko014/page_1.jpg?v=f0030321",
+      "assets/episodes/ko014/page_2.jpg?v=5d4c112b",
+      "assets/episodes/ko014/page_3.jpg?v=3822f4bb"
+    ],
+    "x_hook": "야딜 드루: '저 맨날 이렇게 탱하는데 아무도 뭐라 안 하던데요?' 빈 물약병에 파묻힌 힐러: '그건 힐러만 알거든요.'",
+    "canonical_url": "https://slopwow.github.io/ko/episodes/ko014.html"
+  },
+  {
+    "episode_id": "ko015",
+    "episode_number": 15,
+    "story_key": "forever_pvp_ganker_karma",
+    "subreddit": "",
+    "title": "10렙 낮은 유저 선빵 쳤다가 역관광 당한 썰",
+    "subtitle": "물 마시던 10렙 낮은 스카이본 법사를 덥친 고렙 도적이 1:1 정면승부에서 참교육당했다.",
+    "created_at": "2026-12-08T01:00:00Z",
+    "date_short": "2026-12-08",
+    "cut_count": 6,
+    "cast_used": [
+      "노움 도적",
+      "스카이본 마법사"
+    ],
+    "cast_chips": [
+      {
+        "id": "gnome_rogue",
+        "name": "노움 도적",
+        "color": "#FFC107"
+      },
+      {
+        "id": "skyborne_mage",
+        "name": "스카이본 마법사",
+        "color": "#29B6F6"
+      }
+    ],
+    "full_image": "assets/episodes/ko015/episode_full.jpg?v=febbc9f6",
+    "thumb_image": "assets/episodes/ko015/thumb.jpg?v=5e15c34e",
+    "page_images": [
+      "assets/episodes/ko015/page_1.jpg?v=c2fbde5c",
+      "assets/episodes/ko015/page_2.jpg?v=43a3597d",
+      "assets/episodes/ko015/page_3.jpg?v=cc98bf19"
+    ],
+    "x_hook": "10렙 높은 도적이 풀피 법사한테 선빵 쳤다가 양변 맞고 역관광: '다음엔 몹 3마리 몰고 딸피일 때만 칠 거야!'",
+    "canonical_url": "https://slopwow.github.io/ko/episodes/ko015.html"
+  },
+  {
+    "episode_id": "ko016",
+    "episode_number": 16,
+    "story_key": "forever_hunter_weapon",
+    "subreddit": "",
+    "title": "모든 무기는 냥꾼 무기다 (+22 치증 지팡이 입찰 썰)",
+    "subtitle": "진짜 냥꾼 업글만 입찰한다던 사냥꾼이 치증 +22 힐러 지팡이에 99 주사위를 굴렸다.",
+    "created_at": "2026-12-07T11:00:00Z",
+    "date_short": "2026-12-07",
+    "cut_count": 6,
+    "cast_used": [
+      "드워프 사냥꾼",
+      "나이트엘프 사제"
+    ],
+    "cast_chips": [
+      {
+        "id": "dwarf_hunter",
+        "name": "드워프 사냥꾼",
+        "color": "#2E7D32"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "나이트엘프 사제",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/ko016/episode_full.jpg?v=d25ea083",
+    "thumb_image": "assets/episodes/ko016/thumb.jpg?v=20235017",
+    "page_images": [
+      "assets/episodes/ko016/page_1.jpg?v=aa2f3a63",
+      "assets/episodes/ko016/page_2.jpg?v=bd2d7d34",
+      "assets/episodes/ko016/page_3.jpg?v=484ee95b"
+    ],
+    "x_hook": "보스 전 냥꾼: '걱정 마세요, 전 진짜 냥꾼 템만 입찰해요!' -> +22 치증 힐러 지팡이 드랍 -> 주사위 99 입찰: '야수 치료 종결템이거든요!'",
+    "canonical_url": "https://slopwow.github.io/ko/episodes/ko016.html"
+  },
+  {
+    "episode_id": "ko017",
+    "episode_number": 17,
+    "story_key": "forever_mind_control_cliff",
+    "subreddit": "",
+    "title": "하루 2시간 낙사 출근에 렙업 포기한 정배 사제",
+    "subtitle": "낙사 영상 보고 입문해 매일 버섯구름·탄돌교각·무법항 배를 도는 정배 사제.",
+    "created_at": "2026-12-08T02:10:00Z",
+    "date_short": "2026-12-08",
+    "cut_count": 6,
+    "cast_used": [
+      "나이트엘프 사제",
+      "오크 전사",
+      "드워프 사냥꾼"
+    ],
+    "cast_chips": [
+      {
+        "id": "nightelf_priest",
+        "name": "나이트엘프 사제",
+        "color": "#7E57C2"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "오크 전사",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "dwarf_hunter",
+        "name": "드워프 사냥꾼",
+        "color": "#2E7D32"
+      }
+    ],
+    "full_image": "assets/episodes/ko017/episode_full.jpg?v=7b64efab",
+    "thumb_image": "assets/episodes/ko017/thumb.jpg?v=f55438c5",
+    "page_images": [
+      "assets/episodes/ko017/page_1.jpg?v=d63083f8",
+      "assets/episodes/ko017/page_2.jpg?v=dcb97324",
+      "assets/episodes/ko017/page_3.jpg?v=46483556"
+    ],
+    "x_hook": "낙사 영상 보고 입문해 매일 2시간 정배 로테이션 출근: '사람 빠지면 이 짓도 못 해! 렙업은 한 달 뒤에!'",
+    "canonical_url": "https://slopwow.github.io/ko/episodes/ko017.html"
+  },
+  {
+    "episode_id": "ko018",
+    "episode_number": 18,
+    "story_key": "forever_veteran_hunter_pull",
+    "subreddit": "",
+    "title": "알아도 모른 척 하기 (3무리 몰아오는 20년차 냥꾼)",
+    "subtitle": "탱커보다 먼저 달려가 일제 사격으로 3무리 애드 내고 생색내는 고인물 냥꾼.",
+    "created_at": "2026-12-08T02:20:00Z",
+    "date_short": "2026-12-08",
+    "cut_count": 6,
+    "cast_used": [
+      "오크 전사",
+      "타우렌 드루이드",
+      "드워프 사냥꾼"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "오크 전사",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "tauren_druid",
+        "name": "타우렌 드루이드",
+        "color": "#8D6E63"
+      },
+      {
+        "id": "dwarf_hunter",
+        "name": "드워프 사냥꾼",
+        "color": "#2E7D32"
+      }
+    ],
+    "full_image": "assets/episodes/ko018/episode_full.jpg?v=b1885fa5",
+    "thumb_image": "assets/episodes/ko018/thumb.jpg?v=5f91a5e5",
+    "page_images": [
+      "assets/episodes/ko018/page_1.jpg?v=e90c7be5",
+      "assets/episodes/ko018/page_2.jpg?v=5e75e2bb",
+      "assets/episodes/ko018/page_3.jpg?v=04c8954a"
+    ],
+    "x_hook": "'나 20년차야!' 탱커보다 먼저 뛰어가 일제 사격으로 3무리 풀링: '역시 나 없인 진행이 안 돼!'",
+    "canonical_url": "https://slopwow.github.io/ko/episodes/ko018.html"
+  },
+  {
+    "episode_id": "ko019",
+    "episode_number": 19,
+    "story_key": "forever_healer_strike",
+    "subreddit": "",
+    "title": "힐러님 딜하세요 만피 유지하세요 입찰은 마세요",
+    "subtitle": "딜·마나·만피·무입찰 다 요구하다가 결국 힐러 물탐 파업 맞은 파티.",
+    "created_at": "2026-12-08T02:30:00Z",
+    "date_short": "2026-12-08",
+    "cut_count": 6,
+    "cast_used": [
+      "나이트엘프 사제",
+      "오크 전사",
+      "스카이본 마법사"
+    ],
+    "cast_chips": [
+      {
+        "id": "nightelf_priest",
+        "name": "나이트엘프 사제",
+        "color": "#7E57C2"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "오크 전사",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "skyborne_mage",
+        "name": "스카이본 마법사",
+        "color": "#29B6F6"
+      }
+    ],
+    "full_image": "assets/episodes/ko019/episode_full.jpg?v=6e0076c0",
+    "thumb_image": "assets/episodes/ko019/thumb.jpg?v=171cf15f",
+    "page_images": [
+      "assets/episodes/ko019/page_1.jpg?v=e7355a75",
+      "assets/episodes/ko019/page_2.jpg?v=6fdb874a",
+      "assets/episodes/ko019/page_3.jpg?v=2c8902a1"
+    ],
+    "x_hook": "'힐러님 딜하고 만피 유지하고 마나 관리하고 주문력엔 입찰 마요!' 힐러: '차라리 탱·딜도 제가 혼자 다 해드릴까요?'",
+    "canonical_url": "https://slopwow.github.io/ko/episodes/ko019.html"
+  },
+  {
+    "episode_id": "ko020",
+    "episode_number": 20,
+    "story_key": "forever_quit_at_59_ding_60",
+    "subreddit": "",
+    "title": "오늘부로 겜 접는다 (60 만렙 환생 낚시)",
+    "subtitle": "비장하게 게임 접는다고 선언해 파티원을 울릴 뻔한 59렙 전사의 만렙 환생 드립.",
+    "created_at": "2026-12-08T02:40:00Z",
+    "date_short": "2026-12-08",
+    "cut_count": 6,
+    "cast_used": [
+      "오크 전사",
+      "트롤 주술사",
+      "타우렌 드루이드"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "오크 전사",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "troll_shaman",
+        "name": "트롤 주술사",
+        "color": "#00ACC1"
+      },
+      {
+        "id": "tauren_druid",
+        "name": "타우렌 드루이드",
+        "color": "#8D6E63"
+      }
+    ],
+    "full_image": "assets/episodes/ko020/episode_full.jpg?v=ae5228a1",
+    "thumb_image": "assets/episodes/ko020/thumb.jpg?v=15dc11bb",
+    "page_images": [
+      "assets/episodes/ko020/page_1.jpg?v=2efbebaa",
+      "assets/episodes/ko020/page_2.jpg?v=623b5a65",
+      "assets/episodes/ko020/page_3.jpg?v=32941238"
+    ],
+    "x_hook": "'나 오늘부로 이 겜 접는다.' 59렙 다 찍고 왜?! -> '나약했던 나는 접고 만렙으로 다시 태어난다!'",
+    "canonical_url": "https://slopwow.github.io/ko/episodes/ko020.html"
+  },
+  {
+    "episode_id": "ko021",
+    "episode_number": 21,
+    "story_key": "forever_delay_the_raid",
+    "subreddit": "",
+    "title": "소신발언) 레이드 연기했으면 좋겠습니다 (이유 있음)",
+    "subtitle": "비장하게 레이드 오픈 연기를 주장하더니 본인이 아직 만렙 못 찍었다는 성기사.",
+    "created_at": "2026-12-08T02:50:00Z",
+    "date_short": "2026-12-08",
+    "cut_count": 6,
+    "cast_used": [
+      "언데드 성기사",
+      "오크 전사"
+    ],
+    "cast_chips": [
+      {
+        "id": "undead_paladin",
+        "name": "언데드 성기사",
+        "color": "#9E9E9E"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "오크 전사",
+        "color": "#4CAF50"
+      }
+    ],
+    "full_image": "assets/episodes/ko021/episode_full.jpg?v=08d4cf7b",
+    "thumb_image": "assets/episodes/ko021/thumb.jpg?v=f4334c6c",
+    "page_images": [
+      "assets/episodes/ko021/page_1.jpg?v=3fd40c86",
+      "assets/episodes/ko021/page_2.jpg?v=8c356597",
+      "assets/episodes/ko021/page_3.jpg?v=05d81b0f"
+    ],
+    "x_hook": "'진지하게 레이드 오픈 연기했으면 좋겠습니다.' '밸런스나 버그 문제?' '제가 아직 만렙을 못 찍었기 때문입니다.'",
+    "canonical_url": "https://slopwow.github.io/ko/episodes/ko021.html"
+  },
+  {
+    "episode_id": "ko022",
+    "episode_number": 22,
+    "story_key": "forever_mage_water_rank",
+    "subreddit": "",
+    "title": "법사들 1초 만에 화나게 하는 법 (만렙 결정수 굴욕)",
+    "subtitle": "공짜 물빵 부탁해 만렙 결정수를 받아놓고 '레벨 높은 거 달라'고 퇴짜 놓은 도적.",
+    "created_at": "2026-12-08T03:00:00Z",
+    "date_short": "2026-12-08",
+    "cut_count": 5,
+    "cast_used": [
+      "노움 도적",
+      "스카이본 마법사"
+    ],
+    "cast_chips": [
+      {
+        "id": "gnome_rogue",
+        "name": "노움 도적",
+        "color": "#FFC107"
+      },
+      {
+        "id": "skyborne_mage",
+        "name": "스카이본 마법사",
+        "color": "#29B6F6"
+      }
+    ],
+    "full_image": "assets/episodes/ko022/episode_full.jpg?v=22937b4e",
+    "thumb_image": "assets/episodes/ko022/thumb.jpg?v=49af03c5",
+    "page_images": [
+      "assets/episodes/ko022/page_1.jpg?v=1a7106a4",
+      "assets/episodes/ko022/page_2.jpg?v=39d72d03",
+      "assets/episodes/ko022/page_3.jpg?v=1e5447a7"
+    ],
+    "x_hook": "'법사님 공짜 물빵 좀요' -> 만렙 결정수 건넴 -> '아니 이거 말고 레벨 높은 거요' -> 즉시 결투 깃발!",
+    "canonical_url": "https://slopwow.github.io/ko/episodes/ko022.html"
+  },
+  {
+    "episode_id": "ko023",
+    "episode_number": 23,
+    "story_key": "forever_lone_wolf_bear",
+    "subreddit": "",
+    "title": "입찰한 파템 상점행 + 고독한 늑대 찍고 곰 데려온 냥꾼",
+    "subtitle": "입찰해 먹은 파템 목걸이를 상점에 팔고, 펫 없는 '고독한 늑대' 특성으로 곰과 다니는 냥꾼.",
+    "created_at": "2026-12-08T03:10:00Z",
+    "date_short": "2026-12-08",
+    "cut_count": 6,
+    "cast_used": [
+      "드워프 사냥꾼",
+      "트롤 주술사",
+      "인간 흑마법사"
+    ],
+    "cast_chips": [
+      {
+        "id": "dwarf_hunter",
+        "name": "드워프 사냥꾼",
+        "color": "#2E7D32"
+      },
+      {
+        "id": "troll_shaman",
+        "name": "트롤 주술사",
+        "color": "#00ACC1"
+      },
+      {
+        "id": "human_warlock",
+        "name": "인간 흑마법사",
+        "color": "#6A1B9A"
+      }
+    ],
+    "full_image": "assets/episodes/ko023/episode_full.jpg?v=4075efad",
+    "thumb_image": "assets/episodes/ko023/thumb.jpg?v=91c5b325",
+    "page_images": [
+      "assets/episodes/ko023/page_1.jpg?v=b3f90dcc",
+      "assets/episodes/ko023/page_2.jpg?v=8880e2ba",
+      "assets/episodes/ko023/page_3.jpg?v=2a0df405"
+    ],
+    "x_hook": "파템 목걸이 입찰 -> 상점행 -> 특성창 확인했더니 펫 없을 때 20% 증뎀 '고독한 늑대' 찍고 곰 데리고 다님!",
+    "canonical_url": "https://slopwow.github.io/ko/episodes/ko023.html"
+  },
+  {
+    "episode_id": "ko024",
+    "episode_number": 24,
+    "story_key": "forever_boat_dance_battle",
+    "subreddit": "",
+    "title": "시작섬 탈출하고 무법항 배에서 호드랑 댄스배틀 뜬 뉴비",
+    "subtitle": "14렙 시작섬을 갓 탈출한 뉴비가 호드를 네임드 몹으로 착각했다가 배에서 춤춘 썰.",
+    "created_at": "2026-12-08T03:20:00Z",
+    "date_short": "2026-12-08",
+    "cut_count": 6,
+    "cast_used": [
+      "나이트엘프 사제",
+      "노움 도적",
+      "오크 전사"
+    ],
+    "cast_chips": [
+      {
+        "id": "nightelf_priest",
+        "name": "나이트엘프 사제",
+        "color": "#7E57C2"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "노움 도적",
+        "color": "#FFC107"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "오크 전사",
+        "color": "#4CAF50"
+      }
+    ],
+    "full_image": "assets/episodes/ko024/episode_full.jpg?v=60acae63",
+    "thumb_image": "assets/episodes/ko024/thumb.jpg?v=ea8565b3",
+    "page_images": [
+      "assets/episodes/ko024/page_1.jpg?v=48ba81ec",
+      "assets/episodes/ko024/page_2.jpg?v=f2ddd2f4",
+      "assets/episodes/ko024/page_3.jpg?v=0d4e361c"
+    ],
+    "x_hook": "14렙 시작섬 탈출 -> 호드를 네임드 몹으로 착각 -> 무법항 배에서 말 안 통하니 댄스배틀! 사람 많은 RPG는 진짜 재밌다!",
+    "canonical_url": "https://slopwow.github.io/ko/episodes/ko024.html"
+  },
+  {
+    "episode_id": "ko025",
+    "episode_number": 25,
+    "story_key": "forever_full_demo_warlock",
+    "subreddit": "",
+    "title": "고통 0 파괴 0 악마 44, 순도 100% 상남자 흑마",
+    "subtitle": "고흑인지 파흑인지 물었더니 악마 칸을 위에서 아래까지 44개 꽉 채운 흑마의 특성표.",
+    "created_at": "2026-12-08T03:30:00Z",
+    "date_short": "2026-12-08",
+    "cut_count": 6,
+    "cast_used": [
+      "오크 전사",
+      "인간 흑마법사"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "오크 전사",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "human_warlock",
+        "name": "인간 흑마법사",
+        "color": "#6A1B9A"
+      }
+    ],
+    "full_image": "assets/episodes/ko025/episode_full.jpg?v=7c10e77b",
+    "thumb_image": "assets/episodes/ko025/thumb.jpg?v=573378ee",
+    "page_images": [
+      "assets/episodes/ko025/page_1.jpg?v=e6a69af7",
+      "assets/episodes/ko025/page_2.jpg?v=3065b720",
+      "assets/episodes/ko025/page_3.jpg?v=5858af69"
+    ],
+    "x_hook": "'고흑이에요 파흑이에요?' 흑마: '고통 0 파괴 0, 악마 44 올인!' 전사: '타협 없는 순도 100% 상남자 특성 인정한다.'",
+    "canonical_url": "https://slopwow.github.io/ko/episodes/ko025.html"
+  },
+  {
+    "episode_id": "ko026",
+    "episode_number": 26,
+    "story_key": "forever_hunter_ignores_los",
+    "subreddit": "",
+    "title": "벽 뒤에 숨으랬더니 펫 보내고 맞딜하는 냥꾼에 터진 초보 탱",
+    "subtitle": "시야 꺾기 풀링하려 벽 뒤에 숨으랬더니 허허벌판에서 캐스터와 1대1 맞딜하는 냥꾼.",
+    "created_at": "2026-12-08T03:40:00Z",
+    "date_short": "2026-12-08",
+    "cut_count": 6,
+    "cast_used": [
+      "오크 전사",
+      "나이트엘프 사제",
+      "드워프 사냥꾼"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "오크 전사",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "나이트엘프 사제",
+        "color": "#7E57C2"
+      },
+      {
+        "id": "dwarf_hunter",
+        "name": "드워프 사냥꾼",
+        "color": "#2E7D32"
+      }
+    ],
+    "full_image": "assets/episodes/ko026/episode_full.jpg?v=b49f82e4",
+    "thumb_image": "assets/episodes/ko026/thumb.jpg?v=65a5c52b",
+    "page_images": [
+      "assets/episodes/ko026/page_1.jpg?v=b60de4ab",
+      "assets/episodes/ko026/page_2.jpg?v=9d414098",
+      "assets/episodes/ko026/page_3.jpg?v=22581ed2"
+    ],
+    "x_hook": "초보 탱: '시야 꺾을게요 벽 뒤로!' 냥꾼: '어 난 사거리 나오네~ 곰아 물어!' -> '캐스터랑 1대1 잘 싸우고 있는데 왜 화내?'",
+    "canonical_url": "https://slopwow.github.io/ko/episodes/ko026.html"
+  }
+]

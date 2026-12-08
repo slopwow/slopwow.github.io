@@ -24,6 +24,16 @@ import numpy as np
 from PIL import Image
 from pydantic import BaseModel, ConfigDict, Field
 
+from wow_sloptoon.ads_support import (
+    ADS_AND_POLICY_CSS,
+    POLICY_COPY,
+    AdsConfig,
+    load_ads_config,
+    render_ad_slot_html,
+    render_ads_head_tags,
+    render_episode_notes_html,
+    render_policy_page_html,
+)
 from wow_sloptoon.cast import CAST_BIBLE, CastMember, resolve_cast_member
 from wow_sloptoon.composer import (
     BOT_BOX_RECT,
@@ -1985,8 +1995,8 @@ _EN_APP_JS = r"""(function () {
 """
 
 
-def _en_head_assets(root_to_site: str, root_to_en: str, en_css_qs: str) -> str:
-    return "\n".join([
+def _en_head_assets(root_to_site: str, root_to_en: str, en_css_qs: str, *, ads_head: str = "") -> str:
+    lines = [
         '  <meta name="theme-color" content="#ffffff">',
         '  <meta name="page-type" content="product">',
         '  <meta name="site-kind" content="other">',
@@ -1995,7 +2005,10 @@ def _en_head_assets(root_to_site: str, root_to_en: str, en_css_qs: str) -> str:
         '  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>',
         '  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap">',
         f'  <link rel="stylesheet" href="{root_to_en}assets/en_style.css{en_css_qs}">',
-    ])
+    ]
+    if ads_head:
+        lines.append(ads_head)
+    return "\n".join(lines)
 
 
 def _en_social_meta(
@@ -2063,7 +2076,7 @@ def _en_nav(
     switcher = render_lang_switcher_html(
         "en",
         root_to_site,
-        page_kind=("episode" if active == "episode" else ("cast" if active == "cast" else "index")),
+        page_kind=(active if active in ("episode", "cast", "about", "privacy") else "index"),
         sibling_episode_urls=sibling_episode_urls,
         aria_label="Select language",
     )
@@ -2111,6 +2124,8 @@ def _en_footer(
           <div class="footer-links">
             <a href="{root_to_en}index.html">All strips</a>
             <a href="{root_to_en}cast.html">Meet the cast</a>
+            <a href="{root_to_en}about.html">About</a>
+            <a href="{root_to_en}privacy.html">Privacy</a>
             <a href="{X_PROFILE_URL}" target="_blank" rel="noopener noreferrer">X ({X_HANDLE})</a>
           </div>
         </div>
@@ -2175,6 +2190,8 @@ def _render_en_index(
     og_rel_from_site: str,
     en_css_qs: str,
     en_js_qs: str,
+    ads_head: str = "",
+    ad_slot_html: str = "",
 ) -> str:
     newest_first = list(reversed(en_episodes))
     latest = newest_first[0] if newest_first else None
@@ -2226,7 +2243,7 @@ def _render_en_index(
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>{html.escape(page_title)}</title>
 {social_meta}
-{_en_head_assets("../", "", en_css_qs)}
+{_en_head_assets("../", "", en_css_qs, ads_head=ads_head)}
 </head>
 <body data-page="home">
   {_en_nav("home", "")}
@@ -2287,6 +2304,7 @@ def _render_en_index(
           <p>No strips match that search or character filter.</p>
           <button type="button" id="resetFiltersBtn" class="btn btn-secondary">Reset filters</button>
         </div>
+        {ad_slot_html}
       </div>
     </section>
   </main>
@@ -2311,6 +2329,8 @@ def _render_en_episode_reader(
     en_css_qs: str,
     en_js_qs: str,
     sibling_episode_urls: Mapping[str, str] | None = None,
+    ads_head: str = "",
+    ad_slot_html: str = "",
 ) -> str:
     if not current_ep:
         return ""
@@ -2408,7 +2428,7 @@ def _render_en_episode_reader(
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>{html.escape(page_title)}</title>
 {social_meta}
-{_en_head_assets(root_to_site, root_to_en, en_css_qs)}
+{_en_head_assets(root_to_site, root_to_en, en_css_qs, ads_head=ads_head)}
 </head>
 <body data-page="episode">
   <div class="read-progress" aria-hidden="true"><div class="read-progress-bar" id="readProgressBar"></div></div>
@@ -2456,6 +2476,9 @@ def _render_en_episode_reader(
         </div>
       </section>
 
+      {render_episode_notes_html("en", title=current_ep["title"], subtitle=current_ep["subtitle"], cast_names=current_ep["cast_used"], cut_count=current_ep["cut_count"])}
+      {ad_slot_html}
+
       <nav class="pager-grid" aria-label="Episode navigation">
         {_pager_card(prev_ep, False)}
         {_pager_card(next_ep, True)}
@@ -2492,6 +2515,8 @@ def _render_en_cast(
     og_rel_from_site: str,
     en_css_qs: str,
     en_js_qs: str,
+    ads_head: str = "",
+    ad_slot_html: str = "",
 ) -> str:
     page_title = f"Cast | {EN_SITE_NAME}"
     social_meta = _en_social_meta(
@@ -2572,7 +2597,7 @@ def _render_en_cast(
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>{html.escape(page_title)}</title>
 {social_meta}
-{_en_head_assets("../", "", en_css_qs)}
+{_en_head_assets("../", "", en_css_qs, ads_head=ads_head)}
 </head>
 <body data-page="cast">
   {_en_nav("cast", "")}
@@ -2825,11 +2850,16 @@ def build_en_static_site(
 
     from wow_sloptoon.global_editions import LANG_SWITCHER_CSS, build_story_key_map
 
+    ads_cfg = load_ads_config(en_episodes_json.parents[1])
+    ads_head = render_ads_head_tags(ads_cfg)
+    ad_archive_html = render_ad_slot_html("archive_bottom", ads_cfg, label=POLICY_COPY["en"]["ad_label"])
+    ad_reader_html = render_ad_slot_html("reader_bottom", ads_cfg, label=POLICY_COPY["en"]["ad_label"])
+
     story_key_map = build_story_key_map(en_episodes_json.parents[1])
 
     en_css_path = en_assets_dir / "en_style.css"
     en_js_path = en_assets_dir / "en_app.js"
-    en_css_path.write_text(_EN_STYLE_CSS + "\n" + LANG_SWITCHER_CSS, encoding="utf-8")
+    en_css_path.write_text(_EN_STYLE_CSS + "\n" + LANG_SWITCHER_CSS + "\n" + ADS_AND_POLICY_CSS, encoding="utf-8")
     en_js_path.write_text(_EN_APP_JS, encoding="utf-8")
     en_css_qs = _hash_qs(en_css_path)
     en_js_qs = _hash_qs(en_js_path)
@@ -2851,6 +2881,8 @@ def build_en_static_site(
             og_rel_from_site=og_rel_from_site,
             en_css_qs=en_css_qs,
             en_js_qs=en_js_qs,
+            ads_head=ads_head,
+            ad_slot_html=ad_archive_html,
         ),
         encoding="utf-8",
     )
@@ -2867,6 +2899,8 @@ def build_en_static_site(
             en_css_qs=en_css_qs,
             en_js_qs=en_js_qs,
             sibling_episode_urls=story_key_map.get(latest_en.get("story_key", ""), {}),
+            ads_head=ads_head,
+            ad_slot_html=ad_reader_html,
         ),
         encoding="utf-8",
     )
@@ -2888,6 +2922,8 @@ def build_en_static_site(
                 en_css_qs=en_css_qs,
                 en_js_qs=en_js_qs,
                 sibling_episode_urls=story_key_map.get(ep.get("story_key", ""), {}),
+                ads_head=ads_head,
+                ad_slot_html=ad_reader_html,
             ),
             encoding="utf-8",
         )
@@ -2900,12 +2936,53 @@ def build_en_static_site(
             og_rel_from_site=og_rel_from_site,
             en_css_qs=en_css_qs,
             en_js_qs=en_js_qs,
+            ads_head=ads_head,
         ),
         encoding="utf-8",
     )
 
+    policy_embedded = _safe_json({
+        "episodes": [
+            {"episode_id": e["episode_id"], "episode_number": e["episode_number"], "title": e["title"]}
+            for e in en_site_episodes
+        ],
+        "rootPrefix": "",
+        "currentEpisodeId": "",
+    })
+    for pkind in ("about", "privacy"):
+        p_copy = POLICY_COPY["en"]
+        p_title = p_copy["about_title"] if pkind == "about" else p_copy["privacy_title"]
+        p_desc = p_copy["about_lead"] if pkind == "about" else p_copy["privacy_lead"]
+        p_meta = _en_social_meta(
+            title=f"{p_title} | {EN_SITE_NAME}",
+            description=p_desc,
+            og_type="website",
+            en_path_from_site_root=f"en/{pkind}.html",
+            image_rel_from_site_root=og_rel_from_site,
+            base_url=clean_base,
+            root_to_site="../",
+            page_kind=pkind,
+        )
+        (en_root / f"{pkind}.html").write_text(
+            render_policy_page_html(
+                page_kind=pkind,
+                html_lang="en",
+                locale_code="en",
+                site_name=EN_SITE_NAME,
+                head_meta_html=p_meta,
+                head_assets_html=_en_head_assets("../", "", en_css_qs, ads_head=ads_head),
+                nav_html=_en_nav(pkind, "", root_to_site="../"),
+                footer_html=_en_footer(len(en_site_episodes), "", root_to_site="../", page_kind=pkind),
+                en_js_src=f"assets/en_app.js{en_js_qs}",
+                embedded_json=policy_embedded,
+            ),
+            encoding="utf-8",
+        )
+
     return [
         f"{canonical_base}/en/",
         f"{canonical_base}/en/cast.html",
+        f"{canonical_base}/en/about.html",
+        f"{canonical_base}/en/privacy.html",
         *(f"{canonical_base}/en/episodes/{e['episode_id']}.html" for e in en_site_episodes),
     ]

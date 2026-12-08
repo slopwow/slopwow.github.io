@@ -1,8 +1,8 @@
 ---
 name: slopwow-produce
 description: >-
-  SlopWowToon 글로벌 6개국(EN/DE/FR/ES/ZH/KR /reddit/) 와우 포에버 SD 4~7컷 웹툰을
-  새 채팅에서 0원(내장 image-generator)으로 처음부터 끝까지 제작·검수·배포하는 표준 런북.
+  SlopWowToon 글로벌 6개국(EN/DE/FR/ES/ZH/KO) 와우 포에버 SD 4~7컷 웹툰을
+  새 채팅에서 0원(내장 image-generator)으로 처음부터 끝까지 제작·검수·배포·X 자동 업로드하는 표준 런북.
   "슬롭툰 만들어줘", "신규 에피소드 제작", "글로벌 6개국 추가", "한국 에피 글로벌 이식",
   "slopwow-produce" 요청 시 사용한다.
 ---
@@ -17,9 +17,9 @@ description: >-
 ## 절대 안전선 (위반 시 즉시 중단)
 
 1. **유료 API 0원 잠금**: `SLOPTOON_ALLOW_PAID_API=1` 명시 승인 전에는 `artist.py`/`writer.py` 유료 Gemini API를 절대 호출하지 않습니다. 원화는 반드시 내장 `image-generator` 서브에이전트(`Generate ONCE only`)로 생성합니다.
-2. **6개국 완전 동기화 락**: 신규 화는 반드시 `cli publish-global`로 `en`·`de`·`fr`·`es`·`zh`·`ko_reddit` 6개국 전체에 **동일 `episode_number`·동일 `story_key`·동일 순서**로 원자적 배포합니다. 글로벌 화에 `cli compose`나 `cli generate`를 사용하지 않습니다.
-3. **금지 콘텐츠**: 미출시 하드코어(`hardcore`/`wowhardcore`/`하드코어`/`專家模式`), 한국 글로벌판(`/reddit/`) `역수출`·`레딧`, 비한국어 툴팁의 `wowhead_item_id`·한글·스크린샷 경로, 공개 페이지 `r/...`·닉네임·길드명, `@slopwowtoon` 외 서브 X 핸들을 금지합니다.
-4. **외부 SNS 게시 금지**: `data/x_kit/` 패키지만 로컬 갱신하며, `@slopwowtoon` X 실제 업로드는 사용자 사전 승인 없이는 수행하지 않습니다.
+2. **6개국 완전 동기화 락**: 신규 화는 반드시 `cli publish-global`로 `en`·`de`·`fr`·`es`·`zh`·`ko` 6개국 전체에 **동일 `episode_number`·동일 `story_key`·동일 순서**로 원자적 배포합니다. 글로벌 화에 `cli compose`나 `cli generate`를 사용하지 않습니다.
+3. **금지 콘텐츠**: 미출시 하드코어(`hardcore`/`wowhardcore`/`하드코어`/`專家模式`), 한국판(`/ko/`) `역수출`·`레딧`, URL 내 `reddit`, 비한국어 툴팁의 `wowhead_item_id`·한글·스크린샷 경로, 공개 페이지 `r/...`·닉네임·길드명, `@slopwowtoon` 외 서브 X 핸들을 금지합니다.
+4. **X 자동 업로드 정책 (사전 승인 완료)**: 신규 에피소드가 GitHub Pages에 라이브 배포(HTTP 200)된 직후 **`@slopwowtoon` X 계정에 자동 업로드**합니다(`data/x_kit/published_x.json` 중복 방지 원장 사용; 로그인 만료·CAPTCHA·인증 팝업 시 절대 우회하지 않고 즉시 중단 보고). 디시인사이드 등 기타 외부 커뮤니티 게시는 영구 중단 상태를 유지합니다.
 
 ---
 
@@ -84,23 +84,27 @@ python -m wow_sloptoon.cli publish-global data/raw_cuts/<story_key>/bundle.json 
   2. 스테이징 폴더에서 6개국 동시 조판(Q90 JPG, 말풍선·툴팁 겹침 `0px` 통과 시에만 일괄 커밋 — 중간 실패 시 0 오염).
   3. 단일 영문 `@slopwowtoon` X 업로드 킷(`data/x_kit/X_SETUP_AND_POSTS.md`) + 언어별 공유 팩 갱신.
   4. `site/` 정적 아카이브 재빌드 및 GitHub Pages 1 GB 여유 용량 출력.
-- **실물 렌더링 검수**: `data/en/episodes/enNNN/page_1.jpg`, `data/zh/episodes/zhNNN/page_1.jpg`(번체 두부 `□` 0건 확인), `data/reddit_kr/episodes/rdNNN/page_1.jpg`를 `read_file`로 직접 확인합니다.
+- **실물 렌더링 검수**: `data/en/episodes/enNNN/page_1.jpg`, `data/zh/episodes/zhNNN/page_1.jpg`(번체 두부 `□` 0건 확인), `data/ko/episodes/koNNN/page_1.jpg`를 `read_file`로 직접 확인합니다.
 
-### 6. 테스트·배포·라이브 실측 검증
+### 6. 테스트·배포·라이브 실측 검증 & X (`@slopwowtoon`) 자동 업로드
 ```powershell
 python -m pytest -v
 powershell -ExecutionPolicy Bypass -File .\deploy-pages.ps1 -SkipBuild
 gh api repos/slopwow/slopwow.github.io/pages/builds/latest --jq "{status, commit, updated_at, error}"
+python -m wow_sloptoon.cli publish-x --queue-json
 ```
-- `pytest -v` 100% 통과(6개국 편수·순서·번호·겹침 `0px`·금지어 0건 자동 검증) 후 배포합니다.
-- `status == "built"` 확인 뒤 `/en/`, `/de/`, `/fr/`, `/es/`, `/zh/`, `/reddit/` 및 신규 `#N` 에피소드 페이지의 **HTTP 200**을 실측 검증하고 보고합니다.
+- `pytest -v` 100% 통과(6개국 편수·순서·번호·겹침 `0px`·금지어 0건·광고 준비 페이지 검증) 후 배포합니다.
+- `status == "built"` 확인 뒤 `/`, `/en/`, `/de/`, `/fr/`, `/es/`, `/zh/`, `/ko/` 및 신규 `#N` 에피소드 페이지의 **HTTP 200**을 실측 검증합니다.
+- **X (`@slopwowtoon`) 자동 업로드**:
+  - `python -m wow_sloptoon.cli publish-x --queue-json`으로 미게시 에피소드 텍스트(<=280자)와 4장 이미지 경로를 조회합니다.
+  - X API 키가 설정된 환경은 `python -m wow_sloptoon.cli publish-x --backend api`를, 로컬 Antigravity 채팅은 `chrome-devtools` MCP(`https://x.com/compose/post` — 4장 첨부 + 텍스트 입력 + Post)로 업로드한 뒤 `python -m wow_sloptoon.cli publish-x --record enNNN <live_tweet_url>`로 원장(`data/x_kit/published_x.json`)에 영구 기록하고 커밋·푸시합니다.
 
 ---
 
 ## 새 채팅 바로 실행용 마스터 프롬프트 (복사·붙여넣기)
 
 ```text
-slopwow-produce 스킬을 사용해 SlopWowToon 글로벌 6개국(EN/DE/FR/ES/ZH/KR) 신규 에피소드 1편을 처음부터 끝까지 0원 파이프라인으로 제작·검수·테스트·배포해줘.
+slopwow-produce 스킬을 사용해 SlopWowToon 글로벌 6개국(EN/DE/FR/ES/ZH/KO) 신규 에피소드 1편을 처음부터 끝까지 0원 파이프라인으로 제작·검수·테스트·배포·X(@slopwowtoon) 자동 업로드까지 완료해줘.
 말투 원칙: references/slang_bible.md를 참고해 각국 와우 커뮤니티 실제 말투·줄임말·은어·파티창 구어체를 적극 사용하고, 어색한 번역투·정중한 교과서체는 배제할 것.
 소재: scout-global로 와우 포에버 보편 갓스토리 자동 엄선 (직접 지정 시 여기에 주제/URL/한국 ep번호 입력)
 ```

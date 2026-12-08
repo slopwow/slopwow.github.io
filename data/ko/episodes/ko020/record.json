@@ -1,0 +1,23 @@
+{
+  "episode_id": "ko020",
+  "episode_number": 20,
+  "story_key": "forever_quit_at_59_ding_60",
+  "subreddit": "",
+  "title": "오늘부로 겜 접는다 (60 만렙 환생 낚시)",
+  "subtitle": "비장하게 게임 접는다고 선언해 파티원을 울릴 뻔한 59렙 전사의 만렙 환생 드립.",
+  "created_at": "2026-12-08T02:40:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "오크 전사",
+    "트롤 주술사",
+    "타우렌 드루이드"
+  ],
+  "full_image_rel": "data/ko/episodes/ko020/episode_full.jpg",
+  "thumb_image_rel": "data/ko/episodes/ko020/thumb.jpg",
+  "page_images_rel": [
+    "data/ko/episodes/ko020/page_1.jpg",
+    "data/ko/episodes/ko020/page_2.jpg",
+    "data/ko/episodes/ko020/page_3.jpg"
+  ],
+  "x_hook": "'나 오늘부로 이 겜 접는다.' 59렙 다 찍고 왜?! -> '나약했던 나는 접고 만렙으로 다시 태어난다!'"
+}

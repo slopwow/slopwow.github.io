@@ -149,49 +149,54 @@ def test_all_episodes_compose_audit_passed_and_zero_overlap() -> None:
 
 
 def test_site_assets_zero_orphan_pages_and_episodes() -> None:
+    from wow_sloptoon.global_editions import GLOBAL_LOCALE_ORDER, GLOBAL_LOCALES, load_global_episodes
+
     settings = load_settings(PROJECT_ROOT)
-    records = load_episodes(settings.episodes_json)
     site_dir = settings.site_dir
     assert site_dir.exists(), "site/ directory missing"
     assert not (site_dir / "publish.html").exists(), "site/publish.html must not exist"
+    # Legacy DC gallery site and retired /reddit/ route must stay shut down in public site/
+    assert not (site_dir / "reddit").exists(), "Retired site/reddit/ must not exist"
+    assert not (site_dir / "episodes").exists(), "Retired legacy DC site/episodes/ must not exist"
+    assert not (site_dir / "assets" / "episodes").exists(), "Retired legacy DC site/assets/episodes/ must not exist"
+    assert not (site_dir / "episode.html").exists(), "Retired legacy DC site/episode.html must not exist"
+    assert not (site_dir / "cast.html").exists(), "Retired legacy DC site/cast.html must not exist"
 
-    expected_ids = {rec.episode_id for rec in records}
     failures: list[str] = []
+    for code in GLOBAL_LOCALE_ORDER:
+        loc = GLOBAL_LOCALES[code]
+        recs = load_global_episodes(PROJECT_ROOT / "data" / loc.data_dir_name / "episodes.json")
+        expected_ids = {r.episode_id for r in recs}
+        loc_assets = site_dir / loc.route_dir / "assets" / "episodes"
+        loc_html = site_dir / loc.route_dir / "episodes"
 
-    site_ep_assets_root = site_dir / "assets" / "episodes"
-    if site_ep_assets_root.exists():
-        actual_dirs = {p.name for p in site_ep_assets_root.iterdir() if p.is_dir()}
+        actual_dirs = {p.name for p in loc_assets.iterdir() if p.is_dir()} if loc_assets.exists() else set()
         orphan_dirs = sorted(actual_dirs - expected_ids)
         if orphan_dirs:
-            failures.append(f"Orphan episode asset folders in site/assets/episodes/: {orphan_dirs}")
+            failures.append(f"[{code}] orphan asset dirs in site/{loc.route_dir}/assets/episodes/: {orphan_dirs}")
 
-    site_ep_html_root = site_dir / "episodes"
-    if site_ep_html_root.exists():
-        actual_htmls = {p.stem for p in site_ep_html_root.glob("*.html")}
+        actual_htmls = {p.stem for p in loc_html.glob("*.html")} if loc_html.exists() else set()
         orphan_htmls = sorted(actual_htmls - expected_ids)
         if orphan_htmls:
-            failures.append(f"Orphan episode HTML pages in site/episodes/: {orphan_htmls}")
+            failures.append(f"[{code}] orphan HTML pages in site/{loc.route_dir}/episodes/: {orphan_htmls}")
 
-    for rec in records:
-        ep_site_dir = site_ep_assets_root / rec.episode_id
-        if not ep_site_dir.exists():
-            failures.append(f"{rec.episode_id}: missing {ep_site_dir.relative_to(PROJECT_ROOT)}")
-            continue
+        for rec in recs:
+            ep_site_dir = loc_assets / rec.episode_id
+            if not ep_site_dir.exists():
+                failures.append(f"[{code}/{rec.episode_id}] missing {ep_site_dir.relative_to(PROJECT_ROOT)}")
+                continue
+            expected_pages = {
+                f"page_{idx}{Path(p).suffix.lower() or '.jpg'}"
+                for idx, p in enumerate(rec.page_images_rel, start=1)
+            }
+            actual_pages = {
+                p.name
+                for p in ep_site_dir.iterdir()
+                if p.is_file() and re.match(r"^page_\d+\.(?:png|jpe?g|webp)$", p.name, re.IGNORECASE)
+            }
+            if sorted(actual_pages - expected_pages):
+                failures.append(f"[{code}/{rec.episode_id}] orphan pages: {sorted(actual_pages - expected_pages)}")
+            if sorted(expected_pages - actual_pages):
+                failures.append(f"[{code}/{rec.episode_id}] missing pages: {sorted(expected_pages - actual_pages)}")
 
-        expected_pages = {
-            f"page_{idx}{Path(p).suffix.lower() or '.png'}"
-            for idx, p in enumerate(rec.page_images_rel, start=1)
-        }
-        actual_pages = {
-            p.name
-            for p in ep_site_dir.iterdir()
-            if p.is_file() and re.match(r"^page_\d+\.(?:png|jpe?g|webp)$", p.name, re.IGNORECASE)
-        }
-        orphan_pages = sorted(actual_pages - expected_pages)
-        missing_pages = sorted(expected_pages - actual_pages)
-        if orphan_pages:
-            failures.append(f"{rec.episode_id}: orphan page file(s) in site/: {orphan_pages}")
-        if missing_pages:
-            failures.append(f"{rec.episode_id}: missing page file(s) in site/: {missing_pages}")
-
-    assert not failures, "Site orphan/sync failures:\n" + "\n".join(failures)
+    assert not failures, "Flagship site orphan/sync failures:\n" + "\n".join(failures)

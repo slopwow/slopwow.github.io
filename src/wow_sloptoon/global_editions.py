@@ -1,12 +1,12 @@
-"""Unified 6-Language Global Webcomic Engine (`EN`, `DE`, `FR`, `ES`, `ZH`, `KR-Reddit`).
+"""Unified 6-Language Global Webcomic Engine (`EN`, `DE`, `FR`, `ES`, `ZH`, `KO`).
 
 Supports simultaneous single-draw multi-language publishing ("1 draw -> 6 languages"):
-- `en`        (`site/en/`,     `data/en/`)        — English Global Original (`@slopwowtoon`)
-- `de`        (`site/de/`,     `data/de/`)        — Deutsch (`@slopwowtoon`)
-- `fr`        (`site/fr/`,     `data/fr/`)        — Français (`@slopwowtoon`)
-- `es`        (`site/es/`,     `data/es/`)        — Español (`@slopwowtoon`)
-- `zh`        (`site/zh/`,     `data/zh/`)        — 繁體中文 (`@slopwowtoon`)
-- `ko_reddit` (`site/reddit/`, `data/reddit_kr/`) — 한국어 글로벌판 (`@slopwowtoon`)
+- `en` (`site/en/`, `data/en/`) — English (`@slopwowtoon`)
+- `de` (`site/de/`, `data/de/`) — Deutsch (`@slopwowtoon`)
+- `fr` (`site/fr/`, `data/fr/`) — Français (`@slopwowtoon`)
+- `es` (`site/es/`, `data/es/`) — Español (`@slopwowtoon`)
+- `zh` (`site/zh/`, `data/zh/`) — 繁體中文 (`@slopwowtoon`)
+- `ko` (`site/ko/`, `data/ko/`) — 한국어 (`@slopwowtoon`)
 
 Follows tasteskill 2.5.1 Sheet & Ink editorial design discipline:
 - Pure `#FFFFFF` manga paper, `#F5F5F3` subtle step, `#141414` crisp ink, `#1A4BE0` link accent
@@ -30,6 +30,14 @@ from urllib.parse import quote
 from PIL import Image, ImageDraw
 from pydantic import BaseModel, ConfigDict, Field
 
+from wow_sloptoon.ads_support import (
+    POLICY_COPY,
+    load_ads_config,
+    render_ad_slot_html,
+    render_ads_head_tags,
+    render_episode_notes_html,
+    render_policy_page_html,
+)
 from wow_sloptoon.cast import CAST_BIBLE, CastMember, resolve_cast_member
 from wow_sloptoon.composer import (
     LOCALE_COMPOSER_PRESETS,
@@ -58,16 +66,16 @@ class LocaleCastText:
 
 @dataclass(frozen=True)
 class GlobalLocaleConfig:
-    code: str                 # Internal key: "en", "de", "fr", "es", "ko_reddit"
-    iso_short: str            # Switcher badge: "EN", "DE", "FR", "ES", "KR"
-    html_lang: str            # HTML lang attr: "en", "de", "fr", "es", "ko"
-    og_locale: str            # og:locale: "en_US", "de_DE", "fr_FR", "es_ES", "ko_KR"
-    hreflang: str             # hreflang attr: "en", "de", "fr", "es", "ko"
-    native_label: str         # Switcher label: "English", "Deutsch", "Français", "Español", "한국어"
+    code: str                 # Internal key: "en", "de", "fr", "es", "zh", "ko"
+    iso_short: str            # Switcher badge: "EN", "DE", "FR", "ES", "ZH", "KR"
+    html_lang: str            # HTML lang attr: "en", "de", "fr", "es", "zh-Hant", "ko"
+    og_locale: str            # og:locale: "en_US", "de_DE", "fr_FR", "es_ES", "zh_TW", "ko_KR"
+    hreflang: str             # hreflang attr: "en", "de", "fr", "es", "zh-Hant", "ko"
+    native_label: str         # Switcher label: "English", "Deutsch", "Français", "Español", "繁體中文", "한국어"
     region_hint: str          # Short muted subtitle in switcher dropdown
-    route_dir: str            # Site subdir: "en", "de", "fr", "es", "reddit"
-    data_dir_name: str        # Data subdir: "en", "de", "fr", "es", "reddit_kr"
-    ep_prefix: str            # Episode ID prefix: "en", "de", "fr", "es", "rd"
+    route_dir: str            # Site subdir: "en", "de", "fr", "es", "zh", "ko"
+    data_dir_name: str        # Data subdir: "en", "de", "fr", "es", "zh", "ko"
+    ep_prefix: str            # Episode ID prefix: "en", "de", "fr", "es", "zh", "ko"
     site_name: str
     site_tagline: str
     site_description: str
@@ -366,7 +374,7 @@ _ZH_CAST: dict[str, LocaleCastText] = {
 }
 
 
-GLOBAL_LOCALE_ORDER: tuple[str, ...] = ("en", "de", "fr", "es", "zh", "ko_reddit")
+GLOBAL_LOCALE_ORDER: tuple[str, ...] = ("en", "de", "fr", "es", "zh", "ko")
 
 GLOBAL_LOCALES: dict[str, GlobalLocaleConfig] = {
     "en": GlobalLocaleConfig(
@@ -812,17 +820,17 @@ GLOBAL_LOCALES: dict[str, GlobalLocaleConfig] = {
         },
         cast=_ZH_CAST,
     ),
-    "ko_reddit": GlobalLocaleConfig(
-        code="ko_reddit",
+    "ko": GlobalLocaleConfig(
+        code="ko",
         iso_short="KR",
         html_lang="ko",
         og_locale="ko_KR",
         hreflang="ko",
         native_label="한국어",
         region_hint="한국어",
-        route_dir="reddit",
-        data_dir_name="reddit_kr",
-        ep_prefix="rd",
+        route_dir="ko",
+        data_dir_name="ko",
+        ep_prefix="ko",
         site_name="SlopWowToon",
         site_tagline="와우 포에버 6컷 웹툰",
         site_description=(
@@ -837,7 +845,7 @@ GLOBAL_LOCALES: dict[str, GlobalLocaleConfig] = {
         x_profile_url="https://x.com/slopwowtoon",
         x_hashtags="#월드오브워크래프트 #와우포에버 #와우클래식 #웹툰",
         x_location="아제로스",
-        x_bio="와우 포에버 글로벌 실화 6컷 SD 웹툰. 6개국어 동시 연재 아카이브: slopwow.github.io/reddit",
+        x_bio="와우 포에버 6컷 SD 웹툰. 6개국어 동시 연재 아카이브: slopwow.github.io/ko",
         header_kicker="KOREAN EDITION",
         header_line1="와우 포에버 6컷 SD 웹툰.",
         header_line2="9인 SD 캐스트, 순백 분량.",
@@ -1186,8 +1194,8 @@ def render_lang_switcher_html(
         loc = GLOBAL_LOCALES[code]
         if page_kind == "episode" and code in siblings:
             href = f"{root_to_site}{siblings[code]}"
-        elif page_kind == "cast":
-            href = f"{root_to_site}{loc.route_dir}/cast.html"
+        elif page_kind in ("cast", "about", "privacy"):
+            href = f"{root_to_site}{loc.route_dir}/{page_kind}.html"
         else:
             href = f"{root_to_site}{loc.route_dir}/index.html"
 
@@ -1231,8 +1239,8 @@ def render_footer_lang_bar_html(
         loc = GLOBAL_LOCALES[code]
         if page_kind == "episode" and code in siblings:
             href = f"{root_to_site}{siblings[code]}"
-        elif page_kind == "cast":
-            href = f"{root_to_site}{loc.route_dir}/cast.html"
+        elif page_kind in ("cast", "about", "privacy"):
+            href = f"{root_to_site}{loc.route_dir}/{page_kind}.html"
         else:
             href = f"{root_to_site}{loc.route_dir}/index.html"
         cur_attr = ' aria-current="true"' if code == current_code else ""
@@ -1266,8 +1274,8 @@ def render_hreflang_links(
             if code not in siblings:
                 continue
             rel_path = siblings[code]
-        elif page_kind == "cast":
-            rel_path = f"{loc.route_dir}/cast.html"
+        elif page_kind in ("cast", "about", "privacy"):
+            rel_path = f"{loc.route_dir}/{page_kind}.html"
         else:
             rel_path = f"{loc.route_dir}/"
         url = f"{clean_base}/{rel_path.lstrip('/')}"
@@ -1279,8 +1287,8 @@ def render_hreflang_links(
             lines.append(
                 f'  <link rel="alternate" hreflang="x-default" href="{html.escape(clean_base + "/" + default_rel.lstrip("/"))}">'
             )
-    elif page_kind == "cast":
-        lines.append(f'  <link rel="alternate" hreflang="x-default" href="{html.escape(clean_base + "/en/cast.html")}">')
+    elif page_kind in ("cast", "about", "privacy"):
+        lines.append(f'  <link rel="alternate" hreflang="x-default" href="{html.escape(clean_base + "/en/" + page_kind + ".html")}">')
     else:
         lines.append(f'  <link rel="alternate" hreflang="x-default" href="{html.escape(clean_base + "/en/")}">')
 
@@ -1372,7 +1380,9 @@ def compose_locale_episode(
     project_root: Path | None = None,
     compact_jpg_pages: bool = True,
 ) -> tuple[GlobalEpisodeRecord, ComposeResult]:
-    """Compose one localized episode (`de`, `fr`, `es`, `ko_reddit`, or `en`) from shared clean cuts."""
+    """Compose one localized episode (`de`, `fr`, `es`, `zh`, `ko`, or `en`) from shared clean cuts."""
+    if locale_code == "ko_reddit":
+        locale_code = "ko"
     loc = GLOBAL_LOCALES[locale_code]
     preset = LOCALE_COMPOSER_PRESETS[locale_code]
     out_dir = Path(output_dir)
@@ -1647,7 +1657,7 @@ def _format_date(raw: str) -> str:
     return s or "2026-12-07"
 
 
-def _locale_head_assets(loc: GlobalLocaleConfig, root_to_site: str, en_css_qs: str) -> str:
+def _locale_head_assets(loc: GlobalLocaleConfig, root_to_site: str, en_css_qs: str, *, ads_head: str = "") -> str:
     if loc.html_lang == "ko":
         font_link = '  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;700&family=Geist+Mono:wght@400;500&display=swap">'
         cjk_override = '\n  <style>html,body{font-family:"Mona Sans","Noto Sans KR",-apple-system,sans-serif;word-break:keep-all;}</style>'
@@ -1657,7 +1667,7 @@ def _locale_head_assets(loc: GlobalLocaleConfig, root_to_site: str, en_css_qs: s
     else:
         font_link = '  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap">'
         cjk_override = ""
-    return "\n".join([
+    lines = [
         '  <meta name="theme-color" content="#ffffff">',
         '  <meta name="page-type" content="product">',
         '  <meta name="site-kind" content="other">',
@@ -1666,7 +1676,10 @@ def _locale_head_assets(loc: GlobalLocaleConfig, root_to_site: str, en_css_qs: s
         '  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>',
         font_link,
         f'  <link rel="stylesheet" href="{root_to_site}en/assets/en_style.css{en_css_qs}">{cjk_override}',
-    ])
+    ]
+    if ads_head:
+        lines.append(ads_head)
+    return "\n".join(lines)
 
 
 def _locale_social_meta(
@@ -1734,7 +1747,7 @@ def _locale_nav(
     switcher = render_lang_switcher_html(
         loc.code,
         root_to_site,
-        page_kind=("episode" if active == "episode" else ("cast" if active == "cast" else "index")),
+        page_kind=(active if active in ("episode", "cast", "about", "privacy") else "index"),
         sibling_episode_urls=sibling_episode_urls,
         aria_label=ui["lang_aria"],
     )
@@ -1773,6 +1786,7 @@ def _locale_footer(
         page_kind=page_kind,
         sibling_episode_urls=sibling_episode_urls,
     )
+    p_copy = POLICY_COPY.get(loc.code, POLICY_COPY["en"])
     return f"""
     <footer class="en-footer">
       <div class="wrap">
@@ -1783,6 +1797,8 @@ def _locale_footer(
           <div class="footer-links">
             <a href="{root_to_loc}index.html">{html.escape(ui['footer_all'])}</a>
             <a href="{root_to_loc}cast.html">{html.escape(ui['footer_cast'])}</a>
+            <a href="{root_to_loc}about.html">{html.escape(p_copy['about_link'])}</a>
+            <a href="{root_to_loc}privacy.html">{html.escape(p_copy['privacy_link'])}</a>
             <a href="{html.escape(loc.x_profile_url)}" target="_blank" rel="noopener noreferrer">X ({html.escape(loc.x_handle)})</a>
           </div>
         </div>
@@ -1870,6 +1886,12 @@ def build_single_locale_site(
     en_js_path = site_dir / "en" / "assets" / "en_app.js"
     en_css_qs = _hash_qs(en_css_path)
     en_js_qs = _hash_qs(en_js_path)
+
+    ads_cfg = load_ads_config(data_root)
+    ads_head = render_ads_head_tags(ads_cfg)
+    p_copy = POLICY_COPY.get(loc.code, POLICY_COPY["en"])
+    ad_archive_html = render_ad_slot_html("archive_bottom", ads_cfg, label=p_copy["ad_label"])
+    ad_reader_html = render_ad_slot_html("reader_bottom", ads_cfg, label=p_copy["ad_label"])
 
     # Reuse showcase panels already synced in `site/en/assets/showcase/` (zero image duplication!)
     hero_dice_rel = "../en/assets/showcase/hero_dice.jpg"
@@ -2082,7 +2104,7 @@ def build_single_locale_site(
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>{html.escape(index_title)}</title>
 {index_social}
-{_locale_head_assets(loc, "../", en_css_qs)}
+{_locale_head_assets(loc, "../", en_css_qs, ads_head=ads_head)}
 </head>
 <body data-page="home">
   {_locale_nav(loc, active="home", root_to_loc="", root_to_site="../", has_episodes=has_eps)}
@@ -2118,6 +2140,7 @@ def build_single_locale_site(
     <section class="en-section" id="strips" aria-label="{html.escape(ui['archive_h2'])}">
       <div class="wrap">
         {archive_body}
+        {ad_archive_html}
       </div>
     </section>
   </main>
@@ -2203,7 +2226,7 @@ def build_single_locale_site(
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>{html.escape(cast_title)}</title>
 {cast_social}
-{_locale_head_assets(loc, "../", en_css_qs)}
+{_locale_head_assets(loc, "../", en_css_qs, ads_head=ads_head)}
 </head>
 <body data-page="cast">
   {_locale_nav(loc, active="cast", root_to_loc="", root_to_site="../", has_episodes=has_eps)}
@@ -2351,7 +2374,7 @@ def build_single_locale_site(
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>{html.escape(ep_title)}</title>
 {ep_social}
-{_locale_head_assets(loc, "../../", en_css_qs)}
+{_locale_head_assets(loc, "../../", en_css_qs, ads_head=ads_head)}
 </head>
 <body data-page="episode">
   <div class="read-progress" aria-hidden="true"><div class="read-progress-bar" id="readProgressBar"></div></div>
@@ -2397,6 +2420,9 @@ def build_single_locale_site(
         </div>
       </section>
 
+      {render_episode_notes_html(loc.code, title=ep["title"], subtitle=ep["subtitle"], cast_names=ep["cast_used"], cut_count=ep["cut_count"])}
+      {ad_reader_html}
+
       <nav class="pager-grid" aria-label="Episode navigation">
         {_pager(prev_ep, False)}
         {_pager(next_ep, True)}
@@ -2414,9 +2440,41 @@ def build_single_locale_site(
 """
         (loc_ep_html / f"{ep['episode_id']}.html").write_text(ep_html, encoding="utf-8")
 
+    for pkind in ("about", "privacy"):
+        p_title = p_copy["about_title"] if pkind == "about" else p_copy["privacy_title"]
+        p_desc = p_copy["about_lead"] if pkind == "about" else p_copy["privacy_lead"]
+        p_meta = _locale_social_meta(
+            loc,
+            title=f"{p_title} | {loc.site_name}",
+            description=p_desc,
+            og_type="website",
+            path_from_site_root=f"{loc.route_dir}/{pkind}.html",
+            image_rel_from_site_root=og_rel_from_site,
+            base_url=clean_base,
+            root_to_site="../",
+            page_kind=pkind,
+        )
+        (loc_root / f"{pkind}.html").write_text(
+            render_policy_page_html(
+                page_kind=pkind,
+                html_lang=loc.html_lang,
+                locale_code=loc.code,
+                site_name=loc.site_name,
+                head_meta_html=p_meta,
+                head_assets_html=_locale_head_assets(loc, "../", en_css_qs, ads_head=ads_head),
+                nav_html=_locale_nav(loc, active=pkind, root_to_loc="", root_to_site="../", has_episodes=has_eps),
+                footer_html=_locale_footer(loc, len(site_episodes), "", "../", page_kind=pkind),
+                en_js_src=f"../en/assets/en_app.js{en_js_qs}",
+                embedded_json=embedded_home,
+            ),
+            encoding="utf-8",
+        )
+
     return [
         f"{canonical_base}/{loc.route_dir}/",
         f"{canonical_base}/{loc.route_dir}/cast.html",
+        f"{canonical_base}/{loc.route_dir}/about.html",
+        f"{canonical_base}/{loc.route_dir}/privacy.html",
         *(f"{canonical_base}/{loc.route_dir}/episodes/{e['episode_id']}.html" for e in site_episodes),
     ]
 
@@ -2430,10 +2488,10 @@ def build_all_secondary_locale_sites(
     companion_turnarounds: Mapping[str, str],
     archive_base_url: str = DEFAULT_ARCHIVE_BASE_URL,
 ) -> list[str]:
-    """Build `/de/`, `/fr/`, `/es/`, and `/reddit/` static web archives and return all sitemap URLs."""
+    """Build `/de/`, `/fr/`, `/es/`, `/zh/`, and `/ko/` static web archives and return all sitemap URLs."""
     story_key_map = build_story_key_map(data_root)
     urls: list[str] = []
-    for code in ("de", "fr", "es", "zh", "ko_reddit"):
+    for code in ("de", "fr", "es", "zh", "ko"):
         urls.extend(
             build_single_locale_site(
                 code,
@@ -2671,6 +2729,6 @@ def build_all_locale_x_kits(project_root: Path) -> dict[str, Path]:
             branding_dir=root / "assets" / "x_branding",
             x_kit_dir=root / "data" / "x_kit",
         )
-    for code in ("de", "fr", "es", "zh", "ko_reddit"):
+    for code in ("de", "fr", "es", "zh", "ko"):
         out[code] = build_locale_x_launch_kit(code, project_root=root)
     return out

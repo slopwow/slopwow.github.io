@@ -1,4 +1,4 @@
-"""Tests for 6-language global editions (`EN`, `DE`, `FR`, `ES`, `ZH`, `KR-Reddit`), language switcher, and X kits."""
+"""Tests for 6-language flagship editions (`EN`, `DE`, `FR`, `ES`, `ZH`, `KO`), language switcher, ads readiness, and X publisher."""
 
 from __future__ import annotations
 
@@ -52,7 +52,7 @@ def test_all_six_global_locales_built_with_switcher_hreflang_and_valid_links() -
         loc_dir = site_dir / loc.route_dir
         assert loc_dir.exists(), f"Missing locale site directory: {loc_dir}"
 
-        for page_name in ("index.html", "cast.html"):
+        for page_name in ("index.html", "cast.html", "about.html", "privacy.html"):
             page = loc_dir / page_name
             assert page.exists(), f"Missing {page}"
             _assert_local_links_ok(page)
@@ -66,13 +66,18 @@ def test_all_six_global_locales_built_with_switcher_hreflang_and_valid_links() -
                 assert f'hreflang="{sib.hreflang}"' in text
                 assert f'data-locale="{sibling_code}"' in text
             assert loc.x_handle in text
+            assert "/reddit/" not in text.lower(), f"Retired /reddit/ route leaked into {page}"
 
         assert f"slopwow.github.io/{loc.route_dir}/" in sitemap_text
         assert f"slopwow.github.io/{loc.route_dir}/cast.html" in sitemap_text
+        assert f"slopwow.github.io/{loc.route_dir}/about.html" in sitemap_text
+        assert f"slopwow.github.io/{loc.route_dir}/privacy.html" in sitemap_text
+    assert "/reddit/" not in sitemap_text.lower(), "Retired /reddit/ route leaked into sitemap.xml"
+    assert "/episodes/ep" not in sitemap_text, "Retired legacy DC episode URL leaked into sitemap.xml"
 
 
 def test_per_country_x_branding_dimensions_and_composer_presets() -> None:
-    for code in ("de", "fr", "es", "zh", "ko_reddit"):
+    for code in ("de", "fr", "es", "zh", "ko"):
         bdir = PROJECT_ROOT / "assets" / "x_branding" / code
         for fname, dims in (
             ("header_banner_1500x500.png", (1500, 500)),
@@ -121,7 +126,7 @@ def test_compose_multilingual_episode_single_draw_six_languages_zero_overlap(tmp
         "fr": ("Tournez-vous !", "Le tank ne saute pas sous regard.", "Tournez-vous !\nNe regardez pas !"),
         "es": ("¡Daos la vuelta!", "El tanque no salta si lo miran.", "¡Daos la vuelta!\n¡No miréis!"),
         "zh": ("大家先轉過去！", "坦克被盯著就跳不上去。", "大家先轉過去！\n別盯著我看！"),
-        "ko_reddit": ("잠깐 뒤돌아 계세요!", "쳐다보면 점프 못 하는 탱커.", "님들 뒤돌아 계세요!\n보면 점프 못 함!"),
+        "ko": ("잠깐 뒤돌아 계세요!", "쳐다보면 점프 못 하는 탱커.", "님들 뒤돌아 계세요!\n보면 점프 못 함!"),
     }
     scripts: dict[str, EpisodeScript] = {}
     for code, (title, sub, dlg) in samples.items():
@@ -207,9 +212,9 @@ def test_unified_slopwowtoon_brand_lock_across_all_locales() -> None:
         low_html = idx_html.lower()
         for bad_term in ("hardcore", "wowhardcore", "하드코어", "專家模式"):
             assert bad_term not in low_html, f"Unreleased Hardcore term {bad_term!r} leaked into {loc.route_dir}/index.html"
-        if code == "ko_reddit":
+        if code == "ko":
             for kr_bad in ("역수출", "레딧"):
-                assert kr_bad not in idx_html, f"Forbidden KR label {kr_bad!r} leaked into reddit/index.html"
+                assert kr_bad not in idx_html, f"Forbidden KR label {kr_bad!r} leaked into ko/index.html"
 
 
 def test_all_six_global_locales_have_identical_count_order_and_episode_numbers() -> None:
@@ -291,9 +296,11 @@ def test_all_six_global_locales_zero_overlap_valid_episode_links_and_zero_forbid
             assert "r/classicwow" not in low_html and "r/wow" not in low_html, (
                 f"Public subreddit meta leaked into {ep_html_path}"
             )
-            if code == "ko_reddit":
+            if code == "ko":
                 for kr_bad in ("역수출", "레딧"):
                     assert kr_bad not in ep_html, f"Forbidden KR label {kr_bad!r} leaked into {ep_html_path}"
+            assert 'class="episode-notes-card"' in ep_html, f"SEO/ad text notes card missing in {ep_html_path}"
+            assert 'data-ad-slot="reader_bottom"' in ep_html, f"Ad slot container missing in {ep_html_path}"
 
     # Verify site/en/episode.html also carries hreflang alternates
     en_latest_html = (site_dir / "en" / "episode.html").read_text(encoding="utf-8")
@@ -473,7 +480,7 @@ def test_audit_global_script_rejects_formal_translationese_and_slang_bible_exist
         ("fr", "Pourriez-vous invoquer le groupe, s'il vous plaît ?"),
         ("es", "Disculpe, ¿podría usted invocar al grupo?"),
         ("zh", "請問您能否賜予我一些魔法水？"),
-        ("ko_reddit", "파티장님께서 파티원을 추방하였습니다."),
+        ("ko", "파티장님께서 파티원을 추방하였습니다."),
     ):
         sc = EpisodeScript(
             episode_number=1,
@@ -491,6 +498,83 @@ def test_audit_global_script_rejects_formal_translationese_and_slang_bible_exist
         rep = audit_global_script(sc, locale_code=loc)
         assert rep["passed"] is False, f"[{loc}] failed to block formal translationese: {stiff_dlg!r}"
         assert any("formal/translationese" in e for e in rep["errors"]), rep["errors"]
+
+
+def test_ads_support_config_slots_and_ads_txt() -> None:
+    """Ad slots must stay cleanly hidden when unconfigured and render valid AdSense/Sponsor/ads.txt when enabled."""
+    from wow_sloptoon.ads_support import (
+        AdsConfig,
+        SponsorCardConfig,
+        render_ad_slot_html,
+        render_ads_head_tags,
+        render_ads_txt,
+    )
+
+    off_cfg = AdsConfig()
+    assert render_ads_head_tags(off_cfg) == ""
+    assert render_ads_txt(off_cfg) is None
+    off_slot = render_ad_slot_html("reader_bottom", off_cfg)
+    assert "hidden" in off_slot and 'data-ad-slot="reader_bottom"' in off_slot
+
+    ads_cfg = AdsConfig(
+        provider="adsense",
+        adsense_client="ca-pub-1234567890123456",
+        slots={"reader_bottom": "9876543210"},
+    )
+    head = render_ads_head_tags(ads_cfg)
+    assert "google-adsense-account" in head and "ca-pub-1234567890123456" in head
+    assert render_ads_txt(ads_cfg) == "google.com, pub-1234567890123456, DIRECT, f08c47fec0942fa0\n"
+    active_slot = render_ad_slot_html("reader_bottom", ads_cfg)
+    assert "adsbygoogle" in active_slot and "9876543210" in active_slot and "hidden" not in active_slot
+
+    sp_cfg = AdsConfig(
+        provider="sponsor",
+        sponsor=SponsorCardConfig(title="Azeroth Coffee", body="Fresh mana brew", cta="Visit", url="https://example.com"),
+    )
+    sp_slot = render_ad_slot_html("archive_bottom", sp_cfg)
+    assert 'rel="sponsored noopener noreferrer"' in sp_slot and "Azeroth Coffee" in sp_slot
+
+
+def test_x_publisher_weighted_length_and_idempotent_ledger(tmp_path: Path) -> None:
+    """X post formatter must obey 280 weighted chars and ledger must prevent double-posting."""
+    from wow_sloptoon.en_edition import EnEpisodeRecord, load_en_episodes
+    from wow_sloptoon.x_publisher import (
+        format_x_post_text,
+        load_x_ledger,
+        record_published_x_episode,
+        x_weighted_length,
+    )
+
+    en_recs = load_en_episodes(PROJECT_ROOT / "data" / "en" / "episodes.json")
+    for rec in en_recs:
+        txt = format_x_post_text(rec)
+        assert x_weighted_length(txt) <= 280, f"{rec.episode_id} exceeded 280 X chars: {x_weighted_length(txt)}"
+        assert f"https://slopwow.github.io/en/episodes/{rec.episode_id}.html" in txt
+
+    long_rec = EnEpisodeRecord(
+        episode_id="en099",
+        episode_number=99,
+        title="An Extremely Long Episode Title That Tests Automatic Truncation Safely",
+        subtitle="Subtitle",
+        created_at="2026-12-08T00:00:00Z",
+        cut_count=6,
+        full_image_rel="data/en/episodes/en099/episode_full.jpg",
+        thumb_image_rel="data/en/episodes/en099/thumb.jpg",
+        x_hook=" ".join(["hilarious dungeon wipe story"] * 20),
+    )
+    trimmed = format_x_post_text(long_rec)
+    assert x_weighted_length(trimmed) <= 280
+
+    record_published_x_episode(
+        tmp_path,
+        "en099",
+        "https://x.com/slopwowtoon/status/1234567890",
+        episode_number=99,
+        title=long_rec.title,
+        method="test",
+    )
+    loaded = load_x_ledger(tmp_path)
+    assert loaded["en099"]["tweet_url"] == "https://x.com/slopwowtoon/status/1234567890"
 
 
 

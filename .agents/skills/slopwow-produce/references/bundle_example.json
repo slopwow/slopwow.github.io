@@ -118,7 +118,7 @@
       },
       "tooltips": {}
     },
-    "ko_reddit": {
+    "ko": {
       "title": "샘플 제목",
       "subtitle": "짧은 한국어 한 줄 요약.",
       "x_hook": "한국어 공유 문구.",

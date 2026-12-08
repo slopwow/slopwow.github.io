@@ -106,6 +106,7 @@ def test_build_static_site_end_to_end_route_a_copy_and_link_integrity(tmp_path: 
         out_site,
         settings.assets_dir,
         archive_base_url=base_url,
+        include_legacy_dc_site=True,
     )
 
     assert index_path == out_site / "index.html"
@@ -250,7 +251,7 @@ def test_build_static_site_cleans_orphan_pages_and_stale_files(tmp_path: Path) -
     stale_labeled.parent.mkdir(parents=True, exist_ok=True)
     Image.new("RGB", (64, 64), (255, 255, 255)).save(stale_labeled)
 
-    build_static_site(settings.episodes_json, out_site, settings.assets_dir)
+    build_static_site(settings.episodes_json, out_site, settings.assets_dir, include_legacy_dc_site=True)
 
     assert not orphan_page.exists()
     assert not stale_ep_dir.exists()
@@ -266,7 +267,7 @@ def test_seo_og_twitter_sitemap_robots_and_relative_fallback(tmp_path: Path) -> 
     latest_ep = records[-1]
 
     default_site = tmp_path / "default_site"
-    build_static_site(settings.episodes_json, default_site, settings.assets_dir)
+    build_static_site(settings.episodes_json, default_site, settings.assets_dir, include_legacy_dc_site=True)
 
     robots = (default_site / "robots.txt").read_text(encoding="utf-8")
     assert "User-agent: *" in robots
@@ -323,7 +324,13 @@ def test_seo_og_twitter_sitemap_robots_and_relative_fallback(tmp_path: Path) -> 
     assert _FORBIDDEN_DC_WRITE_URL not in ep1_default
 
     rel_site = tmp_path / "rel_site"
-    build_static_site(settings.episodes_json, rel_site, settings.assets_dir, archive_base_url="")
+    build_static_site(
+        settings.episodes_json,
+        rel_site,
+        settings.assets_dir,
+        archive_base_url="",
+        include_legacy_dc_site=True,
+    )
     idx_meta = _extract_meta_map((rel_site / "index.html").read_text(encoding="utf-8"))
     ep1_meta = _extract_meta_map((rel_site / "episodes" / "ep001.html").read_text(encoding="utf-8"))
     cast_meta = _extract_meta_map((rel_site / "cast.html").read_text(encoding="utf-8"))
@@ -529,19 +536,32 @@ def test_auto_thumbnail_generation_and_dict_json_format(tmp_path: Path) -> None:
 
 
 def test_checked_in_site_workflow_and_docs_route_a_hygiene() -> None:
-    settings = load_settings(PROJECT_ROOT)
-    records = load_episodes(settings.episodes_json)
+    from wow_sloptoon.global_editions import GLOBAL_LOCALE_ORDER, GLOBAL_LOCALES
+
     site_dir = PROJECT_ROOT / "site"
     assert not (site_dir / "publish.html").exists(), "publish.html must not exist in public site/"
-    for page in (
-        site_dir / "index.html",
-        site_dir / "episode.html",
-        site_dir / "cast.html",
-        *(site_dir / "episodes" / f"{rec.episode_id}.html" for rec in records),
-    ):
-        assert page.exists(), f"Checked-in site page missing: {page}"
-        _assert_internal_links_resolve(page)
-        assert _FORBIDDEN_DC_WRITE_URL not in page.read_text(encoding="utf-8")
+    assert not (site_dir / "reddit").exists(), "Retired site/reddit/ must not exist"
+    assert not (site_dir / "episodes").exists(), "Retired legacy DC site/episodes/ must not exist"
+    assert not (site_dir / "assets" / "episodes").exists(), "Retired legacy DC site/assets/episodes/ must not exist"
+    assert not (site_dir / "episode.html").exists(), "Retired legacy DC site/episode.html must not exist"
+    assert not (site_dir / "cast.html").exists(), "Retired legacy DC site/cast.html must not exist"
+
+    root_idx = site_dir / "index.html"
+    assert root_idx.exists(), "Flagship root site/index.html missing"
+    _assert_internal_links_resolve(root_idx)
+    root_text = root_idx.read_text(encoding="utf-8")
+    assert "SlopWowToon" in root_text
+    assert "slopwow_pref_lang_v1" in root_text
+    assert "/reddit" not in root_text.lower()
+    assert _FORBIDDEN_DC_WRITE_URL not in root_text
+
+    for code in GLOBAL_LOCALE_ORDER:
+        loc = GLOBAL_LOCALES[code]
+        for fname in ("index.html", "cast.html", "about.html", "privacy.html"):
+            page = site_dir / loc.route_dir / fname
+            assert page.exists(), f"Checked-in flagship page missing: {page}"
+            _assert_internal_links_resolve(page)
+            assert _FORBIDDEN_DC_WRITE_URL not in page.read_text(encoding="utf-8")
     assert (site_dir / "sitemap.xml").exists()
     assert (site_dir / "robots.txt").exists()
 

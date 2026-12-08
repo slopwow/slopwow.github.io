@@ -1,0 +1,23 @@
+{
+  "episode_id": "ko007",
+  "episode_number": 7,
+  "story_key": "forever_tank_tax_green_loot",
+  "subreddit": "",
+  "title": "녹템 잡템도 탱커 차비라는 대환장 파티",
+  "subtitle": "녹템에 가볍게 차비를 눌렀다가 '잡템은 탱커 몫'이라며 칼추방당한 힐러 썰.",
+  "created_at": "2026-12-04T12:00:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "타우렌 드루이드",
+    "오크 전사",
+    "노움 도적"
+  ],
+  "full_image_rel": "data/ko/episodes/ko007/episode_full.jpg",
+  "thumb_image_rel": "data/ko/episodes/ko007/thumb.jpg",
+  "page_images_rel": [
+    "data/ko/episodes/ko007/page_1.jpg",
+    "data/ko/episodes/ko007/page_2.jpg",
+    "data/ko/episodes/ko007/page_3.jpg"
+  ],
+  "x_hook": "녹템에 차비 누름 -> 탱커: '잡템은 원래 탱 차비인데 왜 누름?' -> 나간다던 귀한 힐러를 굳이 칼추방!"
+}

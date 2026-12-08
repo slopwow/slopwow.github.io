@@ -669,6 +669,16 @@ def cmd_publish_global(args: argparse.Namespace, settings: Settings) -> int:
         rebuild_x_kit=not args.skip_x_kit,
         rebuild_site=not args.skip_site,
     )
+    if getattr(args, "post_x", False):
+        from wow_sloptoon.x_publisher import publish_pending_to_x
+
+        en_ep_id = res["episodes"].get("en")
+        x_res = publish_pending_to_x(
+            settings.project_root,
+            backend=getattr(args, "x_backend", "auto"),
+            episode_ids=[en_ep_id] if en_ep_id else None,
+        )
+        res["x_published"] = x_res
     if args.json:
         print(json.dumps(res, ensure_ascii=False, indent=2))
         return 0
@@ -676,6 +686,65 @@ def cmd_publish_global(args: argparse.Namespace, settings: Settings) -> int:
     print(f"[OK] Published #{res['episode_number']:02d} ({res['story_key']}): {eps}")
     if res["site_size_mb"] is not None:
         print(f"  site/ size: {res['site_size_mb']} MB (Pages 1 GB headroom: {res['pages_headroom_mb']} MB)")
+    if res.get("x_published"):
+        for xr in res["x_published"]:
+            print(f"  [X OK] {xr['episode_id']}: {xr.get('tweet_url', '')}")
+    return 0
+
+
+def cmd_publish_x(args: argparse.Namespace, settings: Settings) -> int:
+    from wow_sloptoon.x_publisher import (
+        pending_x_episodes,
+        publish_pending_to_x,
+        record_published_x_episode,
+    )
+
+    if args.record:
+        ep_id, tweet_url = args.record
+        entry = record_published_x_episode(
+            settings.project_root,
+            ep_id,
+            tweet_url,
+            method=args.method,
+        )
+        if args.json:
+            print(json.dumps({"episode_id": ep_id, **entry}, ensure_ascii=False, indent=2))
+        else:
+            print(f"[OK] Recorded X post {ep_id} -> {entry['tweet_url']}")
+        return 0
+
+    ep_ids = [e.strip() for e in args.episode.split(",") if e.strip()] if args.episode else None
+    if args.queue_json or args.dry_run:
+        queue = pending_x_episodes(settings.project_root, episode_ids=ep_ids)
+        if args.limit is not None and args.limit >= 0:
+            queue = queue[: args.limit]
+        if args.queue_json or args.json:
+            print(json.dumps([q.to_dict() for q in queue], ensure_ascii=False, indent=2))
+            return 0
+        if not queue:
+            print("[OK] All English episodes are already published to @slopwowtoon.")
+            return 0
+        print(f"[DRY-RUN] {len(queue)} pending episode(s) for @slopwowtoon:")
+        for q in queue:
+            print(f"  - {q.episode_id} (EP.{q.episode_number:02d}, {q.weighted_chars}/280 chars, {len(q.image_paths)} imgs): {q.title}")
+        return 0
+
+    posted = publish_pending_to_x(
+        settings.project_root,
+        backend=args.backend,
+        episode_ids=ep_ids,
+        limit=args.limit,
+        delay_seconds=args.delay,
+        cdp_url=args.cdp_url,
+    )
+    if args.json:
+        print(json.dumps(posted, ensure_ascii=False, indent=2))
+        return 0
+    if not posted:
+        print("[OK] No pending episodes to post to @slopwowtoon.")
+        return 0
+    for item in posted:
+        print(f"[X OK] {item['episode_id']} -> {item['tweet_url']}")
     return 0
 
 
@@ -825,7 +894,7 @@ def build_parser() -> argparse.ArgumentParser:
         "--cultures",
         type=str,
         default=None,
-        help="Comma-separated culture codes to scan (e.g. en,de,fr,es,zh,ko_reddit).",
+        help="Comma-separated culture codes to scan (e.g. en,de,fr,es,zh,ko).",
     )
     p_gscout.add_argument(
         "--sources",
@@ -863,8 +932,27 @@ def build_parser() -> argparse.ArgumentParser:
     p_pub.add_argument("--overwrite", action="store_true", help="Allow overwriting an already-published story_key.")
     p_pub.add_argument("--skip-x-kit", action="store_true", help="Skip refreshing data/x_kit/.")
     p_pub.add_argument("--skip-site", action="store_true", help="Skip rebuilding site/.")
+    p_pub.add_argument("--post-x", action="store_true", help="Also auto-publish the new episode to @slopwowtoon on X.")
+    p_pub.add_argument("--x-backend", choices=["auto", "api", "cdp"], default="auto", help="Backend used with --post-x.")
     p_pub.add_argument("--json", action="store_true", help="Output structured JSON result.")
     p_pub.set_defaults(func=cmd_publish_global)
+
+    # publish-x (idempotent @slopwowtoon X upload & ledger)
+    p_px = subparsers.add_parser(
+        "publish-x",
+        help="Upload pending episodes to @slopwowtoon on X or inspect/record the idempotent posting ledger.",
+    )
+    p_px.add_argument("--backend", choices=["auto", "api", "cdp"], default="auto", help="Posting backend (default: auto).")
+    p_px.add_argument("--episode", type=str, default=None, help="Optional comma-separated episode IDs (e.g. en013,en014).")
+    p_px.add_argument("--limit", type=int, default=None, help="Maximum pending episodes to publish in this run.")
+    p_px.add_argument("--delay", type=float, default=15.0, help="Seconds between consecutive posts (default: 15).")
+    p_px.add_argument("--cdp-url", type=str, default=None, help="Chrome CDP HTTP URL (default: http://127.0.0.1:9222).")
+    p_px.add_argument("--dry-run", action="store_true", help="Preview pending posts without uploading.")
+    p_px.add_argument("--queue-json", action="store_true", help="Emit pending post payloads + 4-image paths as JSON.")
+    p_px.add_argument("--record", nargs=2, metavar=("EPISODE_ID", "TWEET_URL"), default=None, help="Record a published tweet URL into published_x.json.")
+    p_px.add_argument("--method", type=str, default="chrome-devtools", help="Method label stored with --record.")
+    p_px.add_argument("--json", action="store_true", help="Output structured JSON.")
+    p_px.set_defaults(func=cmd_publish_x)
 
     # scout
     p_scout = subparsers.add_parser(
@@ -891,7 +979,7 @@ def build_parser() -> argparse.ArgumentParser:
         "--locale",
         type=str,
         default=None,
-        choices=["en", "de", "fr", "es", "zh", "ko_reddit"],
+        choices=["en", "de", "fr", "es", "zh", "ko", "ko_reddit"],
         help="Audit `--from-script` against a global edition locale via `audit_global_script`.",
     )
     p_gen.add_argument("--text-model", type=str, default=None, help=f"Override Gemini text model (default: {DEFAULT_TEXT_MODEL}).")

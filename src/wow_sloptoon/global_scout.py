@@ -1,6 +1,6 @@
 """Multi-culture WoW community scout and cross-cultural Universal God-Story evaluator.
 
-Discovers public WoW stories across all 6 target cultural spheres (`en`, `de`, `fr`, `es`, `zh`, `ko_reddit`):
+Discovers public WoW stories across all 6 target cultural spheres (`en`, `de`, `fr`, `es`, `zh`, `ko`):
 - Blizzard Official Regional Discourse Forums (`US`, `EU-EN`, `EU-DE`, `EU-FR`, `EU-ES`, `LATAM-ES`, `TW-ZH`, `KR`)
 - Taiwan PTT WOW board (`ptt.cc/bbs/WOW`)
 - Reddit JSON / Atom feeds (`r/classicwow`, `r/wow`) + offline snapshot JSON loading (WoW Forever / Classic+ only; Hardcore excluded)
@@ -149,7 +149,7 @@ GLOBAL_COMMUNITY_SOURCES: tuple[CommunitySource, ...] = (
     CommunitySource(
         id="blizz_kr_ko",
         community="Blizzard KR Forums",
-        culture_code="ko_reddit",
+        culture_code="ko",
         source_lang="ko",
         kind="discourse",
         list_url="https://kr.forums.blizzard.com/ko/wow/top.json?period=weekly",
@@ -186,7 +186,7 @@ class GlobalCommunityPost(BaseModel):
 
     source_id: str = Field(..., description="Unique prefixed ID such as 'blizz_eu_de:340262' or 'reddit_classicwow:abc123'.")
     community: str = Field(..., description="Human-readable community label.")
-    culture_code: str = Field(..., description="Target edition locale key (`en`, `de`, `fr`, `es`, `zh`, `ko_reddit`).")
+    culture_code: str = Field(..., description="Target edition locale key (`en`, `de`, `fr`, `es`, `zh`, `ko`).")
     source_lang: str = Field(..., description="Original language code (`en`, `de`, `fr`, `es`, `zh`, `ko`).")
     title: str = Field(..., description="Post title.")
     url: str = Field(default="", description="Public post URL.")
@@ -501,7 +501,7 @@ def parse_ptt_post_detail(
     )
 
 
-def from_gallery_post(post: GalleryPost, *, culture_code: str = "ko_reddit") -> GlobalCommunityPost:
+def from_gallery_post(post: GalleryPost, *, culture_code: str = "ko") -> GlobalCommunityPost:
     """Adapt an existing DCInside `GalleryPost` into the unified `GlobalCommunityPost` model."""
     return GlobalCommunityPost(
         source_id=f"dc_wowforever:{post.post_no}",

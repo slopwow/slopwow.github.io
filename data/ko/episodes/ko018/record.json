@@ -1,0 +1,23 @@
+{
+  "episode_id": "ko018",
+  "episode_number": 18,
+  "story_key": "forever_veteran_hunter_pull",
+  "subreddit": "",
+  "title": "알아도 모른 척 하기 (3무리 몰아오는 20년차 냥꾼)",
+  "subtitle": "탱커보다 먼저 달려가 일제 사격으로 3무리 애드 내고 생색내는 고인물 냥꾼.",
+  "created_at": "2026-12-08T02:20:00Z",
+  "cut_count": 6,
+  "cast_used": [
+    "오크 전사",
+    "타우렌 드루이드",
+    "드워프 사냥꾼"
+  ],
+  "full_image_rel": "data/ko/episodes/ko018/episode_full.jpg",
+  "thumb_image_rel": "data/ko/episodes/ko018/thumb.jpg",
+  "page_images_rel": [
+    "data/ko/episodes/ko018/page_1.jpg",
+    "data/ko/episodes/ko018/page_2.jpg",
+    "data/ko/episodes/ko018/page_3.jpg"
+  ],
+  "x_hook": "'나 20년차야!' 탱커보다 먼저 뛰어가 일제 사격으로 3무리 풀링: '역시 나 없인 진행이 안 돼!'"
+}

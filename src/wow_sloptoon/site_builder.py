@@ -16,11 +16,16 @@ from typing import Any
 import numpy as np
 from PIL import Image
 
+from wow_sloptoon.ads_support import load_ads_config, render_ads_txt, render_flagship_root_html
 from wow_sloptoon.cast import CAST_BIBLE, CAST_BY_NAME, CastMember, resolve_cast_member
 from wow_sloptoon.composer import clean_white_bg, extract_art_bbox
 from wow_sloptoon.config import DEFAULT_ARCHIVE_BASE_URL, DEFAULT_GALLERY_ID
-from wow_sloptoon.en_edition import build_en_static_site
-from wow_sloptoon.global_editions import build_all_secondary_locale_sites
+from wow_sloptoon.en_edition import build_en_static_site, load_en_episodes
+from wow_sloptoon.global_editions import (
+    GLOBAL_LOCALE_ORDER,
+    GLOBAL_LOCALES,
+    build_all_secondary_locale_sites,
+)
 from wow_sloptoon.models import EpisodeRecord
 
 SITE_NAME = "와우 포에버 슬롭툰"
@@ -500,6 +505,8 @@ def _render_sitemap_xml(
     site_episodes: list[dict[str, Any]],
     base_url: str,
     extra_urls: list[str] | None = None,
+    *,
+    include_legacy_root: bool = True,
 ) -> str:
     clean_base = _normalize_base_url(base_url) or DEFAULT_ARCHIVE_BASE_URL
     latest_date = site_episodes[-1]["date_short"] if site_episodes else ""
@@ -515,17 +522,18 @@ def _render_sitemap_xml(
 
     entries = [
         _entry(f"{clean_base}/", lastmod=latest_date, changefreq="daily", priority="1.0"),
-        _entry(f"{clean_base}/cast.html", lastmod=latest_date, changefreq="weekly", priority="0.7"),
     ]
-    for ep in site_episodes:
-        entries.append(
-            _entry(
-                f"{clean_base}/episodes/{ep['episode_id']}.html",
-                lastmod=ep.get("date_short", ""),
-                changefreq="monthly",
-                priority="0.9",
+    if include_legacy_root:
+        entries.append(_entry(f"{clean_base}/cast.html", lastmod=latest_date, changefreq="weekly", priority="0.7"))
+        for ep in site_episodes:
+            entries.append(
+                _entry(
+                    f"{clean_base}/episodes/{ep['episode_id']}.html",
+                    lastmod=ep.get("date_short", ""),
+                    changefreq="monthly",
+                    priority="0.9",
+                )
             )
-        )
     for url in extra_urls or []:
         entries.append(_entry(url, lastmod=latest_date, changefreq="weekly", priority="0.85"))
 
@@ -582,7 +590,7 @@ def _render_nav(active: str, root_prefix: str = "", *, has_en: bool = False) -> 
         return 'class="nav-link"'
 
     en_link = (
-        f'\n          <a class="nav-link" href="{root_prefix}reddit/index.html" title="SlopWowToon 글로벌 한국어판">글로벌판</a>'
+        f'\n          <a class="nav-link" href="{root_prefix}ko/index.html" title="SlopWowToon 한국어판">한국어판</a>'
         f'\n          <a class="nav-link" href="{root_prefix}en/index.html" title="SlopWowToon (EN · DE · FR · ES · ZH)">Global</a>'
         if has_en
         else ""
@@ -4043,15 +4051,18 @@ def build_static_site(
     site_dir: Path,
     assets_dir: Path,
     archive_base_url: str = DEFAULT_ARCHIVE_BASE_URL,
+    *,
+    include_legacy_dc_site: bool = False,
 ) -> Path:
     """Build the complete static pure-white web archive into `site_dir`.
 
-    Copies the SD cast sheet & turnarounds, generates individual 1:1 portraits from each
-    character's front-facing turnaround (falling back to `cast_sheet_c.jpg`), syncs episode
-    images while automatically cleaning orphan `page_*` files/dirs, auto-generates missing
-    thumbnails, and emits `index.html`, `episode.html`, static `episodes/<id>.html`,
-    `cast.html`, `sitemap.xml`, `robots.txt`, `assets/style.css`, `assets/app.js`, and
-    `data/episodes.json`.
+    Flagship mode (default whenever `data/en/episodes.json` exists and
+    `include_legacy_dc_site=False`):
+    - Publishes the 6-language `SlopWowToon` flagship archive (`/en/`, `/de/`, `/fr/`,
+      `/es/`, `/zh/`, `/ko/`) + smart language-detecting root portal (`site/index.html`)
+      + localized `about.html`/`privacy.html` + config-driven ad slots & `ads.txt`.
+    - Actively shuts down and removes retired DC gallery (`/episodes/`, `/assets/episodes/`,
+      `/episode.html`, `/cast.html`, `/data/`) and retired `/reddit/` artifacts from `site/`.
 
     Returns:
         Path to the generated `site_dir / "index.html"`.
@@ -4066,22 +4077,13 @@ def build_static_site(
     site_dir.mkdir(parents=True, exist_ok=True)
     site_assets_dir = site_dir / "assets"
     site_cast_dir = site_assets_dir / "cast"
-    site_episodes_assets_dir = site_assets_dir / "episodes"
-    site_episodes_html_dir = site_dir / "episodes"
-    site_data_dir = site_dir / "data"
+    site_assets_dir.mkdir(parents=True, exist_ok=True)
+    site_cast_dir.mkdir(parents=True, exist_ok=True)
 
-    for d in (
-        site_assets_dir,
-        site_cast_dir,
-        site_episodes_assets_dir,
-        site_episodes_html_dir,
-        site_data_dir,
-    ):
-        d.mkdir(parents=True, exist_ok=True)
-
-    # 1. Sync cast sheet & turnaround assets, and extract 2.5-head SD portraits from turnarounds
-    # Clean legacy labeled sheet if left behind in site/assets/cast/
+    # 1. Sync shared cast sheet, portraits, turnarounds & favicon
     (site_cast_dir / "cast_sheet_c_labeled.png").unlink(missing_ok=True)
+    favicon_path = site_assets_dir / "favicon.svg"
+    favicon_path.write_text(_FAVICON_SVG, encoding="utf-8")
 
     clean_src = assets_dir / "cast_sheet_c.jpg"
     has_clean = False
@@ -4114,6 +4116,94 @@ def build_static_site(
                         f"assets/cast/turnarounds/{member.companion_turnaround_filename}"
                     )
     fallback_og_image = "assets/cast/cast_sheet_c.jpg" if has_clean else ""
+
+    en_episodes_json = episodes_json.parent / "en" / "episodes.json"
+    flagship_mode = en_episodes_json.exists() and not include_legacy_dc_site
+
+    if flagship_mode:
+        # Shut down legacy DC gallery site and retired /reddit/ route completely from public site/
+        for stale_dir in (
+            site_dir / "episodes",
+            site_assets_dir / "episodes",
+            site_dir / "data",
+            site_dir / "reddit",
+        ):
+            if stale_dir.exists():
+                shutil.rmtree(stale_dir, ignore_errors=True)
+        for stale_file in (
+            site_dir / "episode.html",
+            site_dir / "cast.html",
+            site_dir / "publish.html",
+            site_assets_dir / "style.css",
+            site_assets_dir / "app.js",
+        ):
+            stale_file.unlink(missing_ok=True)
+
+        global_sitemap_urls = build_en_static_site(
+            en_episodes_json,
+            site_dir,
+            assets_dir,
+            portraits=portraits,
+            turnarounds=turnarounds,
+            companion_turnarounds=companion_turnarounds,
+            archive_base_url=clean_base,
+        )
+        global_sitemap_urls.extend(
+            build_all_secondary_locale_sites(
+                episodes_json.parent,
+                site_dir,
+                portraits=portraits,
+                turnarounds=turnarounds,
+                companion_turnarounds=companion_turnarounds,
+                archive_base_url=clean_base,
+            )
+        )
+
+        ads_cfg = load_ads_config(episodes_json.parent)
+        ads_txt = render_ads_txt(ads_cfg)
+        ads_txt_path = site_dir / "ads.txt"
+        if ads_txt:
+            ads_txt_path.write_text(ads_txt, encoding="utf-8")
+        else:
+            ads_txt_path.unlink(missing_ok=True)
+
+        en_records = load_en_episodes(en_episodes_json)
+        en_css_qs = _file_cache_suffix(site_dir / "en" / "assets" / "en_style.css")
+        index_path = site_dir / "index.html"
+        index_path.write_text(
+            render_flagship_root_html(
+                base_url=clean_base,
+                episode_count=len(en_records),
+                en_css_qs=en_css_qs,
+                ads_cfg=ads_cfg,
+                locales=GLOBAL_LOCALES,
+                locale_order=GLOBAL_LOCALE_ORDER,
+            ),
+            encoding="utf-8",
+        )
+
+        (site_dir / ".nojekyll").write_text("", encoding="utf-8")
+        (site_dir / "sitemap.xml").write_text(
+            _render_sitemap_xml(
+                [],
+                canonical_base,
+                extra_urls=global_sitemap_urls,
+                include_legacy_root=False,
+            ),
+            encoding="utf-8",
+        )
+        (site_dir / "robots.txt").write_text(
+            _render_robots_txt(canonical_base),
+            encoding="utf-8",
+        )
+        return index_path
+
+    # Legacy single-locale DC builder path (used only by explicit legacy unit tests or when data/en is absent)
+    site_episodes_assets_dir = site_assets_dir / "episodes"
+    site_episodes_html_dir = site_dir / "episodes"
+    site_data_dir = site_dir / "data"
+    for d in (site_episodes_assets_dir, site_episodes_html_dir, site_data_dir):
+        d.mkdir(parents=True, exist_ok=True)
 
     # 2. Load episodes, sync media assets into site/assets/episodes/<id>/, and clean orphan files
     records = load_episodes(episodes_json)
@@ -4232,7 +4322,7 @@ def build_static_site(
         json.dumps(site_episodes, ensure_ascii=False, indent=2),
         encoding="utf-8",
     )
-    # 4.5 Build standalone Global Editions (`/en/`, `/de/`, `/fr/`, `/es/`, `/zh/`, `/reddit/`) when `data/en/episodes.json` exists
+    # 4.5 Build standalone Global Editions (`/en/`, `/de/`, `/fr/`, `/es/`, `/zh/`, `/ko/`) when `data/en/episodes.json` exists
     en_episodes_json = episodes_json.parent / "en" / "episodes.json"
     en_sitemap_urls: list[str] = []
     if en_episodes_json.exists():

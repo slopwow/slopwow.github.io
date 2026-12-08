@@ -2,7 +2,7 @@
 
 Models a single canonical `GlobalEpisodeBundle` JSON (shared visual skeleton + 6 native
 transcreations) so brand-new chat sessions never need ad-hoc scratch scripts and cannot
-desynchronize episode counts, numbers, or order across EN/DE/FR/ES/ZH/KR (`/reddit/`).
+desynchronize episode counts, numbers, or order across EN/DE/FR/ES/ZH/KO (`/en/`..`/ko/`).
 """
 
 from __future__ import annotations
@@ -28,7 +28,7 @@ from wow_sloptoon.global_editions import (
 from wow_sloptoon.models import ComicCut, EpisodeScript, ItemTooltipSpec
 from wow_sloptoon.ref_composer import build_cut_cast_ref_sheet
 
-LocaleCode = Literal["en", "de", "fr", "es", "zh", "ko_reddit"]
+LocaleCode = Literal["en", "de", "fr", "es", "zh", "ko"]
 _STORY_KEY_RE = re.compile(r"^[a-z0-9][a-z0-9_-]{2,63}$")
 
 
@@ -78,6 +78,16 @@ class GlobalEpisodeBundle(BaseModel):
     episode_number: int | None = Field(default=None, ge=1)
     cuts: list[GlobalCutSkeleton] = Field(..., min_length=4, max_length=7)
     locales: dict[LocaleCode, LocaleTranslation]
+
+    @model_validator(mode="before")
+    @classmethod
+    def _normalize_legacy_locale_keys(cls, data: Any) -> Any:
+        if isinstance(data, dict) and isinstance(data.get("locales"), dict):
+            locs = dict(data["locales"])
+            if "ko_reddit" in locs and "ko" not in locs:
+                locs["ko"] = locs.pop("ko_reddit")
+                data = {**data, "locales": locs}
+        return data
 
     @model_validator(mode="after")
     def _validate_parity(self) -> "GlobalEpisodeBundle":

@@ -1,0 +1,16 @@
+{
+  "provider": "none",
+  "adsense_client": "",
+  "adsense_auto_ads": false,
+  "slots": {
+    "archive_bottom": "",
+    "reader_bottom": ""
+  },
+  "sponsor": {
+    "label": "Sponsor",
+    "title": "",
+    "body": "",
+    "cta": "",
+    "url": ""
+  }
+}
