@@ -7,7 +7,7 @@
 ## 1. 글로벌 멀티문화 대전략 · 원조 슬롭툰 서사 구조 · 익명성 규칙
 - **글로벌 6개 문화권 대장 사이트(`SlopWowToon`) & 와우 포에버 보편 갓스토리 엄선 (`global_scout.py`, `global_culture.py`)** – 6개국 동시 연재 사이트([slopwow.github.io](https://slopwow.github.io/): 루트 `/` 언어 자동 라우팅 포털 + `/en/`, `/de/`, `/fr/`, `/es/`, `/zh/`, `/ko/`)가 프로젝트의 **단일 간판(대장) 사이트**이며, 기존 디시 포에버갤 파쿠리 웹페이지(`/` 구버전)와 `/reddit/` URL은 영구 폐쇄했습니다. **6대 문화권 와우 포에버 커뮤니티**(`EN` US/EU 포럼·Reddit, `DE` EU-DE 포럼, `FR` EU-FR 포럼, `ES` EU-ES/LATAM 포럼, `ZH` 繁體中文 PTT WOW·TW 포럼, `KO` 한국어 커뮤니티)에서 **어느 문화권 유저가 봐도 바로 빵 터지는 와우 포에버(Classic+) 보편 인간극 갓스토리**만 엄선합니다(`cli scout-global`, **미출시 하드코어 모드(`hardcore`/`하드코어`/`專家模式`)·밸런스 징징·패치노트·결제/정지·구인글·스트리머/개발진 분쟁 자동 컷**).
   - 원화 1회 제작 → 6개 언어(`en`, `de`, `fr`, `es`, `zh`, `ko`) **직역 금지·현지 와우 커뮤니티 실제 말투·은어·줄임말 초월 각색(Transcreation)**으로 동시 조판합니다. 전 6개국은 **동일 편수·동일 순서·동일 `episode_number`(`#01`~`#N`)·동일 `story_key`**를 영구 강제하며(`cli prep-cuts` + `cli publish-global` 원자적 실행), 브랜드·히어로 타이틀은 전 언어 **`SlopWowToon`** 단일 고정·X 링크는 **`@slopwowtoon`** 단일 계정을 사용합니다(한국어판 UI/대본에 `역수출`·`레딧` 금지, URL 내 `reddit` 영구 금지, 비한국어 툴팁 `wowhead_item_id=None`·한글 0글자, 공개 페이지 `r/...` 노출 금지; `audit_global_script` 통과 필수).
-  - **광고 준비 & X(`@slopwowtoon`) 홍보 본진 운영 (`x_social.py`, `reaction_pack.py`)**: 모든 6개국 페이지에 `about.html`·`privacy.html`·에피소드 텍스트 노트·설정형 광고 슬롯(`data/ads_config.json`, `ads.txt` 자동 출력)을 내장합니다. X(`@slopwowtoon`)는 만화 도배 대신 핵심 3축으로 운영합니다: ① **메인(바이럴 답글 짤 투척)**: 대형 와우 트윗 답글에 **텍스트 0글자(`text=""`)·무워터마크 짤방 1장**만 투척(짤 안의 문구가 전부, `data/x_kit/reply_memes/` 28종 + `cli x-social reply-meme`) ② **무워터마크 디코 리액션 스티커 드롭**: `reaction_pack.py` 20종(워터마크 0%) 4장 드롭 + 본문 무링크·무해시태그 + 셀프 답글(`Link-in-Reply`)로 `stickers.html` 연결 ③ **선별된 화 1장 홍보 짤**: 짤방감이 뛰어난 화만 내장 `image-generator` 1장 홍보 짤 선별 업로드(Google Flow 등 외부 생성기 금지, `data/x_kit/published_x.json` 기록; 로그인·CAPTCHA 팝업 시 우회 금지·즉시 중단).
+  - **광고 준비 · 무워터마크 스티커 팩 · X 프로젝트 분리**: 모든 6개국 페이지에 `about.html`·`privacy.html`·에피소드 텍스트 노트·설정형 광고 슬롯(`data/ads_config.json`, `ads.txt` 자동 출력)과 무워터마크 20종 리액션 스티커 팩(`reaction_pack.py` → `stickers.html`)을 내장합니다. **X(`@slopwowtoon`) 홍보(바이럴 0글자 답글 짤·스티커 드롭·선별 1장 홍보 짤)는 독립 프로젝트 [`../sloptoon-x`](../sloptoon-x/AGENTS.md)에서 전담**하며, 이 레포(`sloptoon`)는 순수 6개국 만화 제작·아카이브 배포에만 집중합니다.
   - **새 채팅 표준 제작 런북**: 글로벌 6개국 신규 제작 또는 로컬 보존 `data/episodes/epXXX` 이식은 워크스페이스 스킬 [`.agents/skills/slopwow-produce/SKILL.md`](./.agents/skills/slopwow-produce/SKILL.md)를 따라 실행합니다.
 - **원글 미독자 100% 이해 · 원조 슬롭툰 이야기 구성형식 (최우선 원칙)** – 원글을 **전혀 읽지 않은 독자**가 만화만 봐도 10초 안에 상황·반전·웃음을 100% 이해해야 합니다.
   - **원조 슬롭툰 5비트 수미상관(Boomerang) 구조**: ① **가벼운 도입·허세(Casual Hook)** → ② **황당 발단 & 시각 은유(Visual Metaphor — 말로 설명하지 말고 물리적·직관적 개그 장면으로 치환)** → ③ **톤 급반전(Tonal Whiplash — 정색/배신/현타)** → ④ **무언 대왕 클로즈업 정지 컷(`wordless=True`, 1초 침묵 타격)** → ⑤ **1컷과 맞물리는 부메랑 펀치라인 & 쿨데드팬 한마디**.
@@ -38,10 +38,8 @@
 python -m pytest -v                                                              # 단위·통합·6개국 동기화 테스트 실행
 python -m wow_sloptoon.cli scout-global --limit 15                               # 글로벌 6대 문화권 와우 포에버 소재 정찰(중복 자동 제외)
 python -m wow_sloptoon.cli prep-cuts <bundle.json> [--anchor cut_01.png | --from-kr epXXX]  # 6개국 대본 감사 + 3-Ref 브리프/클린컷 준비
-python -m wow_sloptoon.cli publish-global <bundle.json> --raw-dir <dir>          # 6개국 동일 #N 원자적 조판 + @slopwowtoon X킷 + site/ 빌드
-python -m wow_sloptoon.cli publish-x --episode enNNN [--promo-image <img.jpg> | --promo-cut <cut.png> --caption "<영문 밈>"] [--render-only | --backend auto] # 선별된 화만 내장 화풍 1장 X 홍보 짤 게시
-python -m wow_sloptoon.cli x-social build                                        # 무워터마크 답글 짤 28종·디코 스티커 드롭 일괄 빌드
-python -m wow_sloptoon.cli x-social reply-meme --base who_pulled --caption "TEXT" --json # 텍스트 0글자·무워터마크 바이럴 답글 짤 즉시 생성
+python -m wow_sloptoon.cli publish-global <bundle.json> --raw-dir <dir>          # 6개국 동일 #N 원자적 조판 + site/ 빌드
+python -m wow_sloptoon.cli build-stickers --force                                # 6개국 무워터마크 리액션 스티커 팩·ZIP 갱신
 python -m wow_sloptoon.cli build-site                                            # site/ 6개국 대장 정적 웹 아카이브 빌드
 powershell -ExecutionPolicy Bypass -File .\deploy-pages.ps1                      # main & gh-pages 원클릭 배포 (운영: .\run-factory.ps1)
 ```
