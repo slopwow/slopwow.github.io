@@ -14,7 +14,7 @@
         "nightelf_priest"
       ],
       "speaker": "dwarf_hunter",
-      "dialogue": "Keine Sorge! Ich mache nur Bedarf\nauf echte Jäger-Upgrades.",
+      "dialogue": "Keine Sorge! Ich würfel nur Bedarf\nauf echte Jäger-Upgrades.",
       "wordless": false,
       "visual_prompt": "Heroic cheerful dungeon prep shot on compact stone floor patches well inside generous pure #FFFFFF margins. On the left, overly proud smooth-chinned beardless Dwarf Hunter (green fur-trimmed hood, ginger braided pigtails, blunderbuss rifle stowed neatly on her back) puffs out her chest thumping her heart with one fist and grinning earnestly, while her round brown Baby Bear wearing a green scarf nods solemnly beside her boots. On the right, gentle Night Elf Priest (lavender hair, golden cross staff strapped on her back, no halo/wings) smiles warmly clapping her hands in relief.",
       "tail_target": "left",
@@ -94,7 +94,7 @@
         "dwarf_hunter"
       ],
       "speaker": "nightelf_priest",
-      "dialogue": "Du hast null Heilzauber.\nWarum machst du Bedarf drauf?!",
+      "dialogue": "Du hast null Heilzauber.\nWarum würfelst du Bedarf drauf?!",
       "wordless": false,
       "visual_prompt": "Side-profile tense deadpan interrogation shot on tiny stone floor patches inside generous pure #FFFFFF margins. On the left, terrifyingly calm Night Elf Priest leans forward holding out a blank cream parchment loot-roll slip with flat unblinking lavender eyes and a tiny dark aura puff around her shoulders. On the right, completely shameless Dwarf Hunter tilts her head cheerfully pointing one proud finger down at her Baby Bear with sparkling innocent eyes while still hugging the glowing healer staff.",
       "tail_target": "left",

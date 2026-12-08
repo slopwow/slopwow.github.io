@@ -30,7 +30,7 @@
         "skyborne_mage"
       ],
       "speaker": "gnome_rogue",
-      "dialogue": "깜짝 선물! 무덤까지 신나게\n걸어가렴 쪼렙아—",
+      "dialogue": "깜짝 선물! 무덤까지 신나게\n뛰어라 쪼렙아—",
       "wordless": false,
       "visual_prompt": "Dynamic comedic ambush leap placed left-to-center on tiny grass ovals inside generous pure #FFFFFF margins, leaving the entire top-right corner completely open pure #FFFFFF for the tooltip card. On the left-center, showy Gnome Rogue leaps dramatically through the air with flashy action sparkles brandishing her compact green dagger. In the center, utterly unbothered Skyborne Mage calmly sets down her blue water flask and looks up with cool half-lidded bright cyan star-pupil eyes.",
       "tail_target": "left",
@@ -63,7 +63,7 @@
         "gnome_rogue"
       ],
       "speaker": "skyborne_mage",
-      "dialogue": "풀피에 몹도 없는데 쿨기를\n전부 허공에 다 쓰셨네요?",
+      "dialogue": "풀피에 몹도 없는데 쿨기를\n죄다 허공에 날리네?",
       "wordless": false,
       "visual_prompt": "Hilarious magical counter-play shot on compact grass ovals inside pure #FFFFFF margins. On the left, poised Skyborne Mage calmly points her glowing blue crystal-orb staff creating a crisp swirl of pastel-blue frost sparkles with a cool deadpan smirk. On the right, the ferocious high-level Gnome Rogue has been polymorphed into a super round fluffy blushing white 2.5-head SD chibi sheep wearing her signature green goggles on its wooly forehead, flailing tiny hooves in pure panic.",
       "tail_target": "left",
@@ -94,7 +94,7 @@
         "gnome_rogue"
       ],
       "speaker": "skyborne_mage",
-      "dialogue": "10렙 높고 템도 좋고 선빵까지\n쳤는데… 진짜 지신 거예요?",
+      "dialogue": "10렙 높고 템도 좋고 선빵까지\n쳐놓고… 진짜 진 거야?",
       "wordless": false,
       "visual_prompt": "Deadpan post-duel reality check on tiny grass ovals inside generous pure #FFFFFF margins. On the left, Skyborne Mage stands serenely brushing imaginary dust off her blue cloud cape peering down with amused bright cyan star-pupil eyes and a polite smile. On the right, utterly defeated Gnome Rogue sits slumped cross-legged on the grass hiding her crimson-blushing face behind her dark cloak with tiny embarrassment steam puffs.",
       "tail_target": "left",

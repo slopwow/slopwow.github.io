@@ -31,10 +31,10 @@
         "color": "#FFC107"
       }
     ],
-    "full_image": "assets/episodes/es001/episode_full.jpg?v=b2c49f23",
+    "full_image": "assets/episodes/es001/episode_full.jpg?v=02b8216f",
     "thumb_image": "assets/episodes/es001/thumb.jpg?v=8265fac5",
     "page_images": [
-      "assets/episodes/es001/page_1.jpg?v=95a929d6",
+      "assets/episodes/es001/page_1.jpg?v=2f68d7f7",
       "assets/episodes/es001/page_2.jpg?v=6a96773c",
       "assets/episodes/es001/page_3.jpg?v=2273c7db"
     ],
@@ -73,11 +73,11 @@
         "color": "#6A1B9A"
       }
     ],
-    "full_image": "assets/episodes/es002/episode_full.jpg?v=b9f5d5fa",
+    "full_image": "assets/episodes/es002/episode_full.jpg?v=16f03fa0",
     "thumb_image": "assets/episodes/es002/thumb.jpg?v=aa911ae1",
     "page_images": [
-      "assets/episodes/es002/page_1.jpg?v=a1b5bcc8",
-      "assets/episodes/es002/page_2.jpg?v=76d1c00a",
+      "assets/episodes/es002/page_1.jpg?v=c9e503ef",
+      "assets/episodes/es002/page_2.jpg?v=4dfe79ec",
       "assets/episodes/es002/page_3.jpg?v=4a5dcdde"
     ],
     "x_hook": "'¡Las mazmorras son divertidísimas! Roca Negra será rapidita, ¿no?' Famosas últimas palabras antes de 6 horas de laberinto.",
@@ -187,12 +187,12 @@
         "color": "#4CAF50"
       }
     ],
-    "full_image": "assets/episodes/es005/episode_full.jpg?v=2a8e8748",
+    "full_image": "assets/episodes/es005/episode_full.jpg?v=5d7c54ec",
     "thumb_image": "assets/episodes/es005/thumb.jpg?v=2db4999c",
     "page_images": [
       "assets/episodes/es005/page_1.jpg?v=650d1521",
-      "assets/episodes/es005/page_2.jpg?v=c61d9f4f",
-      "assets/episodes/es005/page_3.jpg?v=1687d6ec"
+      "assets/episodes/es005/page_2.jpg?v=a95ef00f",
+      "assets/episodes/es005/page_3.jpg?v=fd48a873"
     ],
     "x_hook": "'¡Emboscada Horda! ¡Bendición de protección ya!' -> La Paladina entra en pánico, se tira SU burbuja y huye.",
     "canonical_url": "https://slopwow.github.io/es/episodes/es005.html"
@@ -265,12 +265,12 @@
         "color": "#FFC107"
       }
     ],
-    "full_image": "assets/episodes/es007/episode_full.jpg?v=53c8bf76",
+    "full_image": "assets/episodes/es007/episode_full.jpg?v=d8566ecc",
     "thumb_image": "assets/episodes/es007/thumb.jpg?v=16dc044c",
     "page_images": [
       "assets/episodes/es007/page_1.jpg?v=e4bf5d22",
       "assets/episodes/es007/page_2.jpg?v=8359c555",
-      "assets/episodes/es007/page_3.jpg?v=7913652f"
+      "assets/episodes/es007/page_3.jpg?v=d7fdb4ff"
     ],
     "x_hook": "Tira Codicia a un verde -> El tanque grita '¡TODOS LOS VERDES SON DEL TANQUE!' y expulsa a la sanadora que ya se iba.",
     "canonical_url": "https://slopwow.github.io/es/episodes/es007.html"
@@ -433,10 +433,10 @@
         "color": "#00ACC1"
       }
     ],
-    "full_image": "assets/episodes/es011/episode_full.jpg?v=f30c7c27",
+    "full_image": "assets/episodes/es011/episode_full.jpg?v=edf7c324",
     "thumb_image": "assets/episodes/es011/thumb.jpg?v=d4315725",
     "page_images": [
-      "assets/episodes/es011/page_1.jpg?v=744805ac",
+      "assets/episodes/es011/page_1.jpg?v=785105fa",
       "assets/episodes/es011/page_2.jpg?v=83c978a9",
       "assets/episodes/es011/page_3.jpg?v=41082d46"
     ],
@@ -667,12 +667,12 @@
         "color": "#2E7D32"
       }
     ],
-    "full_image": "assets/episodes/es017/episode_full.jpg?v=c4ff6a86",
+    "full_image": "assets/episodes/es017/episode_full.jpg?v=b2745fd0",
     "thumb_image": "assets/episodes/es017/thumb.jpg?v=f55438c5",
     "page_images": [
       "assets/episodes/es017/page_1.jpg?v=0fc60340",
       "assets/episodes/es017/page_2.jpg?v=7bdc7f0a",
-      "assets/episodes/es017/page_3.jpg?v=3365b006"
+      "assets/episodes/es017/page_3.jpg?v=6752e19f"
     ],
     "x_hook": "Entró por los vídeos de Control mental -> 2 horas diarias tirando gente en Mil Agujas y Bahía del Botín. '¡Subiré de nivel el mes que viene!'",
     "canonical_url": "https://slopwow.github.io/es/episodes/es017.html"
@@ -751,12 +751,12 @@
         "color": "#29B6F6"
       }
     ],
-    "full_image": "assets/episodes/es019/episode_full.jpg?v=75437d37",
+    "full_image": "assets/episodes/es019/episode_full.jpg?v=21297599",
     "thumb_image": "assets/episodes/es019/thumb.jpg?v=171cf15f",
     "page_images": [
       "assets/episodes/es019/page_1.jpg?v=09e8419b",
       "assets/episodes/es019/page_2.jpg?v=204de857",
-      "assets/episodes/es019/page_3.jpg?v=90ff7f76"
+      "assets/episodes/es019/page_3.jpg?v=049ce42d"
     ],
     "x_hook": "'Healer, haz DPS, vida al 100%, ahorra maná y NO tires a poder con hechizos.' Healer: '¿También tanqueo y hago todo el DPS yo sola?'",
     "canonical_url": "https://slopwow.github.io/es/episodes/es019.html"
@@ -793,12 +793,12 @@
         "color": "#8D6E63"
       }
     ],
-    "full_image": "assets/episodes/es020/episode_full.jpg?v=2d912cc9",
+    "full_image": "assets/episodes/es020/episode_full.jpg?v=4705835a",
     "thumb_image": "assets/episodes/es020/thumb.jpg?v=15dc11bb",
     "page_images": [
       "assets/episodes/es020/page_1.jpg?v=f98310ca",
       "assets/episodes/es020/page_2.jpg?v=15c7db6d",
-      "assets/episodes/es020/page_3.jpg?v=4488047a"
+      "assets/episodes/es020/page_3.jpg?v=9ba6d904"
     ],
     "x_hook": "Guerrera: 'Hoy dejo este juego.' Amiga: '¡Si casi eres 60!' Guerrera: 'Mi yo débil de nivel 59 lo deja... ¡y renazco a NIVEL MÁXIMO!'",
     "canonical_url": "https://slopwow.github.io/es/episodes/es020.html"
@@ -865,10 +865,10 @@
         "color": "#29B6F6"
       }
     ],
-    "full_image": "assets/episodes/es022/episode_full.jpg?v=bf164639",
+    "full_image": "assets/episodes/es022/episode_full.jpg?v=9f205929",
     "thumb_image": "assets/episodes/es022/thumb.jpg?v=49af03c5",
     "page_images": [
-      "assets/episodes/es022/page_1.jpg?v=377c85a0",
+      "assets/episodes/es022/page_1.jpg?v=8f7d34ad",
       "assets/episodes/es022/page_2.jpg?v=44ffc6a1",
       "assets/episodes/es022/page_3.jpg?v=0f782563"
     ],

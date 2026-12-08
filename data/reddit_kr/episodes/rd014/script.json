@@ -14,7 +14,7 @@
         "nightelf_priest"
       ],
       "speaker": "tauren_druid",
-      "dialogue": "힐러님 안심해요! 저 맨날\n이렇게 탱하는데 다 깨졌어요!",
+      "dialogue": "힐러님 쫄지 마요! 나 맨날\n이렇게 곰탱 서도 다 깼어!",
       "wordless": false,
       "visual_prompt": "Cheerful dungeon start shot on compact stone floor patches well inside generous pure #FFFFFF margins. On the left, overly confident Tauren Druid (brown fluffy tauren plush hood with curved horns and nose ring, leaf shoulder mantle, oak nature staff strapped on her back) puffs out her chest flexing both stubby arms proudly with bright sparkles and a beaming grin. On the right, gentle Night Elf Priest (lavender wavy half-up hair, golden cross staff on back, no halo/wings) smiles warmly clapping her hands in trusting relief.",
       "tail_target": "left",
@@ -30,7 +30,7 @@
         "tauren_druid"
       ],
       "speaker": "nightelf_priest",
-      "dialogue": "잠깐—왜 한 대 맞을 때마다\n피통이 녹아내려요?!",
+      "dialogue": "잠깐—왜 한 대 맞을 때마다\n피통이 쫙쫙 녹아요?!",
       "wordless": false,
       "visual_prompt": "Chaotic comedic dungeon pull placed left-to-center on compact stone ovals inside generous pure #FFFFFF margins, leaving the entire top-right corner completely open pure #FFFFFF for the tooltip card. On the left, frantic panicked Night Elf Priest sweats huge anime drops chugging a corked blue glass mana flask in one hand while casting blazing golden emergency healing sparkles with the other hand. In the center, flimsy Tauren Druid crouches playfully swatting with cute kitty-paw hands while getting bonked with dizzy comic stars by a tiny grumpy 2.5-head SD chibi dungeon skeleton mob.",
       "tail_target": "left",
@@ -63,7 +63,7 @@
         "nightelf_priest"
       ],
       "speaker": "tauren_druid",
-      "dialogue": "봤죠? 노전멸! 아무도 제 탱킹\n뭐라 한 적 없다니까요!",
+      "dialogue": "봤죠? 노전멸! 아무도 내 곰탱\n뭐라 한 적 없다니까!",
       "wordless": false,
       "visual_prompt": "High-contrast post-fight comedy shot on compact stone floor patches inside pure #FFFFFF margins. On the left, proud Tauren Druid stands tall with hands on her hips beaming smugly surrounded by victory sparkles. On the right, utterly exhausted Night Elf Priest sits slumped flat on the stone floor surrounded by 6 empty tilted corked glass mana flasks, messy frizzy hair, dizzy hollow eyes, and a tiny pale chibi ghost puff drifting out of her head.",
       "tail_target": "left",
@@ -94,7 +94,7 @@
         "tauren_druid"
       ],
       "speaker": "nightelf_priest",
-      "dialogue": "탱 특성이 0개인 건\n힐러만 알아채거든요.",
+      "dialogue": "탱 특성 0포인 건\n힐러만 피 토하며 알거든.",
       "wordless": false,
       "visual_prompt": "Side-profile tense deadpan interrogation shot on compact stone floor patches inside generous pure #FFFFFF margins. On the left, terrifyingly calm Night Elf Priest leans forward holding out a blank cream talent-inspection parchment scroll with flat unblinking lavender eyes and tiny dark shadow aura wisps around her shoulders. On the right, caught-red-handed Tauren Druid shrinks back smiling sheepishly with wide nervous eyes and a big sweatdrop.",
       "tail_target": "left",
@@ -110,7 +110,7 @@
         "tauren_druid"
       ],
       "speaker": "nightelf_priest",
-      "dialogue": "좋아요, 보스 풀링해 보세요!\n'늘 잘 깨지는지' 구경 좀 하게!",
+      "dialogue": "좋아, 보스 풀링해 봐!\n'늘 잘 깨지나' 구경 좀 하게!",
       "wordless": false,
       "visual_prompt": "Wide comedic finale shot on tiny stone floor patches inside generous pure #FFFFFF margins. On the left, utterly serene Night Elf Priest sits comfortably on a small wooden dungeon crate sipping calmly from a warm wooden mug with peaceful closed eyes (completely refusing to heal). On the right, panicked Tauren Druid sprints wildly in circles waving a tiny white surrender flag while chased by a tiny grumpy 2.5-head SD chibi dungeon boss.",
       "tail_target": "left",

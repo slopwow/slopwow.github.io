@@ -14,8 +14,9 @@
   - 새 채팅에서 아래 프롬프트 한 줄만 입력하면 워크스페이스 스킬 [`.agents/skills/slopwow-produce/SKILL.md`](./.agents/skills/slopwow-produce/SKILL.md)로 0원 제작·검수·배포까지 자동 진행됩니다.
 
 ```text
-slopwow-produce 스킬과 references/slang_bible.md(각국 와우 커뮤니티 은어·줄임말·파티창 구어체, 정중한 번역투 금지)를 적용해 SlopWowToon 글로벌 6개국(EN/DE/FR/ES/ZH/KR) 신규 에피소드 1편을 처음부터 끝까지 0원 파이프라인으로 제작·검수·테스트·배포해줘.
-소재: scout-global로 와우 포에버 보편 갓스토리 자동 엄선 (또는 여기에 주제/URL/한국 ep번호 입력)
+slopwow-produce 스킬을 사용해 SlopWowToon 글로벌 6개국(EN/DE/FR/ES/ZH/KR) 신규 에피소드 1편을 처음부터 끝까지 0원 파이프라인으로 제작·검수·테스트·배포해줘.
+말투 원칙: references/slang_bible.md를 참고해 각국 와우 커뮤니티 실제 말투·줄임말·은어·파티창 구어체를 적극 사용하고, 어색한 번역투·정중한 교과서체는 배제할 것.
+소재: scout-global로 와우 포에버 보편 갓스토리 자동 엄선 (직접 지정 시 여기에 주제/URL/한국 ep번호 입력)
 ```
 - **서사·대사 원칙**:
   - 원글을 읽지 않아도 100% 이해되는 **4~7컷(권장 5~6컷)** 완결 구성 + **무언 대왕 클로즈업 정지 컷 최소 1컷**

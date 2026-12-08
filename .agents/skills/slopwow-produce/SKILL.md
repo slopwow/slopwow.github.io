@@ -100,6 +100,7 @@ gh api repos/slopwow/slopwow.github.io/pages/builds/latest --jq "{status, commit
 ## 새 채팅 바로 실행용 마스터 프롬프트 (복사·붙여넣기)
 
 ```text
-slopwow-produce 스킬과 references/slang_bible.md(각국 와우 커뮤니티 은어·줄임말·파티창 구어체, 정중한 번역투 금지)를 적용해 SlopWowToon 글로벌 6개국(EN/DE/FR/ES/ZH/KR) 신규 에피소드 1편을 처음부터 끝까지 0원 파이프라인으로 제작·검수·테스트·배포해줘.
-소재: scout-global로 와우 포에버 보편 갓스토리 자동 엄선 (또는 여기에 주제/URL/한국 ep번호 입력)
+slopwow-produce 스킬을 사용해 SlopWowToon 글로벌 6개국(EN/DE/FR/ES/ZH/KR) 신규 에피소드 1편을 처음부터 끝까지 0원 파이프라인으로 제작·검수·테스트·배포해줘.
+말투 원칙: references/slang_bible.md를 참고해 각국 와우 커뮤니티 실제 말투·줄임말·은어·파티창 구어체를 적극 사용하고, 어색한 번역투·정중한 교과서체는 배제할 것.
+소재: scout-global로 와우 포에버 보편 갓스토리 자동 엄선 (직접 지정 시 여기에 주제/URL/한국 ep번호 입력)
 ```
