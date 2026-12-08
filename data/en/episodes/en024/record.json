@@ -1,8 +1,6 @@
 {
   "episode_id": "en024",
   "episode_number": 24,
-  "story_key": "forever_boat_dance_battle",
-  "subreddit": "",
   "title": "First-Time Player's Boat Dance Battle With the Horde",
   "subtitle": "A brand-new player escapes the starter zone at Lv.14—and ends up in a silent /dance battle on the Booty Bay boat.",
   "created_at": "2026-12-08T03:20:00Z",
@@ -15,9 +13,11 @@
   "full_image_rel": "data/en/episodes/en024/episode_full.jpg",
   "thumb_image_rel": "data/en/episodes/en024/thumb.jpg",
   "page_images_rel": [
-    "data/en/episodes/en024/page_1.png",
-    "data/en/episodes/en024/page_2.png",
-    "data/en/episodes/en024/page_3.png"
+    "data/en/episodes/en024/page_1.jpg",
+    "data/en/episodes/en024/page_2.jpg",
+    "data/en/episodes/en024/page_3.jpg"
   ],
-  "x_hook": "Newbie mistakes first Horde player for a raid boss -> meets them on the Booty Bay boat -> no shared language, so they break into a full /dance battle!"
+  "x_hook": "Newbie mistakes first Horde player for a raid boss -> meets them on the Booty Bay boat -> no shared language, so they break into a full /dance battle!",
+  "story_key": "forever_boat_dance_battle",
+  "subreddit": ""
 }

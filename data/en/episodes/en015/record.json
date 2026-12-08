@@ -1,8 +1,6 @@
 {
   "episode_id": "en015",
   "episode_number": 15,
-  "story_key": "forever_pvp_ganker_karma",
-  "subreddit": "",
   "title": "10 Levels Higher... and Still Lost",
   "subtitle": "A cocky Rogue ambushes a Skyborne Mage 10 levels below her—only to get humiliated in a fair 1v1.",
   "created_at": "2026-12-08T01:00:00Z",
@@ -14,9 +12,11 @@
   "full_image_rel": "data/en/episodes/en015/episode_full.jpg",
   "thumb_image_rel": "data/en/episodes/en015/thumb.jpg",
   "page_images_rel": [
-    "data/en/episodes/en015/page_1.png",
-    "data/en/episodes/en015/page_2.png",
-    "data/en/episodes/en015/page_3.png"
+    "data/en/episodes/en015/page_1.jpg",
+    "data/en/episodes/en015/page_2.jpg",
+    "data/en/episodes/en015/page_3.jpg"
   ],
-  "x_hook": "World PvP ganker 10 levels higher: jumps a full-HP Mage, gets sheeped, loses the 1v1, sprints away yelling 'Next time I'll wait till you're at 10% HP fighting 3 mobs!'"
+  "x_hook": "World PvP ganker 10 levels higher: jumps a full-HP Mage, gets sheeped, loses the 1v1, sprints away yelling 'Next time I'll wait till you're at 10% HP fighting 3 mobs!'",
+  "story_key": "forever_pvp_ganker_karma",
+  "subreddit": ""
 }

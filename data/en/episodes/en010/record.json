@@ -1,8 +1,6 @@
 {
   "episode_id": "en010",
   "episode_number": 10,
-  "story_key": "forever_six_stacks_water",
-  "subreddit": "",
   "title": "Six Stacks of Mage Water",
   "subtitle": "A friendly Mage offers free dungeon water and gets hit with a wholesale order from the healer.",
   "created_at": "2026-12-04T15:00:00Z",
@@ -15,9 +13,11 @@
   "full_image_rel": "data/en/episodes/en010/episode_full.jpg",
   "thumb_image_rel": "data/en/episodes/en010/thumb.jpg",
   "page_images_rel": [
-    "data/en/episodes/en010/page_1.png",
-    "data/en/episodes/en010/page_2.png",
-    "data/en/episodes/en010/page_3.png"
+    "data/en/episodes/en010/page_1.jpg",
+    "data/en/episodes/en010/page_2.jpg",
+    "data/en/episodes/en010/page_3.jpg"
   ],
-  "x_hook": "'Need water before we pull?' -> Healer holds up 6 fingers: 'Just 6 stacks please, 120 bottles!' Mage's soul instantly leaves her body."
+  "x_hook": "'Need water before we pull?' -> Healer holds up 6 fingers: 'Just 6 stacks please, 120 bottles!' Mage's soul instantly leaves her body.",
+  "story_key": "forever_six_stacks_water",
+  "subreddit": ""
 }

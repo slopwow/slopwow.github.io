@@ -1,0 +1,133 @@
+{
+  "story_key": "forever_example_story_slug",
+  "source_post_no": "eu_fr_12345",
+  "created_at": "",
+  "episode_number": null,
+  "cuts": [
+    {
+      "cut_index": 1,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": ["오크 전사", "나이트엘프 사제"],
+      "speaker": "오크 전사",
+      "wordless": false,
+      "visual_prompt": "Dynamic dungeon entrance shot on pure #FFFFFF margins. Left: confident Orc Warrior flexes pointing ahead. Right: Night Elf Priest blinks skeptically.",
+      "tail_target": "left",
+      "bubble_side": "left"
+    },
+    {
+      "cut_index": 2,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": ["오크 전사", "나이트엘프 사제"],
+      "speaker": "나이트엘프 사제",
+      "wordless": false,
+      "visual_prompt": "Side-profile visual gag left-to-center leaving top-right pure #FFFFFF open for tooltip. Left: Priest points at Warrior's empty shield slot.",
+      "tail_target": "left",
+      "bubble_side": "left"
+    },
+    {
+      "cut_index": 3,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": ["오크 전사"],
+      "speaker": null,
+      "wordless": true,
+      "visual_prompt": "Extreme big bust-up deadpan close-up (~78% height) of Orc Warrior frozen with giant sweatdrop on pure #FFFFFF.",
+      "tail_target": "center",
+      "bubble_side": null
+    },
+    {
+      "cut_index": 4,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": ["나이트엘프 사제", "오크 전사"],
+      "speaker": "나이트엘프 사제",
+      "wordless": false,
+      "visual_prompt": "Comedic finale on pure #FFFFFF. Left: deadpan Priest sits sipping mana water. Right: Orc Warrior sprints back toward town.",
+      "tail_target": "left",
+      "bubble_side": "left"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Sample Strip Title",
+      "subtitle": "Short one-line hook describing the punchline setup.",
+      "x_hook": "Punchy X hook for @slopwowtoon.",
+      "dialogues": {
+        "1": "Don't worry, I'll tank it!\nPulling the whole room!",
+        "2": "Quick question, tank...\nwhere is your shield?",
+        "4": "I'll just drink here while\nyou run back to town."
+      },
+      "tooltips": {
+        "2": {
+          "item_name": "Missing Off-Hand",
+          "wowhead_item_id": null,
+          "quality": "uncommon",
+          "slot_left": "Off Hand",
+          "slot_right": "Empty",
+          "lines": ["Armor: 0", "Confidence: 100%"],
+          "equip_effects": ["Passive: Doubles healer blood pressure."],
+          "icon_name": "inv_shield_04",
+          "preferred_corner": "top_right",
+          "target_width": 288
+        }
+      }
+    },
+    "de": {
+      "title": "Beispiel-Titel",
+      "subtitle": "Kurze deutsche Beschreibung.",
+      "x_hook": "Deutscher Share-Hook.",
+      "dialogues": {
+        "1": "Keine Sorge, ich tanke!\nIch pull den ganzen Raum!",
+        "2": "Kurze Frage, Tank...\nwo ist dein Schild?",
+        "4": "Ich trink hier mal gemütlich,\nwährend du zur Stadt läufst."
+      },
+      "tooltips": {}
+    },
+    "fr": {
+      "title": "Titre d'exemple",
+      "subtitle": "Courte description en français.",
+      "x_hook": "Accroche française.",
+      "dialogues": {
+        "1": "T'inquiète, je tanke !\nJe pull toute la salle !",
+        "2": "Petite question, le tank...\nil est où ton bouclier ?",
+        "4": "Je bois tranquille ici le temps\nque tu rentres en ville."
+      },
+      "tooltips": {}
+    },
+    "es": {
+      "title": "Título de ejemplo",
+      "subtitle": "Breve descripción en español.",
+      "x_hook": "Gancho en español.",
+      "dialogues": {
+        "1": "¡Tranquila, yo tanqueo!\n¡Pulleo toda la sala!",
+        "2": "Pregunta rápida, tanque...\n¿dónde está tu escudo?",
+        "4": "Me quedo bebiendo aquí mientras\nvuelves corriendo al pueblo."
+      },
+      "tooltips": {}
+    },
+    "zh": {
+      "title": "範例標題",
+      "subtitle": "簡短繁體中文簡介。",
+      "x_hook": "繁體中文分享短句。",
+      "dialogues": {
+        "1": "放心交給我坦！\n整間房間一起拉！",
+        "2": "坦克請問一下喔…\n妳的盾牌去哪了？",
+        "4": "我先坐這喝水慢慢等，\n妳跑回城拿完再來吧。"
+      },
+      "tooltips": {}
+    },
+    "ko_reddit": {
+      "title": "샘플 제목",
+      "subtitle": "짧은 한국어 한 줄 요약.",
+      "x_hook": "한국어 공유 문구.",
+      "dialogues": {
+        "1": "걱정 마, 내가 다 탱할게!\n방 전체 몰아온다!",
+        "2": "탱커님 잠깐 질문…\n방패는 어디 두고 왔어?",
+        "4": "마을 뛰어갔다 올 동안\n여기서 물이나 마시고 있을게."
+      },
+      "tooltips": {}
+    }
+  }
+}

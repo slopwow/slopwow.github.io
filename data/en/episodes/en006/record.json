@@ -1,8 +1,6 @@
 {
   "episode_id": "en006",
   "episode_number": 6,
-  "story_key": "forever_infinite_bread_glitch",
-  "subreddit": "",
   "title": "The Infinite Bread Glitch",
   "subtitle": "A brand-new Mage tries to fund her mount by auctioning free conjured food and water.",
   "created_at": "2026-12-04T11:00:00Z",
@@ -14,9 +12,11 @@
   "full_image_rel": "data/en/episodes/en006/episode_full.jpg",
   "thumb_image_rel": "data/en/episodes/en006/thumb.jpg",
   "page_images_rel": [
-    "data/en/episodes/en006/page_1.png",
-    "data/en/episodes/en006/page_2.png",
-    "data/en/episodes/en006/page_3.png"
+    "data/en/episodes/en006/page_1.jpg",
+    "data/en/episodes/en006/page_2.jpg",
+    "data/en/episodes/en006/page_3.jpg"
   ],
-  "x_hook": "Every brand-new Mage's first business plan: conjure infinite free bread and water, auction it all, buy Stormwind."
+  "x_hook": "Every brand-new Mage's first business plan: conjure infinite free bread and water, auction it all, buy Stormwind.",
+  "story_key": "forever_infinite_bread_glitch",
+  "subreddit": ""
 }

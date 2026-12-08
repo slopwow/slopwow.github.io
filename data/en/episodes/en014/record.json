@@ -1,8 +1,6 @@
 {
   "episode_id": "en014",
   "episode_number": 14,
-  "story_key": "forever_fake_bear_tank",
-  "subreddit": "",
   "title": "Fake Bear Tank (Only the Healer Notices)",
   "subtitle": "A cat-spec Druid queues as tank swearing it 'always works'—while the healer burns every potion alive.",
   "created_at": "2026-12-08T00:00:00Z",
@@ -14,9 +12,11 @@
   "full_image_rel": "data/en/episodes/en014/episode_full.jpg",
   "thumb_image_rel": "data/en/episodes/en014/thumb.jpg",
   "page_images_rel": [
-    "data/en/episodes/en014/page_1.png",
-    "data/en/episodes/en014/page_2.png",
-    "data/en/episodes/en014/page_3.png"
+    "data/en/episodes/en014/page_1.jpg",
+    "data/en/episodes/en014/page_2.jpg",
+    "data/en/episodes/en014/page_3.jpg"
   ],
-  "x_hook": "Cat-spec Druid queueing as tank: 'Nobody has ever complained about my tanking!' Healer surrounded by 8 empty mana pots: 'Because ONLY the healer notices you have 0 tank talents.'"
+  "x_hook": "Cat-spec Druid queueing as tank: 'Nobody has ever complained about my tanking!' Healer surrounded by 8 empty mana pots: 'Because ONLY the healer notices you have 0 tank talents.'",
+  "story_key": "forever_fake_bear_tank",
+  "subreddit": ""
 }

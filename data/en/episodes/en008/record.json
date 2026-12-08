@@ -1,8 +1,6 @@
 {
   "episode_id": "en008",
   "episode_number": 8,
-  "story_key": "forever_lv30_mage_reality",
-  "subreddit": "",
   "title": "Level 30 Mage Reality Check",
   "subtitle": "Two wild boars humble a cocky sprout Mage right before Frostbolt Rank 5 and her first dungeon.",
   "created_at": "2026-12-04T13:00:00Z",
@@ -15,9 +13,11 @@
   "full_image_rel": "data/en/episodes/en008/episode_full.jpg",
   "thumb_image_rel": "data/en/episodes/en008/thumb.jpg",
   "page_images_rel": [
-    "data/en/episodes/en008/page_1.png",
-    "data/en/episodes/en008/page_2.png",
-    "data/en/episodes/en008/page_3.png"
+    "data/en/episodes/en008/page_1.jpg",
+    "data/en/episodes/en008/page_2.jpg",
+    "data/en/episodes/en008/page_3.jpg"
   ],
-  "x_hook": "Dying to two same-level boars -> hitting Level 30 expecting an epic new spell -> getting Frostbolt Rank 5 -> falling in love with your first dungeon."
+  "x_hook": "Dying to two same-level boars -> hitting Level 30 expecting an epic new spell -> getting Frostbolt Rank 5 -> falling in love with your first dungeon.",
+  "story_key": "forever_lv30_mage_reality",
+  "subreddit": ""
 }

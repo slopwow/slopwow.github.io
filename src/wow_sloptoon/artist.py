@@ -208,12 +208,15 @@ def build_builtin_cut_brief(
     - Ref 3: `assets/style_master_ep025.jpg` (Stage 1 `cut_01`) OR approved `cut_01` anchor (Stage 2 `cut_02..N`)
     """
     cfg = settings or load_settings()
-    ref1 = cfg.style_master_path if cfg.style_master_path.exists() else cfg.style_ref_path
-    if episode_anchor_path is not None and episode_anchor_path.exists():
-        ref3 = episode_anchor_path
+    ref2_resolved = Path(ref2_combo_path).resolve()
+    if not ref2_resolved.exists():
+        raise FileNotFoundError(f"Ref 2 combo sheet not found: {ref2_resolved}")
+    ref1 = (cfg.style_master_path if cfg.style_master_path.exists() else cfg.style_ref_path).resolve()
+    if episode_anchor_path is not None and Path(episode_anchor_path).exists():
+        ref3 = Path(episode_anchor_path).resolve()
         ref3_note = "EPISODE CONTINUITY ANCHOR — keep the same line weight, cel palette, and proportions as cut_01."
     else:
-        ref3 = cfg.style_companion_path if cfg.style_companion_path.exists() else cfg.style_ref_path
+        ref3 = (cfg.style_companion_path if cfg.style_companion_path.exists() else cfg.style_ref_path).resolve()
         ref3_note = (
             "WHITE-MARGIN & SD PROPORTION ANCHOR ONLY — match clean pure #FFFFFF margins and 2.5-head charm "
             "(do not copy character, pose, or bubble)."
@@ -244,7 +247,7 @@ def build_builtin_cut_brief(
         f"Generate ONCE only. Prefix: {prefix}. Ratio: {aspect_ratio}.",
         "ImagePaths (3 refs):",
         f"1) {ref1} (STYLE ONLY — 2-to-2.5 head cute plump Korean SD chibi, thin ink, 2-tier cel, dot nose, expressive gag faces; don't copy character)",
-        f"2) {ref2_combo_path} (OUTFITS/PETS ONLY — match looks naturally, draw fresh dynamic acting)",
+        f"2) {ref2_resolved} (OUTFITS/PETS ONLY — match looks naturally, draw fresh dynamic acting)",
         f"3) {ref3} ({ref3_note})",
         "",
     ]
@@ -258,7 +261,7 @@ def build_builtin_cut_brief(
         "Pure #FFFFFF bg (compact scene props only; no borders, text, letters, digits, or bubbles). "
         "Match all NPCs/mobs to 2-to-2.5 head SD. Reply ONLY with saved file path."
     )
-    return "\n".join(lines), [ref1, ref2_combo_path, ref3]
+    return "\n".join(lines), [ref1, ref2_resolved, ref3]
 
 
 def _extract_image_bytes(interaction: Any) -> bytes:

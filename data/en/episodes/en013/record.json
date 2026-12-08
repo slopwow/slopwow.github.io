@@ -1,8 +1,6 @@
 {
   "episode_id": "en013",
   "episode_number": 13,
-  "story_key": "forever_wall_skip",
-  "subreddit": "",
   "title": "Turn Around, I Can't Jump If You Watch",
   "subtitle": "A proud Orc tank halts the whole dungeon group before a tiny wall skip for a deeply relatable reason.",
   "created_at": "2026-12-07T08:00:00Z",
@@ -15,9 +13,11 @@
   "full_image_rel": "data/en/episodes/en013/episode_full.jpg",
   "thumb_image_rel": "data/en/episodes/en013/thumb.jpg",
   "page_images_rel": [
-    "data/en/episodes/en013/page_1.png",
-    "data/en/episodes/en013/page_2.png",
-    "data/en/episodes/en013/page_3.png"
+    "data/en/episodes/en013/page_1.jpg",
+    "data/en/episodes/en013/page_2.jpg",
+    "data/en/episodes/en013/page_3.jpg"
   ],
-  "x_hook": "Tank before a dungeon skip: 'Everyone turn around. I literally cannot make this jump if people are watching.' *20 seconds of awkward hopping noises* 'Okay, you can look now.'"
+  "x_hook": "Tank before a dungeon skip: 'Everyone turn around. I literally cannot make this jump if people are watching.' *20 seconds of awkward hopping noises* 'Okay, you can look now.'",
+  "story_key": "forever_wall_skip",
+  "subreddit": ""
 }

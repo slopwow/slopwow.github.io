@@ -2,7 +2,9 @@
 
 본 문서는 디시인사이드 **WOW 포에버 마이너 갤러리(`wowforever`)** 최신 개념글(2026-11 정식 출시 이후, 최근 3일 이내) 중 실제 인게임 사건·사고만 엄선해 **노선 A (2~2.5등신 귀염뽀짝 SD 단일 정본)** 4~7컷 완결 웹툰으로 자동 제작하고, 정적 웹 아카이브([slopwow.github.io](https://slopwow.github.io/)) 전용으로 배포하는 운영 방법을 정리합니다.
 
-> **운영 정책**: 디시인사이드 자동 게시 및 수동 업로드 도우미는 영구 중단되었으며, 모든 자동화 파이프라인은 순백(`#FFFFFF`) 정적 웹 아카이브([slopwow.github.io](https://slopwow.github.io/)) 배포까지만 수행합니다.
+> **운영 정책 (최신)**:
+> - 디시인사이드 자동 게시 및 수동 업로드 도우미는 영구 중단되었으며, 모든 파이프라인은 순백(`#FFFFFF`) 정적 웹 아카이브([slopwow.github.io](https://slopwow.github.io/)) 배포까지만 수행합니다.
+> - **현재 주력 제작 방식**: 아래 2절의 레거시 6시간 사이드카(`wow-sloptoon-factory`)는 비활성/폐기 상태이며, 현재는 새 채팅에서 워크스페이스 스킬 [`.agents/skills/slopwow-produce/SKILL.md`](./.agents/skills/slopwow-produce/SKILL.md)와 `cli scout-global` → `cli prep-cuts` → `cli publish-global`로 **글로벌 6개국(`EN/DE/FR/ES/ZH/KR`) 동시 0원 제작·배포**를 수행합니다.
 
 ---
 

@@ -101,10 +101,17 @@ def build_cut_cast_ref_sheet(
     # Interleave each owner right next to their fixed companion so visual pairing is obvious.
     comp_by_owner = {owner.id: comp_path for owner, comp_path in companion_pairs}
     ordered_items: list[tuple[Path, float]] = []
+    seen_comp: set[str] = set()
     for member, path in turnaround_pairs:
         ordered_items.append((path, 1.0))
         if member.id in comp_by_owner:
             ordered_items.append((comp_by_owner[member.id], 0.52))
+            seen_comp.add(member.id)
+    for owner, comp_path in companion_pairs:
+        if owner.id not in seen_comp:
+            ordered_items.append((comp_path, 0.52))
+    if not ordered_items:
+        return None
 
     panels: list[Image.Image] = []
     for img_path, rel_scale in ordered_items:

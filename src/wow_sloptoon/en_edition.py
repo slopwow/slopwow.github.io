@@ -338,7 +338,11 @@ def extract_clean_cuts_from_episode(
         if page_num not in page_cache:
             page_path = ep_dir / f"page_{page_num}.png"
             if not page_path.exists():
-                raise FileNotFoundError(f"Missing {page_path}")
+                jpg_cand = ep_dir / f"page_{page_num}.jpg"
+                if jpg_cand.exists():
+                    page_path = jpg_cand
+                else:
+                    raise FileNotFoundError(f"Missing {page_path} (or .jpg)")
             with Image.open(page_path) as im:
                 page_cache[page_num] = im.convert("RGB")
 
@@ -420,14 +424,24 @@ def load_en_episodes(en_episodes_json: Path) -> list[EnEpisodeRecord]:
 
 
 def save_en_episodes(en_episodes_json: Path, records: list[EnEpisodeRecord]) -> None:
-    """Persist sorted `EnEpisodeRecord` list to `data/en/episodes.json`."""
+    """Atomically persist sorted `EnEpisodeRecord` list to `data/en/episodes.json`."""
+    import time
+
     ordered = sorted(records, key=lambda r: (r.episode_number, r.episode_id))
+    en_episodes_json = Path(en_episodes_json)
     en_episodes_json.parent.mkdir(parents=True, exist_ok=True)
-    payload = [r.model_dump(mode="json") for r in ordered]
-    en_episodes_json.write_text(
-        json.dumps(payload, ensure_ascii=False, indent=2) + "\n",
-        encoding="utf-8",
-    )
+    payload = json.dumps([r.model_dump(mode="json") for r in ordered], ensure_ascii=False, indent=2) + "\n"
+    tmp_path = en_episodes_json.with_suffix(en_episodes_json.suffix + ".tmp")
+    last_err: OSError | None = None
+    for attempt in range(5):
+        try:
+            tmp_path.write_text(payload, encoding="utf-8")
+            tmp_path.replace(en_episodes_json)
+            return
+        except OSError as exc:
+            last_err = exc
+            time.sleep(0.15 * (attempt + 1))
+    raise last_err if last_err is not None else OSError(f"Failed to save {en_episodes_json}")
 
 
 def compose_en_episode(
@@ -437,6 +451,7 @@ def compose_en_episode(
     *,
     episode_id: str,
     created_at: str,
+    story_key: str = "",
     x_hook: str = "",
     project_root: Path | None = None,
     watermark_url: str = EN_DEFAULT_WATERMARK_URL,
@@ -476,6 +491,7 @@ def compose_en_episode(
     record = EnEpisodeRecord(
         episode_id=episode_id,
         episode_number=script.episode_number,
+        story_key=story_key,
         title=script.source_title,
         subtitle=script.subtitle,
         created_at=created_at,
@@ -2850,6 +2866,7 @@ def build_en_static_site(
             og_fallback_from_site=og_rel_from_site,
             en_css_qs=en_css_qs,
             en_js_qs=en_js_qs,
+            sibling_episode_urls=story_key_map.get(latest_en.get("story_key", ""), {}),
         ),
         encoding="utf-8",
     )

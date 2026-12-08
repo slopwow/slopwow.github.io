@@ -1,12 +1,9 @@
 """Command-line interface (`sloptoon`) for the WOW Forever Sloptoon pipeline.
 
-Clean site-only archive pipeline supporting 6 commands:
-- `scout`: rank unproduced wowforever recommend posts
-- `generate`: script -> quality audit -> cut art -> compose -> record sync -> build-site
-- `compose`: re-compose an existing episode from `script.json` + `raw_cuts`
-- `build-site`: build the pure-white static web archive into `site/`
-- `watermark` (alias `watermark-all`): idempotently stamp the bottom archive CTA banner
-- `autopilot`: end-to-end scout -> generate -> build-site -> optional deploy
+Clean site-only archive pipeline supporting:
+- Global 6-language (`SlopWowToon`): `scout-global`, `prep-cuts`, `publish-global`
+- Legacy KR `/` DC archive: `scout`, `generate`, `compose`, `watermark`
+- Shared build/deploy: `build-site`, `autopilot`
 """
 
 from __future__ import annotations
@@ -388,6 +385,9 @@ def cmd_scout_global(args: argparse.Namespace, settings: Settings) -> int:
         load_posts_from_json,
         rank_global_stories,
     )
+    from wow_sloptoon.global_workflow import collect_produced_global_source_ids
+
+    existing_ids = collect_produced_global_source_ids(settings.project_root)
 
     if args.from_json:
         json_path = Path(args.from_json).expanduser().resolve()
@@ -395,7 +395,11 @@ def cmd_scout_global(args: argparse.Namespace, settings: Settings) -> int:
             print(f"[ERROR] JSON input not found: {json_path}", file=sys.stderr)
             return 1
         posts = load_posts_from_json(json_path)
-        ranked = rank_global_stories(posts, include_skipped=args.include_skipped)[: max(1, args.limit)]
+        ranked = rank_global_stories(
+            posts,
+            existing_source_ids=existing_ids,
+            include_skipped=args.include_skipped,
+        )[: max(1, args.limit)]
         report = GlobalScoutReport(candidates=ranked, scanned_sources=[str(json_path.name)])
     else:
         cultures = [c.strip() for c in args.cultures.split(",") if c.strip()] if args.cultures else None
@@ -404,6 +408,7 @@ def cmd_scout_global(args: argparse.Namespace, settings: Settings) -> int:
         report = scout.scout_sources(
             cultures=cultures,
             source_ids=source_ids,
+            existing_source_ids=existing_ids,
             limit_total=args.limit,
             enrich_top_per_source=0 if args.no_body else 5,
             include_skipped=args.include_skipped,
@@ -416,11 +421,15 @@ def cmd_scout_global(args: argparse.Namespace, settings: Settings) -> int:
     print(
         f"Global WoW Story Scout: {len(report.candidates)} candidate(s) from "
         f"{len(report.scanned_sources)} source(s)"
-        + (f" ({len(report.blocked_sources)} blocked/skipped)" if report.blocked_sources else "")
+        + (f" ({len(report.blocked_sources)} blocked)" if report.blocked_sources else "")
+        + (f" ({len(report.failed_sources)} failed)" if report.failed_sources else "")
     )
     if report.blocked_sources:
         for sid, reason in report.blocked_sources.items():
             print(f"  [SKIP-BLOCKED] {sid}: {reason}")
+    if report.failed_sources:
+        for sid, reason in report.failed_sources.items():
+            print(f"  [SKIP-FAILED] {sid}: {reason}")
     for rank, cand in enumerate(report.candidates, start=1):
         p = cand.post
         ev = cand.evaluation
@@ -483,6 +492,13 @@ def cmd_generate(args: argparse.Namespace, settings: Settings) -> int:
             print(script_to_pretty_json(script))
             return 0 if audit.get("passed", False) else 1
         if not audit.get("passed", False):
+            return 1
+        if getattr(args, "locale", None):
+            print(
+                "[ERROR] `--locale` is for `--dry-run` auditing only. "
+                "For 6-language global episodes, use `cli prep-cuts` + `cli publish-global`.",
+                file=sys.stderr,
+            )
             return 1
         _render_and_compose_script(
             script,
@@ -548,6 +564,13 @@ def cmd_compose(args: argparse.Namespace, settings: Settings) -> int:
     from wow_sloptoon import composer
 
     ep_id = _normalize_episode_id(args.episode_id)
+    if not ep_id.startswith("ep"):
+        print(
+            f"[ERROR] `cli compose` is strictly for Korean `/` episodes (`epXXX`), got {ep_id!r}. "
+            "Use `cli publish-global <bundle.json> --raw-dir <dir>` for global 6-language editions.",
+            file=sys.stderr,
+        )
+        return 1
     ep_dir = (
         Path(args.output_dir).expanduser().resolve()
         if args.output_dir
@@ -607,6 +630,53 @@ def cmd_compose(args: argparse.Namespace, settings: Settings) -> int:
         print(f"Archive rebuilt at: {built}")
 
     return 0 if audit["passed"] else 1
+
+
+def cmd_prep_cuts(args: argparse.Namespace, settings: Settings) -> int:
+    from wow_sloptoon.global_workflow import prep_global_cuts
+
+    res = prep_global_cuts(
+        args.bundle,
+        project_root=settings.project_root,
+        anchor_path=args.anchor,
+        from_kr_ep=args.from_kr,
+        out_dir=args.out_dir,
+    )
+    if args.json:
+        print(json.dumps(res, ensure_ascii=False, indent=2))
+        return 0
+    if res["mode"] == "kr_port":
+        print(f"[OK] Extracted {len(res['cut_paths'])} clean cuts from {res['kr_episode_id']} -> {res['raw_dir']}")
+    else:
+        print(
+            f"[OK] Stage {res['stage']} briefs ready for #{res['episode_number']:02d} ({res['story_key']}) -> {res['raw_dir']} "
+            f"| batches={res['parallel_batch_cut_indices']}"
+        )
+        for item in res["briefs"]:
+            print(f"  cut_{item['cut_index']:02d} ({item['aspect_ratio']}): {item['brief_file']}")
+    return 0
+
+
+def cmd_publish_global(args: argparse.Namespace, settings: Settings) -> int:
+    from wow_sloptoon.global_workflow import publish_global_bundle
+
+    res = publish_global_bundle(
+        args.bundle,
+        raw_dir=args.raw_dir,
+        project_root=settings.project_root,
+        episode_number=args.episode_number,
+        overwrite=args.overwrite,
+        rebuild_x_kit=not args.skip_x_kit,
+        rebuild_site=not args.skip_site,
+    )
+    if args.json:
+        print(json.dumps(res, ensure_ascii=False, indent=2))
+        return 0
+    eps = ", ".join(f"{k}={v}" for k, v in res["episodes"].items())
+    print(f"[OK] Published #{res['episode_number']:02d} ({res['story_key']}): {eps}")
+    if res["site_size_mb"] is not None:
+        print(f"  site/ size: {res['site_size_mb']} MB (Pages 1 GB headroom: {res['pages_headroom_mb']} MB)")
+    return 0
 
 
 def cmd_build_site(args: argparse.Namespace, settings: Settings) -> int:
@@ -769,6 +839,32 @@ def build_parser() -> argparse.ArgumentParser:
     p_gscout.add_argument("--from-json", type=Path, default=None, help="Evaluate an offline JSON export or Reddit listing file.")
     p_gscout.add_argument("--json", action="store_true", help="Output structured JSON report.")
     p_gscout.set_defaults(func=cmd_scout_global)
+
+    # prep-cuts (6-language global brief / KR clean-cut preparation)
+    p_prep = subparsers.add_parser(
+        "prep-cuts",
+        help="Audit a 6-language bundle.json and prepare Dual-Master 3-Ref image briefs or KR clean cuts.",
+    )
+    p_prep.add_argument("bundle", type=Path, help="Path to GlobalEpisodeBundle JSON file.")
+    p_prep.add_argument("--anchor", type=Path, default=None, help="Approved Stage 1 cut_01 image path (triggers Stage 2 briefs).")
+    p_prep.add_argument("--from-kr", type=str, default=None, help="Extract lossless clean cuts from an existing KR `/` episode (e.g. ep118).")
+    p_prep.add_argument("--out-dir", type=Path, default=None, help="Optional output directory for briefs or extracted clean cuts.")
+    p_prep.add_argument("--json", action="store_true", help="Output structured JSON manifest.")
+    p_prep.set_defaults(func=cmd_prep_cuts)
+
+    # publish-global (atomic 6-language compose + X kit + build-site)
+    p_pub = subparsers.add_parser(
+        "publish-global",
+        help="Atomically compose all 6 global locales at identical #N, refresh @slopwowtoon X kit, and rebuild site/.",
+    )
+    p_pub.add_argument("bundle", type=Path, help="Path to GlobalEpisodeBundle JSON file.")
+    p_pub.add_argument("--raw-dir", type=Path, required=True, help="Directory containing cut_01..cut_N artwork files.")
+    p_pub.add_argument("--episode-number", type=int, default=None, help="Optional explicit episode number (defaults to next contiguous #N).")
+    p_pub.add_argument("--overwrite", action="store_true", help="Allow overwriting an already-published story_key.")
+    p_pub.add_argument("--skip-x-kit", action="store_true", help="Skip refreshing data/x_kit/.")
+    p_pub.add_argument("--skip-site", action="store_true", help="Skip rebuilding site/.")
+    p_pub.add_argument("--json", action="store_true", help="Output structured JSON result.")
+    p_pub.set_defaults(func=cmd_publish_global)
 
     # scout
     p_scout = subparsers.add_parser(

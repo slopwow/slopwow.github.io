@@ -1,8 +1,6 @@
 {
   "episode_id": "en003",
   "episode_number": 3,
-  "story_key": "forever_two_mice_duskwood",
-  "subreddit": "",
   "title": "Two Mice in Duskwood",
   "subtitle": "A Rogue ducks into a roadside tent to hide from Stitches and finds company already inside.",
   "created_at": "2026-12-04T08:00:00Z",
@@ -14,9 +12,11 @@
   "full_image_rel": "data/en/episodes/en003/episode_full.jpg",
   "thumb_image_rel": "data/en/episodes/en003/thumb.jpg",
   "page_images_rel": [
-    "data/en/episodes/en003/page_1.png",
-    "data/en/episodes/en003/page_2.png",
-    "data/en/episodes/en003/page_3.png"
+    "data/en/episodes/en003/page_1.jpg",
+    "data/en/episodes/en003/page_2.jpg",
+    "data/en/episodes/en003/page_3.jpg"
   ],
-  "x_hook": "Ducking into a tiny Duskwood tent to hide from roaming Stitches, only to lock eyes with the Hunter already hiding inside."
+  "x_hook": "Ducking into a tiny Duskwood tent to hide from roaming Stitches, only to lock eyes with the Hunter already hiding inside.",
+  "story_key": "forever_two_mice_duskwood",
+  "subreddit": ""
 }

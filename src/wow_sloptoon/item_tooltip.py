@@ -328,24 +328,35 @@ def resolve_tooltip_spec(
     spec: ItemTooltipSpec,
     *,
     fetch_network: bool = True,
+    lang: str | None = None,
 ) -> ItemTooltipSpec:
-    """Populate missing Korean Classic tooltip fields from Wowhead or built-in presets."""
+    """Populate missing tooltip fields; on non-Korean locales, never inject Korean Wowhead/preset text."""
+    eff_lang = lang
+    if eff_lang is None:
+        from wow_sloptoon.composer import _ACTIVE_FONT_LANG
+
+        eff_lang = _ACTIVE_FONT_LANG.get()
+    is_korean = eff_lang in (None, "ko", "ko_reddit")
+
     fetched: ParsedWowheadItem | None = None
     if spec.wowhead_item_id is not None:
-        if fetch_network:
+        if fetch_network and is_korean:
             fetched = fetch_wowhead_classic_item(spec.wowhead_item_id)
         else:
             fetched = _BUILTIN_ITEMS_BY_ID.get(spec.wowhead_item_id)
 
-    if fetched is None and spec.item_name:
+    if fetched is None and spec.item_name and is_korean:
         fetched = _BUILTIN_ITEMS_BY_NAME.get(spec.item_name.strip())
 
     if fetched is None:
         return spec
 
+    merged_icon = spec.icon_name or fetched.icon_name
+    if not is_korean:
+        return spec.model_copy(update={"icon_name": merged_icon})
+
     has_manual_stats = bool(spec.lines or spec.equip_effects or spec.slot_left or spec.slot_right)
     merged_name = (spec.item_name or "").strip() or fetched.item_name
-    merged_icon = spec.icon_name or fetched.icon_name
 
     if has_manual_stats:
         return spec.model_copy(
@@ -543,7 +554,14 @@ def render_item_tooltip(
     resolved = resolve_tooltip_spec(spec, fetch_network=fetch_network)
     title_text = (resolved.item_name or "").strip()
     if not title_text and resolved.wowhead_item_id is not None:
-        title_text = f"아이템 #{resolved.wowhead_item_id}"
+        from wow_sloptoon.composer import _ACTIVE_FONT_LANG
+
+        eff_lang = _ACTIVE_FONT_LANG.get()
+        title_text = (
+            f"아이템 #{resolved.wowhead_item_id}"
+            if eff_lang in (None, "ko", "ko_reddit")
+            else f"Item #{resolved.wowhead_item_id}"
+        )
     if not title_text:
         return None
 

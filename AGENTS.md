@@ -6,7 +6,8 @@
 
 ## 1. 글로벌 멀티문화 대전략 · 원조 슬롭툰 서사 구조 · 익명성 규칙
 - **글로벌 6개 문화권 동시 공략 & 와우 포에버 보편 갓스토리 엄선 (`global_scout.py`, `global_culture.py`)** – 단일 커뮤니티에 갇히지 않고 **6대 문화권 와우 포에버 커뮤니티**(`EN` US/EU 포럼·Reddit, `DE` EU-DE 포럼, `FR` EU-FR 포럼, `ES` EU-ES/LATAM 포럼, `ZH` 繁體中文 PTT WOW·TW 포럼 — 본토 유저도 바로 읽히는 표준 번체, `KR` `/reddit/` 글로벌 한국어판 + 기존 `/` `wowforever` 아카이브)를 탐색해 **어느 문화권 유저가 봐도 바로 빵 터지는 와우 포에버(Classic+) 보편 인간극 갓스토리**만 엄선합니다(`cli scout-global`, **미출시 하드코어 모드(`hardcore`/`하드코어`/`專家模式`)·밸런스 징징·패치노트·결제/정지·구인글·스트리머/개발진 분쟁 자동 컷**).
-  - 원화 1회 제작 → 6개 언어(`en`, `de`, `fr`, `es`, `zh`, `ko_reddit`) **직역 금지·현지 와우 유저 말투 초월 각색(Transcreation)**으로 동시 조판하며, 브랜드·히어로 타이틀은 전 언어 **`SlopWowToon`** 단일 고정·X 링크는 **`@slopwowtoon`** 단일 계정을 사용합니다(한국어 글로벌판 UI에 `역수출`·`레딧` 문구 금지; `audit_global_script` 통과 필수).
+  - 원화 1회 제작 → 6개 언어(`en`, `de`, `fr`, `es`, `zh`, `ko_reddit`) **직역 금지·현지 와우 유저 말투 초월 각색(Transcreation)**으로 동시 조판합니다. 전 6개국은 **동일 편수·동일 순서·동일 `episode_number`(`#01`~`#N`)·동일 `story_key`**를 영구 강제하며(`cli prep-cuts` + `cli publish-global` 원자적 실행), 브랜드·히어로 타이틀은 전 언어 **`SlopWowToon`** 단일 고정·X 링크는 **`@slopwowtoon`** 단일 계정을 사용합니다(한국어 글로벌판 UI/대본에 `역수출`·`레딧` 금지, 비한국어 툴팁 `wowhead_item_id=None`·한글 0글자, 공개 페이지 `r/...` 노출 금지; `audit_global_script` 통과 필수).
+  - **새 채팅 표준 제작 런북**: 글로벌 6개국 신규 제작 또는 한국 `/` 에피소드 이식은 워크스페이스 스킬 [`.agents/skills/slopwow-produce/SKILL.md`](./.agents/skills/slopwow-produce/SKILL.md)를 따라 실행합니다.
   - 기존 한국 포에버관(`/`)은 디시 `wowforever` **2026-11 정식 출시 이후** S급 일화만 유지하며 인벤·베타·`🎬RP`·저격·정치글 영구 금지 원칙을 유지합니다.
 - **원글 미독자 100% 이해 · 원조 슬롭툰 이야기 구성형식 (최우선 원칙)** – 원글을 **전혀 읽지 않은 독자**가 만화만 봐도 10초 안에 상황·반전·웃음을 100% 이해해야 합니다.
   - **원조 슬롭툰 5비트 수미상관(Boomerang) 구조**: ① **가벼운 도입·허세(Casual Hook)** → ② **황당 발단 & 시각 은유(Visual Metaphor — 말로 설명하지 말고 물리적·직관적 개그 장면으로 치환)** → ③ **톤 급반전(Tonal Whiplash — 정색/배신/현타)** → ④ **무언 대왕 클로즈업 정지 컷(`wordless=True`, 1초 침묵 타격)** → ⑤ **1컷과 맞물리는 부메랑 펀치라인 & 쿨데드팬 한마디**.
@@ -15,7 +16,7 @@
 - **100% 익명화** – 실명·닉네임·`u/...`·길드명·서버 저격·커뮤니티 메타(`r/...`, `개념글 갔네`)는 어디에도 남기지 않고 직업 호칭으로만 표기합니다. 한국 포에버관(`wowforever`) `source_title`은 원문 제목 100% 일치 유지.
 
 ## 2. 비주얼 정본 — 노선 A 2~2.5등신 SD & 핵심만 지시하는 슬림 프롬프팅
-- **2~2.5등신 동글동글 말랑 귀염뽀짝 SD 단일 마스터** – 모든 작화의 화풍·비율·선화·채색·표정 감성은 스타일 마스터 `assets/diorama_style_ref.jpg`(화풍 전용, 레퍼런스 인물 복사 금지)와 9인 2.5등신 3면 턴어라운드 정본 `assets/turnarounds/<cast_id>.jpg`(fallback `assets/cast_sheet_c.jpg`)만을 기준으로 삼습니다.
+- **2~2.5등신 동글동글 말랑 귀염뽀짝 SD 단일 마스터** – 모든 작화의 화풍·비율·선화·채색·표정 감성은 듀얼 스타일 마스터 `assets/style_master_ep077.jpg` + `assets/style_master_ep025.jpg`(legacy fallback: `assets/diorama_style_ref.jpg`, 레퍼런스 인물 복사 금지)와 9인 2.5등신 3면 턴어라운드 정본 `assets/turnarounds/<cast_id>.jpg`(fallback `assets/cast_sheet_c.jpg`)만을 기준으로 삼습니다.
   - **말풍선 없이도 바로 읽히는 컷 & 샷 스케일 변주**: 얇은 잉크 펜선, 산뜻한 2단 셀 채색, 동글동글 2~2.5등신 SD 비율, 과장된 개그 표정, **모든 몹·보스·NPC·탈것·동물 SD 통일**을 유지합니다. **매 컷 전신 정면 복사 금지** — 원경 시각 은유, 바스트업, OTS, 로우/하이앵글, 뒷모습 등 장면 비트에 맞는 샷 스케일을 자유롭게 섞어 눈으로 먼저 웃게 만듭니다.
   - **듀얼 마스터 2단계 3-Ref 화풍 락 & 슬림 핵심 프롬프팅 (`artist.build_builtin_cut_brief`)**:
     - 과도한 규칙·금지어·의상 체크리스트·전신 % 강제 도배는 창작과 연기를 경직시키므로 **레퍼런스 3장에 화풍·의상을 맡기고 프롬프트는 장면 행동·표정·시각 은유·핵심 소품 위주로 슬림하게 지시**합니다(`flat`/`stiff` 및 눈·피부색 변질 수식어만 회피, 트리거된 소품 주의사항만 최소 첨부).
@@ -34,9 +35,11 @@
 - **공개 웹 클린 원칙** – 원격 배포는 `slopwow/slopwow.github.io`(`main`: 소스, `gh-pages`: 정적 사이트)입니다. `site/`에 업로드 도우미, 외부 글쓰기 링크, 관리/디버그 UI를 절대 노출하지 않습니다.
 - **필수 실행·검증·배포 명령**
 ```powershell
-python -m pytest -v                                                              # 단위·통합 테스트 실행
+python -m pytest -v                                                              # 단위·통합·6개국 동기화 테스트 실행
+python -m wow_sloptoon.cli scout-global --limit 15                               # 글로벌 6대 문화권 와우 포에버 소재 정찰(중복 자동 제외)
+python -m wow_sloptoon.cli prep-cuts <bundle.json> [--anchor cut_01.png | --from-kr epXXX]  # 6개국 대본 감사 + 3-Ref 브리프/클린컷 준비
+python -m wow_sloptoon.cli publish-global <bundle.json> --raw-dir <dir>          # 6개국 동일 #N 원자적 조판 + @slopwowtoon X킷 + site/ 빌드
 python -m wow_sloptoon.cli build-site                                            # site/ 정적 웹 아카이브 빌드
-python -m wow_sloptoon.cli <scout|scout-global|generate|compose|build-site|watermark|autopilot>
 powershell -ExecutionPolicy Bypass -File .\deploy-pages.ps1                      # main & gh-pages 원클릭 배포 (운영: .\run-factory.ps1)
 ```
 

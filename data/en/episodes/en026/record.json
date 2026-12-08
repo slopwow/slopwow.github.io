@@ -1,8 +1,6 @@
 {
   "episode_id": "en026",
   "episode_number": 26,
-  "story_key": "forever_hunter_ignores_los",
-  "subreddit": "",
   "title": "Rookie Tank's LoS Pull vs. One Oblivious Hunter",
   "subtitle": "The rookie tank begs everyone to hide behind the wall—so the Hunter stands mid-room trading 1v1 shots.",
   "created_at": "2026-12-08T03:40:00Z",
@@ -15,9 +13,11 @@
   "full_image_rel": "data/en/episodes/en026/episode_full.jpg",
   "thumb_image_rel": "data/en/episodes/en026/thumb.jpg",
   "page_images_rel": [
-    "data/en/episodes/en026/page_1.png",
-    "data/en/episodes/en026/page_2.png",
-    "data/en/episodes/en026/page_3.png"
+    "data/en/episodes/en026/page_1.jpg",
+    "data/en/episodes/en026/page_2.jpg",
+    "data/en/episodes/en026/page_3.jpg"
   ],
-  "x_hook": "Rookie tank: 'Hide behind the wall for LoS!' Hunter in the open: 'Oh I'm in range! Bear, go!' -> 'Huh? Me and the caster are having a great 1v1, why u mad?'"
+  "x_hook": "Rookie tank: 'Hide behind the wall for LoS!' Hunter in the open: 'Oh I'm in range! Bear, go!' -> 'Huh? Me and the caster are having a great 1v1, why u mad?'",
+  "story_key": "forever_hunter_ignores_los",
+  "subreddit": ""
 }

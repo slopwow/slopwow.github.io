@@ -645,6 +645,7 @@ def test_audit_global_script_multilingual_edge_cases_and_pipeline_wiring(
             project_root=tmp_path,
             story_key="leak_test",
             created_at="2026-12-07T09:00:00Z",
+            allow_partial=True,
         )
 
     # 4. `writer.generate_global_episode_script` enforces paid API lock AND auto-retries via `audit_global_script`

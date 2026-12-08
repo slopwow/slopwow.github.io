@@ -1,8 +1,6 @@
 {
   "episode_id": "en023",
   "episode_number": 23,
-  "story_key": "forever_lone_wolf_bear",
-  "subreddit": "",
   "title": "Needed the Blue Neck to Vendor It... With Lone Wolf + Pet",
   "subtitle": "A Hunter wins a Need roll just to vendor it—then the party inspects her 'No-Pet' Lone Wolf build.",
   "created_at": "2026-12-08T03:10:00Z",
@@ -15,9 +13,11 @@
   "full_image_rel": "data/en/episodes/en023/episode_full.jpg",
   "thumb_image_rel": "data/en/episodes/en023/thumb.jpg",
   "page_images_rel": [
-    "data/en/episodes/en023/page_1.png",
-    "data/en/episodes/en023/page_2.png",
-    "data/en/episodes/en023/page_3.png"
+    "data/en/episodes/en023/page_1.jpg",
+    "data/en/episodes/en023/page_2.jpg",
+    "data/en/episodes/en023/page_3.jpg"
   ],
-  "x_hook": "Hunter wins Need roll -> vendors the blue neck -> party inspects her talents -> she specced 'Lone Wolf' (+20% dmg WITHOUT a pet) while dragging a bear cub around!"
+  "x_hook": "Hunter wins Need roll -> vendors the blue neck -> party inspects her talents -> she specced 'Lone Wolf' (+20% dmg WITHOUT a pet) while dragging a bear cub around!",
+  "story_key": "forever_lone_wolf_bear",
+  "subreddit": ""
 }

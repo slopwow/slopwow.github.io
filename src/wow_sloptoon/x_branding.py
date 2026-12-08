@@ -518,7 +518,7 @@ def build_x_launch_kit(
         "",
         "## 3. Ready-to-Post Episode Packs (Recommended Launch Order: Strongest First)",
         "",
-        "Attach all 4 PNGs in each folder in numeric order (`1_page_1.png` -> `4_follow_cta.png`).",
+        "Attach all 4 images in each folder in numeric order (`1_page_1.*` -> `4_follow_cta.png`).",
         "",
     ]
 
@@ -528,7 +528,8 @@ def build_x_launch_kit(
         for idx, p_rel in enumerate(ep.page_images_rel[:3], start=1):
             src = project_root / p_rel
             if src.exists():
-                shutil.copy2(src, ep_pack_dir / f"{idx}_page_{idx}.png")
+                ext = src.suffix.lower() or ".png"
+                shutil.copy2(src, ep_pack_dir / f"{idx}_page_{idx}{ext}")
         render_x_end_cta_card(ep, assets_dir, ep_pack_dir / "4_follow_cta.png")
 
         hook = ep.x_hook or f"EP.{ep.episode_number}: {ep.title}"

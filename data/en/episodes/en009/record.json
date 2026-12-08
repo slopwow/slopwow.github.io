@@ -1,8 +1,6 @@
 {
   "episode_id": "en009",
   "episode_number": 9,
-  "story_key": "forever_paladin_needs_cloth",
-  "subreddit": "",
   "title": "If I Can Equip It, I Roll Need",
   "subtitle": "A Protection Paladin rolls Need on melee, healing, and cloth gear in one Scarlet Monastery run.",
   "created_at": "2026-12-04T14:00:00Z",
@@ -15,9 +13,11 @@
   "full_image_rel": "data/en/episodes/en009/episode_full.jpg",
   "thumb_image_rel": "data/en/episodes/en009/thumb.jpg",
   "page_images_rel": [
-    "data/en/episodes/en009/page_1.png",
-    "data/en/episodes/en009/page_2.png",
-    "data/en/episodes/en009/page_3.png"
+    "data/en/episodes/en009/page_1.jpg",
+    "data/en/episodes/en009/page_2.jpg",
+    "data/en/episodes/en009/page_3.jpg"
   ],
-  "x_hook": "Tank Paladin rolls Need on the melee mace, the healer hammer, AND the caster cloth earlier. 'If I can equip it, I roll Need.'"
+  "x_hook": "Tank Paladin rolls Need on the melee mace, the healer hammer, AND the caster cloth earlier. 'If I can equip it, I roll Need.'",
+  "story_key": "forever_paladin_needs_cloth",
+  "subreddit": ""
 }

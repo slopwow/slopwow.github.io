@@ -1,8 +1,6 @@
 {
   "episode_id": "en022",
   "episode_number": 22,
-  "story_key": "forever_mage_water_rank",
-  "subreddit": "",
   "title": "How to Enrage Any Mage in 1 Second",
   "subtitle": "Ask for free water, get handed max-rank Crystal Water—and immediately demand 'the higher-level one.'",
   "created_at": "2026-12-08T03:00:00Z",
@@ -14,9 +12,11 @@
   "full_image_rel": "data/en/episodes/en022/episode_full.jpg",
   "thumb_image_rel": "data/en/episodes/en022/thumb.jpg",
   "page_images_rel": [
-    "data/en/episodes/en022/page_1.png",
-    "data/en/episodes/en022/page_2.png",
-    "data/en/episodes/en022/page_3.png"
+    "data/en/episodes/en022/page_1.jpg",
+    "data/en/episodes/en022/page_2.jpg",
+    "data/en/episodes/en022/page_3.jpg"
   ],
-  "x_hook": "'Mage, got free water?' -> Hands over max-rank Conjured Crystal Water -> 'Nah, gimme the higher-level one.' -> Mage slams a duel flag down."
+  "x_hook": "'Mage, got free water?' -> Hands over max-rank Conjured Crystal Water -> 'Nah, gimme the higher-level one.' -> Mage slams a duel flag down.",
+  "story_key": "forever_mage_water_rank",
+  "subreddit": ""
 }

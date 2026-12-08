@@ -584,6 +584,8 @@ def evaluate_universal_story(post: GlobalCommunityPost) -> StoryEvaluation:
         comments=post.comments,
         likes=post.likes,
         comments_count=post.comments_count,
+        community=post.community,
+        url=post.url,
     )
 
 

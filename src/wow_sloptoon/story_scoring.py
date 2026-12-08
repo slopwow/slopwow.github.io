@@ -251,12 +251,15 @@ def score_universal_story(
     comments: Sequence[str] = (),
     likes: int = 0,
     comments_count: int = 0,
+    community: str = "",
+    url: str = "",
 ) -> StoryEvaluation:
     """Score a community post for cross-cultural Universal God-Story comic suitability."""
     clean_title = (title or "").strip()
     clean_body = (body or "").strip()
     folded_title = fold_latin_accents(clean_title)
     folded_body = fold_latin_accents(clean_body)
+    folded_meta = fold_latin_accents(f"{community or ''} {url or ''}".strip())
     combined = f"{folded_title}\n{folded_body}"
 
     archetype_score = 0.0
@@ -272,7 +275,9 @@ def score_universal_story(
     disqualifiers: list[str] = []
     hard_disq_set: set[str] = set()
     for disq_name, pattern, weight, mode in DISQUALIFIERS:
-        in_title = bool(pattern.search(folded_title))
+        in_title = bool(pattern.search(folded_title)) or (
+            mode == "always" and bool(folded_meta) and bool(pattern.search(folded_meta))
+        )
         body_hits = len({m.group(0).lower() for m in pattern.finditer(folded_body)}) if folded_body else 0
         if in_title:
             disqualifiers.append(disq_name)

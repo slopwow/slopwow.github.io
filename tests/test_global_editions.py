@@ -249,3 +249,248 @@ def test_all_six_global_locales_have_identical_count_order_and_episode_numbers()
         assert [r["episode_number"] for r in site_json] == expected_nums
         assert [r["story_key"] for r in site_json] == expected_keys
 
+
+def test_all_six_global_locales_zero_overlap_valid_episode_links_and_zero_forbidden_content() -> None:
+    """Close verification blind spots across ALL 6 locales: audits, episode HTML links, scripts, and forbidden leaks."""
+    from wow_sloptoon.global_culture import audit_global_script
+    from wow_sloptoon.global_editions import load_global_episodes
+
+    site_dir = PROJECT_ROOT / "site"
+    hardcore_terms = ("hardcore", "wowhardcore", "하드코어", "專家模式")
+
+    for code in GLOBAL_LOCALE_ORDER:
+        loc = GLOBAL_LOCALES[code]
+        data_dir = PROJECT_ROOT / "data" / loc.data_dir_name
+        recs = load_global_episodes(data_dir / "episodes.json")
+        loc_site = site_dir / loc.route_dir
+
+        for rec in recs:
+            ep_dir = data_dir / "episodes" / rec.episode_id
+            audit = json.loads((ep_dir / "audit.json").read_text(encoding="utf-8"))
+            assert audit["passed"] is True, f"[{code}/{rec.episode_id}] compose audit failed"
+            assert audit["total_overlap_px"] == 0, f"[{code}/{rec.episode_id}] bubble overlap != 0"
+            assert audit["total_tooltip_overlap_px"] == 0, f"[{code}/{rec.episode_id}] tooltip overlap != 0"
+
+            disk_rec = json.loads((ep_dir / "record.json").read_text(encoding="utf-8"))
+            assert disk_rec["episode_id"] == rec.episode_id
+            assert disk_rec["episode_number"] == rec.episode_number
+            assert disk_rec["story_key"] == rec.story_key
+
+            sc = EpisodeScript.model_validate_json((ep_dir / "script.json").read_text(encoding="utf-8"))
+            sc_audit = audit_global_script(sc, locale_code=code)
+            assert sc_audit["passed"], f"[{code}/{rec.episode_id}] script audit failed: {sc_audit['errors']}"
+
+            ep_html_path = loc_site / "episodes" / f"{rec.episode_id}.html"
+            assert ep_html_path.exists(), f"Missing {ep_html_path}"
+            _assert_local_links_ok(ep_html_path)
+            ep_html = ep_html_path.read_text(encoding="utf-8")
+            low_html = ep_html.lower()
+            for term in hardcore_terms:
+                assert term not in low_html, f"Hardcore term {term!r} leaked into {ep_html_path}"
+            assert "@slopwowtoon_" not in ep_html, f"Sub-handle leaked into {ep_html_path}"
+            assert "r/classicwow" not in low_html and "r/wow" not in low_html, (
+                f"Public subreddit meta leaked into {ep_html_path}"
+            )
+            if code == "ko_reddit":
+                for kr_bad in ("역수출", "레딧"):
+                    assert kr_bad not in ep_html, f"Forbidden KR label {kr_bad!r} leaked into {ep_html_path}"
+
+    # Verify site/en/episode.html also carries hreflang alternates
+    en_latest_html = (site_dir / "en" / "episode.html").read_text(encoding="utf-8")
+    assert 'hreflang="x-default"' in en_latest_html
+    assert 'hreflang="de"' in en_latest_html
+
+
+def test_compose_multilingual_episode_is_atomic_and_rejects_partial_or_mismatched(tmp_path: Path) -> None:
+    """Mid-loop failure or partial locale sets must never leave half-written desynchronized locale directories."""
+    import pytest
+
+    raw_dir = tmp_path / "raw"
+    raw_dir.mkdir()
+    raw_paths: dict[int, Path] = {}
+    for idx in range(1, 5):
+        im = Image.new("RGB", (800, 600), (255, 255, 255))
+        d = ImageDraw.Draw(im)
+        d.ellipse([300, 260, 500, 520], fill=(120, 180, 220), outline=(20, 20, 20), width=4)
+        p = raw_dir / f"cut_{idx:02d}.png"
+        im.save(p)
+        raw_paths[idx] = p
+
+    def _mk_script(num: int, dlg: str) -> EpisodeScript:
+        return EpisodeScript(
+            episode_number=num,
+            source_post_no="test01",
+            source_title="Clean Test Title",
+            source_url="",
+            subtitle="Clean short subtitle.",
+            cuts=[
+                ComicCut(cut_index=1, layout_slot="top", characters=["오크 전사"], speaker="오크 전사", dialogue=dlg, visual_prompt="Dynamic action pose on white."),
+                ComicCut(cut_index=2, layout_slot="bottom", characters=["나이트엘프 사제"], speaker="나이트엘프 사제", dialogue=dlg, visual_prompt="Dynamic reaction pose on white."),
+                ComicCut(cut_index=3, layout_slot="top", characters=["오크 전사"], wordless=True, visual_prompt="Big deadpan close-up on white."),
+                ComicCut(cut_index=4, layout_slot="bottom", characters=["노움 도적"], speaker="노움 도적", dialogue=dlg, visual_prompt="Punchline finale pose on white."),
+            ],
+        )
+
+    # 1. Partial locale set rejected when allow_partial=False (default)
+    with pytest.raises(ValueError, match="All 6 global locales are required"):
+        compose_multilingual_episode(
+            raw_paths,
+            {"en": _mk_script(1, "Hello!\nTest!")},
+            project_root=tmp_path,
+            story_key="forever_test_atomic",
+            created_at="2026-12-08T00:00:00Z",
+        )
+
+    # 2. Mismatched episode_number across locales rejected before writing anything
+    mismatched = {code: _mk_script(2 if code == "zh" else 1, "Hi!\nOk!") for code in GLOBAL_LOCALE_ORDER}
+    with pytest.raises(ValueError, match="episode_number mismatch"):
+        compose_multilingual_episode(
+            raw_paths,
+            mismatched,
+            project_root=tmp_path,
+            story_key="forever_test_atomic",
+            created_at="2026-12-08T00:00:00Z",
+        )
+    assert not (tmp_path / "data" / "en" / "episodes" / "en001").exists()
+
+
+def test_item_tooltip_non_korean_locale_never_injects_korean_wowhead_stats() -> None:
+    """Non-Korean locales must never pull Korean Wowhead/built-in Korean text even if wowhead_item_id is set."""
+    from wow_sloptoon.item_tooltip import resolve_tooltip_spec
+    from wow_sloptoon.models import ItemTooltipSpec
+
+    spec = ItemTooltipSpec(item_name="Whitemane's Chapeau", wowhead_item_id=7720)
+    resolved_en = resolve_tooltip_spec(spec, fetch_network=False, lang="en")
+    assert resolved_en.slot_left == ""
+    assert resolved_en.lines == []
+    assert resolved_en.icon_name  # Still borrows icon name safely without Korean text
+
+    resolved_ko = resolve_tooltip_spec(spec, fetch_network=False, lang="ko")
+    assert resolved_ko.slot_left == "머리"
+    assert len(resolved_ko.lines) >= 1
+
+
+def test_global_scout_disqualifies_hardcore_subreddit_without_literal_title_keyword() -> None:
+    """A r/wowhardcore post must be disqualified even when its title/body omits the literal word 'hardcore'."""
+    from wow_sloptoon.global_scout import GlobalCommunityPost, evaluate_universal_story
+
+    post = GlobalCommunityPost(
+        source_id="reddit_hc_01",
+        culture_code="en",
+        source_lang="en",
+        community="r/wowhardcore",
+        title="Our tank pulled 3 dungeon packs and blamed the healer!",
+        body="We were running Deadmines when the tank charged three rooms and died instantly.",
+        url="https://www.reddit.com/r/wowhardcore/comments/abc123/test/",
+        likes=500,
+        comments_count=80,
+    )
+    ev = evaluate_universal_story(post)
+    assert ev.verdict == "SKIP"
+    assert "hardcore_unreleased_in_forever" in ev.disqualifiers
+
+
+def test_global_workflow_prep_cuts_publish_global_and_x_kit_jpg_extensions(tmp_path: Path) -> None:
+    """End-to-end test for GlobalEpisodeBundle -> prep_global_cuts -> publish_global_bundle -> X kit JPG extensions."""
+    import shutil
+
+    from wow_sloptoon.global_workflow import prep_global_cuts, publish_global_bundle
+    from wow_sloptoon.x_branding import build_x_launch_kit
+    from wow_sloptoon.en_edition import load_en_episodes
+
+    # Stage minimal assets into tmp_path so ref_composer & artist & x_branding work offline
+    shutil.copytree(PROJECT_ROOT / "assets" / "turnarounds", tmp_path / "assets" / "turnarounds")
+    for fname in ("style_master_ep077.jpg", "style_master_ep025.jpg", "diorama_style_ref.jpg"):
+        src = PROJECT_ROOT / "assets" / fname
+        if src.exists():
+            shutil.copy2(src, tmp_path / "assets" / fname)
+
+    example_bundle = PROJECT_ROOT / ".agents" / "skills" / "slopwow-produce" / "references" / "bundle_example.json"
+    assert example_bundle.exists(), "Workspace skill reference bundle_example.json must exist"
+
+    # Stage 1 prep-cuts (cut_01 brief)
+    s1 = prep_global_cuts(example_bundle, project_root=tmp_path)
+    assert s1["mode"] == "fresh_draw"
+    assert s1["stage"] == 1
+    assert s1["episode_number"] == 1
+    assert len(s1["briefs"]) == 1
+    assert s1["briefs"][0]["cut_index"] == 1
+    assert Path(s1["briefs"][0]["ref2_path"]).exists()
+
+    # Create synthetic cut_01..cut_04 PNGs
+    raw_dir = Path(s1["raw_dir"])
+    for idx in range(1, 5):
+        im = Image.new("RGB", (800, 600), (255, 255, 255))
+        d = ImageDraw.Draw(im)
+        d.ellipse([300, 260, 500, 520], fill=(120, 180, 220), outline=(20, 20, 20), width=4)
+        im.save(raw_dir / f"cut_{idx:02d}.png")
+
+    # Stage 2 prep-cuts (cut_02..04 with anchor)
+    s2 = prep_global_cuts(example_bundle, project_root=tmp_path, anchor_path=raw_dir / "cut_01.png")
+    assert s2["stage"] == 2
+    assert [b["cut_index"] for b in s2["briefs"]] == [2, 3, 4]
+
+    # Publish atomically across all 6 locales (skip site/x_kit here; test x_kit separately below)
+    pub = publish_global_bundle(
+        example_bundle,
+        raw_dir=raw_dir,
+        project_root=tmp_path,
+        rebuild_x_kit=False,
+        rebuild_site=False,
+    )
+    assert pub["episode_number"] == 1
+    assert set(pub["episodes"].keys()) == set(GLOBAL_LOCALE_ORDER)
+
+    # Verify EN used Q90 JPG pages and build_x_launch_kit preserves .jpg extension (no JPG-in-PNG corruption)
+    en_recs = load_en_episodes(tmp_path / "data" / "en" / "episodes.json")
+    assert len(en_recs) == 1
+    assert all(p.endswith(".jpg") for p in en_recs[0].page_images_rel)
+    kit_md = build_x_launch_kit(
+        en_recs,
+        project_root=tmp_path,
+        branding_dir=tmp_path / "assets" / "x_branding",
+        x_kit_dir=tmp_path / "data" / "x_kit",
+    )
+    assert kit_md.exists()
+    pack_dir = tmp_path / "data" / "x_kit" / "posts" / "en001"
+    assert (pack_dir / "1_page_1.jpg").exists()
+    assert not (pack_dir / "1_page_1.png").exists()
+    assert (pack_dir / "4_follow_cta.png").exists()
+
+
+def test_audit_global_script_rejects_formal_translationese_and_slang_bible_exists() -> None:
+    """Overly polite textbook translationese (Sie/usted/pourriez-vous/敬請/하였습니다) must be caught by audit."""
+    from wow_sloptoon.global_culture import CULTURE_PROFILES, audit_global_script
+
+    slang_doc = PROJECT_ROOT / ".agents" / "skills" / "slopwow-produce" / "references" / "slang_bible.md"
+    assert slang_doc.exists(), "Missing 6-country WoW slang bible in workspace skill"
+    for code in GLOBAL_LOCALE_ORDER:
+        assert len(CULTURE_PROFILES[code].community_slang) >= 8, f"[{code}] missing community_slang entries"
+        assert CULTURE_PROFILES[code].avoid_formal_note, f"[{code}] missing avoid_formal_note"
+
+    for loc, stiff_dlg in (
+        ("de", "Entschuldigung, könnten Sie uns bitte porten?"),
+        ("fr", "Pourriez-vous invoquer le groupe, s'il vous plaît ?"),
+        ("es", "Disculpe, ¿podría usted invocar al grupo?"),
+        ("zh", "請問您能否賜予我一些魔法水？"),
+        ("ko_reddit", "파티장님께서 파티원을 추방하였습니다."),
+    ):
+        sc = EpisodeScript(
+            episode_number=1,
+            source_post_no="stiff01",
+            source_title="Clean Title",
+            source_url="",
+            subtitle="Clean subtitle.",
+            cuts=[
+                ComicCut(cut_index=1, layout_slot="top", characters=["오크 전사"], speaker="오크 전사", dialogue=stiff_dlg, visual_prompt="Action pose on pure white."),
+                ComicCut(cut_index=2, layout_slot="bottom", characters=["노움 도적"], speaker="노움 도적", dialogue="Ok!", visual_prompt="Reaction pose on pure white."),
+                ComicCut(cut_index=3, layout_slot="top", characters=["오크 전사"], wordless=True, visual_prompt="Close-up on pure white."),
+                ComicCut(cut_index=4, layout_slot="bottom", characters=["노움 도적"], speaker="노움 도적", dialogue="Done!", visual_prompt="Finale on pure white."),
+            ],
+        )
+        rep = audit_global_script(sc, locale_code=loc)
+        assert rep["passed"] is False, f"[{loc}] failed to block formal translationese: {stiff_dlg!r}"
+        assert any("formal/translationese" in e for e in rep["errors"]), rep["errors"]
+
+
+

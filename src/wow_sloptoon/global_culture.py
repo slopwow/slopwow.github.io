@@ -26,7 +26,7 @@ from wow_sloptoon.models import EpisodeScript
 
 @dataclass(frozen=True)
 class CultureProfile:
-    """Regional WoW community culture, native gamer glossary, and bubble budget."""
+    """Regional WoW community culture, native gamer glossary, slang, and bubble budget."""
 
     code: str
     region_name: str
@@ -37,6 +37,8 @@ class CultureProfile:
     wow_glossary: Mapping[str, str]
     max_bubble_chars: int
     ideal_bubble_chars: tuple[int, int]
+    community_slang: tuple[str, ...] = ()
+    avoid_formal_note: str = ""
 
 
 CULTURE_PROFILES: dict[str, CultureProfile] = {
@@ -66,6 +68,8 @@ CULTURE_PROFILES: dict[str, CultureProfile] = {
         },
         max_bubble_chars=78,
         ideal_bubble_chars=(24, 62),
+        community_slang=("pug", "OOM", "LoS", "BiS", "BoP", "lock", "warr", "pally", "huntard", "tank diff", "bubble-hearth", "ninja"),
+        avoid_formal_note="Never sound like polite customer support or an essay; write blunt Discord/party chat.",
     ),
     "de": CultureProfile(
         code="de",
@@ -92,6 +96,8 @@ CULTURE_PROFILES: dict[str, CultureProfile] = {
         },
         max_bubble_chars=84,
         ideal_bubble_chars=(26, 68),
+        community_slang=("DD", "Inze/Ini", "porten", "pullen", "wipen", "rezzen", "kicken", "Hexer", "Schami", "Dudu", "Angstblase", "Alter/Ey"),
+        avoid_formal_note="ALWAYS use informal 'du' — NEVER polite 'Sie' or stiff textbook German.",
     ),
     "fr": CultureProfile(
         code="fr",
@@ -119,6 +125,8 @@ CULTURE_PROFILES: dict[str, CultureProfile] = {
         },
         max_bubble_chars=84,
         ideal_bubble_chars=(26, 68),
+        community_slang=("pex/pexer", "DJ", "PU", "HL", "stuff", "TP", "cupi", "Démo", "Drood", "Fufu", "Chamy", "bulle-PdF", "mdr"),
+        avoid_formal_note="ALWAYS use informal 'tu' for 1-on-1 banter ('vous' ONLY when addressing multiple teammates); never stiff literary French.",
     ),
     "es": CultureProfile(
         code="es",
@@ -146,6 +154,8 @@ CULTURE_PROFILES: dict[str, CultureProfile] = {
         },
         max_bubble_chars=82,
         ideal_bubble_chars=(24, 66),
+        community_slang=("mazmo", "pullear", "wipear", "ninjear", "levear", "TP", "pompa", "manco", "Caza", "Chami", "Sacer", "jaja"),
+        avoid_formal_note="ALWAYS use informal 'tú' — NEVER polite 'usted' or stiff translated phrasing.",
     ),
     "zh": CultureProfile(
         code="zh",
@@ -176,6 +186,8 @@ CULTURE_PROFILES: dict[str, CultureProfile] = {
         },
         max_bubble_chars=34,
         ideal_bubble_chars=(12, 26),
+        community_slang=("打本/刷本", "野團", "OT", "沒魔", "卡視角", "拉人", "放生", "跳車", "黑裝", "小D", "藍胖", "無敵爐石", "笑死/傻眼"),
+        avoid_formal_note="Use natural TW/HK spoken gamer Traditional Chinese (Mainland readable) with casual particles (欸/啦/喔/耶); never stiff literary honorifics.",
     ),
     "ko_reddit": CultureProfile(
         code="ko_reddit",
@@ -202,6 +214,8 @@ CULTURE_PROFILES: dict[str, CultureProfile] = {
         },
         max_bubble_chars=38,
         ideal_bubble_chars=(14, 30),
+        community_slang=("인던", "막공", "전탱/보기/회드/고흑/악흑", "어글", "애드", "오링", "물탐", "주특입/차비", "보축/천보", "파추/칼추방", "물빵", "현타/억까"),
+        avoid_formal_note="Write natural Korean WoW party-chat banter; never stiff AI narration ('~하였습니다', '~하는 상황입니다').",
     ),
 }
 
@@ -299,9 +313,11 @@ def build_global_localization_prompt(
     for code in locales:
         prof = CULTURE_PROFILES[code]
         terms = ", ".join(f"{k}={v}" for k, v in list(prof.wow_glossary.items())[:7])
+        slang = ", ".join(prof.community_slang)
         locale_guides.append(
             f"- `{code}` ({prof.language_name}, max {prof.max_bubble_chars} chars/bubble): "
-            f"{prof.humor_dna} {prof.voice_rule} Terms: {terms}."
+            f"{prof.humor_dna} {prof.voice_rule} {prof.avoid_formal_note} "
+            f"Terms: {terms}. Community slang: {slang}."
         )
 
     beats: list[str] = []
@@ -345,6 +361,12 @@ _GLOBAL_FORBIDDEN_KR_GALLERY_RE = re.compile(
     r"(?:dcinside|포에버갤|디시인사이드|개념글|념글|\binven\b|인벤)",
     re.IGNORECASE,
 )
+_GLOBAL_FORBIDDEN_HARDCORE_RE = re.compile(
+    r"(?:\b(?:hardcore|wowhardcore|self[- ]found|mak'?gora|permadeath|we\s+go\s+agane)\b|하드코어|專家模式)",
+    re.IGNORECASE,
+)
+_KO_GLOBAL_FORBIDDEN_LABEL_RE = re.compile(r"(?:역수출|레딧)")
+_HANGUL_RE = re.compile(r"[가-힣]")
 _IMP_RE = re.compile(
     r"(?:임프|小鬼|\b(?:imp|imps|wichtel|diablotins?|diablillos?)\b)",
     re.IGNORECASE,
@@ -357,6 +379,13 @@ _STIFF_CLONE_RE = re.compile(
     r"\b(?:standing\s+side[- ]by[- ]side|facing\s+straight\s+forward|a[- ]pose|t[- ]pose|turnaround\s+pose)\b",
     re.IGNORECASE,
 )
+_STIFF_FORMAL_TRANSLATIONESE_BY_LOCALE: dict[str, re.Pattern[str]] = {
+    "de": re.compile(r"\b(?:könnten\s+Sie|würden\s+Sie|haben\s+Sie|sind\s+Sie|Ihnen|Sehr\s+geehrte)\b"),
+    "fr": re.compile(r"\b(?:pourriez-vous|veuillez|auriez-vous\s+l'amabilité|je\s+vous\s+prie)\b", re.IGNORECASE),
+    "es": re.compile(r"\b(?:usted|ustedes|disculpe|sería\s+tan\s+amable)\b", re.IGNORECASE),
+    "zh": re.compile(r"(?:敬請|賜予|閣下|能否請您|請問您)"),
+    "ko_reddit": re.compile(r"(?:하였습니다|되었습니다|하는\s*상황입니다|말씀드리겠습니다)"),
+}
 
 
 def _bubble_effective_len(dialogue: str, locale_code: str) -> int:
@@ -443,6 +472,12 @@ def audit_global_script(
         if _GLOBAL_FORBIDDEN_KR_GALLERY_RE.search(text):
             anonymity_ok = False
             errors.append(f"Korean gallery reference leaked in {locale_code} {where}.")
+        if check_meta and _GLOBAL_FORBIDDEN_HARDCORE_RE.search(text):
+            anonymity_ok = False
+            errors.append(f"Unreleased Hardcore mode term leaked in {locale_code} {where}: {text!r}.")
+        if check_meta and locale_code == "ko_reddit" and _KO_GLOBAL_FORBIDDEN_LABEL_RE.search(text):
+            anonymity_ok = False
+            errors.append(f"Forbidden KR global label ('역수출'/'레딧') leaked in {where}: {text!r}.")
 
     _check_anonymity(script.source_title, "title", check_meta=True)
     _check_anonymity(script.subtitle, "subtitle", check_meta=True)
@@ -509,17 +544,43 @@ def audit_global_script(
                         dialogue_ok = False
                         errors.append(f"{loc} packs multiple labeled speakers into one bubble.")
                 _check_anonymity(dlg, f"{loc} dialogue", check_meta=True)
+                formal_re = _STIFF_FORMAL_TRANSLATIONESE_BY_LOCALE.get(locale_code)
+                if formal_re:
+                    m_formal = formal_re.search(dlg)
+                    if m_formal:
+                        dialogue_ok = False
+                        errors.append(
+                            f"{loc} [{locale_code}] dialogue sounds overly formal/translationese "
+                            f"({m_formal.group(0)!r}); rewrite in casual native WoW party-chat slang."
+                        )
 
         if cut.item_tooltip:
+            tip = cut.item_tooltip
+            if locale_code != "ko_reddit":
+                if tip.wowhead_item_id is not None:
+                    no_canon_conflict = False
+                    errors.append(
+                        f"{loc} [{locale_code}] item_tooltip sets wowhead_item_id={tip.wowhead_item_id}; "
+                        "set wowhead_item_id=None on non-KR global editions to prevent Korean Wowhead bleed."
+                    )
+                if tip.image_path:
+                    no_canon_conflict = False
+                    errors.append(
+                        f"{loc} [{locale_code}] item_tooltip sets screenshot image_path={tip.image_path!r}; "
+                        "use localized programmatic text fields instead of Korean screenshots."
+                    )
             tip_blob = " ".join(
                 [
-                    cut.item_tooltip.item_name or "",
-                    cut.item_tooltip.slot_left or "",
-                    cut.item_tooltip.slot_right or "",
-                    *cut.item_tooltip.lines,
-                    *cut.item_tooltip.equip_effects,
+                    tip.item_name or "",
+                    tip.slot_left or "",
+                    tip.slot_right or "",
+                    *tip.lines,
+                    *tip.equip_effects,
                 ]
             ).strip()
+            if locale_code != "ko_reddit" and _HANGUL_RE.search(tip_blob):
+                no_canon_conflict = False
+                errors.append(f"{loc} [{locale_code}] item_tooltip contains untranslated Korean Hangul text.")
             _check_anonymity(tip_blob, f"{loc} item_tooltip", check_meta=True)
 
         _check_anonymity(vp, f"{loc} visual_prompt", check_meta=False)

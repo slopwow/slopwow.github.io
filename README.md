@@ -5,10 +5,18 @@
 > **운영 정책**: 디시인사이드 업로드는 영구 중단(자동 게시 금지·외부 글쓰기 링크 없음) 상태이며, 본 프로젝트는 정적 웹 아카이브([slopwow.github.io](https://slopwow.github.io/)) 전용으로 제작·배포합니다.
 
 - **단일 비주얼 정본 (노선 A — 2~2.5등신 귀염뽀짝 SD)**:
-  - 화풍 마스터: `assets/diorama_style_ref.jpg` (얇은 펜선, 2단 셀 채색, 순백 `#FFFFFF` 여백 감성)
+  - 듀얼 화풍 마스터: `assets/style_master_ep077.jpg` + `assets/style_master_ep025.jpg` (legacy fallback: `assets/diorama_style_ref.jpg` — 얇은 펜선, 2단 셀 채색, 순백 `#FFFFFF` 여백 감성)
   - 고정 9인 캐스트: `assets/turnarounds/<cast_id>.jpg` (2.5등신 3면 턴어라운드 정본)
   - 고정 동행 펫 2종: `드워프 사냥꾼` 동행 **아기 곰**(`assets/turnarounds/hunter_bear.jpg`), `인간 흑마법사` 동행 **공허방랑자**(`assets/turnarounds/warlock_voidwalker.jpg`)
   - 모든 몹·보스·NPC·엑스트라까지 동일한 2~2.5등신 SD 화풍으로 통일합니다.
+- **글로벌 6개국어 동시 연재 (`SlopWowToon` · `@slopwowtoon`)**:
+  - 영어(`/en/`), 독일어(`/de/`), 프랑스어(`/fr/`), 스페인어(`/es/`), 번체중문(`/zh/`), 한국어 글로벌(`/reddit/`) 전 6개국이 **동일 편수·동일 순서·동일 번호(`#01`~`#N`)**로 동기화됩니다.
+  - 새 채팅에서 아래 프롬프트 한 줄만 입력하면 워크스페이스 스킬 [`.agents/skills/slopwow-produce/SKILL.md`](./.agents/skills/slopwow-produce/SKILL.md)로 0원 제작·검수·배포까지 자동 진행됩니다.
+
+```text
+slopwow-produce 스킬과 references/slang_bible.md(각국 와우 커뮤니티 은어·줄임말·파티창 구어체, 정중한 번역투 금지)를 적용해 SlopWowToon 글로벌 6개국(EN/DE/FR/ES/ZH/KR) 신규 에피소드 1편을 처음부터 끝까지 0원 파이프라인으로 제작·검수·테스트·배포해줘.
+소재: scout-global로 와우 포에버 보편 갓스토리 자동 엄선 (또는 여기에 주제/URL/한국 ep번호 입력)
+```
 - **서사·대사 원칙**:
   - 원글을 읽지 않아도 100% 이해되는 **4~7컷(권장 5~6컷)** 완결 구성 + **무언 대왕 클로즈업 정지 컷 최소 1컷**
   - **말풍선당 1~2줄(16~30자) 찰진 와우 구어체**, 100% 익명화(직업 호칭만 사용), 원본 개념글 제목 100% 원문 일치
@@ -69,6 +77,9 @@ SLOPTOON_ARCHIVE_BASE_URL=https://slopwow.github.io
 
 | 명령어 | 설명 |
 | :--- | :--- |
+| `python -m wow_sloptoon.cli scout-global --limit 15` | 글로벌 6대 문화권 와우 포에버 커뮤니티 소재 정찰·랭킹(이미 제작된 소재 자동 제외) |
+| `python -m wow_sloptoon.cli prep-cuts <bundle.json>` | 6개국 대본 사전 감사 + Dual-Master 3-Ref 브리프 생성(`--anchor` 2단계 / `--from-kr epXXX` 클린 컷 추출) |
+| `python -m wow_sloptoon.cli publish-global <bundle.json> --raw-dir <dir>` | 6개국 동일 `#N` 원자적 조판(Q90 JPG · 0px 겹침) + `@slopwowtoon` X 킷 + `site/` 빌드 |
 | `python -m wow_sloptoon.cli scout` | 포에버갤(`wowforever`) 2026-11 정식 출시 이후 미제작 개념글 후보 탐색·랭킹 |
 | `python -m wow_sloptoon.cli generate --post-no <글번호> --dry-run` | API 호출 없이 콘티 JSON 생성 파이프라인만 미리 테스트 |
 | `python -m wow_sloptoon.cli generate --post-no <글번호>` | 특정 포에버갤 개념글 번호로 4~7컷 SD 웹툰 1화 생성 + 아카이브 재빌드 |

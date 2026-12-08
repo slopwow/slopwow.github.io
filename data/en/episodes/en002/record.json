@@ -1,8 +1,6 @@
 {
   "episode_id": "en002",
   "episode_number": 2,
-  "story_key": "forever_six_hours_brd",
-  "subreddit": "",
   "title": "Six Hours in Blackrock Depths",
   "subtitle": "A cheerful first-time healer loves dungeons until a full Blackrock Depths run breaks her.",
   "created_at": "2026-12-04T07:00:00Z",
@@ -15,9 +13,11 @@
   "full_image_rel": "data/en/episodes/en002/episode_full.jpg",
   "thumb_image_rel": "data/en/episodes/en002/thumb.jpg",
   "page_images_rel": [
-    "data/en/episodes/en002/page_1.png",
-    "data/en/episodes/en002/page_2.png",
-    "data/en/episodes/en002/page_3.png"
+    "data/en/episodes/en002/page_1.jpg",
+    "data/en/episodes/en002/page_2.jpg",
+    "data/en/episodes/en002/page_3.jpg"
   ],
-  "x_hook": "'Dungeons are so fun! How long could Blackrock Depths take?' Famous last words before a 6-hour labyrinth run."
+  "x_hook": "'Dungeons are so fun! How long could Blackrock Depths take?' Famous last words before a 6-hour labyrinth run.",
+  "story_key": "forever_six_hours_brd",
+  "subreddit": ""
 }

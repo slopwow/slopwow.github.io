@@ -1392,16 +1392,16 @@ def compose_locale_episode(
         lang=locale_code,
     )
 
-    # For non-EN editions, convert page_*.png -> crisp Q90 page_*.jpg (~70% smaller for GitHub Pages headroom)
+    # Convert page_*.png -> crisp Q90 page_*.jpg (~70% smaller for GitHub Pages 1 GB headroom)
     page_paths_final: list[Path] = []
-    if compact_jpg_pages and locale_code != "en":
+    if compact_jpg_pages:
         for p_png in result.page_paths:
             p_jpg = p_png.with_suffix(".jpg")
             with Image.open(p_png) as im:
                 im.convert("RGB").save(p_jpg, format="JPEG", quality=90, optimize=True)
             p_png.unlink(missing_ok=True)
             page_paths_final.append(p_jpg)
-        # Drop redundant raw backup on secondary editions to keep repo lean
+        # Drop redundant raw backup to keep git & site/ lean
         (out_dir / "episode_full_raw.jpg").unlink(missing_ok=True)
     else:
         page_paths_final = list(result.page_paths)
@@ -1458,21 +1458,55 @@ def compose_multilingual_episode(
     x_hooks_by_locale: Mapping[str, str] | None = None,
     episode_ids_by_locale: Mapping[str, str] | None = None,
     audit_scripts: bool = True,
+    allow_partial: bool = False,
+    compact_jpg_pages: bool = True,
 ) -> dict[str, GlobalEpisodeRecord]:
-    """Compose ONE brand-new 4~7 cut episode simultaneously across all requested languages (1 draw -> N locales).
+    """Atomically compose ONE 4~7 cut episode simultaneously across all 6 languages (1 draw -> 6 locales).
 
-    Runs `audit_global_script()` on every localized script BEFORE composing (when `audit_scripts=True`),
-    then validates `passed == True`, `total_overlap_px == 0`, and `total_tooltip_overlap_px == 0`
-    for every generated language edition and persists all updated `episodes.json` indexes.
+    Enforces pre-flight parity (non-empty `story_key`, all 6 locales unless `allow_partial=True`,
+    identical `episode_number`, `cut_count`, and `wordless` indices), stages all outputs into
+    temporary folders, validates `passed == True`, `total_overlap_px == 0`, and
+    `total_tooltip_overlap_px == 0` across every locale, and commits directories + `episodes.json`
+    only after all locales succeed (zero half-written desynchronized state on failure).
     """
     root = Path(project_root)
-    hooks = x_hooks_by_locale or {}
-    ep_ids = episode_ids_by_locale or {}
-    out_records: dict[str, GlobalEpisodeRecord] = {}
+    clean_key = (story_key or "").strip()
+    if not clean_key:
+        raise ValueError("story_key must be non-empty for synchronized multilingual composition.")
+    if not scripts_by_locale:
+        raise ValueError("scripts_by_locale cannot be empty.")
+
+    unknown = [c for c in scripts_by_locale if c not in GLOBAL_LOCALES]
+    if unknown:
+        raise ValueError(f"Unsupported locale(s): {unknown!r}")
+    if not allow_partial:
+        missing = [c for c in GLOBAL_LOCALE_ORDER if c not in scripts_by_locale]
+        if missing:
+            raise ValueError(
+                f"All 6 global locales are required for parity (missing: {missing}); "
+                "pass allow_partial=True only for isolated tests."
+            )
+
+    # Pre-flight cross-locale structural parity + script audits before touching disk
+    ref_code, ref_script = next(iter(scripts_by_locale.items()))
+    ref_num = ref_script.episode_number
+    ref_cut_count = len(ref_script.cuts)
+    ref_wordless = [c.cut_index for c in sorted(ref_script.cuts, key=lambda x: x.cut_index) if c.wordless]
 
     for code, script in scripts_by_locale.items():
-        if code not in GLOBAL_LOCALES:
-            raise ValueError(f"Unsupported locale: {code!r}")
+        if script.episode_number != ref_num:
+            raise ValueError(
+                f"Cross-locale episode_number mismatch: [{code}]={script.episode_number} != [{ref_code}]={ref_num}."
+            )
+        if len(script.cuts) != ref_cut_count:
+            raise ValueError(
+                f"Cross-locale cut_count mismatch: [{code}]={len(script.cuts)} != [{ref_code}]={ref_cut_count}."
+            )
+        cur_wordless = [c.cut_index for c in sorted(script.cuts, key=lambda x: x.cut_index) if c.wordless]
+        if cur_wordless != ref_wordless:
+            raise ValueError(
+                f"Cross-locale wordless cut mismatch: [{code}]={cur_wordless} != [{ref_code}]={ref_wordless}."
+            )
         if audit_scripts:
             script_audit = audit_global_script(script, locale_code=code)
             if not script_audit["passed"]:
@@ -1481,43 +1515,97 @@ def compose_multilingual_episode(
                     + "; ".join(script_audit["errors"])
                 )
 
-    for code, script in scripts_by_locale.items():
-        loc = GLOBAL_LOCALES[code]
-        ep_id = ep_ids.get(code) or f"{loc.ep_prefix}{script.episode_number:03d}"
-        ep_dir = root / "data" / loc.data_dir_name / "episodes" / ep_id
+    hooks = x_hooks_by_locale or {}
+    ep_ids = episode_ids_by_locale or {}
+    staged: list[tuple[str, str, Path, Path, GlobalEpisodeRecord]] = []
 
-        rec, _ = compose_locale_episode(
-            code,
-            script,
-            raw_cut_paths,
-            ep_dir,
-            episode_id=ep_id,
-            created_at=created_at,
-            story_key=story_key,
-            subreddit=subreddit,
-            x_hook=hooks.get(code, ""),
-            project_root=root,
-            compact_jpg_pages=(code != "en"),
-        )
-        audit = json.loads((ep_dir / "audit.json").read_text(encoding="utf-8"))
-        if (
-            not audit.get("passed")
-            or audit.get("total_overlap_px", 1) != 0
-            or audit.get("total_tooltip_overlap_px", 1) != 0
-        ):
-            raise ValueError(
-                f"[{code}/{ep_id}] overlap audit failed: "
-                f"passed={audit.get('passed')}, bubble={audit.get('total_overlap_px')}, "
-                f"tooltip={audit.get('total_tooltip_overlap_px')}"
+    try:
+        # Phase 1: Stage and audit all locales before touching any live episode directory or index
+        for code, script in scripts_by_locale.items():
+            loc = GLOBAL_LOCALES[code]
+            ep_id = ep_ids.get(code) or f"{loc.ep_prefix}{script.episode_number:03d}"
+            final_dir = root / "data" / loc.data_dir_name / "episodes" / ep_id
+            stage_dir = final_dir.parent / f".stage_{ep_id}"
+            if stage_dir.exists():
+                shutil.rmtree(stage_dir)
+
+            rec, _ = compose_locale_episode(
+                code,
+                script,
+                raw_cut_paths,
+                stage_dir,
+                episode_id=ep_id,
+                created_at=created_at,
+                story_key=clean_key,
+                subreddit=subreddit,
+                x_hook=hooks.get(code, ""),
+                project_root=root,
+                compact_jpg_pages=compact_jpg_pages,
             )
+            audit = json.loads((stage_dir / "audit.json").read_text(encoding="utf-8"))
+            if (
+                not audit.get("passed")
+                or audit.get("total_overlap_px", 1) != 0
+                or audit.get("total_tooltip_overlap_px", 1) != 0
+            ):
+                raise ValueError(
+                    f"[{code}/{ep_id}] overlap audit failed: "
+                    f"passed={audit.get('passed')}, bubble={audit.get('total_overlap_px')}, "
+                    f"tooltip={audit.get('total_tooltip_overlap_px')}"
+                )
 
-        idx_json = root / "data" / loc.data_dir_name / "episodes.json"
-        existing = {r.episode_id: r for r in load_global_episodes(idx_json)}
-        existing[ep_id] = rec
-        save_global_episodes(idx_json, list(existing.values()))
-        out_records[code] = rec
+            # Rewrite relative image paths from .stage_<ep_id> -> final <ep_id>
+            stage_seg = f"/.stage_{ep_id}/"
+            final_seg = f"/{ep_id}/"
+            final_rec = rec.model_copy(
+                update={
+                    "full_image_rel": rec.full_image_rel.replace(stage_seg, final_seg),
+                    "thumb_image_rel": rec.thumb_image_rel.replace(stage_seg, final_seg),
+                    "page_images_rel": [p.replace(stage_seg, final_seg) for p in rec.page_images_rel],
+                }
+            )
+            (stage_dir / "record.json").write_text(
+                json.dumps(final_rec.model_dump(mode="json"), ensure_ascii=False, indent=2) + "\n",
+                encoding="utf-8",
+            )
+            staged.append((code, ep_id, stage_dir, final_dir, final_rec))
 
-    return out_records
+        # Phase 2: All locales passed -> commit directories and episodes.json indexes
+        out_records: dict[str, GlobalEpisodeRecord] = {}
+        for code, ep_id, stage_dir, final_dir, final_rec in staged:
+            loc = GLOBAL_LOCALES[code]
+            backup_dir = final_dir.parent / f".bak_{ep_id}"
+            if backup_dir.exists():
+                shutil.rmtree(backup_dir)
+            if final_dir.exists():
+                final_dir.rename(backup_dir)
+            try:
+                stage_dir.rename(final_dir)
+            except Exception:
+                if backup_dir.exists() and not final_dir.exists():
+                    backup_dir.rename(final_dir)
+                raise
+            finally:
+                if backup_dir.exists():
+                    shutil.rmtree(backup_dir, ignore_errors=True)
+
+            idx_json = root / "data" / loc.data_dir_name / "episodes.json"
+            existing = {r.episode_id: r for r in load_global_episodes(idx_json)}
+            existing[ep_id] = final_rec
+            save_global_episodes(idx_json, list(existing.values()))
+            out_records[code] = final_rec
+
+        return out_records
+    finally:
+        for _, _, stage_dir, _, _ in staged:
+            if stage_dir.exists():
+                shutil.rmtree(stage_dir, ignore_errors=True)
+        for code, script in scripts_by_locale.items():
+            loc = GLOBAL_LOCALES[code]
+            ep_id = ep_ids.get(code) or f"{loc.ep_prefix}{script.episode_number:03d}"
+            leftover = root / "data" / loc.data_dir_name / "episodes" / f".stage_{ep_id}"
+            if leftover.exists():
+                shutil.rmtree(leftover, ignore_errors=True)
 
 
 # ---------------------------------------------------------------------------
@@ -2239,7 +2327,6 @@ def build_single_locale_site(
             if recs
             else ""
         )
-        sub_chip = f" · {ep['subreddit']}" if ep.get("subreddit") else ""
 
         embedded_ep = _safe_json({
             "episodes": [
@@ -2285,7 +2372,7 @@ def build_single_locale_site(
       </div>
 
       <header class="reader-head" data-enter>
-        <p class="reader-kicker">EP.{ep['episode_number']:02d} · {html.escape(ep['date_short'])} · {ep['cut_count']} {html.escape(ui['panels_unit'])}{html.escape(sub_chip)}</p>
+        <p class="reader-kicker">EP.{ep['episode_number']:02d} · {html.escape(ep['date_short'])} · {ep['cut_count']} {html.escape(ui['panels_unit'])}</p>
         <h1 class="reader-h1">{html.escape(ep['title'])}</h1>
         <p class="reader-lead">{html.escape(ep['subtitle'])}</p>
         <div class="reader-head-row">
@@ -2480,30 +2567,20 @@ def build_locale_x_launch_kit(
     use_cjk = loc.html_lang == "ko" or loc.html_lang.startswith("zh")
 
     guide = [
-        f"# {loc.site_name} (`{loc.x_handle}`) X (Twitter) Account Setup & Launch Kit",
+        f"# {loc.site_name} ({loc.iso_short}) Localized Share Pack — Single Account `{loc.x_handle}`",
         "",
-        "## 1. Account Profile (Copy-Paste)",
+        f"> Official X account is unified on English **`{loc.x_handle}`** (`https://slopwow.github.io/en/`). "
+        "Do NOT overwrite the account bio/website with localized values; use these packs for localized quote/reply shares.",
         "",
-        "| Field | Value |",
+        "## 1. Localized Assets",
+        "",
+        "| Asset | Path |",
         "| :--- | :--- |",
-        f"| **Handle** | `{loc.x_handle}` |",
-        f"| **Display Name** | `{loc.site_name}` |",
-        f"| **Bio** | `{loc.x_bio}` |",
-        f"| **Location** | `{loc.x_location}` |",
-        f"| **Website** | `https://slopwow.github.io/{loc.route_dir}/` |",
-        "| **Profile Photo (800x800)** | `assets/x_branding/profile_avatar_800x800.png` |",
-        f"| **Header Banner (1500x500)** | `assets/x_branding/{loc.code}/header_banner_1500x500.png` |",
+        f"| **Archive URL** | `https://slopwow.github.io/{loc.route_dir}/` |",
+        f"| **OG / Share Card (1200x630)** | `assets/x_branding/{loc.code}/og_card_1200x630.png` |",
+        f"| **Header Reference (1500x500)** | `assets/x_branding/{loc.code}/header_banner_1500x500.png` |",
         "",
-        "## 2. Pinned Intro Post",
-        "",
-        "```text",
-        f"{loc.site_name} — {loc.site_tagline}.",
-        "",
-        f"https://slopwow.github.io/{loc.route_dir}/",
-        f"{loc.x_hashtags}",
-        "```",
-        "",
-        f"## 3. Ready-to-Post Episode Packs ({len(ordered_desc)} strips)",
+        f"## 2. Ready-to-Share Episode Packs ({len(ordered_desc)} strips)",
         "",
     ]
 
@@ -2579,8 +2656,21 @@ def build_locale_x_launch_kit(
 
 
 def build_all_locale_x_kits(project_root: Path) -> dict[str, Path]:
-    """Generate per-country X branding banners & upload kits for DE, FR, ES, ZH-TW, and KO-Reddit."""
+    """Generate the primary English `@slopwowtoon` X launch kit plus localized share packs for all 6 locales."""
+    from wow_sloptoon.en_edition import load_en_episodes
+    from wow_sloptoon.x_branding import build_x_launch_kit
+
+    root = Path(project_root)
     out: dict[str, Path] = {}
+    en_json = root / "data" / "en" / "episodes.json"
+    if en_json.exists():
+        en_records = load_en_episodes(en_json)
+        out["en"] = build_x_launch_kit(
+            en_records,
+            project_root=root,
+            branding_dir=root / "assets" / "x_branding",
+            x_kit_dir=root / "data" / "x_kit",
+        )
     for code in ("de", "fr", "es", "zh", "ko_reddit"):
-        out[code] = build_locale_x_launch_kit(code, project_root=project_root)
+        out[code] = build_locale_x_launch_kit(code, project_root=root)
     return out

@@ -1,8 +1,6 @@
 {
   "episode_id": "en017",
   "episode_number": 17,
-  "story_key": "forever_mind_control_cliff",
-  "subreddit": "",
   "title": "Quit Leveling to Mind-Control People Off Cliffs",
   "subtitle": "A Priest joined WoW for Mind Control cliff clips—and now works a daily 2-hour gravity shift.",
   "created_at": "2026-12-08T02:10:00Z",
@@ -15,9 +13,11 @@
   "full_image_rel": "data/en/episodes/en017/episode_full.jpg",
   "thumb_image_rel": "data/en/episodes/en017/thumb.jpg",
   "page_images_rel": [
-    "data/en/episodes/en017/page_1.png",
-    "data/en/episodes/en017/page_2.png",
-    "data/en/episodes/en017/page_3.png"
+    "data/en/episodes/en017/page_1.jpg",
+    "data/en/episodes/en017/page_2.jpg",
+    "data/en/episodes/en017/page_3.jpg"
   ],
-  "x_hook": "Joined WoW after seeing Mind Control cliff clips -> clocks in 2 hours daily at Thousand Needles, Thandol Span, and the Booty Bay boat. 'I'll level next month!'"
+  "x_hook": "Joined WoW after seeing Mind Control cliff clips -> clocks in 2 hours daily at Thousand Needles, Thandol Span, and the Booty Bay boat. 'I'll level next month!'",
+  "story_key": "forever_mind_control_cliff",
+  "subreddit": ""
 }

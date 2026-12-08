@@ -1,8 +1,6 @@
 {
   "episode_id": "en007",
   "episode_number": 7,
-  "story_key": "forever_tank_tax_green_loot",
-  "subreddit": "",
   "title": "Tank Tax on Green Loot",
   "subtitle": "A healer rolls Greed on a random green drop and learns about a brand-new dungeon rule.",
   "created_at": "2026-12-04T12:00:00Z",
@@ -15,9 +13,11 @@
   "full_image_rel": "data/en/episodes/en007/episode_full.jpg",
   "thumb_image_rel": "data/en/episodes/en007/thumb.jpg",
   "page_images_rel": [
-    "data/en/episodes/en007/page_1.png",
-    "data/en/episodes/en007/page_2.png",
-    "data/en/episodes/en007/page_3.png"
+    "data/en/episodes/en007/page_1.jpg",
+    "data/en/episodes/en007/page_2.jpg",
+    "data/en/episodes/en007/page_3.jpg"
   ],
-  "x_hook": "Rolled Greed on a random green drop. Tank yelled 'ALL GREENS ARE TANK TAX' and insta-kicked the healer who was already leaving."
+  "x_hook": "Rolled Greed on a random green drop. Tank yelled 'ALL GREENS ARE TANK TAX' and insta-kicked the healer who was already leaving.",
+  "story_key": "forever_tank_tax_green_loot",
+  "subreddit": ""
 }

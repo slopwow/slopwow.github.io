@@ -1,8 +1,6 @@
 {
   "episode_id": "en001",
   "episode_number": 1,
-  "story_key": "forever_free_summons_end",
-  "subreddit": "",
   "title": "Free Summons End Today",
   "subtitle": "A Warlock burns four Soul Shards summoning the group and gets kicked right before pull.",
   "created_at": "2026-12-04T06:00:00Z",
@@ -15,9 +13,11 @@
   "full_image_rel": "data/en/episodes/en001/episode_full.jpg",
   "thumb_image_rel": "data/en/episodes/en001/thumb.jpg",
   "page_images_rel": [
-    "data/en/episodes/en001/page_1.png",
-    "data/en/episodes/en001/page_2.png",
-    "data/en/episodes/en001/page_3.png"
+    "data/en/episodes/en001/page_1.jpg",
+    "data/en/episodes/en001/page_2.jpg",
+    "data/en/episodes/en001/page_3.jpg"
   ],
-  "x_hook": "Burn 4 Soul Shards summoning the entire party to the entrance, get kicked 2 seconds later for another DPS. Warlock pain is eternal."
+  "x_hook": "Burn 4 Soul Shards summoning the entire party to the entrance, get kicked 2 seconds later for another DPS. Warlock pain is eternal.",
+  "story_key": "forever_free_summons_end",
+  "subreddit": ""
 }

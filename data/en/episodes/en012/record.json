@@ -1,8 +1,6 @@
 {
   "episode_id": "en012",
   "episode_number": 12,
-  "story_key": "forever_newbie_tank_pep_talk",
-  "subreddit": "",
   "title": "Newbie Tank Pep Talk",
   "subtitle": "A veteran Warrior cheers up a nervous first-time tank and accidentally roasts every DPS nearby.",
   "created_at": "2026-12-04T17:00:00Z",
@@ -15,9 +13,11 @@
   "full_image_rel": "data/en/episodes/en012/episode_full.jpg",
   "thumb_image_rel": "data/en/episodes/en012/thumb.jpg",
   "page_images_rel": [
-    "data/en/episodes/en012/page_1.png",
-    "data/en/episodes/en012/page_2.png",
-    "data/en/episodes/en012/page_3.png"
+    "data/en/episodes/en012/page_1.jpg",
+    "data/en/episodes/en012/page_2.jpg",
+    "data/en/episodes/en012/page_3.jpg"
   ],
-  "x_hook": "Veteran tank giving a wholesome pep talk to a nervous sprout tank... then casually obliterating every DPS standing in earshot."
+  "x_hook": "Veteran tank giving a wholesome pep talk to a nervous sprout tank... then casually obliterating every DPS standing in earshot.",
+  "story_key": "forever_newbie_tank_pep_talk",
+  "subreddit": ""
 }
