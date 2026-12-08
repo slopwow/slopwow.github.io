@@ -758,7 +758,6 @@ select:focus-visible {
 
 /* ---------- Screen 1: Editorial Split Hero ---------- */
 .en-hero {
-  min-height: calc(100svh - var(--nav-h));
   display: flex;
   align-items: center;
   padding: 56px 0 64px;
@@ -781,18 +780,17 @@ select:focus-visible {
   font-size: 13px;
   font-weight: 500;
   color: var(--muted);
-  margin: 0 0 18px;
+  margin: 0 0 14px;
 }
 
 .hero-h1 {
   font-family: var(--font-display);
-  font-size: clamp(2.35rem, 3.8vw, 3.45rem);
-  font-weight: 600;
-  line-height: 1.06;
-  letter-spacing: -0.038em;
+  font-size: clamp(2.6rem, 4.6vw, 4.1rem);
+  font-weight: 700;
+  line-height: 1.02;
+  letter-spacing: -0.042em;
   color: var(--ink);
-  margin: 0 0 22px;
-  max-width: 15ch;
+  margin: 0 0 28px;
 }
 
 .hero-lead {
@@ -1561,7 +1559,8 @@ a.manga-panel:hover img {
   .en-nav-links {
     gap: 12px;
   }
-  .en-nav-random {
+  .en-nav-random,
+  .en-nav-follow {
     display: none;
   }
   .en-nav-links .btn {
@@ -2062,7 +2061,7 @@ def _en_nav(
           <a class="en-nav-link" href="{root_to_en}cast.html"{cast_curr}>Cast</a>
           <button type="button" class="en-nav-link en-nav-random js-random-ep">Random</button>
           {switcher}
-          <a class="btn btn-primary" href="{X_PROFILE_URL}" target="_blank" rel="noopener noreferrer">Follow on X</a>
+          <a class="btn btn-primary en-nav-follow" href="{X_PROFILE_URL}" target="_blank" rel="noopener noreferrer">Follow on X</a>
         </nav>
       </div>
     </header>
@@ -2092,10 +2091,6 @@ def _en_footer(
         <div class="footer-top">
           <div>
             <p class="footer-brand">{EN_SITE_NAME}</p>
-            <p class="footer-desc">
-              Original six-panel fantasy MMO comedy strips starring nine chibi adventurers and two companions.
-              Currently hosting {total_episodes} strips free in the browser.
-            </p>
           </div>
           <div class="footer-links">
             <a href="{root_to_en}index.html">All strips</a>
@@ -2174,7 +2169,7 @@ def _render_en_index(
     mage_href = "episodes/en010.html" if "en010" in ep_ids else latest_href
     warlock_href = "episodes/en011.html" if "en011" in ep_ids else latest_href
 
-    page_title = f"{EN_SITE_NAME}: {EN_SITE_TAGLINE}"
+    page_title = EN_SITE_NAME
     social_meta = _en_social_meta(
         title=page_title,
         description=EN_SITE_DESCRIPTION,
@@ -2224,12 +2219,8 @@ def _render_en_index(
     <section class="en-hero" data-enter>
       <div class="wrap hero-split">
         <div class="hero-copy">
-          <p class="hero-meta-line">{len(en_episodes)} strips online · {X_HANDLE}</p>
-          <h1 class="hero-h1">Original six-panel fantasy MMO comic strips.</h1>
-          <p class="hero-lead">
-            Short dungeon comedy featuring nine chibi adventurers and two tiny companions.
-            Read all {len(en_episodes)} strips free in your browser, with new releases posted on X.
-          </p>
+          <p class="hero-meta-line">{len(en_episodes)} strips · {X_HANDLE}</p>
+          <h1 class="hero-h1">{EN_SITE_NAME}</h1>
           <div class="btn-row">
             <a class="btn btn-primary" href="{latest_href}">Read latest strip</a>
             <a class="btn btn-secondary" href="{X_PROFILE_URL}" target="_blank" rel="noopener noreferrer">Follow {X_HANDLE}</a>

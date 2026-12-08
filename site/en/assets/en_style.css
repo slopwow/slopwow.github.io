@@ -224,7 +224,6 @@ select:focus-visible {
 
 /* ---------- Screen 1: Editorial Split Hero ---------- */
 .en-hero {
-  min-height: calc(100svh - var(--nav-h));
   display: flex;
   align-items: center;
   padding: 56px 0 64px;
@@ -247,18 +246,17 @@ select:focus-visible {
   font-size: 13px;
   font-weight: 500;
   color: var(--muted);
-  margin: 0 0 18px;
+  margin: 0 0 14px;
 }
 
 .hero-h1 {
   font-family: var(--font-display);
-  font-size: clamp(2.35rem, 3.8vw, 3.45rem);
-  font-weight: 600;
-  line-height: 1.06;
-  letter-spacing: -0.038em;
+  font-size: clamp(2.6rem, 4.6vw, 4.1rem);
+  font-weight: 700;
+  line-height: 1.02;
+  letter-spacing: -0.042em;
   color: var(--ink);
-  margin: 0 0 22px;
-  max-width: 15ch;
+  margin: 0 0 28px;
 }
 
 .hero-lead {
@@ -1027,7 +1025,8 @@ a.manga-panel:hover img {
   .en-nav-links {
     gap: 12px;
   }
-  .en-nav-random {
+  .en-nav-random,
+  .en-nav-follow {
     display: none;
   }
   .en-nav-links .btn {

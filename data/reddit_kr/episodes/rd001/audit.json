@@ -34,7 +34,7 @@
       "wordless": false,
       "bubble_count": 1,
       "overlap_px": 0,
-      "min_clearance_px": 9.1,
+      "min_clearance_px": 10.0,
       "font_size": 25,
       "art_bbox": [
         115,
@@ -45,7 +45,7 @@
       "tail_target": "left",
       "bubble_center": [
         310.0,
-        195.2
+        186.6
       ],
       "bubble_side_resolved": "left",
       "art_height_ratio": 0.5952,
@@ -57,22 +57,22 @@
       "wordless": false,
       "bubble_count": 1,
       "overlap_px": 0,
-      "min_clearance_px": 8.6,
+      "min_clearance_px": 6.7,
       "font_size": 20,
       "art_bbox": [
-        223,
-        138,
-        620,
+        232,
+        153,
+        610,
         429
       ],
       "tail_target": "left",
       "bubble_center": [
-        297.3,
-        58.2
+        300.0,
+        66.1
       ],
       "bubble_side_resolved": "left",
       "layout_mode_resolved": "top_left",
-      "art_height_ratio": 0.6674,
+      "art_height_ratio": 0.633,
       "cut_index": 2,
       "slot": "bottom",
       "page": 1
@@ -125,7 +125,7 @@
       "wordless": false,
       "bubble_count": 1,
       "overlap_px": 0,
-      "min_clearance_px": 8.5,
+      "min_clearance_px": 11.2,
       "font_size": 25,
       "art_bbox": [
         153,
@@ -136,7 +136,7 @@
       "tail_target": "left",
       "bubble_center": [
         305.1,
-        222.2
+        213.6
       ],
       "bubble_side_resolved": "left",
       "art_height_ratio": 0.5892,
@@ -148,22 +148,22 @@
       "wordless": false,
       "bubble_count": 1,
       "overlap_px": 0,
-      "min_clearance_px": 5.4,
+      "min_clearance_px": 7.2,
       "font_size": 20,
       "art_bbox": [
-        232,
-        138,
-        610,
+        242,
+        153,
+        601,
         429
       ],
       "tail_target": "left",
       "bubble_center": [
-        302.7,
-        58.2
+        306.1,
+        65.3
       ],
       "bubble_side_resolved": "left",
       "layout_mode_resolved": "top_left",
-      "art_height_ratio": 0.6674,
+      "art_height_ratio": 0.633,
       "cut_index": 6,
       "slot": "bottom",
       "page": 3

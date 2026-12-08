@@ -2,11 +2,11 @@
 
 Supports simultaneous single-draw multi-language publishing ("1 draw -> 6 languages"):
 - `en`        (`site/en/`,     `data/en/`)        — English Global Original (`@slopwowtoon`)
-- `de`        (`site/de/`,     `data/de/`)        — Deutsch (`@slopwowtoon_de`)
-- `fr`        (`site/fr/`,     `data/fr/`)        — Français (`@slopwowtoon_fr`)
-- `es`        (`site/es/`,     `data/es/`)        — Español (`@slopwowtoon_es`)
-- `zh`        (`site/zh/`,     `data/zh/`)        — 繁體中文 (`@slopwowtoon_zh`)
-- `ko_reddit` (`site/reddit/`, `data/reddit_kr/`) — 한국어 레딧 역수출관 (`@slopwowtoon_kr`)
+- `de`        (`site/de/`,     `data/de/`)        — Deutsch (`@slopwowtoon`)
+- `fr`        (`site/fr/`,     `data/fr/`)        — Français (`@slopwowtoon`)
+- `es`        (`site/es/`,     `data/es/`)        — Español (`@slopwowtoon`)
+- `zh`        (`site/zh/`,     `data/zh/`)        — 繁體中文 (`@slopwowtoon`)
+- `ko_reddit` (`site/reddit/`, `data/reddit_kr/`) — 한국어 글로벌 역수출관 (`@slopwowtoon`)
 
 Follows tasteskill 2.5.1 Sheet & Ink editorial design discipline:
 - Pure `#FFFFFF` manga paper, `#F5F5F3` subtle step, `#141414` crisp ink, `#1A4BE0` link accent
@@ -419,11 +419,11 @@ GLOBAL_LOCALES: dict[str, GlobalLocaleConfig] = {
             "und zwei winzigen Begleitern. Kostenlos direkt im Browser lesen."
         ),
         legal_notice=(
-            "SlopWowToon DE ist ein inoffizieller Fan-Webcomic inspiriert von klassischen Azeroth-Abenteuern. "
+            "SlopWowToon ist ein inoffizieller Fan-Webcomic inspiriert von klassischen Azeroth-Abenteuern. "
             "Alle Geschichten sind originale Parodien und stehen in keiner Verbindung zu Blizzard Entertainment."
         ),
-        x_handle="@slopwowtoon_de",
-        x_profile_url="https://x.com/slopwowtoon_de",
+        x_handle="@slopwowtoon",
+        x_profile_url="https://x.com/slopwowtoon",
         x_hashtags="#WorldOfWarcraft #WoWClassic #Webcomic #MMORPG #Deutsch",
         x_location="Azeroth (EU-DE)",
         x_bio="Originale 6-Panel-MMO-Comedy-Strips auf Deutsch. Neun Chibi-Helden, reinweiße Panels. Archiv: slopwow.github.io/de",
@@ -524,11 +524,11 @@ GLOBAL_LOCALES: dict[str, GlobalLocaleConfig] = {
             "et deux petits compagnons. Lecture gratuite dans votre navigateur."
         ),
         legal_notice=(
-            "SlopWowToon FR est un webcomic parodique non officiel inspiré des aventures classiques d'Azeroth. "
+            "SlopWowToon est un webcomic parodique non officiel inspiré des aventures classiques d'Azeroth. "
             "Tous les scénarios sont des créations originales sans affiliation avec Blizzard Entertainment."
         ),
-        x_handle="@slopwowtoon_fr",
-        x_profile_url="https://x.com/slopwowtoon_fr",
+        x_handle="@slopwowtoon",
+        x_profile_url="https://x.com/slopwowtoon",
         x_hashtags="#WorldOfWarcraft #WoWClassic #Webcomic #BD #MMORPG",
         x_location="Azeroth (EU-FR)",
         x_bio="BD humoristiques MMO originales en 6 cases. Neuf héroïnes chibi, planches blanches. Archive : slopwow.github.io/fr",
@@ -629,11 +629,11 @@ GLOBAL_LOCALES: dict[str, GlobalLocaleConfig] = {
             "y dos pequeños compañeros. Lectura gratuita en tu navegador."
         ),
         legal_notice=(
-            "SlopWowToon ES es un webcómic paródico no oficial inspirado en las aventuras clásicas de Azeroth. "
+            "SlopWowToon es un webcómic paródico no oficial inspirado en las aventuras clásicas de Azeroth. "
             "Todos los guiones son originales y no tienen afiliación con Blizzard Entertainment."
         ),
-        x_handle="@slopwowtoon_es",
-        x_profile_url="https://x.com/slopwowtoon_es",
+        x_handle="@slopwowtoon",
+        x_profile_url="https://x.com/slopwowtoon",
         x_hashtags="#WorldOfWarcraft #WoWClassic #Webcomic #Comic #MMORPG",
         x_location="Azeroth (ES / LATAM)",
         x_bio="Tiras cómicas MMO originales de 6 viñetas en español. Nueve heroínas chibi, viñetas limpias. Archivo: slopwow.github.io/es",
@@ -734,11 +734,11 @@ GLOBAL_LOCALES: dict[str, GlobalLocaleConfig] = {
             "純白分鏡，瀏覽器免費閱讀，與英文・歐語・韓文版同步連載。"
         ),
         legal_notice=(
-            "SlopWowToon 繁中版為靈感來自經典艾澤拉斯冒險的非官方同人惡搞漫畫，"
+            "SlopWowToon 為靈感來自經典艾澤拉斯冒險的非官方同人惡搞漫畫，"
             "所有劇情皆為原創二創，與 Blizzard Entertainment 無關。"
         ),
-        x_handle="@slopwowtoon_zh",
-        x_profile_url="https://x.com/slopwowtoon_zh",
+        x_handle="@slopwowtoon",
+        x_profile_url="https://x.com/slopwowtoon",
         x_hashtags="#魔獸世界 #經典版 #專家模式 #原創漫畫",
         x_location="艾澤拉斯 (台服 / 亞服)",
         x_bio="原創六格魔獸喜劇漫畫繁體中文版。九位 Q 版冒險者與兩隻寵物，免費閱讀：slopwow.github.io/zh",
@@ -838,11 +838,11 @@ GLOBAL_LOCALES: dict[str, GlobalLocaleConfig] = {
             "제작해 6개국어로 동시 발행하는 역수출 웹툰 아카이브입니다."
         ),
         legal_notice=(
-            "레딧 와우 슬롭툰은 클래식 아제로스 모험담에서 영감을 얻은 비공식 팬 패러디 웹툰입니다. "
+            "SlopWowToon은 클래식 아제로스 모험담에서 영감을 얻은 비공식 팬 패러디 웹툰입니다. "
             "모든 에피소드는 익명 각색 창작물이며 Blizzard Entertainment와 무관합니다."
         ),
-        x_handle="@slopwowtoon_kr",
-        x_profile_url="https://x.com/slopwowtoon_kr",
+        x_handle="@slopwowtoon",
+        x_profile_url="https://x.com/slopwowtoon",
         x_hashtags="#월드오브워크래프트 #와우클래식 #와우하드코어 #웹툰",
         x_location="아제로스 (KR 역수출)",
         x_bio="북미·유럽 레딧 와우 실화를 6컷 순백 SD 웹툰으로 역수출. 6개국어 동시 연재 아카이브: slopwow.github.io/reddit",
@@ -1663,7 +1663,7 @@ def _locale_nav(
           <a class="en-nav-link" href="{root_to_loc}cast.html"{cast_curr}>{html.escape(ui['nav_cast'])}</a>
           {random_btn}
           {switcher}
-          <a class="btn btn-primary" href="{html.escape(loc.x_profile_url)}" target="_blank" rel="noopener noreferrer">{html.escape(ui['nav_follow'])}</a>
+          <a class="btn btn-primary en-nav-follow" href="{html.escape(loc.x_profile_url)}" target="_blank" rel="noopener noreferrer">{html.escape(ui['nav_follow'])}</a>
         </nav>
       </div>
     </header>
@@ -1694,7 +1694,6 @@ def _locale_footer(
         <div class="footer-top">
           <div>
             <p class="footer-brand">{html.escape(loc.site_name)}</p>
-            <p class="footer-desc">{html.escape(desc)}</p>
           </div>
           <div class="footer-links">
             <a href="{root_to_loc}index.html">{html.escape(ui['footer_all'])}</a>
@@ -1979,7 +1978,7 @@ def build_single_locale_site(
         },
     })
 
-    index_title = f"{loc.site_name}: {loc.site_tagline}"
+    index_title = loc.site_name
     index_social = _locale_social_meta(
         loc,
         title=index_title,
@@ -2009,8 +2008,7 @@ def build_single_locale_site(
       <div class="wrap hero-split">
         <div class="hero-copy">
           <p class="hero-meta-line">{html.escape(hero_meta)}</p>
-          <h1 class="hero-h1">{html.escape(ui['hero_h1'])}</h1>
-          <p class="hero-lead">{html.escape(ui['hero_lead'])}</p>
+          <h1 class="hero-h1">{html.escape(loc.site_name)}</h1>
           <div class="btn-row">
             <a class="btn btn-primary" href="{latest_href}">{html.escape(primary_cta_label)}</a>
             <a class="btn btn-secondary" href="{html.escape(loc.x_profile_url)}" target="_blank" rel="noopener noreferrer">{html.escape(ui['cta_follow'].format(handle=loc.x_handle))}</a>

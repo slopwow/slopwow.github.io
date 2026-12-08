@@ -186,9 +186,21 @@ def test_load_font_respects_active_font_lang_without_stale_lru_cache() -> None:
 
 
 def test_unified_slopwowtoon_brand_lock_across_all_locales() -> None:
-    """Brand wordmark must stay strictly SlopWowToon across all 6 global editions."""
+    """Brand wordmark, hero title, and single English X handle must stay strictly unified across all 6 editions."""
     from wow_sloptoon.composer import LOCALE_COMPOSER_PRESETS
 
+    site_dir = PROJECT_ROOT / "site"
     for code in GLOBAL_LOCALE_ORDER:
-        assert GLOBAL_LOCALES[code].site_name == "SlopWowToon"
+        loc = GLOBAL_LOCALES[code]
+        assert loc.site_name == "SlopWowToon"
+        assert loc.x_handle == "@slopwowtoon"
+        assert loc.x_profile_url == "https://x.com/slopwowtoon"
         assert LOCALE_COMPOSER_PRESETS[code]["series_title"] == "SLOPWOWTOON"
+        assert "@slopwowtoon_" not in LOCALE_COMPOSER_PRESETS[code]["wm_sub"]
+
+        idx_html = (site_dir / loc.route_dir / "index.html").read_text(encoding="utf-8")
+        assert "<title>SlopWowToon</title>" in idx_html
+        assert '<h1 class="hero-h1">SlopWowToon</h1>' in idx_html
+        assert 'class="hero-lead"' not in idx_html
+        assert "@slopwowtoon_" not in idx_html
+        assert "https://x.com/slopwowtoon" in idx_html
