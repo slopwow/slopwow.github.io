@@ -633,5 +633,94 @@
       "data/de/episodes/de028/page_3.jpg"
     ],
     "x_hook": "Heiler drückt Bedarf auf Caster-Loot („Off-Spec!“), Tank drückt Bedarf auf die DD-Axt („sonst 3 Tage Warteschlange!“). Also würfelt die Magierin auf das Tank-Schild."
+  },
+  {
+    "episode_id": "de029",
+    "episode_number": 29,
+    "story_key": "forever_hr_everything_pug",
+    "subreddit": "",
+    "title": "LFM Blitz-Run – Nur ne klitzekleine HR-Liste",
+    "subtitle": "Jeder Boss-Drop ist gesperrt, aber Tank und Heal sollen bitte sofort antanzen.",
+    "created_at": "2026-12-09T06:12:38Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Gnom-Schurkin",
+      "Ork-Kriegerin",
+      "Tauren-Druidin"
+    ],
+    "full_image_rel": "data/de/episodes/de029/episode_full.jpg",
+    "thumb_image_rel": "data/de/episodes/de029/thumb.jpg",
+    "page_images_rel": [
+      "data/de/episodes/de029/page_1.jpg",
+      "data/de/episodes/de029/page_2.jpg",
+      "data/de/episodes/de029/page_3.jpg"
+    ],
+    "x_hook": "LFM Inze, brauchen nur noch Tank + Heal! (Alles außer grauem Müll ist HR)"
+  },
+  {
+    "episode_id": "de030",
+    "episode_number": 30,
+    "story_key": "forever_southshore_ghost_marathon",
+    "subreddit": "",
+    "title": "Alle Wege führen zum Friedhof von Süderstade",
+    "subtitle": "Egal wo du im Norden umkippst – der 10-Minuten-Geistermarathon wartet schon.",
+    "created_at": "2026-12-09T06:14:40Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Himmels-Magierin",
+      "Nachtelf-Priesterin"
+    ],
+    "full_image_rel": "data/de/episodes/de030/episode_full.jpg",
+    "thumb_image_rel": "data/de/episodes/de030/thumb.jpg",
+    "page_images_rel": [
+      "data/de/episodes/de030/page_1.jpg",
+      "data/de/episodes/de030/page_2.jpg",
+      "data/de/episodes/de030/page_3.jpg"
+    ],
+    "x_hook": "Stirbst in Alterac? Süderstade. Silberwald? Süderstade. Immer Süderstade."
+  },
+  {
+    "episode_id": "de031",
+    "episode_number": 31,
+    "story_key": "forever_patch_day_ui_wiped",
+    "subreddit": "",
+    "title": "Patch-Tag: Alle Keybinds mitten im Pull weg",
+    "subtitle": "Gerade beim Boss eingeloggt – auf der Leiste liegen nur Angriff, Feuerball Rang 1 und Ruhestein.",
+    "created_at": "2026-12-09T06:16:38Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Ork-Kriegerin",
+      "Himmels-Magierin"
+    ],
+    "full_image_rel": "data/de/episodes/de031/episode_full.jpg",
+    "thumb_image_rel": "data/de/episodes/de031/thumb.jpg",
+    "page_images_rel": [
+      "data/de/episodes/de031/page_1.jpg",
+      "data/de/episodes/de031/page_2.jpg",
+      "data/de/episodes/de031/page_3.jpg"
+    ],
+    "x_hook": "Wenn der Patch deine komplette UI löscht, genau als der Tank den Boss pullt."
+  },
+  {
+    "episode_id": "de032",
+    "episode_number": 32,
+    "story_key": "forever_hunter_three_stable_slots",
+    "subreddit": "",
+    "title": "3 Stallplätze gegen alle süßen Tiere in Azeroth",
+    "subtitle": "Eine seltene Schneeeule gefunden – aber der Babybär schaut mit dem ultimativen Blick.",
+    "created_at": "2026-12-09T06:18:30Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Zwergen-Jägerin",
+      "Tauren-Druidin"
+    ],
+    "full_image_rel": "data/de/episodes/de032/episode_full.jpg",
+    "thumb_image_rel": "data/de/episodes/de032/thumb.jpg",
+    "page_images_rel": [
+      "data/de/episodes/de032/page_1.jpg",
+      "data/de/episodes/de032/page_2.jpg",
+      "data/de/episodes/de032/page_3.jpg"
+    ],
+    "x_hook": "Der härteste Boss für jeden Jäger: Wen wirfst du aus den 3 Stallplätzen?"
   }
 ]

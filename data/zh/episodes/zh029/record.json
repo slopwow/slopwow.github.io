@@ -1,0 +1,23 @@
+{
+  "episode_id": "zh029",
+  "episode_number": 29,
+  "story_key": "forever_hr_everything_pug",
+  "subreddit": "",
+  "title": "野團速刷「只鎖一點點」的無限黑名單",
+  "subtitle": "王會掉的寶全鎖給團長，只留灰裝給坦補，還怪沒人要進組。",
+  "created_at": "2026-12-09T06:12:38Z",
+  "cut_count": 6,
+  "cast_used": [
+    "地精盜賊",
+    "獸人戰士",
+    "牛頭人德魯伊"
+  ],
+  "full_image_rel": "data/zh/episodes/zh029/episode_full.jpg",
+  "thumb_image_rel": "data/zh/episodes/zh029/thumb.jpg",
+  "page_images_rel": [
+    "data/zh/episodes/zh029/page_1.jpg",
+    "data/zh/episodes/zh029/page_2.jpg",
+    "data/zh/episodes/zh029/page_3.jpg"
+  ],
+  "x_hook": "打本缺一坦一補速刷！（只鎖武器飾品胸甲寶珠圖紙，其他隨便骰）"
+}

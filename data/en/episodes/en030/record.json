@@ -1,0 +1,22 @@
+{
+  "episode_id": "en030",
+  "episode_number": 30,
+  "story_key": "forever_southshore_ghost_marathon",
+  "subreddit": "",
+  "title": "All Roads Lead Back to Southshore Graveyard",
+  "subtitle": "Die anywhere in the north and enjoy your complimentary 3-zone ghost marathon.",
+  "created_at": "2026-12-09T06:14:40Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Skyborne Mage",
+    "Night Elf Priest"
+  ],
+  "full_image_rel": "data/en/episodes/en030/episode_full.jpg",
+  "thumb_image_rel": "data/en/episodes/en030/thumb.jpg",
+  "page_images_rel": [
+    "data/en/episodes/en030/page_1.jpg",
+    "data/en/episodes/en030/page_2.jpg",
+    "data/en/episodes/en030/page_3.jpg"
+  ],
+  "x_hook": "Die in Alterac? Southshore. Die in Silverpine? Southshore. Die in space? Still Southshore."
+}

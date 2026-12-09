@@ -633,5 +633,94 @@
       "data/en/episodes/en028/page_3.jpg"
     ],
     "x_hook": "Healer needs caster DPS gear for \"off-spec.\" Tank needs a DPS axe because \"queue was long.\" So the pure-DPS Mage rolls Need on the Tank Shield."
+  },
+  {
+    "episode_id": "en029",
+    "episode_number": 29,
+    "story_key": "forever_hr_everything_pug",
+    "subreddit": "",
+    "title": "LFM Fast Run — Just One Tiny HR List",
+    "subtitle": "Everything on the boss table is hard-reserved, so why won't any tank or healer join?",
+    "created_at": "2026-12-09T06:12:38Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Gnome Rogue",
+      "Orc Warrior",
+      "Tauren Druid"
+    ],
+    "full_image_rel": "data/en/episodes/en029/episode_full.jpg",
+    "thumb_image_rel": "data/en/episodes/en029/thumb.jpg",
+    "page_images_rel": [
+      "data/en/episodes/en029/page_1.jpg",
+      "data/en/episodes/en029/page_2.jpg",
+      "data/en/episodes/en029/page_3.jpg"
+    ],
+    "x_hook": "LFM UBRS need tank + heals! (Only 47 items HR, fast smooth run!)"
+  },
+  {
+    "episode_id": "en030",
+    "episode_number": 30,
+    "story_key": "forever_southshore_ghost_marathon",
+    "subreddit": "",
+    "title": "All Roads Lead Back to Southshore Graveyard",
+    "subtitle": "Die anywhere in the north and enjoy your complimentary 3-zone ghost marathon.",
+    "created_at": "2026-12-09T06:14:40Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Skyborne Mage",
+      "Night Elf Priest"
+    ],
+    "full_image_rel": "data/en/episodes/en030/episode_full.jpg",
+    "thumb_image_rel": "data/en/episodes/en030/thumb.jpg",
+    "page_images_rel": [
+      "data/en/episodes/en030/page_1.jpg",
+      "data/en/episodes/en030/page_2.jpg",
+      "data/en/episodes/en030/page_3.jpg"
+    ],
+    "x_hook": "Die in Alterac? Southshore. Die in Silverpine? Southshore. Die in space? Still Southshore."
+  },
+  {
+    "episode_id": "en031",
+    "episode_number": 31,
+    "story_key": "forever_patch_day_ui_wiped",
+    "subreddit": "",
+    "title": "Patch Day: Keybinds Wiped Mid-Pull",
+    "subtitle": "Logged in right for the boss pull, only to find Attack, Rank 1 Fireball, and Hearthstone.",
+    "created_at": "2026-12-09T06:16:38Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Orc Warrior",
+      "Skyborne Mage"
+    ],
+    "full_image_rel": "data/en/episodes/en031/episode_full.jpg",
+    "thumb_image_rel": "data/en/episodes/en031/thumb.jpg",
+    "page_images_rel": [
+      "data/en/episodes/en031/page_1.jpg",
+      "data/en/episodes/en031/page_2.jpg",
+      "data/en/episodes/en031/page_3.jpg"
+    ],
+    "x_hook": "When patch day resets all your keybinds right as the tank pulls the boss."
+  },
+  {
+    "episode_id": "en032",
+    "episode_number": 32,
+    "story_key": "forever_hunter_three_stable_slots",
+    "subreddit": "",
+    "title": "3 Stable Slots vs. Every Cute Beast in Azeroth",
+    "subtitle": "Found a rare sparkly snow owl, then met the deadliest boss in the game: Baby Bear's eyes.",
+    "created_at": "2026-12-09T06:18:30Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Dwarf Hunter",
+      "Tauren Druid"
+    ],
+    "full_image_rel": "data/en/episodes/en032/episode_full.jpg",
+    "thumb_image_rel": "data/en/episodes/en032/thumb.jpg",
+    "page_images_rel": [
+      "data/en/episodes/en032/page_1.jpg",
+      "data/en/episodes/en032/page_2.jpg",
+      "data/en/episodes/en032/page_3.jpg"
+    ],
+    "x_hook": "Every Classic Hunter's hardest raid boss: choosing who gets evicted from 3 stable slots."
   }
 ]

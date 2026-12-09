@@ -1,0 +1,22 @@
+{
+  "episode_id": "ko031",
+  "episode_number": 31,
+  "story_key": "forever_patch_day_ui_wiped",
+  "subreddit": "",
+  "title": "패치날 보스 풀링 순간, 단축키 전원 초기화",
+  "subtitle": "극딜 외치며 눌렀더니 1번 키에서 1등급 화염구와 귀환석이 튀어나온 참사.",
+  "created_at": "2026-12-09T06:16:38Z",
+  "cut_count": 6,
+  "cast_used": [
+    "오크 전사",
+    "스카이본 마법사"
+  ],
+  "full_image_rel": "data/ko/episodes/ko031/episode_full.jpg",
+  "thumb_image_rel": "data/ko/episodes/ko031/thumb.jpg",
+  "page_images_rel": [
+    "data/ko/episodes/ko031/page_1.jpg",
+    "data/ko/episodes/ko031/page_2.jpg",
+    "data/ko/episodes/ko031/page_3.jpg"
+  ],
+  "x_hook": "패치날 접속하자마자 보스 풀링했는데 UI·매크로·단축키가 싹 날아갔을 때."
+}

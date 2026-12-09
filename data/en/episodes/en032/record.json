@@ -1,0 +1,22 @@
+{
+  "episode_id": "en032",
+  "episode_number": 32,
+  "story_key": "forever_hunter_three_stable_slots",
+  "subreddit": "",
+  "title": "3 Stable Slots vs. Every Cute Beast in Azeroth",
+  "subtitle": "Found a rare sparkly snow owl, then met the deadliest boss in the game: Baby Bear's eyes.",
+  "created_at": "2026-12-09T06:18:30Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Dwarf Hunter",
+    "Tauren Druid"
+  ],
+  "full_image_rel": "data/en/episodes/en032/episode_full.jpg",
+  "thumb_image_rel": "data/en/episodes/en032/thumb.jpg",
+  "page_images_rel": [
+    "data/en/episodes/en032/page_1.jpg",
+    "data/en/episodes/en032/page_2.jpg",
+    "data/en/episodes/en032/page_3.jpg"
+  ],
+  "x_hook": "Every Classic Hunter's hardest raid boss: choosing who gets evicted from 3 stable slots."
+}

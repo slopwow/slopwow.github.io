@@ -1120,5 +1120,155 @@
     ],
     "x_hook": "補師需法傷裝喊「副天賦」，坦克需輸出斧喊「我只是為了秒排才坦」。純輸出法師只好也對坦盾按需求了。",
     "canonical_url": "https://slopwow.github.io/zh/episodes/zh028.html"
+  },
+  {
+    "episode_id": "zh029",
+    "episode_number": 29,
+    "story_key": "forever_hr_everything_pug",
+    "subreddit": "",
+    "title": "野團速刷「只鎖一點點」的無限黑名單",
+    "subtitle": "王會掉的寶全鎖給團長，只留灰裝給坦補，還怪沒人要進組。",
+    "created_at": "2026-12-09T06:12:38Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "地精盜賊",
+      "獸人戰士",
+      "牛頭人德魯伊"
+    ],
+    "cast_chips": [
+      {
+        "id": "gnome_rogue",
+        "name": "地精盜賊",
+        "color": "#FFC107"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "獸人戰士",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "tauren_druid",
+        "name": "牛頭人德魯伊",
+        "color": "#8D6E63"
+      }
+    ],
+    "full_image": "assets/episodes/zh029/episode_full.jpg?v=7c41ccdb",
+    "thumb_image": "assets/episodes/zh029/thumb.jpg?v=63d0bf6e",
+    "page_images": [
+      "assets/episodes/zh029/page_1.jpg?v=797051c9",
+      "assets/episodes/zh029/page_2.jpg?v=2788dc4e",
+      "assets/episodes/zh029/page_3.jpg?v=ffb42cca"
+    ],
+    "x_hook": "打本缺一坦一補速刷！（只鎖武器飾品胸甲寶珠圖紙，其他隨便骰）",
+    "canonical_url": "https://slopwow.github.io/zh/episodes/zh029.html"
+  },
+  {
+    "episode_id": "zh030",
+    "episode_number": 30,
+    "story_key": "forever_southshore_ghost_marathon",
+    "subreddit": "",
+    "title": "不管在哪裡死，全都送回南海鎮墓地",
+    "subtitle": "在北部地圖死一次，免費附贈橫跨三張地圖的十分鐘跑屍馬拉松。",
+    "created_at": "2026-12-09T06:14:40Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "天裔法師",
+      "夜精靈牧師"
+    ],
+    "cast_chips": [
+      {
+        "id": "skyborne_mage",
+        "name": "天裔法師",
+        "color": "#29B6F6"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "夜精靈牧師",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/zh030/episode_full.jpg?v=5adffde5",
+    "thumb_image": "assets/episodes/zh030/thumb.jpg?v=84d58fe3",
+    "page_images": [
+      "assets/episodes/zh030/page_1.jpg?v=bde3dad3",
+      "assets/episodes/zh030/page_2.jpg?v=18cee497",
+      "assets/episodes/zh030/page_3.jpg?v=05bc45aa"
+    ],
+    "x_hook": "奧特蘭克死？南海鎮。銀松森林死？還是南海鎮。跑屍跑到懷疑人生。",
+    "canonical_url": "https://slopwow.github.io/zh/episodes/zh030.html"
+  },
+  {
+    "episode_id": "zh031",
+    "episode_number": 31,
+    "story_key": "forever_patch_day_ui_wiped",
+    "subreddit": "",
+    "title": "更新日開王瞬間，快捷鍵跟介面全清空",
+    "subtitle": "坦克一開王才發現技能列只剩普通攻擊、一等火球術跟爐石。",
+    "created_at": "2026-12-09T06:16:38Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "獸人戰士",
+      "天裔法師"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "獸人戰士",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "skyborne_mage",
+        "name": "天裔法師",
+        "color": "#29B6F6"
+      }
+    ],
+    "full_image": "assets/episodes/zh031/episode_full.jpg?v=8a7eb980",
+    "thumb_image": "assets/episodes/zh031/thumb.jpg?v=7a63f80c",
+    "page_images": [
+      "assets/episodes/zh031/page_1.jpg?v=205edd08",
+      "assets/episodes/zh031/page_2.jpg?v=05a3ed26",
+      "assets/episodes/zh031/page_3.jpg?v=9cce934a"
+    ],
+    "x_hook": "更新完直接打本，坦克開王才發現所有快捷鍵跟巨集都歸零了。",
+    "canonical_url": "https://slopwow.github.io/zh/episodes/zh031.html"
+  },
+  {
+    "episode_id": "zh032",
+    "episode_number": 32,
+    "story_key": "forever_hunter_three_stable_slots",
+    "subreddit": "",
+    "title": "獸欄只有 3 格，卻每隻稀有寵都想抓",
+    "subtitle": "遇見超萌稀有雪鴞想收編，結果敗在自家小熊的含淚必殺眼神。",
+    "created_at": "2026-12-09T06:18:30Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "矮人獵人",
+      "牛頭人德魯伊"
+    ],
+    "cast_chips": [
+      {
+        "id": "dwarf_hunter",
+        "name": "矮人獵人",
+        "color": "#2E7D32"
+      },
+      {
+        "id": "tauren_druid",
+        "name": "牛頭人德魯伊",
+        "color": "#8D6E63"
+      }
+    ],
+    "full_image": "assets/episodes/zh032/episode_full.jpg?v=69078df8",
+    "thumb_image": "assets/episodes/zh032/thumb.jpg?v=9d2b18e0",
+    "page_images": [
+      "assets/episodes/zh032/page_1.jpg?v=b65e4e7e",
+      "assets/episodes/zh032/page_2.jpg?v=585e4ca7",
+      "assets/episodes/zh032/page_3.jpg?v=3c66569f"
+    ],
+    "x_hook": "每個獵人最難打的尾王：獸欄 3 格滿了到底要放生誰。",
+    "canonical_url": "https://slopwow.github.io/zh/episodes/zh032.html"
   }
 ]

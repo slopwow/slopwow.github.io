@@ -1,0 +1,22 @@
+{
+  "episode_id": "es030",
+  "episode_number": 30,
+  "story_key": "forever_southshore_ghost_marathon",
+  "subreddit": "",
+  "title": "Todos los caminos llevan al cementerio de Costasur",
+  "subtitle": "Mueres en cualquier punto del norte y te toca maratón fantasma de tres mapas.",
+  "created_at": "2026-12-09T06:14:40Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Maga celeste",
+    "Sacerdotisa elfa de la noche"
+  ],
+  "full_image_rel": "data/es/episodes/es030/episode_full.jpg",
+  "thumb_image_rel": "data/es/episodes/es030/thumb.jpg",
+  "page_images_rel": [
+    "data/es/episodes/es030/page_1.jpg",
+    "data/es/episodes/es030/page_2.jpg",
+    "data/es/episodes/es030/page_3.jpg"
+  ],
+  "x_hook": "¿Mueres en Alterac? Costasur. ¿Bosque de Argénteos? Costasur otra vez."
+}

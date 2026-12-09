@@ -1,0 +1,119 @@
+{
+  "episode_number": 30,
+  "source_post_no": "eu_fr_136170",
+  "source_title": "Tous les chemins mènent au cimetière d'Austrivage",
+  "source_url": "",
+  "subtitle": "Tu meurs n'importe où au nord ? Cadeau : 10 minutes de marathon en fantôme.",
+  "cuts": [
+    {
+      "cut_index": 1,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "스카이본 마법사"
+      ],
+      "speaker": "스카이본 마법사",
+      "dialogue": "Oups, double pull. Allez, p'tit trajet de 30 secondes !",
+      "wordless": false,
+      "visual_prompt": "Comedic low-angle defeat pose. Left-center: Skyborne Mage lying dramatically belly-down on a tiny patch of dark forest grass with dizzy spiral eyes, waving one hand casually as if dying is no big deal. Tiny ghostly sparkle rising from her hat. Clean #FFFFFF margins, top 30% open.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 2,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "스카이본 마법사",
+        "나이트엘프 사제"
+      ],
+      "speaker": "나이트엘프 사제",
+      "dialogue": "Bienvenue à Austrivage. Ton corps est trois zones plus haut.",
+      "wordless": false,
+      "visual_prompt": "Wide comedic graveyard gag. Left: translucent pale-blue ghostly Night Elf Priest calmly sipping a teacup beside a weathered stone signpost pointing far right across mountains. Center-left: translucent pale-blue ghostly Skyborne Mage dropping her jaw in horror holding a tiny crumpled zone map. Leave top-right 42% completely open #FFFFFF for tooltip.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "Cimetière d'Austrivage",
+        "wowhead_item_id": null,
+        "quality": "uncommon",
+        "slot_left": "Royaumes de l'Est",
+        "slot_right": "Seul cimetière",
+        "lines": [
+          "Couvre : Hautebrande, Alterac, Pins argentés",
+          "Trajet fantôme : 9 min 40 s",
+          "Monture : 0% (À pied)"
+        ],
+        "equip_effects": [
+          "Passif : Offre un cardio de champion."
+        ],
+        "icon_name": "spell_holy_guardianspirit",
+        "preferred_corner": "top_right",
+        "target_width": 288
+      }
+    },
+    {
+      "cut_index": 3,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "스카이본 마법사"
+      ],
+      "speaker": "스카이본 마법사",
+      "dialogue": "Y a qu'UN cimetière pour la moitié du continent ou quoi ?!",
+      "wordless": false,
+      "visual_prompt": "Dynamic side-profile marathon running gag. Translucent ghostly Skyborne Mage wearing a sporty white sweatband over her wizard hat, pumping her tiny SD arms furiously sprinting across miniature rolling hills with speed lines and puff clouds, totally exhausted with tongue out. Clean #FFFFFF top margin.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 4,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "스카이본 마법사"
+      ],
+      "speaker": null,
+      "dialogue": null,
+      "wordless": true,
+      "visual_prompt": "Giant silent close-up freeze-frame of exhausted ghostly Skyborne Mage staring dead-eyed with heavy dark under-eye rings, panting clouds, and a tiny snail overtaking her right past her cheek on clean #FFFFFF.",
+      "tail_target": "center",
+      "bubble_side": null,
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 5,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "스카이본 마법사"
+      ],
+      "speaker": "스카이본 마법사",
+      "dialogue": "DIX MINUTES PLUS TARD… MON CORPS ! J'Y SUIS !",
+      "wordless": false,
+      "visual_prompt": "Comedic relief scene. Translucent ghostly Skyborne Mage finally reaching her tiny sparkling corpse marker covered in spiderwebs, collapsing to her knees crying tears of joy with dramatic starburst sparkles. Clean #FFFFFF top margin.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 6,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "스카이본 마법사",
+        "나이트엘프 사제"
+      ],
+      "speaker": "나이트엘프 사제",
+      "dialogue": "T'as rez sous une patrouille, hein ? Un p'tit thé ?",
+      "wordless": false,
+      "visual_prompt": "Boomerang punchline back at the exact same graveyard. Left: ghostly Skyborne Mage face-down again immediately after a patrolling bear mob tapped her, waving a tiny white flag. Right: ghostly Night Elf Priest smiling deadpan holding out a fresh teacup with a warm steam puff. Clean #FFFFFF margins.",
+      "tail_target": "right",
+      "bubble_side": "right",
+      "item_tooltip": null
+    }
+  ]
+}

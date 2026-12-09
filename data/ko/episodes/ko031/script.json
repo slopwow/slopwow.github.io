@@ -1,0 +1,120 @@
+{
+  "episode_number": 31,
+  "source_post_no": "eu_en_647585",
+  "source_title": "패치날 보스 풀링 순간, 단축키 전원 초기화",
+  "source_url": "",
+  "subtitle": "극딜 외치며 눌렀더니 1번 키에서 1등급 화염구와 귀환석이 튀어나온 참사.",
+  "cuts": [
+    {
+      "cut_index": 1,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "오크 전사",
+        "스카이본 마법사"
+      ],
+      "speaker": "오크 전사",
+      "dialogue": "보스 풀링했다! 쿨기 다 켜고 극딜 박아!!",
+      "wordless": false,
+      "visual_prompt": "Dynamic dungeon boss-pull action shot. Left: pumped-up Orc Warrior charging forward heroically with shield raised and fiery speed lines. Right: Skyborne Mage floating behind looking bright and ready to blast magic. Clean #FFFFFF margins, top 30% open.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 2,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "스카이본 마법사"
+      ],
+      "speaker": "스카이본 마법사",
+      "dialogue": "잠깐—패치 때문에 내 UI랑 단축키가 싹 밀렸어?!",
+      "wordless": false,
+      "visual_prompt": "Comedic visual metaphor shot. Left-center: horrified Skyborne Mage gripping her cheeks staring at a bare empty wooden toolbar floating in front of her with only three tiny blank icon slots (a tiny wooden sword, a tiny baby spark, and a little glowing hearthstone) while scattered gear macros fly away like confetti puffs. Clean #FFFFFF margins.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 3,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "스카이본 마법사"
+      ],
+      "speaker": "스카이본 마법사",
+      "dialogue": "아니 1번 키에서 왜 1등급 화염구가 나가냐고!!",
+      "wordless": false,
+      "visual_prompt": "Frantic comedic panic shot. Left: sweating Skyborne Mage mashing an invisible keyboard frantically while her crystal staff spits out one comically microscopic match-sized baby fireball puff floating weakly toward the right. Leave top-right 42% completely open #FFFFFF for tooltip.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "화염구 (1등급)",
+        "wowhead_item_id": null,
+        "quality": "common",
+        "slot_left": "단축바 1번",
+        "slot_right": "패치 초기화 기본값",
+        "lines": [
+          "마나 30 | 시전 시간 1.5초",
+          "14~22의 화염 피해를 입힙니다.",
+          "60레벨 보스 체력: 48,000"
+        ],
+        "equip_effects": [
+          "경고: 모든 매크로 및 단축키가 초기화됨."
+        ],
+        "icon_name": "spell_fire_fireball02",
+        "preferred_corner": "top_right",
+        "target_width": 288
+      }
+    },
+    {
+      "cut_index": 4,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "오크 전사"
+      ],
+      "speaker": null,
+      "dialogue": null,
+      "wordless": true,
+      "visual_prompt": "Giant silent close-up freeze-frame of Orc Warrior tank holding his shield while staring sideways in total disbelief with wide blank eyes, sweat drops, and a tiny comic match-flame puff drifting lazily past his green snout on clean #FFFFFF.",
+      "tail_target": "center",
+      "bubble_side": null,
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 5,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "스카이본 마법사",
+        "오크 전사"
+      ],
+      "speaker": "스카이본 마법사",
+      "dialogue": "잠만 점멸 누를게—어?! 이거 귀환석이잖아!!",
+      "wordless": false,
+      "visual_prompt": "Chaotic slapstick action shot. Left: panicked Skyborne Mage trying to press her blink keybind and accidentally glowing bright blue-green with Hearthstone teleport swirl rings rising around her feet, waving both arms in horror. Right: Orc Warrior reaching out trying to grab her cape. Clean #FFFFFF top margin.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 6,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "오크 전사",
+        "스카이본 마법사"
+      ],
+      "speaker": "오크 전사",
+      "dialogue": "딜 14 박고 깔끔하게 여관 칼퇴근. 레전드 딜러네.",
+      "wordless": false,
+      "visual_prompt": "Split-beat comedic punchline. Left: singed, soot-dusted Orc Warrior standing alone beside a smoking cloud where the mage vanished, blinking flatly. Right: tiny distant translucent thought-bubble image of Skyborne Mage safely sitting in an inn hugging a mug, crying with relief. Clean #FFFFFF margins.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    }
+  ]
+}

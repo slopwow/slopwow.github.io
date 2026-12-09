@@ -1120,5 +1120,155 @@
     ],
     "x_hook": "Le heal fait Besoin sur du stuff DPS (« spé off ! »), le tank aussi (« j'avais la flemme de tag DPS »). La Mage fait donc Besoin sur le bouclier de tank.",
     "canonical_url": "https://slopwow.github.io/fr/episodes/fr028.html"
+  },
+  {
+    "episode_id": "fr029",
+    "episode_number": 29,
+    "story_key": "forever_hr_everything_pug",
+    "subreddit": "",
+    "title": "LFM DJ rapide — Juste une « petite » liste HR",
+    "subtitle": "Tout le butin est réservé, mais le chef s'étonne que personne ne vienne tanker.",
+    "created_at": "2026-12-09T06:12:38Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Voleuse gnome",
+      "Guerrière orque",
+      "Druidesse taurène"
+    ],
+    "cast_chips": [
+      {
+        "id": "gnome_rogue",
+        "name": "Voleuse gnome",
+        "color": "#FFC107"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "Guerrière orque",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "tauren_druid",
+        "name": "Druidesse taurène",
+        "color": "#8D6E63"
+      }
+    ],
+    "full_image": "assets/episodes/fr029/episode_full.jpg?v=8e8ce74d",
+    "thumb_image": "assets/episodes/fr029/thumb.jpg?v=f5b99ddc",
+    "page_images": [
+      "assets/episodes/fr029/page_1.jpg?v=67d2fdad",
+      "assets/episodes/fr029/page_2.jpg?v=c83c688e",
+      "assets/episodes/fr029/page_3.jpg?v=8e1c2cda"
+    ],
+    "x_hook": "LFM DJ PU, manque tank + heal ! (Promis, juste 47 loots HR)",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr029.html"
+  },
+  {
+    "episode_id": "fr030",
+    "episode_number": 30,
+    "story_key": "forever_southshore_ghost_marathon",
+    "subreddit": "",
+    "title": "Tous les chemins mènent au cimetière d'Austrivage",
+    "subtitle": "Tu meurs n'importe où au nord ? Cadeau : 10 minutes de marathon en fantôme.",
+    "created_at": "2026-12-09T06:14:40Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Mage céleste",
+      "Prêtresse elfe de la nuit"
+    ],
+    "cast_chips": [
+      {
+        "id": "skyborne_mage",
+        "name": "Mage céleste",
+        "color": "#29B6F6"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Prêtresse elfe de la nuit",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/fr030/episode_full.jpg?v=dd5f76a6",
+    "thumb_image": "assets/episodes/fr030/thumb.jpg?v=fe9b0cf7",
+    "page_images": [
+      "assets/episodes/fr030/page_1.jpg?v=9bce074f",
+      "assets/episodes/fr030/page_2.jpg?v=26bb6a41",
+      "assets/episodes/fr030/page_3.jpg?v=b52c1a30"
+    ],
+    "x_hook": "Tu meurs à Alterac ? Austrivage. Forêt des Pins argentés ? Austrivage.",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr030.html"
+  },
+  {
+    "episode_id": "fr031",
+    "episode_number": 31,
+    "story_key": "forever_patch_day_ui_wiped",
+    "subreddit": "",
+    "title": "Jour de patch : Raccourcis rasés en plein pull",
+    "subtitle": "Connectée pile pour le boss : barre vide avec Attaque, Boule de feu rang 1 et Pierre de foyer.",
+    "created_at": "2026-12-09T06:16:38Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Guerrière orque",
+      "Mage céleste"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "Guerrière orque",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "skyborne_mage",
+        "name": "Mage céleste",
+        "color": "#29B6F6"
+      }
+    ],
+    "full_image": "assets/episodes/fr031/episode_full.jpg?v=8bd965fd",
+    "thumb_image": "assets/episodes/fr031/thumb.jpg?v=20fbde8f",
+    "page_images": [
+      "assets/episodes/fr031/page_1.jpg?v=7b0b1b66",
+      "assets/episodes/fr031/page_2.jpg?v=b43ac1d0",
+      "assets/episodes/fr031/page_3.jpg?v=6fcebe61"
+    ],
+    "x_hook": "Quand la MAJ efface toute ton interface au moment exact où le tank pull.",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr031.html"
+  },
+  {
+    "episode_id": "fr032",
+    "episode_number": 32,
+    "story_key": "forever_hunter_three_stable_slots",
+    "subreddit": "",
+    "title": "3 places d'écurie contre toutes les bêtes mignonnes",
+    "subtitle": "Elle croise une chouette rare, mais son bébé ours dégaine le regard le plus fatal d'Azeroth.",
+    "created_at": "2026-12-09T06:18:30Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Chasseresse naine",
+      "Druidesse taurène"
+    ],
+    "cast_chips": [
+      {
+        "id": "dwarf_hunter",
+        "name": "Chasseresse naine",
+        "color": "#2E7D32"
+      },
+      {
+        "id": "tauren_druid",
+        "name": "Druidesse taurène",
+        "color": "#8D6E63"
+      }
+    ],
+    "full_image": "assets/episodes/fr032/episode_full.jpg?v=7a7a0923",
+    "thumb_image": "assets/episodes/fr032/thumb.jpg?v=73e01bfd",
+    "page_images": [
+      "assets/episodes/fr032/page_1.jpg?v=c7658464",
+      "assets/episodes/fr032/page_2.jpg?v=d98542f7",
+      "assets/episodes/fr032/page_3.jpg?v=10629d50"
+    ],
+    "x_hook": "Le vrai boss ultime du Hunt : choisir qui virer des 3 places d'écurie.",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr032.html"
   }
 ]

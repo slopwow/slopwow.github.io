@@ -1120,5 +1120,155 @@
     ],
     "x_hook": "힐러가 주문력 딜템을 \"암사 부특~\"으로 입찰하고, 탱커도 \"큐 빨리 잡으려고 탱 선 거라 딜템 입찰함\" 선언. 퓨어 딜러 법사의 반격은?",
     "canonical_url": "https://slopwow.github.io/ko/episodes/ko028.html"
+  },
+  {
+    "episode_id": "ko029",
+    "episode_number": 29,
+    "story_key": "forever_hr_everything_pug",
+    "subreddit": "",
+    "title": "탱·힐만 오면 출발! (딱 47개만 선입)",
+    "subtitle": "보스 드랍 전 품목을 선입 걸어놓고 탱·힐이 안 온다며 억울해하는 공대장.",
+    "created_at": "2026-12-09T06:12:38Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "노움 도적",
+      "오크 전사",
+      "타우렌 드루이드"
+    ],
+    "cast_chips": [
+      {
+        "id": "gnome_rogue",
+        "name": "노움 도적",
+        "color": "#FFC107"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "오크 전사",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "tauren_druid",
+        "name": "타우렌 드루이드",
+        "color": "#8D6E63"
+      }
+    ],
+    "full_image": "assets/episodes/ko029/episode_full.jpg?v=926f0e88",
+    "thumb_image": "assets/episodes/ko029/thumb.jpg?v=f5b99ddc",
+    "page_images": [
+      "assets/episodes/ko029/page_1.jpg?v=b373cf32",
+      "assets/episodes/ko029/page_2.jpg?v=0ae5714e",
+      "assets/episodes/ko029/page_3.jpg?v=1b909831"
+    ],
+    "x_hook": "상층 탱·힐만 모셔요! (무기·장신구·가슴·보주·도안만 소소하게 선입!)",
+    "canonical_url": "https://slopwow.github.io/ko/episodes/ko029.html"
+  },
+  {
+    "episode_id": "ko030",
+    "episode_number": 30,
+    "story_key": "forever_southshore_ghost_marathon",
+    "subreddit": "",
+    "title": "어디서 죽든 사우스쇼어 묘지 강제 출근",
+    "subtitle": "북부 어느 필드에서 죽어도 3개 지역을 건너 뛰어야 하는 유령 마라톤.",
+    "created_at": "2026-12-09T06:14:40Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "스카이본 마법사",
+      "나이트엘프 사제"
+    ],
+    "cast_chips": [
+      {
+        "id": "skyborne_mage",
+        "name": "스카이본 마법사",
+        "color": "#29B6F6"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "나이트엘프 사제",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/ko030/episode_full.jpg?v=1c5075ac",
+    "thumb_image": "assets/episodes/ko030/thumb.jpg?v=fe9b0cf7",
+    "page_images": [
+      "assets/episodes/ko030/page_1.jpg?v=8602fd18",
+      "assets/episodes/ko030/page_2.jpg?v=e939ac80",
+      "assets/episodes/ko030/page_3.jpg?v=53a97507"
+    ],
+    "x_hook": "알터랙에서 죽어도 사우스쇼어, 은빛소나무에서 죽어도 사우스쇼어 ㅋㅋ",
+    "canonical_url": "https://slopwow.github.io/ko/episodes/ko030.html"
+  },
+  {
+    "episode_id": "ko031",
+    "episode_number": 31,
+    "story_key": "forever_patch_day_ui_wiped",
+    "subreddit": "",
+    "title": "패치날 보스 풀링 순간, 단축키 전원 초기화",
+    "subtitle": "극딜 외치며 눌렀더니 1번 키에서 1등급 화염구와 귀환석이 튀어나온 참사.",
+    "created_at": "2026-12-09T06:16:38Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "오크 전사",
+      "스카이본 마법사"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "오크 전사",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "skyborne_mage",
+        "name": "스카이본 마법사",
+        "color": "#29B6F6"
+      }
+    ],
+    "full_image": "assets/episodes/ko031/episode_full.jpg?v=784116f1",
+    "thumb_image": "assets/episodes/ko031/thumb.jpg?v=20fbde8f",
+    "page_images": [
+      "assets/episodes/ko031/page_1.jpg?v=7bad5180",
+      "assets/episodes/ko031/page_2.jpg?v=0b5f5b92",
+      "assets/episodes/ko031/page_3.jpg?v=c2dee55e"
+    ],
+    "x_hook": "패치날 접속하자마자 보스 풀링했는데 UI·매크로·단축키가 싹 날아갔을 때.",
+    "canonical_url": "https://slopwow.github.io/ko/episodes/ko031.html"
+  },
+  {
+    "episode_id": "ko032",
+    "episode_number": 32,
+    "story_key": "forever_hunter_three_stable_slots",
+    "subreddit": "",
+    "title": "야수 우리 3칸 부족! 아기 곰 질투 대소동",
+    "subtitle": "희귀 눈올빼미를 보고 흔들렸다가 아기 곰의 눈빛 한 방에 무릎 꿇은 냥꾼.",
+    "created_at": "2026-12-09T06:18:30Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "드워프 사냥꾼",
+      "타우렌 드루이드"
+    ],
+    "cast_chips": [
+      {
+        "id": "dwarf_hunter",
+        "name": "드워프 사냥꾼",
+        "color": "#2E7D32"
+      },
+      {
+        "id": "tauren_druid",
+        "name": "타우렌 드루이드",
+        "color": "#8D6E63"
+      }
+    ],
+    "full_image": "assets/episodes/ko032/episode_full.jpg?v=37c44c11",
+    "thumb_image": "assets/episodes/ko032/thumb.jpg?v=73e01bfd",
+    "page_images": [
+      "assets/episodes/ko032/page_1.jpg?v=008d6c13",
+      "assets/episodes/ko032/page_2.jpg?v=8399c980",
+      "assets/episodes/ko032/page_3.jpg?v=b5e96125"
+    ],
+    "x_hook": "와우 사냥꾼 최고 난이도 보스: 3칸 야수 우리에서 누구를 보내줄 것인가.",
+    "canonical_url": "https://slopwow.github.io/ko/episodes/ko032.html"
   }
 ]

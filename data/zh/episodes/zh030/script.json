@@ -1,0 +1,119 @@
+{
+  "episode_number": 30,
+  "source_post_no": "eu_fr_136170",
+  "source_title": "不管在哪裡死，全都送回南海鎮墓地",
+  "source_url": "",
+  "subtitle": "在北部地圖死一次，免費附贈橫跨三張地圖的十分鐘跑屍馬拉松。",
+  "cuts": [
+    {
+      "cut_index": 1,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "스카이본 마법사"
+      ],
+      "speaker": "스카이본 마법사",
+      "dialogue": "哎呀引到兩隻怪！沒事，30秒跑屍馬上回來！",
+      "wordless": false,
+      "visual_prompt": "Comedic low-angle defeat pose. Left-center: Skyborne Mage lying dramatically belly-down on a tiny patch of dark forest grass with dizzy spiral eyes, waving one hand casually as if dying is no big deal. Tiny ghostly sparkle rising from her hat. Clean #FFFFFF margins, top 30% open.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 2,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "스카이본 마법사",
+        "나이트엘프 사제"
+      ],
+      "speaker": "나이트엘프 사제",
+      "dialogue": "歡迎來到南海鎮，妳的屍體在往北三張圖外喔。",
+      "wordless": false,
+      "visual_prompt": "Wide comedic graveyard gag. Left: translucent pale-blue ghostly Night Elf Priest calmly sipping a teacup beside a weathered stone signpost pointing far right across mountains. Center-left: translucent pale-blue ghostly Skyborne Mage dropping her jaw in horror holding a tiny crumpled zone map. Leave top-right 42% completely open #FFFFFF for tooltip.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "南海鎮唯一墓地",
+        "wowhead_item_id": null,
+        "quality": "uncommon",
+        "slot_left": "東部王國北部",
+        "slot_right": "全區獨佔",
+        "lines": [
+          "涵蓋：希爾斯布萊德、奧特蘭克、銀松",
+          "預計跑屍時間：9分40秒",
+          "坐騎速度：0%（純靠雙腳）"
+        ],
+        "equip_effects": [
+          "被動：練出鋼鐵般的靈魂小腿肌。"
+        ],
+        "icon_name": "spell_holy_guardianspirit",
+        "preferred_corner": "top_right",
+        "target_width": 288
+      }
+    },
+    {
+      "cut_index": 3,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "스카이본 마법사"
+      ],
+      "speaker": "스카이본 마법사",
+      "dialogue": "整個北大陸是只有這一座墓地嗎？！",
+      "wordless": false,
+      "visual_prompt": "Dynamic side-profile marathon running gag. Translucent ghostly Skyborne Mage wearing a sporty white sweatband over her wizard hat, pumping her tiny SD arms furiously sprinting across miniature rolling hills with speed lines and puff clouds, totally exhausted with tongue out. Clean #FFFFFF top margin.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 4,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "스카이본 마법사"
+      ],
+      "speaker": null,
+      "dialogue": null,
+      "wordless": true,
+      "visual_prompt": "Giant silent close-up freeze-frame of exhausted ghostly Skyborne Mage staring dead-eyed with heavy dark under-eye rings, panting clouds, and a tiny snail overtaking her right past her cheek on clean #FFFFFF.",
+      "tail_target": "center",
+      "bubble_side": null,
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 5,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "스카이본 마법사"
+      ],
+      "speaker": "스카이본 마법사",
+      "dialogue": "十分鐘後…我的屍體！我終於跑到了！",
+      "wordless": false,
+      "visual_prompt": "Comedic relief scene. Translucent ghostly Skyborne Mage finally reaching her tiny sparkling corpse marker covered in spiderwebs, collapsing to her knees crying tears of joy with dramatic starburst sparkles. Clean #FFFFFF top margin.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 6,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "스카이본 마법사",
+        "나이트엘프 사제"
+      ],
+      "speaker": "나이트엘프 사제",
+      "dialogue": "剛復活就被巡邏怪敲死了對吧？再喝杯茶嗎？",
+      "wordless": false,
+      "visual_prompt": "Boomerang punchline back at the exact same graveyard. Left: ghostly Skyborne Mage face-down again immediately after a patrolling bear mob tapped her, waving a tiny white flag. Right: ghostly Night Elf Priest smiling deadpan holding out a fresh teacup with a warm steam puff. Clean #FFFFFF margins.",
+      "tail_target": "right",
+      "bubble_side": "right",
+      "item_tooltip": null
+    }
+  ]
+}

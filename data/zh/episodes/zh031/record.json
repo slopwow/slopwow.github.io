@@ -1,0 +1,22 @@
+{
+  "episode_id": "zh031",
+  "episode_number": 31,
+  "story_key": "forever_patch_day_ui_wiped",
+  "subreddit": "",
+  "title": "更新日開王瞬間，快捷鍵跟介面全清空",
+  "subtitle": "坦克一開王才發現技能列只剩普通攻擊、一等火球術跟爐石。",
+  "created_at": "2026-12-09T06:16:38Z",
+  "cut_count": 6,
+  "cast_used": [
+    "獸人戰士",
+    "天裔法師"
+  ],
+  "full_image_rel": "data/zh/episodes/zh031/episode_full.jpg",
+  "thumb_image_rel": "data/zh/episodes/zh031/thumb.jpg",
+  "page_images_rel": [
+    "data/zh/episodes/zh031/page_1.jpg",
+    "data/zh/episodes/zh031/page_2.jpg",
+    "data/zh/episodes/zh031/page_3.jpg"
+  ],
+  "x_hook": "更新完直接打本，坦克開王才發現所有快捷鍵跟巨集都歸零了。"
+}

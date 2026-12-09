@@ -1,0 +1,23 @@
+{
+  "episode_id": "de029",
+  "episode_number": 29,
+  "story_key": "forever_hr_everything_pug",
+  "subreddit": "",
+  "title": "LFM Blitz-Run – Nur ne klitzekleine HR-Liste",
+  "subtitle": "Jeder Boss-Drop ist gesperrt, aber Tank und Heal sollen bitte sofort antanzen.",
+  "created_at": "2026-12-09T06:12:38Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Gnom-Schurkin",
+    "Ork-Kriegerin",
+    "Tauren-Druidin"
+  ],
+  "full_image_rel": "data/de/episodes/de029/episode_full.jpg",
+  "thumb_image_rel": "data/de/episodes/de029/thumb.jpg",
+  "page_images_rel": [
+    "data/de/episodes/de029/page_1.jpg",
+    "data/de/episodes/de029/page_2.jpg",
+    "data/de/episodes/de029/page_3.jpg"
+  ],
+  "x_hook": "LFM Inze, brauchen nur noch Tank + Heal! (Alles außer grauem Müll ist HR)"
+}

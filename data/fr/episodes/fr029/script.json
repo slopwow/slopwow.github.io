@@ -1,0 +1,121 @@
+{
+  "episode_number": 29,
+  "source_post_no": "eu_en_647744",
+  "source_title": "LFM DJ rapide — Juste une « petite » liste HR",
+  "source_url": "",
+  "subtitle": "Tout le butin est réservé, mais le chef s'étonne que personne ne vienne tanker.",
+  "cuts": [
+    {
+      "cut_index": 1,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "노움 도적",
+        "오크 전사"
+      ],
+      "speaker": "노움 도적",
+      "dialogue": "LFM DJ rapide ! Manque tank et heal, PU super chill !",
+      "wordless": false,
+      "visual_prompt": "Low-angle comedic dungeon entrance shot. Left: energetic Gnome Rogue in leather gear standing on a wooden crate waving a megaphone enthusiastically with sparkles. Right: tired Orc Warrior tank with shield slung on back leaning on his hip blinking skeptically. Clean #FFFFFF margins, top 30% open.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 2,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "노움 도적",
+        "타우렌 드루이드"
+      ],
+      "speaker": "노움 도적",
+      "dialogue": "Juste un p'tit HR : épées, bijou, torse, orbes, plans...",
+      "wordless": false,
+      "visual_prompt": "Wide comedic visual metaphor shot. Left: smug Gnome Rogue unrolling a hilariously huge parchment scroll that cascades across the floor like a red carpet covered in tiny sword, armor, and gem doodles. Center-left: Tauren Druid healer sweating profusely staring down at the endless scroll. Leave top-right 42% completely open #FFFFFF for item tooltip.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "Parchemin HR du Chef",
+        "wowhead_item_id": null,
+        "quality": "epic",
+        "slot_left": "Réservé",
+        "slot_right": "100% du stuff",
+        "lines": [
+          "Lié au chef de PU",
+          "Armes : HR | Bijoux : HR",
+          "Orbes & Plans : Aussi HR"
+        ],
+        "equip_effects": [
+          "Utiliser : Attendre un tank pendant 3 heures."
+        ],
+        "icon_name": "inv_scroll_02",
+        "preferred_corner": "top_right",
+        "target_width": 288
+      }
+    },
+    {
+      "cut_index": 3,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "오크 전사",
+        "노움 도적"
+      ],
+      "speaker": "오크 전사",
+      "dialogue": "Nickel. Et nous on roule sur les cailloux gris ?",
+      "wordless": false,
+      "visual_prompt": "Waist-up sharp comedic confrontation. Left: deadpan Orc Warrior crossing his arms with one raised eyebrow and tiny sweat drop, squinting down at the scroll. Right: cheerful Gnome Rogue shrugging innocently while holding up a single dull grey cracked pebble as if it were treasure. Clean #FFFFFF top margin.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 4,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "타우렌 드루이드"
+      ],
+      "speaker": null,
+      "dialogue": null,
+      "wordless": true,
+      "visual_prompt": "Dramatic Dutch-tilt giant silent close-up freeze-frame of Tauren Druid healer with soul-leaving-body vacant stare, pinpoint pupils, sweat drop, and tiny comic grey-out shock lines around head on clean #FFFFFF.",
+      "tail_target": "center",
+      "bubble_side": null,
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 5,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "오크 전사",
+        "타우렌 드루이드"
+      ],
+      "speaker": "타우렌 드루이드",
+      "dialogue": "Je HR ma Pierre de foyer. Salut !",
+      "wordless": false,
+      "visual_prompt": "Dynamic brisk departure shot from behind-side angle. Left: Orc Warrior already walking away waving goodbye over his shoulder with speed lines. Right: Tauren Druid happily shifting halfway into Travel Form cheetah paws ready to sprint off with cheerful puff clouds. Clean #FFFFFF top margin.",
+      "tail_target": "right",
+      "bubble_side": "right",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 6,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "노움 도적"
+      ],
+      "speaker": "노움 도적",
+      "dialogue": "Allô ? 2h en LFG... sérieux, plus personne veut tanker !",
+      "wordless": false,
+      "visual_prompt": "Wide lonely punchline shot. Left-center: tiny Gnome Rogue sitting all alone on her wooden crate surrounded by cobwebs and a giant unrolled scroll, still shouting into her megaphone with pathetic little echo puffs. Right side empty floor with a single tumbleweed. Clean #FFFFFF margins.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    }
+  ]
+}

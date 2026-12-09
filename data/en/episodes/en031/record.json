@@ -1,0 +1,22 @@
+{
+  "episode_id": "en031",
+  "episode_number": 31,
+  "story_key": "forever_patch_day_ui_wiped",
+  "subreddit": "",
+  "title": "Patch Day: Keybinds Wiped Mid-Pull",
+  "subtitle": "Logged in right for the boss pull, only to find Attack, Rank 1 Fireball, and Hearthstone.",
+  "created_at": "2026-12-09T06:16:38Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Orc Warrior",
+    "Skyborne Mage"
+  ],
+  "full_image_rel": "data/en/episodes/en031/episode_full.jpg",
+  "thumb_image_rel": "data/en/episodes/en031/thumb.jpg",
+  "page_images_rel": [
+    "data/en/episodes/en031/page_1.jpg",
+    "data/en/episodes/en031/page_2.jpg",
+    "data/en/episodes/en031/page_3.jpg"
+  ],
+  "x_hook": "When patch day resets all your keybinds right as the tank pulls the boss."
+}

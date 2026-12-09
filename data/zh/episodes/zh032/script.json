@@ -1,0 +1,118 @@
+{
+  "episode_number": 32,
+  "source_post_no": "eu_es_81151",
+  "source_title": "獸欄只有 3 格，卻每隻稀有寵都想抓",
+  "source_url": "",
+  "subtitle": "遇見超萌稀有雪鴞想收編，結果敗在自家小熊的含淚必殺眼神。",
+  "cuts": [
+    {
+      "cut_index": 1,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "드워프 사냥꾼"
+      ],
+      "speaker": "드워프 사냥꾼",
+      "dialogue": "哇！超可愛的稀有雪鴞！乖乖跟我回家吧！",
+      "wordless": false,
+      "visual_prompt": "Joyful comedic discovery scene. Left: starry-eyed Dwarf Hunter (smooth beardless girl chin, orange twin braids) clasping her hands with hearts and sparkles, gazing lovingly at a tiny adorable round sparkly white snow-owl chick sitting on a snowy stump on the right. Beside the hunter, her round brown Baby Bear (green scarf) looks up curiously. Clean #FFFFFF top margin.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 2,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "드워프 사냥꾼"
+      ],
+      "speaker": "드워프 사냥꾼",
+      "dialogue": "什麼—獸欄居然只有 3 格？！這要我放生誰啦？！",
+      "wordless": false,
+      "visual_prompt": "Wide comedic stable gag. Left-center: panicked Dwarf Hunter trying to squeeze the sparkly little snow-owl into a tiny cute wooden stable box already stuffed hilariously full with a fluffy cat, a chubby boar, and a wolf peeking out, while her green-scarf Baby Bear stands right beside her holding a little wooden sign. Leave top-right 42% completely open #FFFFFF for tooltip.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "獸欄管理員 (3/3 已滿)",
+        "wowhead_item_id": null,
+        "quality": "rare",
+        "slot_left": "獵人世紀難題",
+        "slot_right": "剩餘 0 格",
+        "lines": [
+          "第 1 格：打本狼（輸出）",
+          "第 2 格：野外貓（咬人）",
+          "第 3 格：心靈支柱小熊"
+        ],
+        "equip_effects": [
+          "被動：看到新稀有寵時罪惡感 +999%。"
+        ],
+        "icon_name": "ability_hunter_beasttaming",
+        "preferred_corner": "top_right",
+        "target_width": 288
+      }
+    },
+    {
+      "cut_index": 3,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "드워프 사냥꾼"
+      ],
+      "speaker": "드워프 사냥꾼",
+      "dialogue": "那個…小熊啊，你覺得提早退休怎麼樣？",
+      "wordless": false,
+      "visual_prompt": "Guilty comedic dilemma shot. Left: sweating Dwarf Hunter nervously scratching her cheek while glancing sideways at her round brown Baby Bear (green scarf) sitting obediently on the right. Tiny nervous sweat drops and a thought puff showing the cute owl. Clean #FFFFFF top margin.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 4,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "드워프 사냥꾼"
+      ],
+      "speaker": null,
+      "dialogue": null,
+      "wordless": true,
+      "visual_prompt": "Giant silent close-up freeze-frame of the round cute brown Baby Bear (cream snout, green scarf) filling the center of the frame staring straight ahead with gigantic glistening trembling watery puppy eyes and tiny heartbroken quiver lines on clean #FFFFFF.",
+      "tail_target": "center",
+      "bubble_side": null,
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 5,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "드워프 사냥꾼"
+      ],
+      "speaker": "드워프 사냥꾼",
+      "dialogue": "對不起！我絕對不會換掉你的！永遠不會！",
+      "wordless": false,
+      "visual_prompt": "Heartwarming comedic surrender shot. Center-left: crying Dwarf Hunter dramatically tackling and tightly hugging her happy round brown Baby Bear (green scarf) with glowing hearts and pink sparkles bursting everywhere, while the tiny snow-owl flutters away waving a wing. Clean #FFFFFF top margin.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 6,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "드워프 사냥꾼",
+        "타우렌 드루이드"
+      ],
+      "speaker": "타우렌 드루이드",
+      "dialogue": "所以…我當第 4 隻熊的機會是不是泡湯了？",
+      "wordless": false,
+      "visual_prompt": "Hilarious boomerang punchline. Left: Dwarf Hunter happily feeding honey berries to her smiling green-scarf Baby Bear. Right: Tauren Druid squatting awkwardly on all fours wearing a cardboard headband with drawn bear ears, sweating nervously while peeking into the stable. Clean #FFFFFF margins.",
+      "tail_target": "right",
+      "bubble_side": "right",
+      "item_tooltip": null
+    }
+  ]
+}

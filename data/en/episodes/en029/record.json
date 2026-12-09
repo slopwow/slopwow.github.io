@@ -1,0 +1,23 @@
+{
+  "episode_id": "en029",
+  "episode_number": 29,
+  "story_key": "forever_hr_everything_pug",
+  "subreddit": "",
+  "title": "LFM Fast Run — Just One Tiny HR List",
+  "subtitle": "Everything on the boss table is hard-reserved, so why won't any tank or healer join?",
+  "created_at": "2026-12-09T06:12:38Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Gnome Rogue",
+    "Orc Warrior",
+    "Tauren Druid"
+  ],
+  "full_image_rel": "data/en/episodes/en029/episode_full.jpg",
+  "thumb_image_rel": "data/en/episodes/en029/thumb.jpg",
+  "page_images_rel": [
+    "data/en/episodes/en029/page_1.jpg",
+    "data/en/episodes/en029/page_2.jpg",
+    "data/en/episodes/en029/page_3.jpg"
+  ],
+  "x_hook": "LFM UBRS need tank + heals! (Only 47 items HR, fast smooth run!)"
+}

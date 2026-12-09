@@ -1,0 +1,22 @@
+{
+  "episode_id": "es032",
+  "episode_number": 32,
+  "story_key": "forever_hunter_three_stable_slots",
+  "subreddit": "",
+  "title": "3 huecos de establo contra cada bestia adorable",
+  "subtitle": "Encontró una lechuza rara, pero no pudo contra la mirada mortal de su osito.",
+  "created_at": "2026-12-09T06:18:30Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Cazadora enana",
+    "Druida tauren"
+  ],
+  "full_image_rel": "data/es/episodes/es032/episode_full.jpg",
+  "thumb_image_rel": "data/es/episodes/es032/thumb.jpg",
+  "page_images_rel": [
+    "data/es/episodes/es032/page_1.jpg",
+    "data/es/episodes/es032/page_2.jpg",
+    "data/es/episodes/es032/page_3.jpg"
+  ],
+  "x_hook": "El jefe más difícil de cualquier Caza: decidir a qué mascota sacar del establo."
+}

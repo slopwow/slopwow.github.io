@@ -1,0 +1,23 @@
+{
+  "episode_id": "es029",
+  "episode_number": 29,
+  "story_key": "forever_hr_everything_pug",
+  "subreddit": "",
+  "title": "LFM Mazmo rápida — Solo una «pequeña» lista HR",
+  "subtitle": "Todo el botín está reservado y aun así el líder exige tanque y healer al instante.",
+  "created_at": "2026-12-09T06:12:38Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Pícara gnoma",
+    "Guerrera orca",
+    "Druida tauren"
+  ],
+  "full_image_rel": "data/es/episodes/es029/episode_full.jpg",
+  "thumb_image_rel": "data/es/episodes/es029/thumb.jpg",
+  "page_images_rel": [
+    "data/es/episodes/es029/page_1.jpg",
+    "data/es/episodes/es029/page_2.jpg",
+    "data/es/episodes/es029/page_3.jpg"
+  ],
+  "x_hook": "¡LFM mazmo rápida, falta tank + heal! (Solo 47 objetos HR)"
+}

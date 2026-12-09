@@ -633,5 +633,94 @@
       "data/es/episodes/es028/page_3.jpg"
     ],
     "x_hook": "El healer tira Necesidad a equipo caster (\"off-spec\") y el tanque al hacha DPS (\"por la cola\"). La Maga se venga tirando al escudo de tanque."
+  },
+  {
+    "episode_id": "es029",
+    "episode_number": 29,
+    "story_key": "forever_hr_everything_pug",
+    "subreddit": "",
+    "title": "LFM Mazmo rápida — Solo una «pequeña» lista HR",
+    "subtitle": "Todo el botín está reservado y aun así el líder exige tanque y healer al instante.",
+    "created_at": "2026-12-09T06:12:38Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Pícara gnoma",
+      "Guerrera orca",
+      "Druida tauren"
+    ],
+    "full_image_rel": "data/es/episodes/es029/episode_full.jpg",
+    "thumb_image_rel": "data/es/episodes/es029/thumb.jpg",
+    "page_images_rel": [
+      "data/es/episodes/es029/page_1.jpg",
+      "data/es/episodes/es029/page_2.jpg",
+      "data/es/episodes/es029/page_3.jpg"
+    ],
+    "x_hook": "¡LFM mazmo rápida, falta tank + heal! (Solo 47 objetos HR)"
+  },
+  {
+    "episode_id": "es030",
+    "episode_number": 30,
+    "story_key": "forever_southshore_ghost_marathon",
+    "subreddit": "",
+    "title": "Todos los caminos llevan al cementerio de Costasur",
+    "subtitle": "Mueres en cualquier punto del norte y te toca maratón fantasma de tres mapas.",
+    "created_at": "2026-12-09T06:14:40Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Maga celeste",
+      "Sacerdotisa elfa de la noche"
+    ],
+    "full_image_rel": "data/es/episodes/es030/episode_full.jpg",
+    "thumb_image_rel": "data/es/episodes/es030/thumb.jpg",
+    "page_images_rel": [
+      "data/es/episodes/es030/page_1.jpg",
+      "data/es/episodes/es030/page_2.jpg",
+      "data/es/episodes/es030/page_3.jpg"
+    ],
+    "x_hook": "¿Mueres en Alterac? Costasur. ¿Bosque de Argénteos? Costasur otra vez."
+  },
+  {
+    "episode_id": "es031",
+    "episode_number": 31,
+    "story_key": "forever_patch_day_ui_wiped",
+    "subreddit": "",
+    "title": "Día de parche: UI y teclas borradas en pleno pull",
+    "subtitle": "Entra justo al pull del jefe y solo tiene Ataque, Bola de Fuego rango 1 y Piedra de hogar.",
+    "created_at": "2026-12-09T06:16:38Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Guerrera orca",
+      "Maga celeste"
+    ],
+    "full_image_rel": "data/es/episodes/es031/episode_full.jpg",
+    "thumb_image_rel": "data/es/episodes/es031/thumb.jpg",
+    "page_images_rel": [
+      "data/es/episodes/es031/page_1.jpg",
+      "data/es/episodes/es031/page_2.jpg",
+      "data/es/episodes/es031/page_3.jpg"
+    ],
+    "x_hook": "Cuando el parche te reinicia todas las teclas justo al pullear al jefe."
+  },
+  {
+    "episode_id": "es032",
+    "episode_number": 32,
+    "story_key": "forever_hunter_three_stable_slots",
+    "subreddit": "",
+    "title": "3 huecos de establo contra cada bestia adorable",
+    "subtitle": "Encontró una lechuza rara, pero no pudo contra la mirada mortal de su osito.",
+    "created_at": "2026-12-09T06:18:30Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Cazadora enana",
+      "Druida tauren"
+    ],
+    "full_image_rel": "data/es/episodes/es032/episode_full.jpg",
+    "thumb_image_rel": "data/es/episodes/es032/thumb.jpg",
+    "page_images_rel": [
+      "data/es/episodes/es032/page_1.jpg",
+      "data/es/episodes/es032/page_2.jpg",
+      "data/es/episodes/es032/page_3.jpg"
+    ],
+    "x_hook": "El jefe más difícil de cualquier Caza: decidir a qué mascota sacar del establo."
   }
 ]

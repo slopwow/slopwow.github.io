@@ -1120,5 +1120,155 @@
     ],
     "x_hook": "Healer needs caster DPS gear for \"off-spec.\" Tank needs a DPS axe because \"queue was long.\" So the pure-DPS Mage rolls Need on the Tank Shield.",
     "canonical_url": "https://slopwow.github.io/en/episodes/en028.html"
+  },
+  {
+    "episode_id": "en029",
+    "episode_number": 29,
+    "story_key": "forever_hr_everything_pug",
+    "subreddit": "",
+    "title": "LFM Fast Run — Just One Tiny HR List",
+    "subtitle": "Everything on the boss table is hard-reserved, so why won't any tank or healer join?",
+    "created_at": "2026-12-09T06:12:38Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Gnome Rogue",
+      "Orc Warrior",
+      "Tauren Druid"
+    ],
+    "cast_chips": [
+      {
+        "id": "gnome_rogue",
+        "name": "Gnome Rogue",
+        "color": "#FFC107"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "Orc Warrior",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "tauren_druid",
+        "name": "Tauren Druid",
+        "color": "#8D6E63"
+      }
+    ],
+    "full_image": "assets/episodes/en029/episode_full.jpg?v=52edc063",
+    "thumb_image": "assets/episodes/en029/thumb.jpg?v=f5b99ddc",
+    "page_images": [
+      "assets/episodes/en029/page_1.jpg?v=d15935c2",
+      "assets/episodes/en029/page_2.jpg?v=01c3705e",
+      "assets/episodes/en029/page_3.jpg?v=880fe8ca"
+    ],
+    "x_hook": "LFM UBRS need tank + heals! (Only 47 items HR, fast smooth run!)",
+    "canonical_url": "https://slopwow.github.io/en/episodes/en029.html"
+  },
+  {
+    "episode_id": "en030",
+    "episode_number": 30,
+    "story_key": "forever_southshore_ghost_marathon",
+    "subreddit": "",
+    "title": "All Roads Lead Back to Southshore Graveyard",
+    "subtitle": "Die anywhere in the north and enjoy your complimentary 3-zone ghost marathon.",
+    "created_at": "2026-12-09T06:14:40Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Skyborne Mage",
+      "Night Elf Priest"
+    ],
+    "cast_chips": [
+      {
+        "id": "skyborne_mage",
+        "name": "Skyborne Mage",
+        "color": "#29B6F6"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Night Elf Priest",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/en030/episode_full.jpg?v=c200ddf8",
+    "thumb_image": "assets/episodes/en030/thumb.jpg?v=fe9b0cf7",
+    "page_images": [
+      "assets/episodes/en030/page_1.jpg?v=50f54071",
+      "assets/episodes/en030/page_2.jpg?v=8079dde2",
+      "assets/episodes/en030/page_3.jpg?v=85e3d5db"
+    ],
+    "x_hook": "Die in Alterac? Southshore. Die in Silverpine? Southshore. Die in space? Still Southshore.",
+    "canonical_url": "https://slopwow.github.io/en/episodes/en030.html"
+  },
+  {
+    "episode_id": "en031",
+    "episode_number": 31,
+    "story_key": "forever_patch_day_ui_wiped",
+    "subreddit": "",
+    "title": "Patch Day: Keybinds Wiped Mid-Pull",
+    "subtitle": "Logged in right for the boss pull, only to find Attack, Rank 1 Fireball, and Hearthstone.",
+    "created_at": "2026-12-09T06:16:38Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Orc Warrior",
+      "Skyborne Mage"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "Orc Warrior",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "skyborne_mage",
+        "name": "Skyborne Mage",
+        "color": "#29B6F6"
+      }
+    ],
+    "full_image": "assets/episodes/en031/episode_full.jpg?v=cb8df34d",
+    "thumb_image": "assets/episodes/en031/thumb.jpg?v=20fbde8f",
+    "page_images": [
+      "assets/episodes/en031/page_1.jpg?v=2022ae64",
+      "assets/episodes/en031/page_2.jpg?v=db37c0a8",
+      "assets/episodes/en031/page_3.jpg?v=3cce0719"
+    ],
+    "x_hook": "When patch day resets all your keybinds right as the tank pulls the boss.",
+    "canonical_url": "https://slopwow.github.io/en/episodes/en031.html"
+  },
+  {
+    "episode_id": "en032",
+    "episode_number": 32,
+    "story_key": "forever_hunter_three_stable_slots",
+    "subreddit": "",
+    "title": "3 Stable Slots vs. Every Cute Beast in Azeroth",
+    "subtitle": "Found a rare sparkly snow owl, then met the deadliest boss in the game: Baby Bear's eyes.",
+    "created_at": "2026-12-09T06:18:30Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Dwarf Hunter",
+      "Tauren Druid"
+    ],
+    "cast_chips": [
+      {
+        "id": "dwarf_hunter",
+        "name": "Dwarf Hunter",
+        "color": "#2E7D32"
+      },
+      {
+        "id": "tauren_druid",
+        "name": "Tauren Druid",
+        "color": "#8D6E63"
+      }
+    ],
+    "full_image": "assets/episodes/en032/episode_full.jpg?v=efe726f9",
+    "thumb_image": "assets/episodes/en032/thumb.jpg?v=73e01bfd",
+    "page_images": [
+      "assets/episodes/en032/page_1.jpg?v=c7a75fdb",
+      "assets/episodes/en032/page_2.jpg?v=065adf34",
+      "assets/episodes/en032/page_3.jpg?v=91ecbe64"
+    ],
+    "x_hook": "Every Classic Hunter's hardest raid boss: choosing who gets evicted from 3 stable slots.",
+    "canonical_url": "https://slopwow.github.io/en/episodes/en032.html"
   }
 ]

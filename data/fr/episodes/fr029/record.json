@@ -1,0 +1,23 @@
+{
+  "episode_id": "fr029",
+  "episode_number": 29,
+  "story_key": "forever_hr_everything_pug",
+  "subreddit": "",
+  "title": "LFM DJ rapide — Juste une « petite » liste HR",
+  "subtitle": "Tout le butin est réservé, mais le chef s'étonne que personne ne vienne tanker.",
+  "created_at": "2026-12-09T06:12:38Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Voleuse gnome",
+    "Guerrière orque",
+    "Druidesse taurène"
+  ],
+  "full_image_rel": "data/fr/episodes/fr029/episode_full.jpg",
+  "thumb_image_rel": "data/fr/episodes/fr029/thumb.jpg",
+  "page_images_rel": [
+    "data/fr/episodes/fr029/page_1.jpg",
+    "data/fr/episodes/fr029/page_2.jpg",
+    "data/fr/episodes/fr029/page_3.jpg"
+  ],
+  "x_hook": "LFM DJ PU, manque tank + heal ! (Promis, juste 47 loots HR)"
+}

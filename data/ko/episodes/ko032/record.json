@@ -1,0 +1,22 @@
+{
+  "episode_id": "ko032",
+  "episode_number": 32,
+  "story_key": "forever_hunter_three_stable_slots",
+  "subreddit": "",
+  "title": "야수 우리 3칸 부족! 아기 곰 질투 대소동",
+  "subtitle": "희귀 눈올빼미를 보고 흔들렸다가 아기 곰의 눈빛 한 방에 무릎 꿇은 냥꾼.",
+  "created_at": "2026-12-09T06:18:30Z",
+  "cut_count": 6,
+  "cast_used": [
+    "드워프 사냥꾼",
+    "타우렌 드루이드"
+  ],
+  "full_image_rel": "data/ko/episodes/ko032/episode_full.jpg",
+  "thumb_image_rel": "data/ko/episodes/ko032/thumb.jpg",
+  "page_images_rel": [
+    "data/ko/episodes/ko032/page_1.jpg",
+    "data/ko/episodes/ko032/page_2.jpg",
+    "data/ko/episodes/ko032/page_3.jpg"
+  ],
+  "x_hook": "와우 사냥꾼 최고 난이도 보스: 3칸 야수 우리에서 누구를 보내줄 것인가."
+}

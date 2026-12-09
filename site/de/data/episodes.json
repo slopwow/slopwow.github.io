@@ -1120,5 +1120,155 @@
     ],
     "x_hook": "Heiler drückt Bedarf auf Caster-Loot („Off-Spec!“), Tank drückt Bedarf auf die DD-Axt („sonst 3 Tage Warteschlange!“). Also würfelt die Magierin auf das Tank-Schild.",
     "canonical_url": "https://slopwow.github.io/de/episodes/de028.html"
+  },
+  {
+    "episode_id": "de029",
+    "episode_number": 29,
+    "story_key": "forever_hr_everything_pug",
+    "subreddit": "",
+    "title": "LFM Blitz-Run – Nur ne klitzekleine HR-Liste",
+    "subtitle": "Jeder Boss-Drop ist gesperrt, aber Tank und Heal sollen bitte sofort antanzen.",
+    "created_at": "2026-12-09T06:12:38Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Gnom-Schurkin",
+      "Ork-Kriegerin",
+      "Tauren-Druidin"
+    ],
+    "cast_chips": [
+      {
+        "id": "gnome_rogue",
+        "name": "Gnom-Schurkin",
+        "color": "#FFC107"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "Ork-Kriegerin",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "tauren_druid",
+        "name": "Tauren-Druidin",
+        "color": "#8D6E63"
+      }
+    ],
+    "full_image": "assets/episodes/de029/episode_full.jpg?v=9cf6ee68",
+    "thumb_image": "assets/episodes/de029/thumb.jpg?v=f5b99ddc",
+    "page_images": [
+      "assets/episodes/de029/page_1.jpg?v=58c3b8cc",
+      "assets/episodes/de029/page_2.jpg?v=d3919766",
+      "assets/episodes/de029/page_3.jpg?v=93e90f7c"
+    ],
+    "x_hook": "LFM Inze, brauchen nur noch Tank + Heal! (Alles außer grauem Müll ist HR)",
+    "canonical_url": "https://slopwow.github.io/de/episodes/de029.html"
+  },
+  {
+    "episode_id": "de030",
+    "episode_number": 30,
+    "story_key": "forever_southshore_ghost_marathon",
+    "subreddit": "",
+    "title": "Alle Wege führen zum Friedhof von Süderstade",
+    "subtitle": "Egal wo du im Norden umkippst – der 10-Minuten-Geistermarathon wartet schon.",
+    "created_at": "2026-12-09T06:14:40Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Himmels-Magierin",
+      "Nachtelf-Priesterin"
+    ],
+    "cast_chips": [
+      {
+        "id": "skyborne_mage",
+        "name": "Himmels-Magierin",
+        "color": "#29B6F6"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Nachtelf-Priesterin",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/de030/episode_full.jpg?v=44c030d1",
+    "thumb_image": "assets/episodes/de030/thumb.jpg?v=fe9b0cf7",
+    "page_images": [
+      "assets/episodes/de030/page_1.jpg?v=be4dd955",
+      "assets/episodes/de030/page_2.jpg?v=4c0e0fdf",
+      "assets/episodes/de030/page_3.jpg?v=4c0a8829"
+    ],
+    "x_hook": "Stirbst in Alterac? Süderstade. Silberwald? Süderstade. Immer Süderstade.",
+    "canonical_url": "https://slopwow.github.io/de/episodes/de030.html"
+  },
+  {
+    "episode_id": "de031",
+    "episode_number": 31,
+    "story_key": "forever_patch_day_ui_wiped",
+    "subreddit": "",
+    "title": "Patch-Tag: Alle Keybinds mitten im Pull weg",
+    "subtitle": "Gerade beim Boss eingeloggt – auf der Leiste liegen nur Angriff, Feuerball Rang 1 und Ruhestein.",
+    "created_at": "2026-12-09T06:16:38Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Ork-Kriegerin",
+      "Himmels-Magierin"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "Ork-Kriegerin",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "skyborne_mage",
+        "name": "Himmels-Magierin",
+        "color": "#29B6F6"
+      }
+    ],
+    "full_image": "assets/episodes/de031/episode_full.jpg?v=f616895a",
+    "thumb_image": "assets/episodes/de031/thumb.jpg?v=20fbde8f",
+    "page_images": [
+      "assets/episodes/de031/page_1.jpg?v=4cf6ca9f",
+      "assets/episodes/de031/page_2.jpg?v=3ca3b697",
+      "assets/episodes/de031/page_3.jpg?v=bf47c27d"
+    ],
+    "x_hook": "Wenn der Patch deine komplette UI löscht, genau als der Tank den Boss pullt.",
+    "canonical_url": "https://slopwow.github.io/de/episodes/de031.html"
+  },
+  {
+    "episode_id": "de032",
+    "episode_number": 32,
+    "story_key": "forever_hunter_three_stable_slots",
+    "subreddit": "",
+    "title": "3 Stallplätze gegen alle süßen Tiere in Azeroth",
+    "subtitle": "Eine seltene Schneeeule gefunden – aber der Babybär schaut mit dem ultimativen Blick.",
+    "created_at": "2026-12-09T06:18:30Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Zwergen-Jägerin",
+      "Tauren-Druidin"
+    ],
+    "cast_chips": [
+      {
+        "id": "dwarf_hunter",
+        "name": "Zwergen-Jägerin",
+        "color": "#2E7D32"
+      },
+      {
+        "id": "tauren_druid",
+        "name": "Tauren-Druidin",
+        "color": "#8D6E63"
+      }
+    ],
+    "full_image": "assets/episodes/de032/episode_full.jpg?v=2de677b6",
+    "thumb_image": "assets/episodes/de032/thumb.jpg?v=73e01bfd",
+    "page_images": [
+      "assets/episodes/de032/page_1.jpg?v=18236668",
+      "assets/episodes/de032/page_2.jpg?v=a8da713a",
+      "assets/episodes/de032/page_3.jpg?v=f1b9e386"
+    ],
+    "x_hook": "Der härteste Boss für jeden Jäger: Wen wirfst du aus den 3 Stallplätzen?",
+    "canonical_url": "https://slopwow.github.io/de/episodes/de032.html"
   }
 ]

@@ -1,0 +1,120 @@
+{
+  "episode_number": 31,
+  "source_post_no": "eu_en_647585",
+  "source_title": "Patch Day: Keybinds Wiped Mid-Pull",
+  "source_url": "",
+  "subtitle": "Logged in right for the boss pull, only to find Attack, Rank 1 Fireball, and Hearthstone.",
+  "cuts": [
+    {
+      "cut_index": 1,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "오크 전사",
+        "스카이본 마법사"
+      ],
+      "speaker": "오크 전사",
+      "dialogue": "Boss pulled! Pop cooldowns and MELT IT!",
+      "wordless": false,
+      "visual_prompt": "Dynamic dungeon boss-pull action shot. Left: pumped-up Orc Warrior charging forward heroically with shield raised and fiery speed lines. Right: Skyborne Mage floating behind looking bright and ready to blast magic. Clean #FFFFFF margins, top 30% open.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 2,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "스카이본 마법사"
+      ],
+      "speaker": "스카이본 마법사",
+      "dialogue": "WAIT—the patch wiped my entire UI and keybinds?!",
+      "wordless": false,
+      "visual_prompt": "Comedic visual metaphor shot. Left-center: horrified Skyborne Mage gripping her cheeks staring at a bare empty wooden toolbar floating in front of her with only three tiny blank icon slots (a tiny wooden sword, a tiny baby spark, and a little glowing hearthstone) while scattered gear macros fly away like confetti puffs. Clean #FFFFFF margins.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 3,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "스카이본 마법사"
+      ],
+      "speaker": "스카이본 마법사",
+      "dialogue": "Why is key 1 casting RANK ONE FIREBALL?!",
+      "wordless": false,
+      "visual_prompt": "Frantic comedic panic shot. Left: sweating Skyborne Mage mashing an invisible keyboard frantically while her crystal staff spits out one comically microscopic match-sized baby fireball puff floating weakly toward the right. Leave top-right 42% completely open #FFFFFF for tooltip.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "Fireball (Rank 1)",
+        "wowhead_item_id": null,
+        "quality": "common",
+        "slot_left": "Action Bar Slot 1",
+        "slot_right": "Post-Patch Default",
+        "lines": [
+          "30 Mana | 1.5 sec cast",
+          "Deals 14 to 22 Fire damage.",
+          "Level 60 Boss HP: 48,000"
+        ],
+        "equip_effects": [
+          "Warning: All macros & keybinds reset."
+        ],
+        "icon_name": "spell_fire_fireball02",
+        "preferred_corner": "top_right",
+        "target_width": 288
+      }
+    },
+    {
+      "cut_index": 4,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "오크 전사"
+      ],
+      "speaker": null,
+      "dialogue": null,
+      "wordless": true,
+      "visual_prompt": "Giant silent close-up freeze-frame of Orc Warrior tank holding his shield while staring sideways in total disbelief with wide blank eyes, sweat drops, and a tiny comic match-flame puff drifting lazily past his green snout on clean #FFFFFF.",
+      "tail_target": "center",
+      "bubble_side": null,
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 5,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "스카이본 마법사",
+        "오크 전사"
+      ],
+      "speaker": "스카이본 마법사",
+      "dialogue": "Hold on, hitting Blink—NO THAT'S MY HEARTHSTONE!",
+      "wordless": false,
+      "visual_prompt": "Chaotic slapstick action shot. Left: panicked Skyborne Mage trying to press her blink keybind and accidentally glowing bright blue-green with Hearthstone teleport swirl rings rising around her feet, waving both arms in horror. Right: Orc Warrior reaching out trying to grab her cape. Clean #FFFFFF top margin.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 6,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "오크 전사",
+        "스카이본 마법사"
+      ],
+      "speaker": "오크 전사",
+      "dialogue": "14 damage and a clean teleport to the inn. Top DPS.",
+      "wordless": false,
+      "visual_prompt": "Split-beat comedic punchline. Left: singed, soot-dusted Orc Warrior standing alone beside a smoking cloud where the mage vanished, blinking flatly. Right: tiny distant translucent thought-bubble image of Skyborne Mage safely sitting in an inn hugging a mug, crying with relief. Clean #FFFFFF margins.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    }
+  ]
+}

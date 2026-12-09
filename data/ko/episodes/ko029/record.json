@@ -1,0 +1,23 @@
+{
+  "episode_id": "ko029",
+  "episode_number": 29,
+  "story_key": "forever_hr_everything_pug",
+  "subreddit": "",
+  "title": "탱·힐만 오면 출발! (딱 47개만 선입)",
+  "subtitle": "보스 드랍 전 품목을 선입 걸어놓고 탱·힐이 안 온다며 억울해하는 공대장.",
+  "created_at": "2026-12-09T06:12:38Z",
+  "cut_count": 6,
+  "cast_used": [
+    "노움 도적",
+    "오크 전사",
+    "타우렌 드루이드"
+  ],
+  "full_image_rel": "data/ko/episodes/ko029/episode_full.jpg",
+  "thumb_image_rel": "data/ko/episodes/ko029/thumb.jpg",
+  "page_images_rel": [
+    "data/ko/episodes/ko029/page_1.jpg",
+    "data/ko/episodes/ko029/page_2.jpg",
+    "data/ko/episodes/ko029/page_3.jpg"
+  ],
+  "x_hook": "상층 탱·힐만 모셔요! (무기·장신구·가슴·보주·도안만 소소하게 선입!)"
+}

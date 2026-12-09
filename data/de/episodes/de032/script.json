@@ -1,0 +1,118 @@
+{
+  "episode_number": 32,
+  "source_post_no": "eu_es_81151",
+  "source_title": "3 Stallplätze gegen alle süßen Tiere in Azeroth",
+  "source_url": "",
+  "subtitle": "Eine seltene Schneeeule gefunden – aber der Babybär schaut mit dem ultimativen Blick.",
+  "cuts": [
+    {
+      "cut_index": 1,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "드워프 사냥꾼"
+      ],
+      "speaker": "드워프 사냥꾼",
+      "dialogue": "OHA, ne seltene Schneeeule! Du kommst sofort mit!",
+      "wordless": false,
+      "visual_prompt": "Joyful comedic discovery scene. Left: starry-eyed Dwarf Hunter (smooth beardless girl chin, orange twin braids) clasping her hands with hearts and sparkles, gazing lovingly at a tiny adorable round sparkly white snow-owl chick sitting on a snowy stump on the right. Beside the hunter, her round brown Baby Bear (green scarf) looks up curiously. Clean #FFFFFF top margin.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 2,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "드워프 사냥꾼"
+      ],
+      "speaker": "드워프 사냥꾼",
+      "dialogue": "WIE BITTE – nur 3 Stallplätze?! Wen soll ich denn kicken?!",
+      "wordless": false,
+      "visual_prompt": "Wide comedic stable gag. Left-center: panicked Dwarf Hunter trying to squeeze the sparkly little snow-owl into a tiny cute wooden stable box already stuffed hilariously full with a fluffy cat, a chubby boar, and a wolf peeking out, while her green-scarf Baby Bear stands right beside her holding a little wooden sign. Leave top-right 42% completely open #FFFFFF for tooltip.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "Stallmeister (3/3 Voll)",
+        "wowhead_item_id": null,
+        "quality": "rare",
+        "slot_left": "Jäger-Drama",
+        "slot_right": "0 Plätze frei",
+        "lines": [
+          "Platz 1: Raid-Wolf (DD)",
+          "Platz 2: PvP-Katze",
+          "Platz 3: Kuschel-Babybär"
+        ],
+        "equip_effects": [
+          "Passiv: +999% schlechtes Gewissen bei seltenen Pets."
+        ],
+        "icon_name": "ability_hunter_beasttaming",
+        "preferred_corner": "top_right",
+        "target_width": 288
+      }
+    },
+    {
+      "cut_index": 3,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "드워프 사냥꾼"
+      ],
+      "speaker": "드워프 사냥꾼",
+      "dialogue": "Ey Kleiner… was hältst du eigentlich von Frührente?",
+      "wordless": false,
+      "visual_prompt": "Guilty comedic dilemma shot. Left: sweating Dwarf Hunter nervously scratching her cheek while glancing sideways at her round brown Baby Bear (green scarf) sitting obediently on the right. Tiny nervous sweat drops and a thought puff showing the cute owl. Clean #FFFFFF top margin.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 4,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "드워프 사냥꾼"
+      ],
+      "speaker": null,
+      "dialogue": null,
+      "wordless": true,
+      "visual_prompt": "Giant silent close-up freeze-frame of the round cute brown Baby Bear (cream snout, green scarf) filling the center of the frame staring straight ahead with gigantic glistening trembling watery puppy eyes and tiny heartbroken quiver lines on clean #FFFFFF.",
+      "tail_target": "center",
+      "bubble_side": null,
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 5,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "드워프 사냥꾼"
+      ],
+      "speaker": "드워프 사냥꾼",
+      "dialogue": "TUT MIR LEID! ICH TAUSCH DICH NIE AUS! NIEMALS!",
+      "wordless": false,
+      "visual_prompt": "Heartwarming comedic surrender shot. Center-left: crying Dwarf Hunter dramatically tackling and tightly hugging her happy round brown Baby Bear (green scarf) with glowing hearts and pink sparkles bursting everywhere, while the tiny snow-owl flutters away waving a wing. Clean #FFFFFF top margin.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 6,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "드워프 사냥꾼",
+        "타우렌 드루이드"
+      ],
+      "speaker": "타우렌 드루이드",
+      "dialogue": "Ähm… heißt das, Platz 4 für mich fällt flach?",
+      "wordless": false,
+      "visual_prompt": "Hilarious boomerang punchline. Left: Dwarf Hunter happily feeding honey berries to her smiling green-scarf Baby Bear. Right: Tauren Druid squatting awkwardly on all fours wearing a cardboard headband with drawn bear ears, sweating nervously while peeking into the stable. Clean #FFFFFF margins.",
+      "tail_target": "right",
+      "bubble_side": "right",
+      "item_tooltip": null
+    }
+  ]
+}

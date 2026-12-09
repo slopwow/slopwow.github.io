@@ -633,5 +633,94 @@
       "data/ko/episodes/ko028/page_3.jpg"
     ],
     "x_hook": "힐러가 주문력 딜템을 \"암사 부특~\"으로 입찰하고, 탱커도 \"큐 빨리 잡으려고 탱 선 거라 딜템 입찰함\" 선언. 퓨어 딜러 법사의 반격은?"
+  },
+  {
+    "episode_id": "ko029",
+    "episode_number": 29,
+    "story_key": "forever_hr_everything_pug",
+    "subreddit": "",
+    "title": "탱·힐만 오면 출발! (딱 47개만 선입)",
+    "subtitle": "보스 드랍 전 품목을 선입 걸어놓고 탱·힐이 안 온다며 억울해하는 공대장.",
+    "created_at": "2026-12-09T06:12:38Z",
+    "cut_count": 6,
+    "cast_used": [
+      "노움 도적",
+      "오크 전사",
+      "타우렌 드루이드"
+    ],
+    "full_image_rel": "data/ko/episodes/ko029/episode_full.jpg",
+    "thumb_image_rel": "data/ko/episodes/ko029/thumb.jpg",
+    "page_images_rel": [
+      "data/ko/episodes/ko029/page_1.jpg",
+      "data/ko/episodes/ko029/page_2.jpg",
+      "data/ko/episodes/ko029/page_3.jpg"
+    ],
+    "x_hook": "상층 탱·힐만 모셔요! (무기·장신구·가슴·보주·도안만 소소하게 선입!)"
+  },
+  {
+    "episode_id": "ko030",
+    "episode_number": 30,
+    "story_key": "forever_southshore_ghost_marathon",
+    "subreddit": "",
+    "title": "어디서 죽든 사우스쇼어 묘지 강제 출근",
+    "subtitle": "북부 어느 필드에서 죽어도 3개 지역을 건너 뛰어야 하는 유령 마라톤.",
+    "created_at": "2026-12-09T06:14:40Z",
+    "cut_count": 6,
+    "cast_used": [
+      "스카이본 마법사",
+      "나이트엘프 사제"
+    ],
+    "full_image_rel": "data/ko/episodes/ko030/episode_full.jpg",
+    "thumb_image_rel": "data/ko/episodes/ko030/thumb.jpg",
+    "page_images_rel": [
+      "data/ko/episodes/ko030/page_1.jpg",
+      "data/ko/episodes/ko030/page_2.jpg",
+      "data/ko/episodes/ko030/page_3.jpg"
+    ],
+    "x_hook": "알터랙에서 죽어도 사우스쇼어, 은빛소나무에서 죽어도 사우스쇼어 ㅋㅋ"
+  },
+  {
+    "episode_id": "ko031",
+    "episode_number": 31,
+    "story_key": "forever_patch_day_ui_wiped",
+    "subreddit": "",
+    "title": "패치날 보스 풀링 순간, 단축키 전원 초기화",
+    "subtitle": "극딜 외치며 눌렀더니 1번 키에서 1등급 화염구와 귀환석이 튀어나온 참사.",
+    "created_at": "2026-12-09T06:16:38Z",
+    "cut_count": 6,
+    "cast_used": [
+      "오크 전사",
+      "스카이본 마법사"
+    ],
+    "full_image_rel": "data/ko/episodes/ko031/episode_full.jpg",
+    "thumb_image_rel": "data/ko/episodes/ko031/thumb.jpg",
+    "page_images_rel": [
+      "data/ko/episodes/ko031/page_1.jpg",
+      "data/ko/episodes/ko031/page_2.jpg",
+      "data/ko/episodes/ko031/page_3.jpg"
+    ],
+    "x_hook": "패치날 접속하자마자 보스 풀링했는데 UI·매크로·단축키가 싹 날아갔을 때."
+  },
+  {
+    "episode_id": "ko032",
+    "episode_number": 32,
+    "story_key": "forever_hunter_three_stable_slots",
+    "subreddit": "",
+    "title": "야수 우리 3칸 부족! 아기 곰 질투 대소동",
+    "subtitle": "희귀 눈올빼미를 보고 흔들렸다가 아기 곰의 눈빛 한 방에 무릎 꿇은 냥꾼.",
+    "created_at": "2026-12-09T06:18:30Z",
+    "cut_count": 6,
+    "cast_used": [
+      "드워프 사냥꾼",
+      "타우렌 드루이드"
+    ],
+    "full_image_rel": "data/ko/episodes/ko032/episode_full.jpg",
+    "thumb_image_rel": "data/ko/episodes/ko032/thumb.jpg",
+    "page_images_rel": [
+      "data/ko/episodes/ko032/page_1.jpg",
+      "data/ko/episodes/ko032/page_2.jpg",
+      "data/ko/episodes/ko032/page_3.jpg"
+    ],
+    "x_hook": "와우 사냥꾼 최고 난이도 보스: 3칸 야수 우리에서 누구를 보내줄 것인가."
   }
 ]
