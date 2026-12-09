@@ -811,5 +811,93 @@
       "data/de/episodes/de036/page_3.jpg"
     ],
     "x_hook": "Schurke knackt gratis 10 Kisten, steckt alles ein und gibt mir 12 Silber Händlerwert."
+  },
+  {
+    "episode_id": "de037",
+    "episode_number": 37,
+    "story_key": "forever_ah_bait_flip_karma",
+    "subreddit": "",
+    "title": "11-Kupfer-AH-Köder: 40-mal in 3 Sekunden weggesniped",
+    "subtitle": "Wollte Neulinge mit 11-Kupfer-Stoff im Auktionshaus austricksen und verlor 40 Ballen sofort.",
+    "created_at": "2026-12-09T06:52:17Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Gnom-Schurkin",
+      "Troll-Schamanin"
+    ],
+    "full_image_rel": "data/de/episodes/de037/episode_full.jpg",
+    "thumb_image_rel": "data/de/episodes/de037/thumb.jpg",
+    "page_images_rel": [
+      "data/de/episodes/de037/page_1.jpg",
+      "data/de/episodes/de037/page_2.jpg",
+      "data/de/episodes/de037/page_3.jpg"
+    ],
+    "x_hook": "Wenn der 11-Kupfer-AH-Trickser auf jemanden mit schnellerem Klickfinger trifft."
+  },
+  {
+    "episode_id": "de038",
+    "episode_number": 38,
+    "story_key": "forever_camping_bonfire_stare",
+    "subreddit": "",
+    "title": "Lagerfeuer direkt neben meinem Schlafsack gezündet",
+    "subtitle": "Entspannt im Schlafsack Erholungs-EP sammeln – und eine Priesterin starrt dich dabei an.",
+    "created_at": "2026-12-09T06:53:01Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Ork-Kriegerin",
+      "Nachtelf-Priesterin"
+    ],
+    "full_image_rel": "data/de/episodes/de038/episode_full.jpg",
+    "thumb_image_rel": "data/de/episodes/de038/thumb.jpg",
+    "page_images_rel": [
+      "data/de/episodes/de038/page_1.jpg",
+      "data/de/episodes/de038/page_2.jpg",
+      "data/de/episodes/de038/page_3.jpg"
+    ],
+    "x_hook": "Die ganze Stadt ist leer, aber sie zündet ihr Lagerfeuer direkt an meinem Kissen an."
+  },
+  {
+    "episode_id": "de039",
+    "episode_number": 39,
+    "story_key": "forever_stormwind_indoor_rain",
+    "subreddit": "",
+    "title": "Edle Marmorstadt – Es regnet mitten durchs Dach",
+    "subtitle": "Prahlt mit Sturmwinds Prachtbauten, bis es direkt im Auktionshaus wie aus Eimern gießt.",
+    "created_at": "2026-12-09T06:53:47Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Himmels-Magierin",
+      "Troll-Schamanin"
+    ],
+    "full_image_rel": "data/de/episodes/de039/episode_full.jpg",
+    "thumb_image_rel": "data/de/episodes/de039/thumb.jpg",
+    "page_images_rel": [
+      "data/de/episodes/de039/page_1.jpg",
+      "data/de/episodes/de039/page_2.jpg",
+      "data/de/episodes/de039/page_3.jpg"
+    ],
+    "x_hook": "Allianz prahlt mit Marmor-Architektur, während es direkt ins Auktionshaus regnet."
+  },
+  {
+    "episode_id": "de040",
+    "episode_number": 40,
+    "story_key": "forever_hit_max_level_catch22",
+    "subreddit": "",
+    "title": "Die uralte MMO-Falle: Erstmal 60 werden!",
+    "subtitle": "Noch nicht 60? Keine Ahnung! Schon 60? Warum hast du dann so viel gezockt?!",
+    "created_at": "2026-12-09T06:54:35Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Ork-Kriegerin",
+      "Troll-Schamanin"
+    ],
+    "full_image_rel": "data/de/episodes/de040/episode_full.jpg",
+    "thumb_image_rel": "data/de/episodes/de040/thumb.jpg",
+    "page_images_rel": [
+      "data/de/episodes/de040/page_1.jpg",
+      "data/de/episodes/de040/page_2.jpg",
+      "data/de/episodes/de040/page_3.jpg"
+    ],
+    "x_hook": "Stufe 35: 'Werd erstmal 60!' -> Wird 60 -> 'Wenn's dir nicht gefällt, warum bist du 60?!'"
   }
 ]

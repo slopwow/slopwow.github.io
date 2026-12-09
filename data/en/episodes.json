@@ -811,5 +811,93 @@
       "data/en/episodes/en036/page_3.jpg"
     ],
     "x_hook": "Rogue offered free lockpicking, kept the blue BoE loot, and paid me vendor value."
+  },
+  {
+    "episode_id": "en037",
+    "episode_number": 37,
+    "story_key": "forever_ah_bait_flip_karma",
+    "subreddit": "",
+    "title": "11-Copper AH Bait Flipper Gets Sniped 40 Times",
+    "subtitle": "Posted cheap bait cloth to trick newbies' auction addons—lost 40 bolts in 3 seconds flat.",
+    "created_at": "2026-12-09T06:52:17Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Gnome Rogue",
+      "Troll Shaman"
+    ],
+    "full_image_rel": "data/en/episodes/en037/episode_full.jpg",
+    "thumb_image_rel": "data/en/episodes/en037/thumb.jpg",
+    "page_images_rel": [
+      "data/en/episodes/en037/page_1.jpg",
+      "data/en/episodes/en037/page_2.jpg",
+      "data/en/episodes/en037/page_3.jpg"
+    ],
+    "x_hook": "When the 11-copper AH bait scammer runs into a sniper with faster fingers."
+  },
+  {
+    "episode_id": "en038",
+    "episode_number": 38,
+    "story_key": "forever_camping_bonfire_stare",
+    "subreddit": "",
+    "title": "Lit a Campfire Two Inches From My Sleeping Bag",
+    "subtitle": "Unrolled a cozy sleeping bag for rested XP—woke up to an unblinking Priest roasting marshmallows.",
+    "created_at": "2026-12-09T06:53:01Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Orc Warrior",
+      "Night Elf Priest"
+    ],
+    "full_image_rel": "data/en/episodes/en038/episode_full.jpg",
+    "thumb_image_rel": "data/en/episodes/en038/thumb.jpg",
+    "page_images_rel": [
+      "data/en/episodes/en038/page_1.jpg",
+      "data/en/episodes/en038/page_2.jpg",
+      "data/en/episodes/en038/page_3.jpg"
+    ],
+    "x_hook": "Empty city, huge plaza, and she builds a campfire two inches from my sleeping bag."
+  },
+  {
+    "episode_id": "en039",
+    "episode_number": 39,
+    "story_key": "forever_stormwind_indoor_rain",
+    "subreddit": "",
+    "title": "Grand Marble City — Raining Straight Through the Roof",
+    "subtitle": "Bragged about Stormwind's luxury stone architecture right before the Auction House flooded indoors.",
+    "created_at": "2026-12-09T06:53:47Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Skyborne Mage",
+      "Troll Shaman"
+    ],
+    "full_image_rel": "data/en/episodes/en039/episode_full.jpg",
+    "thumb_image_rel": "data/en/episodes/en039/thumb.jpg",
+    "page_images_rel": [
+      "data/en/episodes/en039/page_1.jpg",
+      "data/en/episodes/en039/page_2.jpg",
+      "data/en/episodes/en039/page_3.jpg"
+    ],
+    "x_hook": "Alliance bragging about marble architecture while it rains straight inside the Auction House."
+  },
+  {
+    "episode_id": "en040",
+    "episode_number": 40,
+    "story_key": "forever_hit_max_level_catch22",
+    "subreddit": "",
+    "title": "The Ancient MMO Catch-22: Hit 60 First",
+    "subtitle": "Not 60 yet? You don't know the game. Hit 60? Then why did you play so much?!",
+    "created_at": "2026-12-09T06:54:35Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Orc Warrior",
+      "Troll Shaman"
+    ],
+    "full_image_rel": "data/en/episodes/en040/episode_full.jpg",
+    "thumb_image_rel": "data/en/episodes/en040/thumb.jpg",
+    "page_images_rel": [
+      "data/en/episodes/en040/page_1.jpg",
+      "data/en/episodes/en040/page_2.jpg",
+      "data/en/episodes/en040/page_3.jpg"
+    ],
+    "x_hook": "Lv 35: 'Hit 60 before judging!' -> Hits 60 -> 'If you didn't like it, why'd you hit 60?!'"
   }
 ]

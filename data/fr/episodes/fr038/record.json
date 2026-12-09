@@ -1,0 +1,22 @@
+{
+  "episode_id": "fr038",
+  "episode_number": 38,
+  "story_key": "forever_camping_bonfire_stare",
+  "subreddit": "",
+  "title": "Feu de camp allumé à deux centimètres de mon sac de couchage",
+  "subtitle": "Elle voulait juste prendre son XP reposé au calme… une Prêtresse débarque sans cligner des yeux.",
+  "created_at": "2026-12-09T06:53:01Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Guerrière orque",
+    "Prêtresse elfe de la nuit"
+  ],
+  "full_image_rel": "data/fr/episodes/fr038/episode_full.jpg",
+  "thumb_image_rel": "data/fr/episodes/fr038/thumb.jpg",
+  "page_images_rel": [
+    "data/fr/episodes/fr038/page_1.jpg",
+    "data/fr/episodes/fr038/page_2.jpg",
+    "data/fr/episodes/fr038/page_3.jpg"
+  ],
+  "x_hook": "Toute la capitale est vide et elle plante son feu de camp sur mon oreiller."
+}

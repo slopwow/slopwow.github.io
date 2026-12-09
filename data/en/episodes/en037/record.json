@@ -1,0 +1,22 @@
+{
+  "episode_id": "en037",
+  "episode_number": 37,
+  "story_key": "forever_ah_bait_flip_karma",
+  "subreddit": "",
+  "title": "11-Copper AH Bait Flipper Gets Sniped 40 Times",
+  "subtitle": "Posted cheap bait cloth to trick newbies' auction addons—lost 40 bolts in 3 seconds flat.",
+  "created_at": "2026-12-09T06:52:17Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Gnome Rogue",
+    "Troll Shaman"
+  ],
+  "full_image_rel": "data/en/episodes/en037/episode_full.jpg",
+  "thumb_image_rel": "data/en/episodes/en037/thumb.jpg",
+  "page_images_rel": [
+    "data/en/episodes/en037/page_1.jpg",
+    "data/en/episodes/en037/page_2.jpg",
+    "data/en/episodes/en037/page_3.jpg"
+  ],
+  "x_hook": "When the 11-copper AH bait scammer runs into a sniper with faster fingers."
+}

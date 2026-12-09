@@ -1420,5 +1420,149 @@
     ],
     "x_hook": "Crochetage gratuit : elle garde les bleus et me rend 12 pièces d'argent prix marchand.",
     "canonical_url": "https://slopwow.github.io/fr/episodes/fr036.html"
+  },
+  {
+    "episode_id": "fr037",
+    "episode_number": 37,
+    "story_key": "forever_ah_bait_flip_karma",
+    "subreddit": "",
+    "title": "Arnaque à 11 cuivres à l'HV : snipée 40 fois de suite",
+    "subtitle": "Elle pose des appâts à 11 pièces de cuivre pour piéger les débutants et perd tout en 3 secondes.",
+    "created_at": "2026-12-09T06:52:17Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Voleuse gnome",
+      "Chamane trolle"
+    ],
+    "cast_chips": [
+      {
+        "id": "gnome_rogue",
+        "name": "Voleuse gnome",
+        "color": "#FFC107"
+      },
+      {
+        "id": "troll_shaman",
+        "name": "Chamane trolle",
+        "color": "#00ACC1"
+      }
+    ],
+    "full_image": "assets/episodes/fr037/episode_full.jpg?v=4c538ec8",
+    "thumb_image": "assets/episodes/fr037/thumb.jpg?v=8fbde389",
+    "page_images": [
+      "assets/episodes/fr037/page_1.jpg?v=5072248a",
+      "assets/episodes/fr037/page_2.jpg?v=3964fe67",
+      "assets/episodes/fr037/page_3.jpg?v=2948acff"
+    ],
+    "x_hook": "Quand l'appât à 11 pièces de cuivre à l'HV tombe sur un sniper sous caféine.",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr037.html"
+  },
+  {
+    "episode_id": "fr038",
+    "episode_number": 38,
+    "story_key": "forever_camping_bonfire_stare",
+    "subreddit": "",
+    "title": "Feu de camp allumé à deux centimètres de mon sac de couchage",
+    "subtitle": "Elle voulait juste prendre son XP reposé au calme… une Prêtresse débarque sans cligner des yeux.",
+    "created_at": "2026-12-09T06:53:01Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Guerrière orque",
+      "Prêtresse elfe de la nuit"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "Guerrière orque",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Prêtresse elfe de la nuit",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/fr038/episode_full.jpg?v=fc094e24",
+    "thumb_image": "assets/episodes/fr038/thumb.jpg?v=bd1524f8",
+    "page_images": [
+      "assets/episodes/fr038/page_1.jpg?v=0bcb23d7",
+      "assets/episodes/fr038/page_2.jpg?v=aa99979b",
+      "assets/episodes/fr038/page_3.jpg?v=0ae71dff"
+    ],
+    "x_hook": "Toute la capitale est vide et elle plante son feu de camp sur mon oreiller.",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr038.html"
+  },
+  {
+    "episode_id": "fr039",
+    "episode_number": 39,
+    "story_key": "forever_stormwind_indoor_rain",
+    "subreddit": "",
+    "title": "Palais de marbre — Il pleut à travers le plafond",
+    "subtitle": "Elle vante la grande architecture de Hurlevent juste avant l'averse en plein Hôtel des ventes.",
+    "created_at": "2026-12-09T06:53:47Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Mage céleste",
+      "Chamane trolle"
+    ],
+    "cast_chips": [
+      {
+        "id": "skyborne_mage",
+        "name": "Mage céleste",
+        "color": "#29B6F6"
+      },
+      {
+        "id": "troll_shaman",
+        "name": "Chamane trolle",
+        "color": "#00ACC1"
+      }
+    ],
+    "full_image": "assets/episodes/fr039/episode_full.jpg?v=1a0ec013",
+    "thumb_image": "assets/episodes/fr039/thumb.jpg?v=0fadbdc2",
+    "page_images": [
+      "assets/episodes/fr039/page_1.jpg?v=d6702658",
+      "assets/episodes/fr039/page_2.jpg?v=a4df3d07",
+      "assets/episodes/fr039/page_3.jpg?v=c5f3d1d7"
+    ],
+    "x_hook": "L'Alliance vante son marbre royal pendant qu'il pleut dans l'Hôtel des ventes.",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr039.html"
+  },
+  {
+    "episode_id": "fr040",
+    "episode_number": 40,
+    "story_key": "forever_hit_max_level_catch22",
+    "subreddit": "",
+    "title": "Le piège éternel des MMO : Passe 60 d'abord !",
+    "subtitle": "Pas encore 60 ? T'y connais rien. Déjà 60 ? Alors pourquoi t'y as joué 200 heures ?!",
+    "created_at": "2026-12-09T06:54:35Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Guerrière orque",
+      "Chamane trolle"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "Guerrière orque",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "troll_shaman",
+        "name": "Chamane trolle",
+        "color": "#00ACC1"
+      }
+    ],
+    "full_image": "assets/episodes/fr040/episode_full.jpg?v=7829098f",
+    "thumb_image": "assets/episodes/fr040/thumb.jpg?v=c18c956d",
+    "page_images": [
+      "assets/episodes/fr040/page_1.jpg?v=181f38c7",
+      "assets/episodes/fr040/page_2.jpg?v=3c929f07",
+      "assets/episodes/fr040/page_3.jpg?v=c608b39b"
+    ],
+    "x_hook": "Niv. 35 : 'Passe 60 avant de juger !' -> Passe 60 -> 'Pourquoi t'as pex 60 si t'aimes pas ?'",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr040.html"
   }
 ]

@@ -1,0 +1,22 @@
+{
+  "episode_id": "es039",
+  "episode_number": 39,
+  "story_key": "forever_stormwind_indoor_rain",
+  "subreddit": "",
+  "title": "Ciudad de mármol — Lloviendo a cántaros dentro del techo",
+  "subtitle": "Presumió la gran arquitectura de Ventormenta justo antes del diluvio dentro de la Subasta.",
+  "created_at": "2026-12-09T06:53:47Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Maga celeste",
+    "Chamana trol"
+  ],
+  "full_image_rel": "data/es/episodes/es039/episode_full.jpg",
+  "thumb_image_rel": "data/es/episodes/es039/thumb.jpg",
+  "page_images_rel": [
+    "data/es/episodes/es039/page_1.jpg",
+    "data/es/episodes/es039/page_2.jpg",
+    "data/es/episodes/es039/page_3.jpg"
+  ],
+  "x_hook": "Presumiendo arquitectura de mármol mientras llueve a cántaros dentro de la Subasta."
+}

@@ -1,0 +1,22 @@
+{
+  "episode_id": "zh038",
+  "episode_number": 38,
+  "story_key": "forever_camping_bonfire_stare",
+  "subreddit": "",
+  "title": "睡袋頭頂兩公分生營火，盯著我看整晚的牧師",
+  "subtitle": "躲在角落攤開睡袋想安靜存雙倍經驗，睜眼卻看見牧師貼臉烤棉花糖。",
+  "created_at": "2026-12-09T06:53:01Z",
+  "cut_count": 6,
+  "cast_used": [
+    "獸人戰士",
+    "夜精靈牧師"
+  ],
+  "full_image_rel": "data/zh/episodes/zh038/episode_full.jpg",
+  "thumb_image_rel": "data/zh/episodes/zh038/thumb.jpg",
+  "page_images_rel": [
+    "data/zh/episodes/zh038/page_1.jpg",
+    "data/zh/episodes/zh038/page_2.jpg",
+    "data/zh/episodes/zh038/page_3.jpg"
+  ],
+  "x_hook": "整座主城這麼大，偏偏在我睡袋頭頂生營火盯著我看。"
+}

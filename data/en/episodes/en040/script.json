@@ -1,0 +1,121 @@
+{
+  "episode_number": 40,
+  "source_post_no": "kr_ep116_111710",
+  "source_title": "The Ancient MMO Catch-22: Hit 60 First",
+  "source_url": "",
+  "subtitle": "Not 60 yet? You don't know the game. Hit 60? Then why did you play so much?!",
+  "cuts": [
+    {
+      "cut_index": 1,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "오크 전사",
+        "트롤 주술사"
+      ],
+      "speaker": "오크 전사",
+      "dialogue": "Honestly, questing in this zone feels a bit rough.",
+      "wordless": false,
+      "visual_prompt": "Casual tavern-bench chat shot. Left: low-level Orc Warrior holding a worn wooden mug scratching her cheek mildly while offering a small calm opinion. Right: smug veteran Troll Shaman (sky-blue hood with 2 dark hood eyes, red mohawk, mint bob hair, waist mini totem, zero tail) wagging a lecturing finger with dramatic glasses glint sparkles. Clean #FFFFFF top margin.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 2,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "트롤 주술사",
+        "오크 전사"
+      ],
+      "speaker": "트롤 주술사",
+      "dialogue": "Only Lv 35? Hit 60 first—the REAL game starts at max!",
+      "wordless": false,
+      "visual_prompt": "Pompous veteran lecture pose. Left: Troll Shaman striking a grand wise sage pose pointing skyward toward a glowing golden crown aura with sparkles. Right: motivated Orc Warrior clenching her fist with fiery determination eyes taking the challenge seriously. Clean #FFFFFF margins.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 3,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "오크 전사"
+      ],
+      "speaker": "오크 전사",
+      "dialogue": "200 HOURS LATER... DING 60! NOW I CAN SPEAK!",
+      "wordless": false,
+      "visual_prompt": "Hilarious grinding montage hero shot. Left: exhausted hollow-eyed Orc Warrior with giant dark sleep circles surrounded by empty coffee mugs and tiny defeated SD boars, erupting in a huge dazzling golden level-up pillar of light and starburst sparkles! Leave top-right 42% completely open #FFFFFF for tooltip.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "Ding! Level 60",
+        "wowhead_item_id": null,
+        "quality": "epic",
+        "slot_left": "Max Level Unlocked",
+        "slot_right": "200 Hours Played",
+        "lines": [
+          "Before 60: 'Play more first!'",
+          "After 60: 'Why did you play so much?'",
+          "Escape Rate: 0%"
+        ],
+        "equip_effects": [
+          "Passive: Permanently traps you in the MMO Catch-22."
+        ],
+        "icon_name": "spell_holy_crusade",
+        "preferred_corner": "top_right",
+        "target_width": 288
+      }
+    },
+    {
+      "cut_index": 4,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "오크 전사"
+      ],
+      "speaker": null,
+      "dialogue": null,
+      "wordless": true,
+      "visual_prompt": "Giant silent close-up freeze-frame of newly max-level Orc Warrior staring dead-serious straight ahead with heavy dark under-eye rings, gleaming shiny golden aura sparkles, and grim solemn pride on clean #FFFFFF.",
+      "tail_target": "center",
+      "bubble_side": null,
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 5,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "오크 전사",
+        "트롤 주술사"
+      ],
+      "speaker": "오크 전사",
+      "dialogue": "Okay, I'm 60! Still think that part feels rough.",
+      "wordless": false,
+      "visual_prompt": "Triumphant return shot mirroring cut 1. Left: glowing max-level Orc Warrior slamming her shining helmet onto the table with exhausted victory sparkles, pointing back at the Shaman ready to speak. Right: Troll Shaman casually sipping tea completely unbothered, squinting slyly. Clean #FFFFFF top margin.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 6,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "트롤 주술사",
+        "오크 전사"
+      ],
+      "speaker": "트롤 주술사",
+      "dialogue": "If you hated it so much, why'd you grind all the way to 60?",
+      "wordless": false,
+      "visual_prompt": "Ultimate Catch-22 boomerang punchline. Left: Troll Shaman shrugging with an ultra-smug mischievous grin and playful purple mischief puffs. Right: Orc Warrior turning completely pale stone-grey as her soul floats out of her green hood in total checkmate shock. Clean #FFFFFF margins.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    }
+  ]
+}

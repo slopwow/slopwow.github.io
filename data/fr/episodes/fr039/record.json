@@ -1,0 +1,22 @@
+{
+  "episode_id": "fr039",
+  "episode_number": 39,
+  "story_key": "forever_stormwind_indoor_rain",
+  "subreddit": "",
+  "title": "Palais de marbre — Il pleut à travers le plafond",
+  "subtitle": "Elle vante la grande architecture de Hurlevent juste avant l'averse en plein Hôtel des ventes.",
+  "created_at": "2026-12-09T06:53:47Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Mage céleste",
+    "Chamane trolle"
+  ],
+  "full_image_rel": "data/fr/episodes/fr039/episode_full.jpg",
+  "thumb_image_rel": "data/fr/episodes/fr039/thumb.jpg",
+  "page_images_rel": [
+    "data/fr/episodes/fr039/page_1.jpg",
+    "data/fr/episodes/fr039/page_2.jpg",
+    "data/fr/episodes/fr039/page_3.jpg"
+  ],
+  "x_hook": "L'Alliance vante son marbre royal pendant qu'il pleut dans l'Hôtel des ventes."
+}

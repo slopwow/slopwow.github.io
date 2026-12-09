@@ -1,0 +1,22 @@
+{
+  "episode_id": "ko040",
+  "episode_number": 40,
+  "story_key": "forever_hit_max_level_catch22",
+  "subreddit": "",
+  "title": "와우 고대 가불기: 만렙 찍고 평가해라!",
+  "subtitle": "만렙 전엔 겜알못이라더니, 200시간 갈아 만렙 찍고 오자 왜 찍었냐며 되묻는 전설의 가불기.",
+  "created_at": "2026-12-09T06:54:35Z",
+  "cut_count": 6,
+  "cast_used": [
+    "오크 전사",
+    "트롤 주술사"
+  ],
+  "full_image_rel": "data/ko/episodes/ko040/episode_full.jpg",
+  "thumb_image_rel": "data/ko/episodes/ko040/thumb.jpg",
+  "page_images_rel": [
+    "data/ko/episodes/ko040/page_1.jpg",
+    "data/ko/episodes/ko040/page_2.jpg",
+    "data/ko/episodes/ko040/page_3.jpg"
+  ],
+  "x_hook": "35렙: '만렙 찍고 말해!' → 60 만렙 달성 → '재미없는데 만렙을 왜 찍음?'"
+}

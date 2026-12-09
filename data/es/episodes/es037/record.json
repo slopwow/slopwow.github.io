@@ -1,0 +1,22 @@
+{
+  "episode_id": "es037",
+  "episode_number": 37,
+  "story_key": "forever_ah_bait_flip_karma",
+  "subreddit": "",
+  "title": "Trampa de 11 cobres en subasta: barrida 40 veces",
+  "subtitle": "Puso telas cebo a 11 cobres para engañar novatos y se las compraron todas en 3 segundos.",
+  "created_at": "2026-12-09T06:52:17Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Pícara gnoma",
+    "Chamana trol"
+  ],
+  "full_image_rel": "data/es/episodes/es037/episode_full.jpg",
+  "thumb_image_rel": "data/es/episodes/es037/thumb.jpg",
+  "page_images_rel": [
+    "data/es/episodes/es037/page_1.jpg",
+    "data/es/episodes/es037/page_2.jpg",
+    "data/es/episodes/es037/page_3.jpg"
+  ],
+  "x_hook": "Cuando el estafador de 11 cobres en subasta se topa con un francotirador."
+}

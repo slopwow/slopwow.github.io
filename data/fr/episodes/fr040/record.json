@@ -1,0 +1,22 @@
+{
+  "episode_id": "fr040",
+  "episode_number": 40,
+  "story_key": "forever_hit_max_level_catch22",
+  "subreddit": "",
+  "title": "Le piège éternel des MMO : Passe 60 d'abord !",
+  "subtitle": "Pas encore 60 ? T'y connais rien. Déjà 60 ? Alors pourquoi t'y as joué 200 heures ?!",
+  "created_at": "2026-12-09T06:54:35Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Guerrière orque",
+    "Chamane trolle"
+  ],
+  "full_image_rel": "data/fr/episodes/fr040/episode_full.jpg",
+  "thumb_image_rel": "data/fr/episodes/fr040/thumb.jpg",
+  "page_images_rel": [
+    "data/fr/episodes/fr040/page_1.jpg",
+    "data/fr/episodes/fr040/page_2.jpg",
+    "data/fr/episodes/fr040/page_3.jpg"
+  ],
+  "x_hook": "Niv. 35 : 'Passe 60 avant de juger !' -> Passe 60 -> 'Pourquoi t'as pex 60 si t'aimes pas ?'"
+}

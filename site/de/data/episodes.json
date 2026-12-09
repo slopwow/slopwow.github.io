@@ -1420,5 +1420,149 @@
     ],
     "x_hook": "Schurke knackt gratis 10 Kisten, steckt alles ein und gibt mir 12 Silber Händlerwert.",
     "canonical_url": "https://slopwow.github.io/de/episodes/de036.html"
+  },
+  {
+    "episode_id": "de037",
+    "episode_number": 37,
+    "story_key": "forever_ah_bait_flip_karma",
+    "subreddit": "",
+    "title": "11-Kupfer-AH-Köder: 40-mal in 3 Sekunden weggesniped",
+    "subtitle": "Wollte Neulinge mit 11-Kupfer-Stoff im Auktionshaus austricksen und verlor 40 Ballen sofort.",
+    "created_at": "2026-12-09T06:52:17Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Gnom-Schurkin",
+      "Troll-Schamanin"
+    ],
+    "cast_chips": [
+      {
+        "id": "gnome_rogue",
+        "name": "Gnom-Schurkin",
+        "color": "#FFC107"
+      },
+      {
+        "id": "troll_shaman",
+        "name": "Troll-Schamanin",
+        "color": "#00ACC1"
+      }
+    ],
+    "full_image": "assets/episodes/de037/episode_full.jpg?v=05e2cf0c",
+    "thumb_image": "assets/episodes/de037/thumb.jpg?v=8fbde389",
+    "page_images": [
+      "assets/episodes/de037/page_1.jpg?v=f55ba79e",
+      "assets/episodes/de037/page_2.jpg?v=0676152d",
+      "assets/episodes/de037/page_3.jpg?v=7da8e9c8"
+    ],
+    "x_hook": "Wenn der 11-Kupfer-AH-Trickser auf jemanden mit schnellerem Klickfinger trifft.",
+    "canonical_url": "https://slopwow.github.io/de/episodes/de037.html"
+  },
+  {
+    "episode_id": "de038",
+    "episode_number": 38,
+    "story_key": "forever_camping_bonfire_stare",
+    "subreddit": "",
+    "title": "Lagerfeuer direkt neben meinem Schlafsack gezündet",
+    "subtitle": "Entspannt im Schlafsack Erholungs-EP sammeln – und eine Priesterin starrt dich dabei an.",
+    "created_at": "2026-12-09T06:53:01Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Ork-Kriegerin",
+      "Nachtelf-Priesterin"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "Ork-Kriegerin",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Nachtelf-Priesterin",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/de038/episode_full.jpg?v=83e04915",
+    "thumb_image": "assets/episodes/de038/thumb.jpg?v=bd1524f8",
+    "page_images": [
+      "assets/episodes/de038/page_1.jpg?v=79bd2fd2",
+      "assets/episodes/de038/page_2.jpg?v=d09047de",
+      "assets/episodes/de038/page_3.jpg?v=d61d3d70"
+    ],
+    "x_hook": "Die ganze Stadt ist leer, aber sie zündet ihr Lagerfeuer direkt an meinem Kissen an.",
+    "canonical_url": "https://slopwow.github.io/de/episodes/de038.html"
+  },
+  {
+    "episode_id": "de039",
+    "episode_number": 39,
+    "story_key": "forever_stormwind_indoor_rain",
+    "subreddit": "",
+    "title": "Edle Marmorstadt – Es regnet mitten durchs Dach",
+    "subtitle": "Prahlt mit Sturmwinds Prachtbauten, bis es direkt im Auktionshaus wie aus Eimern gießt.",
+    "created_at": "2026-12-09T06:53:47Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Himmels-Magierin",
+      "Troll-Schamanin"
+    ],
+    "cast_chips": [
+      {
+        "id": "skyborne_mage",
+        "name": "Himmels-Magierin",
+        "color": "#29B6F6"
+      },
+      {
+        "id": "troll_shaman",
+        "name": "Troll-Schamanin",
+        "color": "#00ACC1"
+      }
+    ],
+    "full_image": "assets/episodes/de039/episode_full.jpg?v=b04cbc9d",
+    "thumb_image": "assets/episodes/de039/thumb.jpg?v=0fadbdc2",
+    "page_images": [
+      "assets/episodes/de039/page_1.jpg?v=01237acd",
+      "assets/episodes/de039/page_2.jpg?v=d0b3cf71",
+      "assets/episodes/de039/page_3.jpg?v=2b414170"
+    ],
+    "x_hook": "Allianz prahlt mit Marmor-Architektur, während es direkt ins Auktionshaus regnet.",
+    "canonical_url": "https://slopwow.github.io/de/episodes/de039.html"
+  },
+  {
+    "episode_id": "de040",
+    "episode_number": 40,
+    "story_key": "forever_hit_max_level_catch22",
+    "subreddit": "",
+    "title": "Die uralte MMO-Falle: Erstmal 60 werden!",
+    "subtitle": "Noch nicht 60? Keine Ahnung! Schon 60? Warum hast du dann so viel gezockt?!",
+    "created_at": "2026-12-09T06:54:35Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Ork-Kriegerin",
+      "Troll-Schamanin"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "Ork-Kriegerin",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "troll_shaman",
+        "name": "Troll-Schamanin",
+        "color": "#00ACC1"
+      }
+    ],
+    "full_image": "assets/episodes/de040/episode_full.jpg?v=89993d95",
+    "thumb_image": "assets/episodes/de040/thumb.jpg?v=c18c956d",
+    "page_images": [
+      "assets/episodes/de040/page_1.jpg?v=fd63b2b2",
+      "assets/episodes/de040/page_2.jpg?v=62b4d8e4",
+      "assets/episodes/de040/page_3.jpg?v=fe4e6a16"
+    ],
+    "x_hook": "Stufe 35: 'Werd erstmal 60!' -> Wird 60 -> 'Wenn's dir nicht gefällt, warum bist du 60?!'",
+    "canonical_url": "https://slopwow.github.io/de/episodes/de040.html"
   }
 ]

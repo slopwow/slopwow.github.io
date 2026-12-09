@@ -1,0 +1,22 @@
+{
+  "episode_id": "zh039",
+  "episode_number": 39,
+  "story_key": "forever_stormwind_indoor_rain",
+  "subreddit": "",
+  "title": "氣派大理石主城：拍賣場室內直接下大雨",
+  "subtitle": "剛炫耀完暴風城的豪華石造建築，拍賣場天花板就漏水像瀑布一樣灌下來。",
+  "created_at": "2026-12-09T06:53:47Z",
+  "cut_count": 6,
+  "cast_used": [
+    "天裔法師",
+    "食人妖薩滿"
+  ],
+  "full_image_rel": "data/zh/episodes/zh039/episode_full.jpg",
+  "thumb_image_rel": "data/zh/episodes/zh039/thumb.jpg",
+  "page_images_rel": [
+    "data/zh/episodes/zh039/page_1.jpg",
+    "data/zh/episodes/zh039/page_2.jpg",
+    "data/zh/episodes/zh039/page_3.jpg"
+  ],
+  "x_hook": "剛笑完部落土屋，轉頭暴風城拍賣場室內就下起傾盆大雨。"
+}

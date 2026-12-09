@@ -1,0 +1,22 @@
+{
+  "episode_id": "es038",
+  "episode_number": 38,
+  "story_key": "forever_camping_bonfire_stare",
+  "subreddit": "",
+  "title": "Hoguera encendida a dos dedos de mi saco de dormir",
+  "subtitle": "Quería descansar tranquila para ganar XP y apareció una Sacer sin parpadear asando nubes.",
+  "created_at": "2026-12-09T06:53:01Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Guerrera orca",
+    "Sacerdotisa elfa de la noche"
+  ],
+  "full_image_rel": "data/es/episodes/es038/episode_full.jpg",
+  "thumb_image_rel": "data/es/episodes/es038/thumb.jpg",
+  "page_images_rel": [
+    "data/es/episodes/es038/page_1.jpg",
+    "data/es/episodes/es038/page_2.jpg",
+    "data/es/episodes/es038/page_3.jpg"
+  ],
+  "x_hook": "Toda la ciudad vacía y me planta la hoguera pegada a la frente."
+}

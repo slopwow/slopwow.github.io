@@ -811,5 +811,93 @@
       "data/zh/episodes/zh036/page_3.jpg"
     ],
     "x_hook": "盜賊免費幫開 10 個箱子，結果藍裝全吞只給我 12 銀商店價。"
+  },
+  {
+    "episode_id": "zh037",
+    "episode_number": 37,
+    "story_key": "forever_ah_bait_flip_karma",
+    "subreddit": "",
+    "title": "拍賣場 11 銅釣魚奸商，3 秒被掃光 40 組",
+    "subtitle": "擺 11 銅布料想坑萌新自動標價插件，結果被手速怪一口氣狂買 40 塊反殺。",
+    "created_at": "2026-12-09T06:52:17Z",
+    "cut_count": 6,
+    "cast_used": [
+      "地精盜賊",
+      "食人妖薩滿"
+    ],
+    "full_image_rel": "data/zh/episodes/zh037/episode_full.jpg",
+    "thumb_image_rel": "data/zh/episodes/zh037/thumb.jpg",
+    "page_images_rel": [
+      "data/zh/episodes/zh037/page_1.jpg",
+      "data/zh/episodes/zh037/page_2.jpg",
+      "data/zh/episodes/zh037/page_3.jpg"
+    ],
+    "x_hook": "拍賣場擺 11 銅釣魚拉低市價，結果遇上單身二十年手速狙擊手。"
+  },
+  {
+    "episode_id": "zh038",
+    "episode_number": 38,
+    "story_key": "forever_camping_bonfire_stare",
+    "subreddit": "",
+    "title": "睡袋頭頂兩公分生營火，盯著我看整晚的牧師",
+    "subtitle": "躲在角落攤開睡袋想安靜存雙倍經驗，睜眼卻看見牧師貼臉烤棉花糖。",
+    "created_at": "2026-12-09T06:53:01Z",
+    "cut_count": 6,
+    "cast_used": [
+      "獸人戰士",
+      "夜精靈牧師"
+    ],
+    "full_image_rel": "data/zh/episodes/zh038/episode_full.jpg",
+    "thumb_image_rel": "data/zh/episodes/zh038/thumb.jpg",
+    "page_images_rel": [
+      "data/zh/episodes/zh038/page_1.jpg",
+      "data/zh/episodes/zh038/page_2.jpg",
+      "data/zh/episodes/zh038/page_3.jpg"
+    ],
+    "x_hook": "整座主城這麼大，偏偏在我睡袋頭頂生營火盯著我看。"
+  },
+  {
+    "episode_id": "zh039",
+    "episode_number": 39,
+    "story_key": "forever_stormwind_indoor_rain",
+    "subreddit": "",
+    "title": "氣派大理石主城：拍賣場室內直接下大雨",
+    "subtitle": "剛炫耀完暴風城的豪華石造建築，拍賣場天花板就漏水像瀑布一樣灌下來。",
+    "created_at": "2026-12-09T06:53:47Z",
+    "cut_count": 6,
+    "cast_used": [
+      "天裔法師",
+      "食人妖薩滿"
+    ],
+    "full_image_rel": "data/zh/episodes/zh039/episode_full.jpg",
+    "thumb_image_rel": "data/zh/episodes/zh039/thumb.jpg",
+    "page_images_rel": [
+      "data/zh/episodes/zh039/page_1.jpg",
+      "data/zh/episodes/zh039/page_2.jpg",
+      "data/zh/episodes/zh039/page_3.jpg"
+    ],
+    "x_hook": "剛笑完部落土屋，轉頭暴風城拍賣場室內就下起傾盆大雨。"
+  },
+  {
+    "episode_id": "zh040",
+    "episode_number": 40,
+    "story_key": "forever_hit_max_level_catch22",
+    "subreddit": "",
+    "title": "魔獸上古無解悖論：先練到滿等再來評價！",
+    "subtitle": "沒滿等說你不懂遊戲，練到 60 級又反問「不好玩幹嘛練到滿等」的終極絕殺。",
+    "created_at": "2026-12-09T06:54:35Z",
+    "cut_count": 6,
+    "cast_used": [
+      "獸人戰士",
+      "食人妖薩滿"
+    ],
+    "full_image_rel": "data/zh/episodes/zh040/episode_full.jpg",
+    "thumb_image_rel": "data/zh/episodes/zh040/thumb.jpg",
+    "page_images_rel": [
+      "data/zh/episodes/zh040/page_1.jpg",
+      "data/zh/episodes/zh040/page_2.jpg",
+      "data/zh/episodes/zh040/page_3.jpg"
+    ],
+    "x_hook": "35 級：「先練滿等再說話！」→ 練到 60 →「不好玩你幹嘛玩到 60？」"
   }
 ]

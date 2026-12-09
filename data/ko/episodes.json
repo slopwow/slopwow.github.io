@@ -811,5 +811,93 @@
       "data/ko/episodes/ko036/page_3.jpg"
     ],
     "x_hook": "도적한테 금고 10개 까달라고 맡겼더니 알맹이 다 먹고 상점가 12실버만 줌 ㅋㅋ"
+  },
+  {
+    "episode_id": "ko037",
+    "episode_number": 37,
+    "story_key": "forever_ah_bait_flip_karma",
+    "subreddit": "",
+    "title": "경매장 11동 미끼 시세조작 장사꾼 40개 싹쓸이 참교육",
+    "subtitle": "뉴비 자동 등록 애드온을 낚으려 11동 미끼를 올렸다가 3초 만에 40개를 털린 장사꾼.",
+    "created_at": "2026-12-09T06:52:17Z",
+    "cut_count": 6,
+    "cast_used": [
+      "노움 도적",
+      "트롤 주술사"
+    ],
+    "full_image_rel": "data/ko/episodes/ko037/episode_full.jpg",
+    "thumb_image_rel": "data/ko/episodes/ko037/thumb.jpg",
+    "page_images_rel": [
+      "data/ko/episodes/ko037/page_1.jpg",
+      "data/ko/episodes/ko037/page_2.jpg",
+      "data/ko/episodes/ko037/page_3.jpg"
+    ],
+    "x_hook": "경매장 11동 미끼로 뉴비 등쳐먹으려다 광클 사냥꾼한테 40개 다 털린 썰."
+  },
+  {
+    "episode_id": "ko038",
+    "episode_number": 38,
+    "story_key": "forever_camping_bonfire_stare",
+    "subreddit": "",
+    "title": "침낭 머리맡에 모닥불 깔고 빤히 쳐다보는 음침 사제",
+    "subtitle": "구석에서 조용히 휴식 경험치 쌓으려 침낭 폈더니 이마 앞 5cm에서 마시멜로를 굽고 있었다.",
+    "created_at": "2026-12-09T06:53:01Z",
+    "cut_count": 6,
+    "cast_used": [
+      "오크 전사",
+      "나이트엘프 사제"
+    ],
+    "full_image_rel": "data/ko/episodes/ko038/episode_full.jpg",
+    "thumb_image_rel": "data/ko/episodes/ko038/thumb.jpg",
+    "page_images_rel": [
+      "data/ko/episodes/ko038/page_1.jpg",
+      "data/ko/episodes/ko038/page_2.jpg",
+      "data/ko/episodes/ko038/page_3.jpg"
+    ],
+    "x_hook": "넓디넓은 대도시 놔두고 침낭 머리 바로 위에 모닥불 깔고 빤히 쳐다보는 사제."
+  },
+  {
+    "episode_id": "ko039",
+    "episode_number": 39,
+    "story_key": "forever_stormwind_indoor_rain",
+    "subreddit": "",
+    "title": "명품 대리석 스톰윈드 경매장 실내 폭우 부실공사",
+    "subtitle": "호드 흙집과 차원이 다르다며 대리석 건축을 자랑하자마자 실내 천장에서 비가 쏟아졌다.",
+    "created_at": "2026-12-09T06:53:47Z",
+    "cut_count": 6,
+    "cast_used": [
+      "스카이본 마법사",
+      "트롤 주술사"
+    ],
+    "full_image_rel": "data/ko/episodes/ko039/episode_full.jpg",
+    "thumb_image_rel": "data/ko/episodes/ko039/thumb.jpg",
+    "page_images_rel": [
+      "data/ko/episodes/ko039/page_1.jpg",
+      "data/ko/episodes/ko039/page_2.jpg",
+      "data/ko/episodes/ko039/page_3.jpg"
+    ],
+    "x_hook": "호드 흙집 비웃다 스톰윈드 대리석 경매장 실내에서 비 맞는 얼라이언스 ㅋㅋ"
+  },
+  {
+    "episode_id": "ko040",
+    "episode_number": 40,
+    "story_key": "forever_hit_max_level_catch22",
+    "subreddit": "",
+    "title": "와우 고대 가불기: 만렙 찍고 평가해라!",
+    "subtitle": "만렙 전엔 겜알못이라더니, 200시간 갈아 만렙 찍고 오자 왜 찍었냐며 되묻는 전설의 가불기.",
+    "created_at": "2026-12-09T06:54:35Z",
+    "cut_count": 6,
+    "cast_used": [
+      "오크 전사",
+      "트롤 주술사"
+    ],
+    "full_image_rel": "data/ko/episodes/ko040/episode_full.jpg",
+    "thumb_image_rel": "data/ko/episodes/ko040/thumb.jpg",
+    "page_images_rel": [
+      "data/ko/episodes/ko040/page_1.jpg",
+      "data/ko/episodes/ko040/page_2.jpg",
+      "data/ko/episodes/ko040/page_3.jpg"
+    ],
+    "x_hook": "35렙: '만렙 찍고 말해!' → 60 만렙 달성 → '재미없는데 만렙을 왜 찍음?'"
   }
 ]

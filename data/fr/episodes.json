@@ -811,5 +811,93 @@
       "data/fr/episodes/fr036/page_3.jpg"
     ],
     "x_hook": "Crochetage gratuit : elle garde les bleus et me rend 12 pièces d'argent prix marchand."
+  },
+  {
+    "episode_id": "fr037",
+    "episode_number": 37,
+    "story_key": "forever_ah_bait_flip_karma",
+    "subreddit": "",
+    "title": "Arnaque à 11 cuivres à l'HV : snipée 40 fois de suite",
+    "subtitle": "Elle pose des appâts à 11 pièces de cuivre pour piéger les débutants et perd tout en 3 secondes.",
+    "created_at": "2026-12-09T06:52:17Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Voleuse gnome",
+      "Chamane trolle"
+    ],
+    "full_image_rel": "data/fr/episodes/fr037/episode_full.jpg",
+    "thumb_image_rel": "data/fr/episodes/fr037/thumb.jpg",
+    "page_images_rel": [
+      "data/fr/episodes/fr037/page_1.jpg",
+      "data/fr/episodes/fr037/page_2.jpg",
+      "data/fr/episodes/fr037/page_3.jpg"
+    ],
+    "x_hook": "Quand l'appât à 11 pièces de cuivre à l'HV tombe sur un sniper sous caféine."
+  },
+  {
+    "episode_id": "fr038",
+    "episode_number": 38,
+    "story_key": "forever_camping_bonfire_stare",
+    "subreddit": "",
+    "title": "Feu de camp allumé à deux centimètres de mon sac de couchage",
+    "subtitle": "Elle voulait juste prendre son XP reposé au calme… une Prêtresse débarque sans cligner des yeux.",
+    "created_at": "2026-12-09T06:53:01Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Guerrière orque",
+      "Prêtresse elfe de la nuit"
+    ],
+    "full_image_rel": "data/fr/episodes/fr038/episode_full.jpg",
+    "thumb_image_rel": "data/fr/episodes/fr038/thumb.jpg",
+    "page_images_rel": [
+      "data/fr/episodes/fr038/page_1.jpg",
+      "data/fr/episodes/fr038/page_2.jpg",
+      "data/fr/episodes/fr038/page_3.jpg"
+    ],
+    "x_hook": "Toute la capitale est vide et elle plante son feu de camp sur mon oreiller."
+  },
+  {
+    "episode_id": "fr039",
+    "episode_number": 39,
+    "story_key": "forever_stormwind_indoor_rain",
+    "subreddit": "",
+    "title": "Palais de marbre — Il pleut à travers le plafond",
+    "subtitle": "Elle vante la grande architecture de Hurlevent juste avant l'averse en plein Hôtel des ventes.",
+    "created_at": "2026-12-09T06:53:47Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Mage céleste",
+      "Chamane trolle"
+    ],
+    "full_image_rel": "data/fr/episodes/fr039/episode_full.jpg",
+    "thumb_image_rel": "data/fr/episodes/fr039/thumb.jpg",
+    "page_images_rel": [
+      "data/fr/episodes/fr039/page_1.jpg",
+      "data/fr/episodes/fr039/page_2.jpg",
+      "data/fr/episodes/fr039/page_3.jpg"
+    ],
+    "x_hook": "L'Alliance vante son marbre royal pendant qu'il pleut dans l'Hôtel des ventes."
+  },
+  {
+    "episode_id": "fr040",
+    "episode_number": 40,
+    "story_key": "forever_hit_max_level_catch22",
+    "subreddit": "",
+    "title": "Le piège éternel des MMO : Passe 60 d'abord !",
+    "subtitle": "Pas encore 60 ? T'y connais rien. Déjà 60 ? Alors pourquoi t'y as joué 200 heures ?!",
+    "created_at": "2026-12-09T06:54:35Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Guerrière orque",
+      "Chamane trolle"
+    ],
+    "full_image_rel": "data/fr/episodes/fr040/episode_full.jpg",
+    "thumb_image_rel": "data/fr/episodes/fr040/thumb.jpg",
+    "page_images_rel": [
+      "data/fr/episodes/fr040/page_1.jpg",
+      "data/fr/episodes/fr040/page_2.jpg",
+      "data/fr/episodes/fr040/page_3.jpg"
+    ],
+    "x_hook": "Niv. 35 : 'Passe 60 avant de juger !' -> Passe 60 -> 'Pourquoi t'as pex 60 si t'aimes pas ?'"
   }
 ]

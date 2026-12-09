@@ -1,0 +1,119 @@
+{
+  "episode_number": 37,
+  "source_post_no": "kr_ep103_150210",
+  "source_title": "11-Copper AH Bait Flipper Gets Sniped 40 Times",
+  "source_url": "",
+  "subtitle": "Posted cheap bait cloth to trick newbies' auction addons—lost 40 bolts in 3 seconds flat.",
+  "cuts": [
+    {
+      "cut_index": 1,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "노움 도적"
+      ],
+      "speaker": "노움 도적",
+      "dialogue": "Time to bait newbie addons on the Auction House~",
+      "wordless": false,
+      "visual_prompt": "Scheming auction house goblin-mindset pose. Left-center: mischievous Gnome Rogue (blonde bangs, pink/blue twin pigtails, no hairpins) rubbing her hands with gleaming gold-coin sparkles and playful purple mischief puffs behind a wooden auction counter holding one single bolt of purple cloth. Clean #FFFFFF top margin.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 2,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "노움 도적"
+      ],
+      "speaker": "노움 도적",
+      "dialogue": "Post 1 cloth for 11 copper, wait for auto-undercut, profit!",
+      "wordless": false,
+      "visual_prompt": "Wide comedic visual metaphor shot. Left-center: smirking Gnome Rogue dangling a tiny bolt of purple cloth on a miniature fishing rod with a single copper coin tied to it, waiting like a sly angler while giggling with mischief puffs. Leave top-right 42% completely open #FFFFFF for item tooltip.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "Runecloth (Bait Listing)",
+        "wowhead_item_id": null,
+        "quality": "common",
+        "slot_left": "Auction House",
+        "slot_right": "Buyout: 11 Copper",
+        "lines": [
+          "Normal Price: 12 Silver",
+          "Bait Price: 11 Copper",
+          "Time Until Sniped: 0.4 sec"
+        ],
+        "equip_effects": [
+          "Use: Donate 40 bolts to a faster clicker."
+        ],
+        "icon_name": "inv_fabric_purplefire_01",
+        "preferred_corner": "top_right",
+        "target_width": 288
+      }
+    },
+    {
+      "cut_index": 3,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "트롤 주술사"
+      ],
+      "speaker": "트롤 주술사",
+      "dialogue": "Ooh, 11-copper cloth?! BUY! BUY! BUY ALL FORTY!",
+      "wordless": false,
+      "visual_prompt": "Dynamic hyper-speed turbo-buying action shot. Left-center: Troll Shaman (sky-blue monster hood with 2 dark hood eyes, red mohawk, mint bob hair, long-sleeve sky-blue hoodie, waist mini totem, zero tail) leaning forward with blazing laser-focused starry eyes, hands blurring at lightning speed clicking an auction gavel while giant stacks of purple cloth zoom into her arms with speed lines! Clean #FFFFFF top margin.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 4,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "노움 도적"
+      ],
+      "speaker": null,
+      "dialogue": null,
+      "wordless": true,
+      "visual_prompt": "Giant silent close-up freeze-frame of Gnome Rogue frozen in absolute horror with pale chalk-white shock face, shrinking pinpoint pupils, open jaw, and tiny flying copper coins bouncing off her forehead on clean #FFFFFF.",
+      "tail_target": "center",
+      "bubble_side": null,
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 5,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "노움 도적",
+        "트롤 주술사"
+      ],
+      "speaker": "노움 도적",
+      "dialogue": "HEY! GIVE MY BAIT BACK! THAT WASN'T FOR YOU!!",
+      "wordless": false,
+      "visual_prompt": "Hilarious karma confrontation. Left: crying furious Gnome Rogue throwing both arms up shaking her fist beside an empty cloth basket with dramatic steam puffs. Right: Troll Shaman casually hugging a massive mountain of 40 bolts of purple cloth taller than herself, winking cheerfully. Clean #FFFFFF top margin.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 6,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "트롤 주술사",
+        "노움 도적"
+      ],
+      "speaker": "트롤 주술사",
+      "dialogue": "Thanks for the 40 bolts! Let me know when you restock~",
+      "wordless": false,
+      "visual_prompt": "Boomerang punchline. Left: Troll Shaman strolling away happily tossing a shiny handful of copper coins over her shoulder while hugging her giant cloth mountain with sparkles. Right: defeated Gnome Rogue slumped face-down on the floor hugging her tiny fishing rod crying tiny anime fountains. Clean #FFFFFF margins.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    }
+  ]
+}

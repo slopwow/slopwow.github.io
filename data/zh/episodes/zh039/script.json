@@ -1,0 +1,122 @@
+{
+  "episode_number": 39,
+  "source_post_no": "kr_ep114_137358",
+  "source_title": "氣派大理石主城：拍賣場室內直接下大雨",
+  "source_url": "",
+  "subtitle": "剛炫耀完暴風城的豪華石造建築，拍賣場天花板就漏水像瀑布一樣灌下來。",
+  "cuts": [
+    {
+      "cut_index": 1,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "스카이본 마법사",
+        "트롤 주술사"
+      ],
+      "speaker": "스카이본 마법사",
+      "dialogue": "看看暴風城！氣派大理石建築，才不像部落土屋咧！",
+      "wordless": false,
+      "visual_prompt": "Smug city-tour bragging scene. Left: proud Skyborne Mage puffing her chest out gesturing grandly upward with golden sparkles showing off a fancy white marble archway pillar. Right: deadpan Troll Shaman (sky-blue hood with 2 dark eyes, red mohawk, mint bob hair, waist mini totem, zero tail) looking up skeptically with one brow raised. Clean #FFFFFF top margin.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 2,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "스카이본 마법사",
+        "트롤 주술사"
+      ],
+      "speaker": "스카이본 마법사",
+      "dialogue": "等等…拍賣場「室內」怎麼突然下起大雨了？！",
+      "wordless": false,
+      "visual_prompt": "Wide comedic visual metaphor inside the marble Auction House. Left-center: Skyborne Mage standing under an ornate white stone ceiling arch while sudden diagonal blue rain streaks pour straight through the solid stone roof soaking her wizard hat flat and forming puddles around her boots! Beside her, Troll Shaman blinks calmly as water drips off her hood. Leave top-right 42% completely open #FFFFFF for tooltip.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "暴風城拍賣場屋頂",
+        "wowhead_item_id": null,
+        "quality": "common",
+        "slot_left": "王國豆腐渣工程",
+        "slot_right": "防水度：0%",
+        "lines": [
+          "建材：皇家純白大理石",
+          "室內防雨係數：0",
+          "承包商：迪菲亞兄弟會"
+        ],
+        "equip_effects": [
+          "被動：淋濕所有站在室內的競標者。"
+        ],
+        "icon_name": "spell_frost_chillingblast",
+        "preferred_corner": "top_right",
+        "target_width": 288
+      }
+    },
+    {
+      "cut_index": 3,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "트롤 주술사",
+        "스카이본 마법사"
+      ],
+      "speaker": "트롤 주술사",
+      "dialogue": "笑死，連我們的茅草土屋都沒漏這麼慘。",
+      "wordless": false,
+      "visual_prompt": "Hilarious deadpan contrast shot. Left: completely dry Troll Shaman calmly popping open a cute green banana-leaf umbrella indoors under the pouring rain streaks with a cool side-eye smirk. Right: thoroughly soaked Skyborne Mage shivering with dripping wet blue pigtails and a miniature waterfall running off her hat brim. Clean #FFFFFF top margin.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 4,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "스카이본 마법사"
+      ],
+      "speaker": null,
+      "dialogue": null,
+      "wordless": true,
+      "visual_prompt": "Giant silent close-up freeze-frame of thoroughly drenched Skyborne Mage staring dead-eyed upward as blue raindrops splash directly onto her dot nose and soggy bent wizard hat with wet drip sparkles on clean #FFFFFF.",
+      "tail_target": "center",
+      "bubble_side": null,
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 5,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "스카이본 마법사",
+        "트롤 주술사"
+      ],
+      "speaker": "스카이본 마법사",
+      "dialogue": "這、這是高檔室內水景造景啦！懂不懂奢華！",
+      "wordless": false,
+      "visual_prompt": "Frantic embarrassed excuse shot. Left: soaking wet Skyborne Mage waving both hands frantically trying to look dignified while holding a tiny brass bucket catching indoor roof leaks with splash droplets. Right: Troll Shaman grinning playfully sipping warm cocoa under her leaf umbrella. Clean #FFFFFF top margin.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 6,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "트롤 주술사",
+        "스카이본 마법사"
+      ],
+      "speaker": "트롤 주술사",
+      "dialogue": "好好好，快點進來撐我的部落大葉子雨傘啦。",
+      "wordless": false,
+      "visual_prompt": "Boomerang punchline. Left: Troll Shaman casually sharing half of her cute green leaf umbrella with the shivering soaked Skyborne Mage while smiling smugly. Right: defeated Skyborne Mage huddled tightly under the Horde leaf umbrella blushing in total defeat with tiny rain puddles. Clean #FFFFFF margins.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    }
+  ]
+}

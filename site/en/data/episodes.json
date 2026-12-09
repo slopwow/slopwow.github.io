@@ -1420,5 +1420,149 @@
     ],
     "x_hook": "Rogue offered free lockpicking, kept the blue BoE loot, and paid me vendor value.",
     "canonical_url": "https://slopwow.github.io/en/episodes/en036.html"
+  },
+  {
+    "episode_id": "en037",
+    "episode_number": 37,
+    "story_key": "forever_ah_bait_flip_karma",
+    "subreddit": "",
+    "title": "11-Copper AH Bait Flipper Gets Sniped 40 Times",
+    "subtitle": "Posted cheap bait cloth to trick newbies' auction addons—lost 40 bolts in 3 seconds flat.",
+    "created_at": "2026-12-09T06:52:17Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Gnome Rogue",
+      "Troll Shaman"
+    ],
+    "cast_chips": [
+      {
+        "id": "gnome_rogue",
+        "name": "Gnome Rogue",
+        "color": "#FFC107"
+      },
+      {
+        "id": "troll_shaman",
+        "name": "Troll Shaman",
+        "color": "#00ACC1"
+      }
+    ],
+    "full_image": "assets/episodes/en037/episode_full.jpg?v=16bae194",
+    "thumb_image": "assets/episodes/en037/thumb.jpg?v=8fbde389",
+    "page_images": [
+      "assets/episodes/en037/page_1.jpg?v=402b5fa2",
+      "assets/episodes/en037/page_2.jpg?v=07cc3201",
+      "assets/episodes/en037/page_3.jpg?v=b69c1bfe"
+    ],
+    "x_hook": "When the 11-copper AH bait scammer runs into a sniper with faster fingers.",
+    "canonical_url": "https://slopwow.github.io/en/episodes/en037.html"
+  },
+  {
+    "episode_id": "en038",
+    "episode_number": 38,
+    "story_key": "forever_camping_bonfire_stare",
+    "subreddit": "",
+    "title": "Lit a Campfire Two Inches From My Sleeping Bag",
+    "subtitle": "Unrolled a cozy sleeping bag for rested XP—woke up to an unblinking Priest roasting marshmallows.",
+    "created_at": "2026-12-09T06:53:01Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Orc Warrior",
+      "Night Elf Priest"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "Orc Warrior",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Night Elf Priest",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/en038/episode_full.jpg?v=43a7f840",
+    "thumb_image": "assets/episodes/en038/thumb.jpg?v=bd1524f8",
+    "page_images": [
+      "assets/episodes/en038/page_1.jpg?v=dcf272eb",
+      "assets/episodes/en038/page_2.jpg?v=3d1f8748",
+      "assets/episodes/en038/page_3.jpg?v=7d71affd"
+    ],
+    "x_hook": "Empty city, huge plaza, and she builds a campfire two inches from my sleeping bag.",
+    "canonical_url": "https://slopwow.github.io/en/episodes/en038.html"
+  },
+  {
+    "episode_id": "en039",
+    "episode_number": 39,
+    "story_key": "forever_stormwind_indoor_rain",
+    "subreddit": "",
+    "title": "Grand Marble City — Raining Straight Through the Roof",
+    "subtitle": "Bragged about Stormwind's luxury stone architecture right before the Auction House flooded indoors.",
+    "created_at": "2026-12-09T06:53:47Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Skyborne Mage",
+      "Troll Shaman"
+    ],
+    "cast_chips": [
+      {
+        "id": "skyborne_mage",
+        "name": "Skyborne Mage",
+        "color": "#29B6F6"
+      },
+      {
+        "id": "troll_shaman",
+        "name": "Troll Shaman",
+        "color": "#00ACC1"
+      }
+    ],
+    "full_image": "assets/episodes/en039/episode_full.jpg?v=4ff744fd",
+    "thumb_image": "assets/episodes/en039/thumb.jpg?v=0fadbdc2",
+    "page_images": [
+      "assets/episodes/en039/page_1.jpg?v=8b74d9ce",
+      "assets/episodes/en039/page_2.jpg?v=842c0cc5",
+      "assets/episodes/en039/page_3.jpg?v=5c472402"
+    ],
+    "x_hook": "Alliance bragging about marble architecture while it rains straight inside the Auction House.",
+    "canonical_url": "https://slopwow.github.io/en/episodes/en039.html"
+  },
+  {
+    "episode_id": "en040",
+    "episode_number": 40,
+    "story_key": "forever_hit_max_level_catch22",
+    "subreddit": "",
+    "title": "The Ancient MMO Catch-22: Hit 60 First",
+    "subtitle": "Not 60 yet? You don't know the game. Hit 60? Then why did you play so much?!",
+    "created_at": "2026-12-09T06:54:35Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Orc Warrior",
+      "Troll Shaman"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "Orc Warrior",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "troll_shaman",
+        "name": "Troll Shaman",
+        "color": "#00ACC1"
+      }
+    ],
+    "full_image": "assets/episodes/en040/episode_full.jpg?v=a251dc3d",
+    "thumb_image": "assets/episodes/en040/thumb.jpg?v=c18c956d",
+    "page_images": [
+      "assets/episodes/en040/page_1.jpg?v=5f2cc99f",
+      "assets/episodes/en040/page_2.jpg?v=d03d0acf",
+      "assets/episodes/en040/page_3.jpg?v=c6120139"
+    ],
+    "x_hook": "Lv 35: 'Hit 60 before judging!' -> Hits 60 -> 'If you didn't like it, why'd you hit 60?!'",
+    "canonical_url": "https://slopwow.github.io/en/episodes/en040.html"
   }
 ]

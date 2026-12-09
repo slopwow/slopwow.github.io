@@ -1,0 +1,22 @@
+{
+  "episode_id": "en039",
+  "episode_number": 39,
+  "story_key": "forever_stormwind_indoor_rain",
+  "subreddit": "",
+  "title": "Grand Marble City — Raining Straight Through the Roof",
+  "subtitle": "Bragged about Stormwind's luxury stone architecture right before the Auction House flooded indoors.",
+  "created_at": "2026-12-09T06:53:47Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Skyborne Mage",
+    "Troll Shaman"
+  ],
+  "full_image_rel": "data/en/episodes/en039/episode_full.jpg",
+  "thumb_image_rel": "data/en/episodes/en039/thumb.jpg",
+  "page_images_rel": [
+    "data/en/episodes/en039/page_1.jpg",
+    "data/en/episodes/en039/page_2.jpg",
+    "data/en/episodes/en039/page_3.jpg"
+  ],
+  "x_hook": "Alliance bragging about marble architecture while it rains straight inside the Auction House."
+}

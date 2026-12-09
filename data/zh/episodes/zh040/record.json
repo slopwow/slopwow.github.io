@@ -1,0 +1,22 @@
+{
+  "episode_id": "zh040",
+  "episode_number": 40,
+  "story_key": "forever_hit_max_level_catch22",
+  "subreddit": "",
+  "title": "魔獸上古無解悖論：先練到滿等再來評價！",
+  "subtitle": "沒滿等說你不懂遊戲，練到 60 級又反問「不好玩幹嘛練到滿等」的終極絕殺。",
+  "created_at": "2026-12-09T06:54:35Z",
+  "cut_count": 6,
+  "cast_used": [
+    "獸人戰士",
+    "食人妖薩滿"
+  ],
+  "full_image_rel": "data/zh/episodes/zh040/episode_full.jpg",
+  "thumb_image_rel": "data/zh/episodes/zh040/thumb.jpg",
+  "page_images_rel": [
+    "data/zh/episodes/zh040/page_1.jpg",
+    "data/zh/episodes/zh040/page_2.jpg",
+    "data/zh/episodes/zh040/page_3.jpg"
+  ],
+  "x_hook": "35 級：「先練滿等再說話！」→ 練到 60 →「不好玩你幹嘛玩到 60？」"
+}

@@ -1,0 +1,121 @@
+{
+  "episode_number": 38,
+  "source_post_no": "kr_ep104_148741",
+  "source_title": "睡袋頭頂兩公分生營火，盯著我看整晚的牧師",
+  "source_url": "",
+  "subtitle": "躲在角落攤開睡袋想安靜存雙倍經驗，睜眼卻看見牧師貼臉烤棉花糖。",
+  "cuts": [
+    {
+      "cut_index": 1,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "오크 전사"
+      ],
+      "speaker": "오크 전사",
+      "dialogue": "終於找到安靜角落，攤開睡袋存個休息經驗～",
+      "wordless": false,
+      "visual_prompt": "Cozy wholesome camping scene. Left-center: happy yawning Orc Warrior snugly tucked inside a puffy warm patchwork sleeping bag in a quiet cobblestone city alley corner, eyes closed peacefully with tiny floating sleep sparkles and happy blush. Clean #FFFFFF top margin.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 2,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "오크 전사",
+        "나이트엘프 사제"
+      ],
+      "speaker": "오크 전사",
+      "dialogue": "等等—我額頭前面兩公分怎麼突然燒起營火了？！",
+      "wordless": false,
+      "visual_prompt": "Wide hilarious eerie camping gag. Left: Orc Warrior tucked inside her sleeping bag popping one startled eye open sweating heavily because a crackling bright wooden campfire is literally burning two inches above her forehead. Center-left: Night Elf Priest (lavender hair, purple robe, no halo/wings) squatting right over the campfire calmly roasting a tiny white marshmallow on a twig. Leave top-right 42% completely open #FFFFFF for tooltip.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "溫暖的露營睡袋",
+        "wowhead_item_id": null,
+        "quality": "uncommon",
+        "slot_left": "露營系統",
+        "slot_right": "雙倍休息經驗",
+        "lines": [
+          "躺在裡面安穩累積休息經驗",
+          "安全社交距離：0 公尺",
+          "吸引生物：不眨眼的牧師"
+        ],
+        "equip_effects": [
+          "使用：在你的額頭正前方召喚陌生人的營火。"
+        ],
+        "icon_name": "spell_fire_fire",
+        "preferred_corner": "top_right",
+        "target_width": 288
+      }
+    },
+    {
+      "cut_index": 3,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "오크 전사",
+        "나이트엘프 사제"
+      ],
+      "speaker": "오크 전사",
+      "dialogue": "整座主城空蕩蕩的！幹嘛偏偏生在我枕頭旁邊啦？！",
+      "wordless": false,
+      "visual_prompt": "Awkward confrontation shot. Left: flustered Orc Warrior poking both arms out of her sleeping bag gesturing wildly at the giant empty plaza space around them with sweat drops. Right: Night Elf Priest never moving an inch, quietly turning her marshmallow stick over the tiny flames right beside the warrior's pillow. Clean #FFFFFF top margin.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 4,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "나이트엘프 사제"
+      ],
+      "speaker": null,
+      "dialogue": null,
+      "wordless": true,
+      "visual_prompt": "Giant silent close-up freeze-frame of Night Elf Priest lit gently from below by warm campfire glow, staring completely unblinking straight ahead with wide serene glittering eyes and a serene tiny smile while holding up a perfectly toasted golden marshmallow on a twig on clean #FFFFFF.",
+      "tail_target": "center",
+      "bubble_side": null,
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 5,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "오크 전사",
+        "나이트엘프 사제"
+      ],
+      "speaker": "나이트엘프 사제",
+      "dialogue": "這邊比較暖和耶，要吃一顆烤棉花糖嗎？",
+      "wordless": false,
+      "visual_prompt": "Hilarious absurd deadpan offer shot. Left: horrified Orc Warrior inching backward inside her sleeping bag like a panicked caterpillar with quiver lines. Right: Night Elf Priest politely leaning forward extending the toasted marshmallow right toward the warrior's mouth with serene sparkles. Clean #FFFFFF top margin.",
+      "tail_target": "right",
+      "bubble_side": "right",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 6,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "오크 전사",
+        "나이트엘프 사제"
+      ],
+      "speaker": "오크 전사",
+      "dialogue": "謝了不用！！我還是乖乖回旅館睡覺比較安全！",
+      "wordless": false,
+      "visual_prompt": "Boomerang punchline. Left: Orc Warrior sprinting away full speed carrying her rolled-up sleeping bag under one arm with panicked dust puffs and speed lines. Right: Night Elf Priest sitting cheerfully alone by her tiny campfire, happily chomping the marshmallow with cute heart sparkles. Clean #FFFFFF margins.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "episode_id": "fr037",
+  "episode_number": 37,
+  "story_key": "forever_ah_bait_flip_karma",
+  "subreddit": "",
+  "title": "Arnaque à 11 cuivres à l'HV : snipée 40 fois de suite",
+  "subtitle": "Elle pose des appâts à 11 pièces de cuivre pour piéger les débutants et perd tout en 3 secondes.",
+  "created_at": "2026-12-09T06:52:17Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Voleuse gnome",
+    "Chamane trolle"
+  ],
+  "full_image_rel": "data/fr/episodes/fr037/episode_full.jpg",
+  "thumb_image_rel": "data/fr/episodes/fr037/thumb.jpg",
+  "page_images_rel": [
+    "data/fr/episodes/fr037/page_1.jpg",
+    "data/fr/episodes/fr037/page_2.jpg",
+    "data/fr/episodes/fr037/page_3.jpg"
+  ],
+  "x_hook": "Quand l'appât à 11 pièces de cuivre à l'HV tombe sur un sniper sous caféine."
+}

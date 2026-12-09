@@ -1,0 +1,22 @@
+{
+  "episode_id": "de039",
+  "episode_number": 39,
+  "story_key": "forever_stormwind_indoor_rain",
+  "subreddit": "",
+  "title": "Edle Marmorstadt – Es regnet mitten durchs Dach",
+  "subtitle": "Prahlt mit Sturmwinds Prachtbauten, bis es direkt im Auktionshaus wie aus Eimern gießt.",
+  "created_at": "2026-12-09T06:53:47Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Himmels-Magierin",
+    "Troll-Schamanin"
+  ],
+  "full_image_rel": "data/de/episodes/de039/episode_full.jpg",
+  "thumb_image_rel": "data/de/episodes/de039/thumb.jpg",
+  "page_images_rel": [
+    "data/de/episodes/de039/page_1.jpg",
+    "data/de/episodes/de039/page_2.jpg",
+    "data/de/episodes/de039/page_3.jpg"
+  ],
+  "x_hook": "Allianz prahlt mit Marmor-Architektur, während es direkt ins Auktionshaus regnet."
+}

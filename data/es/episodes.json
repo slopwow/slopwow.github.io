@@ -811,5 +811,93 @@
       "data/es/episodes/es036/page_3.jpg"
     ],
     "x_hook": "Me abrió 10 cofres gratis, se quedó los azules y me devolvió 12 platas de vendedor."
+  },
+  {
+    "episode_id": "es037",
+    "episode_number": 37,
+    "story_key": "forever_ah_bait_flip_karma",
+    "subreddit": "",
+    "title": "Trampa de 11 cobres en subasta: barrida 40 veces",
+    "subtitle": "Puso telas cebo a 11 cobres para engañar novatos y se las compraron todas en 3 segundos.",
+    "created_at": "2026-12-09T06:52:17Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Pícara gnoma",
+      "Chamana trol"
+    ],
+    "full_image_rel": "data/es/episodes/es037/episode_full.jpg",
+    "thumb_image_rel": "data/es/episodes/es037/thumb.jpg",
+    "page_images_rel": [
+      "data/es/episodes/es037/page_1.jpg",
+      "data/es/episodes/es037/page_2.jpg",
+      "data/es/episodes/es037/page_3.jpg"
+    ],
+    "x_hook": "Cuando el estafador de 11 cobres en subasta se topa con un francotirador."
+  },
+  {
+    "episode_id": "es038",
+    "episode_number": 38,
+    "story_key": "forever_camping_bonfire_stare",
+    "subreddit": "",
+    "title": "Hoguera encendida a dos dedos de mi saco de dormir",
+    "subtitle": "Quería descansar tranquila para ganar XP y apareció una Sacer sin parpadear asando nubes.",
+    "created_at": "2026-12-09T06:53:01Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Guerrera orca",
+      "Sacerdotisa elfa de la noche"
+    ],
+    "full_image_rel": "data/es/episodes/es038/episode_full.jpg",
+    "thumb_image_rel": "data/es/episodes/es038/thumb.jpg",
+    "page_images_rel": [
+      "data/es/episodes/es038/page_1.jpg",
+      "data/es/episodes/es038/page_2.jpg",
+      "data/es/episodes/es038/page_3.jpg"
+    ],
+    "x_hook": "Toda la ciudad vacía y me planta la hoguera pegada a la frente."
+  },
+  {
+    "episode_id": "es039",
+    "episode_number": 39,
+    "story_key": "forever_stormwind_indoor_rain",
+    "subreddit": "",
+    "title": "Ciudad de mármol — Lloviendo a cántaros dentro del techo",
+    "subtitle": "Presumió la gran arquitectura de Ventormenta justo antes del diluvio dentro de la Subasta.",
+    "created_at": "2026-12-09T06:53:47Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Maga celeste",
+      "Chamana trol"
+    ],
+    "full_image_rel": "data/es/episodes/es039/episode_full.jpg",
+    "thumb_image_rel": "data/es/episodes/es039/thumb.jpg",
+    "page_images_rel": [
+      "data/es/episodes/es039/page_1.jpg",
+      "data/es/episodes/es039/page_2.jpg",
+      "data/es/episodes/es039/page_3.jpg"
+    ],
+    "x_hook": "Presumiendo arquitectura de mármol mientras llueve a cántaros dentro de la Subasta."
+  },
+  {
+    "episode_id": "es040",
+    "episode_number": 40,
+    "story_key": "forever_hit_max_level_catch22",
+    "subreddit": "",
+    "title": "La trampa ancestral del MMO: ¡Sube al 60 primero!",
+    "subtitle": "¿Aún no eres 60? No sabes nada. ¿Ya eres 60? ¡¿Entonces por qué jugaste 200 horas?!",
+    "created_at": "2026-12-09T06:54:35Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Guerrera orca",
+      "Chamana trol"
+    ],
+    "full_image_rel": "data/es/episodes/es040/episode_full.jpg",
+    "thumb_image_rel": "data/es/episodes/es040/thumb.jpg",
+    "page_images_rel": [
+      "data/es/episodes/es040/page_1.jpg",
+      "data/es/episodes/es040/page_2.jpg",
+      "data/es/episodes/es040/page_3.jpg"
+    ],
+    "x_hook": "Nv. 35: '¡Sube al 60 para opinar!' -> Sube al 60 -> 'Si no te gusta, ¿pa qué subiste?'"
   }
 ]
