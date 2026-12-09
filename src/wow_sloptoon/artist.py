@@ -186,27 +186,18 @@ def build_cut_image_prompt(
         f"{framing_note}\n"
         f"{lore_hints}\n"
         "RULES: All extras, mobs, bosses, NPCs, mounts, animals, or bodies MUST match cute 2-to-2.5 head SD style. "
-        "Pure #FFFFFF bg (compact props/ground touch only; clean margins, no panel borders). "
+        "Clean #FFFFFF backdrop & bubble margins (compact props, ground touch, and playful localized comic effects like puffs, sweat drops, sparkles, or motion lines are welcome; no full-bleed dark backdrop box or panel borders). "
         "Zero text, letters, digits, speech bubbles, SFX, watermarks."
     )
 
 
-def build_builtin_cut_brief(
-    cut: ComicCut,
-    episode_id: str,
+def _resolve_dual_master_refs(
     ref2_combo_path: Path,
     *,
     episode_anchor_path: Path | None = None,
     settings: Settings | None = None,
-    filename_prefix: str | None = None,
-) -> tuple[str, list[Path]]:
-    """Build a lean, visual-storytelling-first 3-Ref brief for zero-cost built-in `image-generator` subagents.
-
-    Two-Stage Dual-Master 3-Ref Lock (lets visual refs carry style & outfits so the prompt focuses on acting):
-    - Ref 1: `assets/style_master_ep077.jpg` (fallback `diorama_style_ref.jpg`) — thin ink, 2-tier cel, lively SD faces
-    - Ref 2: workspace-staged combo board (`data/raw_cuts/_new_refs/ref2/...`) — active cast + pets
-    - Ref 3: `assets/style_master_ep025.jpg` (Stage 1 `cut_01`) OR approved `cut_01` anchor (Stage 2 `cut_02..N`)
-    """
+) -> tuple[Path, Path, Path, str]:
+    """Resolve the canonical 3-Ref Dual-Master paths and Ref 3 role note."""
     cfg = settings or load_settings()
     ref2_resolved = Path(ref2_combo_path).resolve()
     if not ref2_resolved.exists():
@@ -218,9 +209,99 @@ def build_builtin_cut_brief(
     else:
         ref3 = (cfg.style_companion_path if cfg.style_companion_path.exists() else cfg.style_ref_path).resolve()
         ref3_note = (
-            "WHITE-MARGIN & SD PROPORTION ANCHOR ONLY — match clean pure #FFFFFF margins and 2.5-head charm "
+            "WHITE-MARGIN & SD PROPORTION ANCHOR ONLY — match clean #FFFFFF outer margins and 2.5-head charm "
             "(do not copy character, pose, or bubble)."
         )
+    return ref1, ref2_resolved, ref3, ref3_note
+
+
+def _build_lean_framing_line(cut: ComicCut) -> str:
+    tip = _tooltip_clearance_note(cut)
+    if cut.wordless:
+        return "Silent big bust-up close-up (~78% height) on clean #FFFFFF backdrop (expressive comic shock/mood effects welcome)."
+    if cut.layout_slot == "top":
+        return (
+            "Use the beat's natural shot scale (wide gag, waist-up, OTS, or action full-body — NEVER copy Ref 2's standing pose); "
+            f"top ~30% open #FFFFFF for bubble ({cut.tail_target}).{tip}"
+        )
+    return (
+        "Use the beat's natural shot scale (wide gag, waist-up, OTS, or action full-body — NEVER copy Ref 2's standing pose) "
+        f"with #FFFFFF bubble room near {cut.tail_target}.{tip}"
+    )
+
+
+def build_flow_cut_prompt(
+    cut: ComicCut,
+    episode_id: str,
+    ref2_combo_path: Path,
+    *,
+    episode_anchor_path: Path | None = None,
+    settings: Settings | None = None,
+) -> tuple[str, list[Path]]:
+    """Build a paste-ready Dual-Master 3-Ref prompt for Google Flow Nano Banana 3 (primary 0-credit 2K engine).
+
+    Designed to be pasted directly into Google Flow (`flow.google.com`, Nano Banana 3, 2K, High thinking,
+    0 credits) after attaching the 3 returned reference images in order:
+    - Reference 1: `assets/style_master_ep077.jpg` (style only)
+    - Reference 2: per-cut cast/pet combo board (`data/raw_cuts/_new_refs/ref2/...`)
+    - Reference 3: `assets/style_master_ep025.jpg` (Stage 1) OR approved `cut_01` anchor (Stage 2)
+    """
+    _ = episode_id
+    ref1, ref2_resolved, ref3, ref3_note = _resolve_dual_master_refs(
+        ref2_combo_path,
+        episode_anchor_path=episode_anchor_path,
+        settings=settings,
+    )
+    aspect_ratio = cut.aspect_ratio if cut.aspect_ratio in ("4:3", "16:9") else (
+        "4:3" if cut.layout_slot == "top" else "16:9"
+    )
+    cast_line = _build_lean_cast_line(cut.characters)
+    prop_hint = _build_targeted_prop_hint(cut.visual_prompt, cut.characters)
+    framing = _build_lean_framing_line(cut)
+
+    lines = [
+        f"Draw 1 Korean anime gag comic panel in cute plump 2-to-2.5 head SD chibi style ({aspect_ratio}).",
+        "Reference 1 (STYLE ONLY — 2-to-2.5 head cute plump Korean SD chibi, thin crisp ink, clean 2-tier cel shading, dot nose, lively expressive gag faces; do not copy Reference 1's character).",
+        "Reference 2 (OUTFITS/PETS ONLY — match character looks and companion naturally, draw fresh dynamic acting).",
+        f"Reference 3 ({ref3_note})",
+        "",
+    ]
+    if cast_line:
+        lines.append(cast_line)
+    lines.append(f"SCENE (#{cut.cut_index}): {cut.visual_prompt.strip()}")
+    lines.append(f"FRAMING: {framing}")
+    if prop_hint:
+        lines.append(prop_hint)
+    lines.append(
+        "STYLE & FX: Clean #FFFFFF outer margins and bubble space; compact props, ground touch, and playful "
+        "localized comic effects (mischief puffs, sweat drops, sparkles, shock bursts, motion lines) are welcome. "
+        "No full-bleed dark/grey backdrop box, panel borders, text, letters, digits, speech bubbles, or watermarks. "
+        "Match all extras/NPCs/mobs to cute 2-to-2.5 head SD."
+    )
+    return "\n".join(lines), [ref1, ref2_resolved, ref3]
+
+
+def build_builtin_cut_brief(
+    cut: ComicCut,
+    episode_id: str,
+    ref2_combo_path: Path,
+    *,
+    episode_anchor_path: Path | None = None,
+    settings: Settings | None = None,
+    filename_prefix: str | None = None,
+) -> tuple[str, list[Path]]:
+    """Build a lean, visual-storytelling-first 3-Ref brief for retained zero-cost built-in `image-generator` fallback.
+
+    Two-Stage Dual-Master 3-Ref Lock (lets visual refs carry style & outfits so the prompt focuses on acting):
+    - Ref 1: `assets/style_master_ep077.jpg` (fallback `diorama_style_ref.jpg`) — thin ink, 2-tier cel, lively SD faces
+    - Ref 2: workspace-staged combo board (`data/raw_cuts/_new_refs/ref2/...`) — active cast + pets
+    - Ref 3: `assets/style_master_ep025.jpg` (Stage 1 `cut_01`) OR approved `cut_01` anchor (Stage 2 `cut_02..N`)
+    """
+    ref1, ref2_resolved, ref3, ref3_note = _resolve_dual_master_refs(
+        ref2_combo_path,
+        episode_anchor_path=episode_anchor_path,
+        settings=settings,
+    )
 
     aspect_ratio = cut.aspect_ratio if cut.aspect_ratio in ("4:3", "16:9") else (
         "4:3" if cut.layout_slot == "top" else "16:9"
@@ -228,20 +309,7 @@ def build_builtin_cut_brief(
     prefix = filename_prefix or f"{episode_id}_cut_{cut.cut_index:02d}_v2"
     cast_line = _build_lean_cast_line(cut.characters)
     prop_hint = _build_targeted_prop_hint(cut.visual_prompt, cut.characters)
-
-    tip = _tooltip_clearance_note(cut)
-    if cut.wordless:
-        framing = "Silent big bust-up close-up (~78% height) on pure #FFFFFF."
-    elif cut.layout_slot == "top":
-        framing = (
-            "Use the beat's natural shot scale (wide gag, waist-up, OTS, or action full-body — NEVER copy Ref 2's standing pose); "
-            f"top ~30% open #FFFFFF for bubble ({cut.tail_target}).{tip}"
-        )
-    else:
-        framing = (
-            "Use the beat's natural shot scale (wide gag, waist-up, OTS, or action full-body — NEVER copy Ref 2's standing pose) "
-            f"with #FFFFFF bubble room near {cut.tail_target}.{tip}"
-        )
+    framing = _build_lean_framing_line(cut)
 
     lines = [
         f"Generate ONCE only. Prefix: {prefix}. Ratio: {aspect_ratio}.",
@@ -258,8 +326,9 @@ def build_builtin_cut_brief(
     if prop_hint:
         lines.append(prop_hint)
     lines.append(
-        "Pure #FFFFFF bg (compact scene props only; no borders, text, letters, digits, or bubbles). "
-        "Match all NPCs/mobs to 2-to-2.5 head SD. Reply ONLY with saved file path."
+        "Clean #FFFFFF outer margins & bubble space (compact props, ground touch, and playful localized comic effects "
+        "like puffs/sparkles/sweat drops/motion lines welcome; no full-bleed dark backdrop box, panel borders, text, "
+        "letters, digits, or bubbles). Match all NPCs/mobs to 2-to-2.5 head SD. Reply ONLY with saved file path."
     )
     return "\n".join(lines), [ref1, ref2_resolved, ref3]
 

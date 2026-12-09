@@ -9,13 +9,14 @@ from __future__ import annotations
 
 import json
 import re
+import shutil
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Literal
 
 from pydantic import BaseModel, ConfigDict, Field, model_validator
 
-from wow_sloptoon.artist import build_builtin_cut_brief
+from wow_sloptoon.artist import build_builtin_cut_brief, build_flow_cut_prompt
 from wow_sloptoon.config import load_settings
 from wow_sloptoon.global_culture import audit_global_script
 from wow_sloptoon.global_editions import (
@@ -29,6 +30,7 @@ from wow_sloptoon.models import ComicCut, EpisodeScript, ItemTooltipSpec
 from wow_sloptoon.ref_composer import build_cut_cast_ref_sheet
 
 LocaleCode = Literal["en", "de", "fr", "es", "zh", "ko"]
+ArtEngine = Literal["flow", "builtin"]
 _STORY_KEY_RE = re.compile(r"^[a-z0-9][a-z0-9_-]{2,63}$")
 
 
@@ -254,6 +256,13 @@ def _discover_cut_files(raw_dir: Path, cut_count: int) -> dict[int, Path]:
     return found
 
 
+def _stage_flow_ref(src: Path, dst: Path) -> Path:
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    if src.resolve() != dst.resolve():
+        shutil.copy2(src, dst)
+    return dst.resolve()
+
+
 def prep_global_cuts(
     bundle_path: Path,
     *,
@@ -261,8 +270,16 @@ def prep_global_cuts(
     anchor_path: Path | None = None,
     from_kr_ep: str | None = None,
     out_dir: Path | None = None,
+    engine: ArtEngine = "flow",
 ) -> dict[str, Any]:
-    """Audit all 6 scripts, then either extract KR clean cuts OR generate Dual-Master 3-Ref briefs."""
+    """Audit all 6 scripts, then either extract KR clean cuts OR generate Dual-Master 3-Ref prompts/briefs.
+
+    Defaults to `engine='flow'` (Google Flow Nano Banana 3, native 2K, 0 credits) while always emitting
+    retained built-in `image-generator` fallback briefs (`cut_XX_brief.txt`) alongside paste-ready
+    Flow prompts (`cut_XX_flow_prompt.txt`) and staged upload assets (`flow_refs/`).
+    """
+    if engine not in ("flow", "builtin"):
+        raise ValueError(f"Unsupported art engine {engine!r}: choose 'flow' or 'builtin'.")
     root = Path(project_root).resolve()
     cfg = load_settings(project_root=root)
     bundle = load_global_bundle(bundle_path)
@@ -291,6 +308,7 @@ def prep_global_cuts(
             )
         return {
             "mode": "kr_port",
+            "engine": engine,
             "story_key": bundle.story_key,
             "episode_number": ep_num,
             "kr_episode_id": kr_id,
@@ -299,11 +317,13 @@ def prep_global_cuts(
             "warnings": audit["warnings"],
         }
 
-    # Path A: Fresh Dual-Master 3-Ref SD image generation briefs
+    # Path A: Fresh Dual-Master 3-Ref SD image generation (Flow Nano Banana 3 default + built-in fallback)
     raw_dir = Path(out_dir).expanduser().resolve() if out_dir else (root / "data" / "raw_cuts" / ep_tag)
     raw_dir.mkdir(parents=True, exist_ok=True)
     ref2_dir = root / "data" / "raw_cuts" / "_new_refs" / "ref2"
     ref2_dir.mkdir(parents=True, exist_ok=True)
+    flow_refs_dir = raw_dir / "flow_refs"
+    flow_refs_dir.mkdir(parents=True, exist_ok=True)
 
     resolved_anchor: Path | None = None
     if anchor_path is not None:
@@ -314,6 +334,15 @@ def prep_global_cuts(
     stage = 2 if resolved_anchor is not None else 1
     target_cuts = [c for c in en_script.cuts if (c.cut_index == 1 if stage == 1 else c.cut_index >= 2)]
     briefs: list[dict[str, Any]] = []
+    flow_upload_files: list[str] = []
+    seen_uploads: set[str] = set()
+
+    def _record_upload(staged: Path) -> str:
+        s = str(staged)
+        if s not in seen_uploads:
+            seen_uploads.add(s)
+            flow_upload_files.append(s)
+        return s
 
     for cut in target_cuts:
         ref2_out = ref2_dir / f"{ep_tag}_cut_{cut.cut_index:02d}_ref2.jpg"
@@ -326,14 +355,40 @@ def prep_global_cuts(
         if built_ref2 is None:
             raise ValueError(f"Could not build Ref 2 combo sheet for cut #{cut.cut_index} ({cut.characters}).")
 
-        brief_text, ref_paths = build_builtin_cut_brief(
+        stage_anchor = resolved_anchor if stage == 2 else None
+        flow_prompt_text, ref_paths = build_flow_cut_prompt(
             cut,
             ep_tag,
             built_ref2,
-            episode_anchor_path=resolved_anchor if stage == 2 else None,
+            episode_anchor_path=stage_anchor,
+            settings=cfg,
+        )
+        brief_text, _ = build_builtin_cut_brief(
+            cut,
+            ep_tag,
+            built_ref2,
+            episode_anchor_path=stage_anchor,
             settings=cfg,
             filename_prefix=f"{ep_tag}_{bundle.story_key}_cut_{cut.cut_index:02d}",
         )
+
+        # Stage clean ASCII filenames in `flow_refs/` for zero-friction Google Flow upload
+        ref1_src, ref2_src, ref3_src = ref_paths
+        staged_ref1 = _stage_flow_ref(ref1_src, flow_refs_dir / f"01_{ref1_src.name}")
+        staged_ref2 = _stage_flow_ref(ref2_src, flow_refs_dir / f"cut_{cut.cut_index:02d}_ref2{ref2_src.suffix}")
+        if stage == 2:
+            staged_ref3 = _stage_flow_ref(ref3_src, flow_refs_dir / f"03_cut_01_anchor{ref3_src.suffix}")
+        else:
+            staged_ref3 = _stage_flow_ref(ref3_src, flow_refs_dir / f"02_{ref3_src.name}")
+
+        staged_cut_refs = [
+            _record_upload(staged_ref1),
+            _record_upload(staged_ref2),
+            _record_upload(staged_ref3),
+        ]
+
+        flow_prompt_file = raw_dir / f"cut_{cut.cut_index:02d}_flow_prompt.txt"
+        flow_prompt_file.write_text(flow_prompt_text + "\n", encoding="utf-8")
         brief_file = raw_dir / f"cut_{cut.cut_index:02d}_brief.txt"
         brief_file.write_text(brief_text + "\n", encoding="utf-8")
         briefs.append(
@@ -343,6 +398,9 @@ def prep_global_cuts(
                 "wordless": cut.wordless,
                 "ref2_path": str(built_ref2.resolve()),
                 "refs": [str(p) for p in ref_paths],
+                "flow_refs": staged_cut_refs,
+                "flow_prompt_file": str(flow_prompt_file),
+                "flow_prompt": flow_prompt_text,
                 "brief_file": str(brief_file),
                 "brief": brief_text,
             }
@@ -351,11 +409,14 @@ def prep_global_cuts(
     batches = [briefs[i : i + 3] for i in range(0, len(briefs), 3)]
     return {
         "mode": "fresh_draw",
+        "engine": engine,
         "stage": stage,
         "story_key": bundle.story_key,
         "episode_number": ep_num,
         "episode_tag": ep_tag,
         "raw_dir": str(raw_dir),
+        "flow_refs_dir": str(flow_refs_dir),
+        "flow_upload_files": flow_upload_files,
         "anchor_path": str(resolved_anchor) if resolved_anchor else None,
         "briefs": briefs,
         "parallel_batch_cut_indices": [[b["cut_index"] for b in batch] for batch in batches],

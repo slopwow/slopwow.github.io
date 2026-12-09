@@ -641,16 +641,29 @@ def cmd_prep_cuts(args: argparse.Namespace, settings: Settings) -> int:
         anchor_path=args.anchor,
         from_kr_ep=args.from_kr,
         out_dir=args.out_dir,
+        engine=args.engine,
     )
     if args.json:
         print(json.dumps(res, ensure_ascii=False, indent=2))
         return 0
     if res["mode"] == "kr_port":
         print(f"[OK] Extracted {len(res['cut_paths'])} clean cuts from {res['kr_episode_id']} -> {res['raw_dir']}")
+    elif res["engine"] == "flow":
+        print(
+            f"[OK] Stage {res['stage']} Google Flow Nano Banana 3 (2K, 0 credits) prompts ready for "
+            f"#{res['episode_number']:02d} ({res['story_key']}) -> {res['raw_dir']} "
+            f"(built-in fallback briefs also written)"
+        )
+        print(f"  flow_refs ({len(res['flow_upload_files'])} files): {res['flow_refs_dir']}")
+        for item in res["briefs"]:
+            print(
+                f"  cut_{item['cut_index']:02d} ({item['aspect_ratio']}): "
+                f"flow={item['flow_prompt_file']} | builtin={item['brief_file']}"
+            )
     else:
         print(
-            f"[OK] Stage {res['stage']} briefs ready for #{res['episode_number']:02d} ({res['story_key']}) -> {res['raw_dir']} "
-            f"| batches={res['parallel_batch_cut_indices']}"
+            f"[OK] Stage {res['stage']} built-in image-generator briefs ready for #{res['episode_number']:02d} "
+            f"({res['story_key']}) -> {res['raw_dir']} | batches={res['parallel_batch_cut_indices']}"
         )
         for item in res["briefs"]:
             print(f"  cut_{item['cut_index']:02d} ({item['aspect_ratio']}): {item['brief_file']}")
@@ -861,15 +874,22 @@ def build_parser() -> argparse.ArgumentParser:
     p_gscout.add_argument("--json", action="store_true", help="Output structured JSON report.")
     p_gscout.set_defaults(func=cmd_scout_global)
 
-    # prep-cuts (6-language global brief / KR clean-cut preparation)
+    # prep-cuts (6-language global Flow Nano Banana 3 prompt / built-in brief / KR clean-cut preparation)
     p_prep = subparsers.add_parser(
         "prep-cuts",
-        help="Audit a 6-language bundle.json and prepare Dual-Master 3-Ref image briefs or KR clean cuts.",
+        help="Audit a 6-language bundle.json and prepare Dual-Master 3-Ref Flow prompts, built-in briefs, or KR clean cuts.",
     )
     p_prep.add_argument("bundle", type=Path, help="Path to GlobalEpisodeBundle JSON file.")
-    p_prep.add_argument("--anchor", type=Path, default=None, help="Approved Stage 1 cut_01 image path (triggers Stage 2 briefs).")
+    p_prep.add_argument(
+        "--engine",
+        type=str,
+        choices=["flow", "builtin"],
+        default="flow",
+        help="Primary 0-won art engine: 'flow' (Google Flow Nano Banana 3 2K, default) or 'builtin' (image-generator 1K fallback).",
+    )
+    p_prep.add_argument("--anchor", type=Path, default=None, help="Approved Stage 1 cut_01 image path (triggers Stage 2 prompts/briefs).")
     p_prep.add_argument("--from-kr", type=str, default=None, help="Extract lossless clean cuts from an existing KR `/` episode (e.g. ep118).")
-    p_prep.add_argument("--out-dir", type=Path, default=None, help="Optional output directory for briefs or extracted clean cuts.")
+    p_prep.add_argument("--out-dir", type=Path, default=None, help="Optional output directory for prompts/briefs or extracted clean cuts.")
     p_prep.add_argument("--json", action="store_true", help="Output structured JSON manifest.")
     p_prep.set_defaults(func=cmd_prep_cuts)
 

@@ -11,6 +11,7 @@ from dotenv import load_dotenv
 DEFAULT_TEXT_MODEL = "gemini-4-hydrogen"
 DEFAULT_IMAGE_MODEL = "gemini-nano-banana-2.1"
 SUPPORTED_IMAGE_MODELS: tuple[str, ...] = (
+    "gemini-nano-banana-3",
     "gemini-nano-banana-2.1",
     "gemini-3-pro-image",
     "gemini-3.1-flash-lite-image",
@@ -30,14 +31,16 @@ def require_paid_api_opt_in(caller: str) -> None:
     """Hard-lock paid Gemini API calls unless explicitly opted in via `SLOPTOON_ALLOW_PAID_API=1`.
 
     Prevents accidental credit/billing spend when `GEMINI_API_KEY` happens to be present
-    in the user environment. Default illustration workflow uses built-in `image-generator`
-    (zero API billing) + local `cli compose` / `build-site`.
+    in the user environment. Default illustration workflow uses Google Flow Nano Banana 3
+    (native 2K, 0 credits) or built-in `image-generator` fallback (zero API billing) + local
+    `cli publish-global` / `cli compose` / `build-site`.
     """
     if not is_paid_api_opted_in():
         raise RuntimeError(
             f"Paid Gemini API call blocked in {caller}: set {PAID_API_OPT_IN_ENV}=1 "
-            "ONLY after explicit user approval. Default workflow uses built-in "
-            "image-generator + local `cli compose` (zero API billing)."
+            "ONLY after explicit user approval. Default workflow uses Google Flow "
+            "Nano Banana 3 (0 credits) or built-in image-generator fallback + local "
+            "`cli publish-global` / `cli compose` (zero API billing)."
         )
 
 

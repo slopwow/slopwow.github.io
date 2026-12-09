@@ -535,5 +535,92 @@ def test_ads_support_config_slots_and_ads_txt() -> None:
     assert 'rel="sponsored noopener noreferrer"' in sp_slot and "Azeroth Coffee" in sp_slot
 
 
+def test_flow_default_engine_prompt_staging_and_builtin_fallback_retained(tmp_path: Path) -> None:
+    """Google Flow Nano Banana 3 must be the default `prep-cuts` engine while retaining built-in fallback briefs."""
+    import shutil
+
+    import pytest
+
+    from wow_sloptoon import artist, cli
+    from wow_sloptoon.config import SUPPORTED_IMAGE_MODELS, load_settings
+    from wow_sloptoon.global_workflow import prep_global_cuts
+    from wow_sloptoon.models import ComicCut, ItemTooltipSpec
+
+    assert "gemini-nano-banana-3" in SUPPORTED_IMAGE_MODELS
+
+    # 1. CLI defaults `prep-cuts` to `--engine flow` while keeping `--engine builtin`
+    parser = cli.build_parser()
+    ns_default = parser.parse_args(["prep-cuts", "bundle.json"])
+    assert ns_default.engine == "flow"
+    ns_builtin = parser.parse_args(["prep-cuts", "bundle.json", "--engine", "builtin"])
+    assert ns_builtin.engine == "builtin"
+
+    # 2. `build_flow_cut_prompt` produces clean paste-ready Flow prompts (no subagent boilerplate, welcomes comic VFX)
+    settings = load_settings(PROJECT_ROOT)
+    ref2 = tmp_path / "cut_01_ref2.jpg"
+    Image.new("RGB", (120, 80), (255, 255, 255)).save(ref2, format="JPEG")
+    cut = ComicCut(
+        cut_index=2,
+        aspect_ratio="16:9",
+        layout_slot="bottom",
+        characters=["스카이본 마법사", "오크 전사"],
+        speaker="스카이본 마법사",
+        dialogue="Tank Mage off-spec!",
+        wordless=False,
+        tail_target="left",
+        visual_prompt="Skyborne Mage grinning mischievously while slamming a Need die onto a tank shield.",
+        item_tooltip=ItemTooltipSpec(item_name="Bastion Shield", preferred_corner="top_right"),
+    )
+    flow_p1, flow_refs1 = artist.build_flow_cut_prompt(cut, "en029", ref2, settings=settings)
+    assert flow_refs1 == [settings.style_master_path, ref2.resolve(), settings.style_companion_path]
+    assert "Reference 1" in flow_p1 and "Reference 2" in flow_p1 and "Reference 3" in flow_p1
+    assert "Generate ONCE only" not in flow_p1
+    assert "ImagePaths" not in flow_p1
+    assert "Reply ONLY with saved file path" not in flow_p1
+    assert "mischief puffs" in flow_p1 and "top-right corner open #FFFFFF for tooltip" in flow_p1
+
+    anchor = tmp_path / "cut_01.png"
+    Image.new("RGB", (120, 90), (255, 255, 255)).save(anchor, format="PNG")
+    flow_p2, flow_refs2 = artist.build_flow_cut_prompt(
+        cut, "en029", ref2, episode_anchor_path=anchor, settings=settings
+    )
+    assert flow_refs2 == [settings.style_master_path, ref2.resolve(), anchor.resolve()]
+    assert "EPISODE CONTINUITY ANCHOR" in flow_p2
+
+    # 3. `prep_global_cuts` stages `flow_refs/` + emits both Flow prompt & built-in brief in Stage 1 and Stage 2
+    shutil.copytree(PROJECT_ROOT / "assets" / "turnarounds", tmp_path / "assets" / "turnarounds")
+    for fname in ("style_master_ep077.jpg", "style_master_ep025.jpg", "diorama_style_ref.jpg"):
+        src = PROJECT_ROOT / "assets" / fname
+        if src.exists():
+            shutil.copy2(src, tmp_path / "assets" / fname)
+
+    example_bundle = PROJECT_ROOT / ".agents" / "skills" / "slopwow-produce" / "references" / "bundle_example.json"
+    s1 = prep_global_cuts(example_bundle, project_root=tmp_path)
+    assert s1["engine"] == "flow"
+    assert Path(s1["flow_refs_dir"]).is_dir()
+    assert len(s1["flow_upload_files"]) == 3
+    assert all(Path(p).exists() for p in s1["flow_upload_files"])
+    b1 = s1["briefs"][0]
+    assert Path(b1["flow_prompt_file"]).exists()
+    assert Path(b1["brief_file"]).exists()
+    assert len(b1["flow_refs"]) == 3 and all(Path(p).exists() for p in b1["flow_refs"])
+
+    raw_dir = Path(s1["raw_dir"])
+    Image.new("RGB", (800, 600), (255, 255, 255)).save(raw_dir / "cut_01.png")
+    s2 = prep_global_cuts(example_bundle, project_root=tmp_path, anchor_path=raw_dir / "cut_01.png")
+    assert s2["engine"] == "flow" and s2["stage"] == 2
+    assert any(Path(p).name == "03_cut_01_anchor.png" for p in s2["flow_upload_files"])
+    assert all(Path(b["flow_prompt_file"]).exists() and Path(b["brief_file"]).exists() for b in s2["briefs"])
+
+    s2_builtin = prep_global_cuts(
+        example_bundle, project_root=tmp_path, anchor_path=raw_dir / "cut_01.png", engine="builtin"
+    )
+    assert s2_builtin["engine"] == "builtin"
+
+    with pytest.raises(ValueError, match="Unsupported art engine"):
+        prep_global_cuts(example_bundle, project_root=tmp_path, engine="invalid")  # type: ignore[arg-type]
+
+
+
 
 
