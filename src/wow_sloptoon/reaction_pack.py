@@ -621,6 +621,8 @@ REACTION_PACK_CSS = """
 
 .sticker-mode-group {
   display: inline-flex;
+  flex-wrap: wrap;
+  max-width: 100%;
   border: 1.5px solid var(--ink, #141414);
   border-radius: var(--r-ctrl, 4px);
   overflow: hidden;
@@ -665,7 +667,7 @@ REACTION_PACK_CSS = """
 
 .sticker-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(210px, 100%), 1fr));
   gap: 16px;
   padding: 28px 0 44px;
 }
@@ -742,7 +744,7 @@ REACTION_PACK_CSS = """
 
 .sticker-actions {
   display: grid;
-  grid-template-columns: 1fr auto;
+  grid-template-columns: minmax(0, 1fr) auto;
   gap: 6px;
 }
 

@@ -980,6 +980,7 @@ LANG_SWITCHER_CSS = """
   top: calc(100% + 8px);
   right: 0;
   min-width: 210px;
+  max-width: calc(100vw - 24px);
   background: #ffffff;
   border: 1.5px solid var(--ink, #141414);
   border-radius: var(--r-ctrl, 4px);

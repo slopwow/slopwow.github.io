@@ -594,6 +594,7 @@ html {
   font-size: 16px;
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
+  max-width: 100%;
   overflow-x: clip;
 }
 
@@ -602,6 +603,8 @@ body {
   background: var(--bg);
   color: var(--ink);
   min-height: 100svh;
+  max-width: 100%;
+  overflow-x: clip;
   display: flex;
   flex-direction: column;
 }
@@ -781,6 +784,8 @@ select:focus-visible {
 .en-main {
   flex: 1 0 auto;
   padding-top: var(--nav-h);
+  min-width: 0;
+  max-width: 100%;
 }
 
 /* ---------- Screen 1: Editorial Split Hero ---------- */
@@ -800,6 +805,7 @@ select:focus-visible {
 
 .hero-copy {
   grid-column: 1 / span 5;
+  min-width: 0;
 }
 
 .hero-meta-line {
@@ -818,6 +824,7 @@ select:focus-visible {
   letter-spacing: -0.042em;
   color: var(--ink);
   margin: 0 0 28px;
+  overflow-wrap: break-word;
 }
 
 .hero-lead {
@@ -953,6 +960,8 @@ a.manga-panel:hover img {
 .en-input,
 .en-select {
   height: 44px;
+  max-width: 100%;
+  min-width: 0;
   padding: 0 14px;
   border: 1px solid var(--line);
   border-radius: var(--r-ctrl);
@@ -960,6 +969,10 @@ a.manga-panel:hover img {
   color: var(--ink);
   font-family: var(--font-body);
   font-size: 15px;
+}
+
+.en-select {
+  text-overflow: ellipsis;
 }
 
 .en-input {
@@ -1061,6 +1074,8 @@ a.manga-panel:hover img {
   flex-direction: column;
   flex: 1 1 auto;
   gap: 8px;
+  min-width: 0;
+  overflow-wrap: break-word;
 }
 
 .strip-meta {
@@ -1152,6 +1167,12 @@ a.manga-panel:hover img {
   flex-wrap: wrap;
   align-items: center;
   gap: 10px;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.reader-tools .en-select {
+  max-width: min(100%, 340px);
 }
 
 .seg-toggle {
@@ -1196,6 +1217,7 @@ a.manga-panel:hover img {
   letter-spacing: -0.035em;
   line-height: 1.1;
   margin: 0 0 14px;
+  overflow-wrap: break-word;
 }
 
 .reader-lead {
@@ -1234,13 +1256,16 @@ a.manga-panel:hover img {
 
 .comic-stage {
   margin: 0 auto 48px;
+  max-width: 100%;
   background: #ffffff;
 }
 
 .reader-full-img,
 .reader-page-img {
+  display: block;
   width: 100%;
-  max-width: 900px;
+  max-width: min(100%, 900px);
+  height: auto;
   margin-inline: auto;
   background: #ffffff;
 }
@@ -1290,10 +1315,16 @@ a.manga-panel:hover img {
   align-items: center;
   gap: 16px;
   padding: 16px;
+  min-width: 0;
   border: 1.5px solid var(--line-strong);
   border-radius: var(--r-panel);
   background: #ffffff;
   transition: transform 0.16s ease;
+}
+
+.pager-card > div {
+  min-width: 0;
+  overflow-wrap: break-word;
 }
 
 .pager-card:hover {
@@ -1354,6 +1385,8 @@ a.manga-panel:hover img {
 .cast-card {
   display: flex;
   flex-direction: column;
+  min-width: 0;
+  scroll-margin-top: 96px;
   border: 1.5px solid var(--line-strong);
   border-radius: var(--r-panel);
   background: #ffffff;
@@ -1365,6 +1398,12 @@ a.manga-panel:hover img {
   display: flex;
   align-items: center;
   gap: 16px;
+  min-width: 0;
+}
+
+.cast-top > div {
+  min-width: 0;
+  overflow-wrap: break-word;
 }
 
 .cast-portrait {
@@ -1547,7 +1586,8 @@ a.manga-panel:hover img {
 .toast {
   position: fixed;
   bottom: 24px;
-  right: 24px;
+  right: 16px;
+  max-width: calc(100vw - 32px);
   z-index: 90;
   background: var(--ink);
   color: #ffffff;
@@ -1574,17 +1614,38 @@ a.manga-panel:hover img {
 
 @media (max-width: 680px) {
   :root {
-    --gut: 20px;
+    --gut: 16px;
     --nav-h: 60px;
   }
+  .en-nav {
+    position: sticky;
+    top: 0;
+    height: auto;
+  }
+  .en-main {
+    padding-top: 0;
+  }
   .en-brand {
-    font-size: 18px;
+    font-size: 17px;
   }
   .en-nav-inner {
-    gap: 10px;
+    flex-wrap: wrap;
+    padding: 8px 0;
+    gap: 4px 10px;
   }
   .en-nav-links {
-    gap: 12px;
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 2px 14px;
+    min-width: 0;
+  }
+  .en-nav-link {
+    font-size: 13.5px;
+    padding: 6px 0;
+  }
+  .en-nav-links .lang-switcher {
+    margin-left: auto;
   }
   .en-nav-random,
   .en-nav-follow {
@@ -1594,6 +1655,11 @@ a.manga-panel:hover img {
     min-height: 36px;
     padding: 0 12px;
     font-size: 13px;
+  }
+  .btn {
+    max-width: 100%;
+    white-space: normal;
+    text-align: center;
   }
   .en-hero {
     min-height: auto;
@@ -1622,11 +1688,34 @@ a.manga-panel:hover img {
   .pager-grid {
     grid-template-columns: 1fr;
   }
-  .en-input {
+  .en-input,
+  .en-select {
     width: 100%;
+    max-width: 100%;
   }
   .archive-controls {
     width: 100%;
+  }
+  .archive-controls > * {
+    min-width: 0;
+    max-width: 100%;
+  }
+  .reader-wrap {
+    padding: 20px 0 64px;
+  }
+  .reader-bar {
+    align-items: stretch;
+    gap: 10px;
+    padding-bottom: 16px;
+    margin-bottom: 24px;
+  }
+  .reader-tools {
+    width: 100%;
+  }
+  .reader-tools .en-select {
+    width: 100%;
+    max-width: 100%;
+    flex: 1 1 100%;
   }
   .en-hero .btn-row .btn {
     width: 100%;

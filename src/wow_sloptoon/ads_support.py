@@ -711,7 +711,7 @@ def render_flagship_root_html(
     .portal-kicker {{ margin: 0 0 10px; font-family: var(--font-mono, monospace); font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted, #5c5f66); }}
     .portal-h1 {{ margin: 0 0 12px; font-size: clamp(34px, 5vw, 52px); letter-spacing: -0.03em; line-height: 1.05; }}
     .portal-sub {{ margin: 0 0 32px; font-size: 16px; color: var(--muted, #5c5f66); max-width: 560px; line-height: 1.6; }}
-    .portal-grid {{ display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; }}
+    .portal-grid {{ display: grid; grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr)); gap: 14px; }}
     .portal-lang-card {{ display: flex; flex-direction: column; gap: 6px; padding: 20px 22px; border: 1.5px solid var(--ink, #141414); border-radius: 4px; background: #fff; color: var(--ink, #141414); text-decoration: none; transition: background-color 0.15s ease, transform 0.15s ease; }}
     .portal-lang-card:hover {{ background: var(--surface, #f5f5f3); transform: translateY(-2px); }}
     .portal-lang-code {{ font-family: var(--font-mono, monospace); font-size: 12px; font-weight: 600; color: var(--accent, #1a4be0); }}

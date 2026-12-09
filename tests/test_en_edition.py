@@ -104,6 +104,12 @@ def test_en_site_zero_dc_gallery_references_and_links_valid() -> None:
     assert "[hidden]" in en_css and "display: none !important" in en_css, (
         "en_style.css must enforce `[hidden] { display: none !important; }` so hidden reader views/cards never duplicate"
     )
+    assert ".reader-tools .en-select" in en_css and "max-width: 100%" in en_css, (
+        "en_style.css must constrain #epJumpSelect (.reader-tools .en-select) to prevent mobile horizontal scroll"
+    )
+    assert "overflow-x: clip;" in en_css and ".en-nav-links .lang-switcher" in en_css, (
+        "en_style.css must wrap mobile nav links and keep language switcher inside narrow viewports"
+    )
 
     sitemap_text = (PROJECT_ROOT / "site" / "sitemap.xml").read_text(encoding="utf-8")
     assert "slopwow.github.io/en/" in sitemap_text
