@@ -1,0 +1,23 @@
+{
+  "episode_id": "fr028",
+  "episode_number": 28,
+  "story_key": "forever_everyone_needs_offspec",
+  "subreddit": "",
+  "title": "Tout le PU fait Besoin « pour ma spé off ! »",
+  "subtitle": "Le heal fait Besoin sur du stuff DPS, le tank aussi — alors la Mage pure DPS s'invente une spé off de génie.",
+  "created_at": "2026-12-09T01:16:17Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Mage céleste",
+    "Guerrière orque",
+    "Prêtresse elfe de la nuit"
+  ],
+  "full_image_rel": "data/fr/episodes/fr028/episode_full.jpg",
+  "thumb_image_rel": "data/fr/episodes/fr028/thumb.jpg",
+  "page_images_rel": [
+    "data/fr/episodes/fr028/page_1.jpg",
+    "data/fr/episodes/fr028/page_2.jpg",
+    "data/fr/episodes/fr028/page_3.jpg"
+  ],
+  "x_hook": "Le heal fait Besoin sur du stuff DPS (« spé off ! »), le tank aussi (« j'avais la flemme de tag DPS »). La Mage fait donc Besoin sur le bouclier de tank."
+}

@@ -610,5 +610,28 @@
       "data/de/episodes/de027/page_3.jpg"
     ],
     "x_hook": "2 Stunden BRT-Fullrun gecarried mit EINER Bitte: Moira leben lassen! Der DD haut sie „für den Loot“ um und drückt direkt „ty bb“ + Ruhestein."
+  },
+  {
+    "episode_id": "de028",
+    "episode_number": 28,
+    "story_key": "forever_everyone_needs_offspec",
+    "subreddit": "",
+    "title": "Alle würfeln Bedarf – „Ist für mein Off-Spec!“",
+    "subtitle": "Heiler würfelt auf DD-Loot, Tank würfelt auf DD-Loot – bis die Magierin spontan ihr eigenes Tank-Off-Spec erfindet.",
+    "created_at": "2026-12-09T01:16:17Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Himmels-Magierin",
+      "Ork-Kriegerin",
+      "Nachtelf-Priesterin"
+    ],
+    "full_image_rel": "data/de/episodes/de028/episode_full.jpg",
+    "thumb_image_rel": "data/de/episodes/de028/thumb.jpg",
+    "page_images_rel": [
+      "data/de/episodes/de028/page_1.jpg",
+      "data/de/episodes/de028/page_2.jpg",
+      "data/de/episodes/de028/page_3.jpg"
+    ],
+    "x_hook": "Heiler drückt Bedarf auf Caster-Loot („Off-Spec!“), Tank drückt Bedarf auf die DD-Axt („sonst 3 Tage Warteschlange!“). Also würfelt die Magierin auf das Tank-Schild."
   }
 ]

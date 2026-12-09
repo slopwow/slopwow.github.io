@@ -1078,5 +1078,47 @@
     ],
     "x_hook": "2 Stunden BRT-Fullrun gecarried mit EINER Bitte: Moira leben lassen! Der DD haut sie „für den Loot“ um und drückt direkt „ty bb“ + Ruhestein.",
     "canonical_url": "https://slopwow.github.io/de/episodes/de027.html"
+  },
+  {
+    "episode_id": "de028",
+    "episode_number": 28,
+    "story_key": "forever_everyone_needs_offspec",
+    "subreddit": "",
+    "title": "Alle würfeln Bedarf – „Ist für mein Off-Spec!“",
+    "subtitle": "Heiler würfelt auf DD-Loot, Tank würfelt auf DD-Loot – bis die Magierin spontan ihr eigenes Tank-Off-Spec erfindet.",
+    "created_at": "2026-12-09T01:16:17Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Himmels-Magierin",
+      "Ork-Kriegerin",
+      "Nachtelf-Priesterin"
+    ],
+    "cast_chips": [
+      {
+        "id": "skyborne_mage",
+        "name": "Himmels-Magierin",
+        "color": "#29B6F6"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "Ork-Kriegerin",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Nachtelf-Priesterin",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/de028/episode_full.jpg?v=30b6f4fb",
+    "thumb_image": "assets/episodes/de028/thumb.jpg?v=3b5ea2fd",
+    "page_images": [
+      "assets/episodes/de028/page_1.jpg?v=635fe709",
+      "assets/episodes/de028/page_2.jpg?v=0c25da25",
+      "assets/episodes/de028/page_3.jpg?v=8e3e237a"
+    ],
+    "x_hook": "Heiler drückt Bedarf auf Caster-Loot („Off-Spec!“), Tank drückt Bedarf auf die DD-Axt („sonst 3 Tage Warteschlange!“). Also würfelt die Magierin auf das Tank-Schild.",
+    "canonical_url": "https://slopwow.github.io/de/episodes/de028.html"
   }
 ]

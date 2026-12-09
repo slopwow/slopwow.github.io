@@ -1,0 +1,121 @@
+{
+  "episode_number": 28,
+  "source_post_no": "eu_de_340748",
+  "source_title": "Alle würfeln Bedarf – „Ist für mein Off-Spec!“",
+  "source_url": "",
+  "subtitle": "Heiler würfelt auf DD-Loot, Tank würfelt auf DD-Loot – bis die Magierin spontan ihr eigenes Tank-Off-Spec erfindet.",
+  "cuts": [
+    {
+      "cut_index": 1,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "스카이본 마법사",
+        "오크 전사"
+      ],
+      "speaker": "스카이본 마법사",
+      "dialogue": "Sauberer Kill! Klare Inze-Regel:\nBedarf NUR für die Rolle, die du spielst!",
+      "wordless": false,
+      "visual_prompt": "Cheerful post-boss-victory three-quarter shot on pure #FFFFFF margins with generous open #FFFFFF at top-left for bubble (only tiny stone ovals under boots). Left (tallest silhouette in left half): confident beaming Skyborne Mage (blue crystal staff stowed neatly on her back) pointing cleanly with one empty hand toward a small glowing wooden dungeon treasure chest resting on the floor oval between them. Right: sturdy Orc Warrior tank (holding her steel kite shield and compact 1H steel sword) giving a solemn approving nod.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 2,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "나이트엘프 사제",
+        "스카이본 마법사"
+      ],
+      "speaker": "나이트엘프 사제",
+      "dialogue": "Oh, Caster-DD-Loot! Direkt Bedarf!\nLocker bleiben, ist für mein Off-Spec~",
+      "wordless": false,
+      "visual_prompt": "Side-profile comedic loot-snatch shot placed left-to-center leaving the ENTIRE top-right corner completely open pure #FFFFFF for the tooltip card (only tiny stone ovals under boots). Left (tallest silhouette in left half): innocently smiling Night Elf Priest healer (gold cross staff stowed neatly on her back) happily hugging a glowing blue-violet spell-damage caster orb while tossing a chunky 6-sided white-gold loot die (round dot pips only, zero digits) into the air. Center (keeping top-right completely empty #FFFFFF): shocked Skyborne Mage (crystal staff on back) freezing mid-reach with wide stunned cyan star-pupil eyes and panic sweatdrops.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "Off-Spec-Bedarf",
+        "wowhead_item_id": null,
+        "quality": "rare",
+        "slot_left": "Inze-Lootregel?",
+        "slot_right": "Ausrede",
+        "lines": [
+          "Auf fremdes Main-Spec-Teil würfeln",
+          "„Spiel ich auf 60 bestimmt mal“"
+        ],
+        "equip_effects": [
+          "Passiv: Löst sofort Krieg im Gruppenchat aus."
+        ],
+        "icon_name": "inv_shield_04",
+        "preferred_corner": "top_right",
+        "target_width": 288
+      }
+    },
+    {
+      "cut_index": 3,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "오크 전사",
+        "나이트엘프 사제"
+      ],
+      "speaker": "오크 전사",
+      "dialogue": "Geil, eine DD-Axt! Da drück ich Bedarf!\nIch tank eh nur wegen der Warteschlange!",
+      "wordless": false,
+      "visual_prompt": "High-angle lively loot-grab escalation shot on pure #FFFFFF margins with generous open top #FFFFFF for bubble (only tiny stone ovals under boots). Left (tallest silhouette in left half): shamelessly grinning Orc Warrior tank (steel kite shield strapped neatly on her back) proudly hoisting a shiny gleaming blue-glowing two-handed DPS battle axe while tossing a chunky 6-sided white-gold loot die (round dot pips only, zero digits) excitedly with her other hand. Right: mildly startled Night Elf Priest (gold cross staff on back) blinking in sudden awkward confusion with empty hands raised slightly.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 4,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "스카이본 마법사"
+      ],
+      "speaker": null,
+      "dialogue": null,
+      "wordless": true,
+      "visual_prompt": "SINGLE SOLO CHARACTER ONLY — centered slight Dutch-tilt extreme big bust-up close-up (~78% frame height) well inside pure #FFFFFF margins. Completely short-circuited stunned Skyborne Mage (tilted blue wizard hat with smiling cloud-wing badge, sky-blue high side-ponytail, pale-blue shock shadow over her forehead, huge stunned spinning-ring cyan star-pupil eyes, jaw dropped in disbelief) frozen dead-center as two tiny white-gold 6-sided loot dice (dot pips only, zero digits) tumble past her cheeks in comic silence.",
+      "tail_target": "center",
+      "bubble_side": null,
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 5,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "스카이본 마법사",
+        "오크 전사"
+      ],
+      "speaker": "스카이본 마법사",
+      "dialogue": "Schau mal, ein Tank-Schild droppt!\nBedarf – für mein Tank-Mage-Off-Spec!!",
+      "wordless": false,
+      "visual_prompt": "Dramatic over-the-shoulder comedic retaliation shot on pure #FFFFFF margins with generous open #FFFFFF at top-left for bubble (only tiny stone ovals under boots). Left (tallest silhouette in left half): darkly scheming smugly grinning Skyborne Mage (crystal staff stowed on back, wickedly sparkling cyan star-pupil eyes, tiny dark purple comic mischief aura puffs behind her hat) proudly slamming a chunky 6-sided white-gold loot die (round dot pips only, zero digits) down toward a shiny heavy blue-trimmed steel Tank Shield glowing on the floor oval. Right: horrified Orc Warrior tank stumbling backward with wide panicked crimson eyes and flailing hands pointing at the tank shield.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 6,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "오크 전사",
+        "스카이본 마법사"
+      ],
+      "speaker": "오크 전사",
+      "dialogue": "EY, MAGIER KÖNNEN KEIN SCHILD TRAGEN!!\n...Moment, hast du das echt gewonnen?!",
+      "wordless": false,
+      "visual_prompt": "Three-quarter slapstick punchline finale shot on pure #FFFFFF margins with generous open #FFFFFF at top-left for bubble (only tiny stone ovals under boots). Left (tallest silhouette in left half): utterly exasperated yelling Orc Warrior tank (weapon & old shield stowed on back, red comic anger puff by her green plush orc hood, flying panic sweatdrops) pointing furiously with both hands in disbelief. Right: ridiculously smug winking Skyborne Mage (crystal staff stowed on back) happily hugging the huge shiny heavy blue-trimmed steel Tank Shield nearly as big as her chibi torso, ringed by cheeky victory sparkles while a tiny white-gold loot die (six dot pips on top face, zero digits) sits triumphantly beside her boots.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    }
+  ]
+}

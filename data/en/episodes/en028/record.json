@@ -1,0 +1,23 @@
+{
+  "episode_id": "en028",
+  "episode_number": 28,
+  "story_key": "forever_everyone_needs_offspec",
+  "subreddit": "",
+  "title": "Everyone Rolls Need for \"Off-Spec\"",
+  "subtitle": "When the Healer and Tank both roll Need on DPS gear for \"off-spec,\" a pure-DPS Mage debuts a bold new spec.",
+  "created_at": "2026-12-09T01:16:17Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Skyborne Mage",
+    "Orc Warrior",
+    "Night Elf Priest"
+  ],
+  "full_image_rel": "data/en/episodes/en028/episode_full.jpg",
+  "thumb_image_rel": "data/en/episodes/en028/thumb.jpg",
+  "page_images_rel": [
+    "data/en/episodes/en028/page_1.jpg",
+    "data/en/episodes/en028/page_2.jpg",
+    "data/en/episodes/en028/page_3.jpg"
+  ],
+  "x_hook": "Healer needs caster DPS gear for \"off-spec.\" Tank needs a DPS axe because \"queue was long.\" So the pure-DPS Mage rolls Need on the Tank Shield."
+}

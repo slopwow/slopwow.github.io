@@ -1,0 +1,23 @@
+{
+  "episode_id": "ko028",
+  "episode_number": 28,
+  "story_key": "forever_everyone_needs_offspec",
+  "subreddit": "",
+  "title": "공팟 전원 \"부특이에요~\" 주사위 내전",
+  "subtitle": "힐러는 딜템을, 탱커도 딜템을 부특이라며 입찰하자 퓨어 딜러 법사가 전설의 '탱법' 부특을 창조했다.",
+  "created_at": "2026-12-09T01:16:17Z",
+  "cut_count": 6,
+  "cast_used": [
+    "스카이본 마법사",
+    "오크 전사",
+    "나이트엘프 사제"
+  ],
+  "full_image_rel": "data/ko/episodes/ko028/episode_full.jpg",
+  "thumb_image_rel": "data/ko/episodes/ko028/thumb.jpg",
+  "page_images_rel": [
+    "data/ko/episodes/ko028/page_1.jpg",
+    "data/ko/episodes/ko028/page_2.jpg",
+    "data/ko/episodes/ko028/page_3.jpg"
+  ],
+  "x_hook": "힐러가 주문력 딜템을 \"암사 부특~\"으로 입찰하고, 탱커도 \"큐 빨리 잡으려고 탱 선 거라 딜템 입찰함\" 선언. 퓨어 딜러 법사의 반격은?"
+}

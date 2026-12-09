@@ -1,0 +1,23 @@
+{
+  "episode_id": "zh028",
+  "episode_number": 28,
+  "story_key": "forever_everyone_needs_offspec",
+  "subreddit": "",
+  "title": "野團全員喊「副天賦」狂骰需求",
+  "subtitle": "補師骰法傷、坦克骰輸出斧，氣到純輸出法師現場發明全新「坦法」副天賦反殺。",
+  "created_at": "2026-12-09T01:16:17Z",
+  "cut_count": 6,
+  "cast_used": [
+    "天裔法師",
+    "獸人戰士",
+    "夜精靈牧師"
+  ],
+  "full_image_rel": "data/zh/episodes/zh028/episode_full.jpg",
+  "thumb_image_rel": "data/zh/episodes/zh028/thumb.jpg",
+  "page_images_rel": [
+    "data/zh/episodes/zh028/page_1.jpg",
+    "data/zh/episodes/zh028/page_2.jpg",
+    "data/zh/episodes/zh028/page_3.jpg"
+  ],
+  "x_hook": "補師需法傷裝喊「副天賦」，坦克需輸出斧喊「我只是為了秒排才坦」。純輸出法師只好也對坦盾按需求了。"
+}

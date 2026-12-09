@@ -1078,5 +1078,47 @@
     ],
     "x_hook": "2 horas guiando una mazmo completa en BRD con UNA regla: no tocar a Moira. La matan \"por el botín\" y sueltan \"ty bb\" + piedra de hogar.",
     "canonical_url": "https://slopwow.github.io/es/episodes/es027.html"
+  },
+  {
+    "episode_id": "es028",
+    "episode_number": 28,
+    "story_key": "forever_everyone_needs_offspec",
+    "subreddit": "",
+    "title": "Todos tiran Necesidad «para mi off-spec»",
+    "subtitle": "El healer tira a botín DPS y el tanque también, así que la Maga pura DPS se inventa una especialización nueva.",
+    "created_at": "2026-12-09T01:16:17Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Maga celeste",
+      "Guerrera orca",
+      "Sacerdotisa elfa de la noche"
+    ],
+    "cast_chips": [
+      {
+        "id": "skyborne_mage",
+        "name": "Maga celeste",
+        "color": "#29B6F6"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "Guerrera orca",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Sacerdotisa elfa de la noche",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/es028/episode_full.jpg?v=da53e9ba",
+    "thumb_image": "assets/episodes/es028/thumb.jpg?v=3b5ea2fd",
+    "page_images": [
+      "assets/episodes/es028/page_1.jpg?v=96af8cd1",
+      "assets/episodes/es028/page_2.jpg?v=24ce1ec4",
+      "assets/episodes/es028/page_3.jpg?v=2b5d680a"
+    ],
+    "x_hook": "El healer tira Necesidad a equipo caster (\"off-spec\") y el tanque al hacha DPS (\"por la cola\"). La Maga se venga tirando al escudo de tanque.",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es028.html"
   }
 ]

@@ -1078,5 +1078,47 @@
     ],
     "x_hook": "Guided a clueless BRD PUG for 2 hours with ONE rule: keep Moira alive. They nuked her \"for the loot\" and dropped a \"ty bb\" hearthstone.",
     "canonical_url": "https://slopwow.github.io/en/episodes/en027.html"
+  },
+  {
+    "episode_id": "en028",
+    "episode_number": 28,
+    "story_key": "forever_everyone_needs_offspec",
+    "subreddit": "",
+    "title": "Everyone Rolls Need for \"Off-Spec\"",
+    "subtitle": "When the Healer and Tank both roll Need on DPS gear for \"off-spec,\" a pure-DPS Mage debuts a bold new spec.",
+    "created_at": "2026-12-09T01:16:17Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Skyborne Mage",
+      "Orc Warrior",
+      "Night Elf Priest"
+    ],
+    "cast_chips": [
+      {
+        "id": "skyborne_mage",
+        "name": "Skyborne Mage",
+        "color": "#29B6F6"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "Orc Warrior",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Night Elf Priest",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/en028/episode_full.jpg?v=5dabd216",
+    "thumb_image": "assets/episodes/en028/thumb.jpg?v=3b5ea2fd",
+    "page_images": [
+      "assets/episodes/en028/page_1.jpg?v=a81914bc",
+      "assets/episodes/en028/page_2.jpg?v=06d3f138",
+      "assets/episodes/en028/page_3.jpg?v=eecebf75"
+    ],
+    "x_hook": "Healer needs caster DPS gear for \"off-spec.\" Tank needs a DPS axe because \"queue was long.\" So the pure-DPS Mage rolls Need on the Tank Shield.",
+    "canonical_url": "https://slopwow.github.io/en/episodes/en028.html"
   }
 ]

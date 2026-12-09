@@ -1078,5 +1078,47 @@
     ],
     "x_hook": "2h à carry un PU en BRD avec UNE consigne : touchez pas à Moira ! Le DPS la fume « pour le butin » puis « ty a+++ » + pierre de foyer.",
     "canonical_url": "https://slopwow.github.io/fr/episodes/fr027.html"
+  },
+  {
+    "episode_id": "fr028",
+    "episode_number": 28,
+    "story_key": "forever_everyone_needs_offspec",
+    "subreddit": "",
+    "title": "Tout le PU fait Besoin « pour ma spé off ! »",
+    "subtitle": "Le heal fait Besoin sur du stuff DPS, le tank aussi — alors la Mage pure DPS s'invente une spé off de génie.",
+    "created_at": "2026-12-09T01:16:17Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Mage céleste",
+      "Guerrière orque",
+      "Prêtresse elfe de la nuit"
+    ],
+    "cast_chips": [
+      {
+        "id": "skyborne_mage",
+        "name": "Mage céleste",
+        "color": "#29B6F6"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "Guerrière orque",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Prêtresse elfe de la nuit",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/fr028/episode_full.jpg?v=f76b454b",
+    "thumb_image": "assets/episodes/fr028/thumb.jpg?v=3b5ea2fd",
+    "page_images": [
+      "assets/episodes/fr028/page_1.jpg?v=4968c757",
+      "assets/episodes/fr028/page_2.jpg?v=71b974f8",
+      "assets/episodes/fr028/page_3.jpg?v=8fbfea79"
+    ],
+    "x_hook": "Le heal fait Besoin sur du stuff DPS (« spé off ! »), le tank aussi (« j'avais la flemme de tag DPS »). La Mage fait donc Besoin sur le bouclier de tank.",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr028.html"
   }
 ]

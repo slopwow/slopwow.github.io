@@ -1,0 +1,23 @@
+{
+  "episode_id": "es028",
+  "episode_number": 28,
+  "story_key": "forever_everyone_needs_offspec",
+  "subreddit": "",
+  "title": "Todos tiran Necesidad «para mi off-spec»",
+  "subtitle": "El healer tira a botín DPS y el tanque también, así que la Maga pura DPS se inventa una especialización nueva.",
+  "created_at": "2026-12-09T01:16:17Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Maga celeste",
+    "Guerrera orca",
+    "Sacerdotisa elfa de la noche"
+  ],
+  "full_image_rel": "data/es/episodes/es028/episode_full.jpg",
+  "thumb_image_rel": "data/es/episodes/es028/thumb.jpg",
+  "page_images_rel": [
+    "data/es/episodes/es028/page_1.jpg",
+    "data/es/episodes/es028/page_2.jpg",
+    "data/es/episodes/es028/page_3.jpg"
+  ],
+  "x_hook": "El healer tira Necesidad a equipo caster (\"off-spec\") y el tanque al hacha DPS (\"por la cola\"). La Maga se venga tirando al escudo de tanque."
+}
