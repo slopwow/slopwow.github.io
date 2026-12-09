@@ -722,5 +722,94 @@
       "data/de/episodes/de032/page_3.jpg"
     ],
     "x_hook": "Der härteste Boss für jeden Jäger: Wen wirfst du aus den 3 Stallplätzen?"
+  },
+  {
+    "episode_id": "de033",
+    "episode_number": 33,
+    "story_key": "forever_tank_service_for_gold",
+    "subreddit": "",
+    "title": "Tank-Service: 30g + alle grünen Items + Trinkgeld",
+    "subtitle": "Für ne gemütliche Inze reicht die Speisekarte – bis der Hexer den Preis komplett unterbietet.",
+    "created_at": "2026-12-09T06:34:26Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Gnom-Schurkin",
+      "Ork-Kriegerin",
+      "Menschen-Hexenmeisterin"
+    ],
+    "full_image_rel": "data/de/episodes/de033/episode_full.jpg",
+    "thumb_image_rel": "data/de/episodes/de033/thumb.jpg",
+    "page_images_rel": [
+      "data/de/episodes/de033/page_1.jpg",
+      "data/de/episodes/de033/page_2.jpg",
+      "data/de/episodes/de033/page_3.jpg"
+    ],
+    "x_hook": "Biete Tank-Service für 30g + grüne Items. Hexer: Mein Leerwandler macht's für 1 Splitter."
+  },
+  {
+    "episode_id": "de034",
+    "episode_number": 34,
+    "story_key": "forever_tryhard_lv35_dungeon",
+    "subreddit": "",
+    "title": "Log-Check & Fläschchen für ne Level-35-Inze",
+    "subtitle": "Verlangt Worldbuffs fürs Scharlachrote Kloster und stirbt dann an der ersten Trash-Gruppe.",
+    "created_at": "2026-12-09T06:35:17Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Untote Paladina",
+      "Nachtelf-Priesterin"
+    ],
+    "full_image_rel": "data/de/episodes/de034/episode_full.jpg",
+    "thumb_image_rel": "data/de/episodes/de034/thumb.jpg",
+    "page_images_rel": [
+      "data/de/episodes/de034/page_1.jpg",
+      "data/de/episodes/de034/page_2.jpg",
+      "data/de/episodes/de034/page_3.jpg"
+    ],
+    "x_hook": "Wenn der Tryhard für ne Level-35-Ini Logs checkt und beim ersten Pull umkippt."
+  },
+  {
+    "episode_id": "de035",
+    "episode_number": 35,
+    "story_key": "forever_bubble_cancel_macro_fail",
+    "subreddit": "",
+    "title": "Profi-Angstblase-Makro: In 0,1 Sekunden selbst gekillt",
+    "subtitle": "Gibt mit dem Geheim-Makro zum Blase-Abbrechen an – und hämmert es vor Panik sofort wieder weg.",
+    "created_at": "2026-12-09T06:36:10Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Untote Paladina",
+      "Nachtelf-Priesterin"
+    ],
+    "full_image_rel": "data/de/episodes/de035/episode_full.jpg",
+    "thumb_image_rel": "data/de/episodes/de035/thumb.jpg",
+    "page_images_rel": [
+      "data/de/episodes/de035/page_1.jpg",
+      "data/de/episodes/de035/page_2.jpg",
+      "data/de/episodes/de035/page_3.jpg"
+    ],
+    "x_hook": "Jeder Pala, der Angstblase und /cancelaura auf dieselbe Taste legt."
+  },
+  {
+    "episode_id": "de036",
+    "episode_number": 36,
+    "story_key": "forever_rogue_lockbox_tax",
+    "subreddit": "",
+    "title": "Gratis Schlösserknacken – Loot behalten, Händlerpreis gezahlt",
+    "subtitle": "10 Schließkassetten nett rübergehandelt, 12 Silber und eine Rauchbombe zurückbekommen.",
+    "created_at": "2026-12-09T06:36:54Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Ork-Kriegerin",
+      "Gnom-Schurkin"
+    ],
+    "full_image_rel": "data/de/episodes/de036/episode_full.jpg",
+    "thumb_image_rel": "data/de/episodes/de036/thumb.jpg",
+    "page_images_rel": [
+      "data/de/episodes/de036/page_1.jpg",
+      "data/de/episodes/de036/page_2.jpg",
+      "data/de/episodes/de036/page_3.jpg"
+    ],
+    "x_hook": "Schurke knackt gratis 10 Kisten, steckt alles ein und gibt mir 12 Silber Händlerwert."
   }
 ]

@@ -1,0 +1,22 @@
+{
+  "episode_id": "en036",
+  "episode_number": 36,
+  "story_key": "forever_rogue_lockbox_tax",
+  "subreddit": "",
+  "title": "Free Lockpicking — Kept the Loot, Paid Vendor Price",
+  "subtitle": "Handed a friendly Rogue 10 lockboxes; got back 12 silver and a fresh smoke bomb.",
+  "created_at": "2026-12-09T06:36:54Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Orc Warrior",
+    "Gnome Rogue"
+  ],
+  "full_image_rel": "data/en/episodes/en036/episode_full.jpg",
+  "thumb_image_rel": "data/en/episodes/en036/thumb.jpg",
+  "page_images_rel": [
+    "data/en/episodes/en036/page_1.jpg",
+    "data/en/episodes/en036/page_2.jpg",
+    "data/en/episodes/en036/page_3.jpg"
+  ],
+  "x_hook": "Rogue offered free lockpicking, kept the blue BoE loot, and paid me vendor value."
+}

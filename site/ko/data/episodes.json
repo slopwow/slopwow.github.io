@@ -1270,5 +1270,155 @@
     ],
     "x_hook": "와우 사냥꾼 최고 난이도 보스: 3칸 야수 우리에서 누구를 보내줄 것인가.",
     "canonical_url": "https://slopwow.github.io/ko/episodes/ko032.html"
+  },
+  {
+    "episode_id": "ko033",
+    "episode_number": 33,
+    "story_key": "forever_tank_service_for_gold",
+    "subreddit": "",
+    "title": "용병 탱커 메뉴판: 30골 + 녹템 전량 + 팁 15%",
+    "subtitle": "가볍게 인던 한 판 돌자 했더니 고급 코스요리 견적서를 내민 탱커와 흑마의 역습.",
+    "created_at": "2026-12-09T06:34:26Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "노움 도적",
+      "오크 전사",
+      "인간 흑마법사"
+    ],
+    "cast_chips": [
+      {
+        "id": "gnome_rogue",
+        "name": "노움 도적",
+        "color": "#FFC107"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "오크 전사",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "human_warlock",
+        "name": "인간 흑마법사",
+        "color": "#6A1B9A"
+      }
+    ],
+    "full_image": "assets/episodes/ko033/episode_full.jpg?v=cffda0db",
+    "thumb_image": "assets/episodes/ko033/thumb.jpg?v=39c0c7aa",
+    "page_images": [
+      "assets/episodes/ko033/page_1.jpg?v=63ea4cce",
+      "assets/episodes/ko033/page_2.jpg?v=e91365e6",
+      "assets/episodes/ko033/page_3.jpg?v=43512d82"
+    ],
+    "x_hook": "용병 탱 30골+녹템 전량 받습니다 vs 흑마: 우리 보이드 영조 1개면 탱 서줌.",
+    "canonical_url": "https://slopwow.github.io/ko/episodes/ko033.html"
+  },
+  {
+    "episode_id": "ko034",
+    "episode_number": 34,
+    "story_key": "forever_tryhard_lv35_dungeon",
+    "subreddit": "",
+    "title": "35렙 인던에서 공대 로그·풀도핑 검사하는 빡겜러",
+    "subtitle": "붉은십자군 수도원 앞에서 영약·월드버프를 따지더니 첫 쫄 무리에 바로 누운 성기사.",
+    "created_at": "2026-12-09T06:35:17Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "언데드 성기사",
+      "나이트엘프 사제"
+    ],
+    "cast_chips": [
+      {
+        "id": "undead_paladin",
+        "name": "언데드 성기사",
+        "color": "#9E9E9E"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "나이트엘프 사제",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/ko034/episode_full.jpg?v=7d81b8d4",
+    "thumb_image": "assets/episodes/ko034/thumb.jpg?v=a6928d9f",
+    "page_images": [
+      "assets/episodes/ko034/page_1.jpg?v=7d8d66d2",
+      "assets/episodes/ko034/page_2.jpg?v=920deac3",
+      "assets/episodes/ko034/page_3.jpg?v=58bdd9f4"
+    ],
+    "x_hook": "35렙 렙업 인던에서 로그·영약 검사하다 첫 풀링에 3초 컷 난 빡겜러.",
+    "canonical_url": "https://slopwow.github.io/ko/episodes/ko034.html"
+  },
+  {
+    "episode_id": "ko035",
+    "episode_number": 35,
+    "story_key": "forever_bubble_cancel_macro_fail",
+    "subreddit": "",
+    "title": "천보 캔슬 매크로 연타 0.1초 증발 참사",
+    "subtitle": "뉴비는 모르는 보호기사 숨은 비기라며 자랑했다가 연타로 0.1초 만에 천보를 꺼버렸다.",
+    "created_at": "2026-12-09T06:36:10Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "언데드 성기사",
+      "나이트엘프 사제"
+    ],
+    "cast_chips": [
+      {
+        "id": "undead_paladin",
+        "name": "언데드 성기사",
+        "color": "#9E9E9E"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "나이트엘프 사제",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/ko035/episode_full.jpg?v=d046538d",
+    "thumb_image": "assets/episodes/ko035/thumb.jpg?v=de78dc20",
+    "page_images": [
+      "assets/episodes/ko035/page_1.jpg?v=156b1388",
+      "assets/episodes/ko035/page_2.jpg?v=dc050f3f",
+      "assets/episodes/ko035/page_3.jpg?v=c8b3f8a0"
+    ],
+    "x_hook": "/시전 천상의 보호막 + /오라취소 같은 키에 묶어둔 보기의 최후.",
+    "canonical_url": "https://slopwow.github.io/ko/episodes/ko035.html"
+  },
+  {
+    "episode_id": "ko036",
+    "episode_number": 36,
+    "story_key": "forever_rogue_lockbox_tax",
+    "subreddit": "",
+    "title": "금고 10개 공짜로 까준다더니 상점가만 준 도적",
+    "subtitle": "잠긴 보관함 10개를 맡겼더니 파템·보석은 가방에 쏙 넣고 12실버만 정산한 뒤 칼소멸.",
+    "created_at": "2026-12-09T06:36:54Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "오크 전사",
+      "노움 도적"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "오크 전사",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "노움 도적",
+        "color": "#FFC107"
+      }
+    ],
+    "full_image": "assets/episodes/ko036/episode_full.jpg?v=73e6dff9",
+    "thumb_image": "assets/episodes/ko036/thumb.jpg?v=c224d132",
+    "page_images": [
+      "assets/episodes/ko036/page_1.jpg?v=56682dde",
+      "assets/episodes/ko036/page_2.jpg?v=9ebdfff3",
+      "assets/episodes/ko036/page_3.jpg?v=4a331e2e"
+    ],
+    "x_hook": "도적한테 금고 10개 까달라고 맡겼더니 알맹이 다 먹고 상점가 12실버만 줌 ㅋㅋ",
+    "canonical_url": "https://slopwow.github.io/ko/episodes/ko036.html"
   }
 ]

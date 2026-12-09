@@ -1,0 +1,22 @@
+{
+  "episode_id": "ko036",
+  "episode_number": 36,
+  "story_key": "forever_rogue_lockbox_tax",
+  "subreddit": "",
+  "title": "금고 10개 공짜로 까준다더니 상점가만 준 도적",
+  "subtitle": "잠긴 보관함 10개를 맡겼더니 파템·보석은 가방에 쏙 넣고 12실버만 정산한 뒤 칼소멸.",
+  "created_at": "2026-12-09T06:36:54Z",
+  "cut_count": 6,
+  "cast_used": [
+    "오크 전사",
+    "노움 도적"
+  ],
+  "full_image_rel": "data/ko/episodes/ko036/episode_full.jpg",
+  "thumb_image_rel": "data/ko/episodes/ko036/thumb.jpg",
+  "page_images_rel": [
+    "data/ko/episodes/ko036/page_1.jpg",
+    "data/ko/episodes/ko036/page_2.jpg",
+    "data/ko/episodes/ko036/page_3.jpg"
+  ],
+  "x_hook": "도적한테 금고 10개 까달라고 맡겼더니 알맹이 다 먹고 상점가 12실버만 줌 ㅋㅋ"
+}

@@ -1,0 +1,122 @@
+{
+  "episode_number": 33,
+  "source_post_no": "eu_es_81182",
+  "source_title": "收費坦克菜單：30 金＋全收綠裝＋服務費",
+  "source_url": "",
+  "subtitle": "打個輕鬆小本被當成高級餐廳敲竹槓，結果術士的藍胖直接跳出來搶生意。",
+  "cuts": [
+    {
+      "cut_index": 1,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "노움 도적",
+        "오크 전사"
+      ],
+      "speaker": "노움 도적",
+      "dialogue": "欸坦克！要不要跟我們輕鬆刷一場小本？",
+      "wordless": false,
+      "visual_prompt": "Friendly dungeon-hub meeting shot. Left: cheerful Gnome Rogue waving excitedly with sparkling eyes pointing toward a dungeon portal icon. Right: Orc Warrior tank wearing tiny gold sunglasses over his green orc hood, smirking like a fancy businessman with arms crossed. Clean #FFFFFF margins, top 30% open.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 2,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "오크 전사",
+        "노움 도적"
+      ],
+      "speaker": "오크 전사",
+      "dialogue": "基本坦本 30 金、綠裝全歸我，打完再加 15% 小費。",
+      "wordless": false,
+      "visual_prompt": "Wide comedic visual metaphor shot. Left: Orc Warrior in a bow tie over his armor proudly presenting an ornate red velvet fine-dining menu overflowing with shiny gold coins and gemstones. Center-left: Gnome Rogue jaw-dropped with sweat drops turning her empty tiny pockets inside out. Leave top-right 42% completely open #FFFFFF for tooltip.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "尊榮坦克收費菜單",
+        "wowhead_item_id": null,
+        "quality": "epic",
+        "slot_left": "交易頻道特選",
+        "slot_right": "30 金＋小費",
+        "lines": [
+          "基本開怪費：30 金幣",
+          "所有綠裝：全歸坦克",
+          "嘲諷首領：加收 5 金"
+        ],
+        "equip_effects": [
+          "使用：立刻被免費的藍胖搶走飯碗。"
+        ],
+        "icon_name": "inv_misc_coin_01",
+        "preferred_corner": "top_right",
+        "target_width": 288
+      }
+    },
+    {
+      "cut_index": 3,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "오크 전사",
+        "노움 도적"
+      ],
+      "speaker": "오크 전사",
+      "dialogue": "別大驚小怪，穩拉仇恨現在可是頂級服務。",
+      "wordless": false,
+      "visual_prompt": "Waist-up smug upscale waiter pose. Left: Orc Warrior tilting his chin up pompously holding a tiny brass service bell and gold coin pouch with sparkling aura. Right: exasperated Gnome Rogue glaring flatly with annoyed purple puff clouds above her pigtails. Clean #FFFFFF top margin.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 4,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "노움 도적"
+      ],
+      "speaker": null,
+      "dialogue": null,
+      "wordless": true,
+      "visual_prompt": "Giant silent close-up freeze-frame of Gnome Rogue squinting with wicked scheming smirk and tiny lightbulb sparkle popping right beside her blonde bangs on clean #FFFFFF.",
+      "tail_target": "center",
+      "bubble_side": null,
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 5,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "노움 도적",
+        "인간 흑마법사"
+      ],
+      "speaker": "인간 흑마법사",
+      "dialogue": "我家藍胖只要一顆靈魂碎片就幫坦，成交？",
+      "wordless": false,
+      "visual_prompt": "Dynamic hilarious hiring shot. Left: Gnome Rogue happily shaking the puffy purple hand of the cute round floating legless mouthless Voidwalker (wearing a tiny shiny 'TANK' sticker badge or mini helmet). Right: Human Warlock (purple hood, black pigtails with purple highlights, zero imp) tossing a glowing purple Soul Shard casually with a cool wink. Clean #FFFFFF top margin.",
+      "tail_target": "right",
+      "bubble_side": "right",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 6,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "오크 전사",
+        "인간 흑마법사"
+      ],
+      "speaker": "오크 전사",
+      "dialogue": "喂—我的客人居然被一隻藍胖搶走了？！",
+      "wordless": false,
+      "visual_prompt": "Boomerang punchline shot. Left: shocked Orc Warrior dropping his fancy velvet menu and gold sunglasses in panic with jaw on the floor. Right: Human Warlock walking proudly into the dungeon behind her flexing round purple Voidwalker mascot (with golden bracers, star belly, happy glowing golden eyes) waving goodbye. Clean #FFFFFF margins.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    }
+  ]
+}

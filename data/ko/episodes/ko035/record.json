@@ -1,0 +1,22 @@
+{
+  "episode_id": "ko035",
+  "episode_number": 35,
+  "story_key": "forever_bubble_cancel_macro_fail",
+  "subreddit": "",
+  "title": "천보 캔슬 매크로 연타 0.1초 증발 참사",
+  "subtitle": "뉴비는 모르는 보호기사 숨은 비기라며 자랑했다가 연타로 0.1초 만에 천보를 꺼버렸다.",
+  "created_at": "2026-12-09T06:36:10Z",
+  "cut_count": 6,
+  "cast_used": [
+    "언데드 성기사",
+    "나이트엘프 사제"
+  ],
+  "full_image_rel": "data/ko/episodes/ko035/episode_full.jpg",
+  "thumb_image_rel": "data/ko/episodes/ko035/thumb.jpg",
+  "page_images_rel": [
+    "data/ko/episodes/ko035/page_1.jpg",
+    "data/ko/episodes/ko035/page_2.jpg",
+    "data/ko/episodes/ko035/page_3.jpg"
+  ],
+  "x_hook": "/시전 천상의 보호막 + /오라취소 같은 키에 묶어둔 보기의 최후."
+}

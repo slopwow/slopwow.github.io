@@ -1,0 +1,22 @@
+{
+  "episode_id": "de036",
+  "episode_number": 36,
+  "story_key": "forever_rogue_lockbox_tax",
+  "subreddit": "",
+  "title": "Gratis Schlösserknacken – Loot behalten, Händlerpreis gezahlt",
+  "subtitle": "10 Schließkassetten nett rübergehandelt, 12 Silber und eine Rauchbombe zurückbekommen.",
+  "created_at": "2026-12-09T06:36:54Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Ork-Kriegerin",
+    "Gnom-Schurkin"
+  ],
+  "full_image_rel": "data/de/episodes/de036/episode_full.jpg",
+  "thumb_image_rel": "data/de/episodes/de036/thumb.jpg",
+  "page_images_rel": [
+    "data/de/episodes/de036/page_1.jpg",
+    "data/de/episodes/de036/page_2.jpg",
+    "data/de/episodes/de036/page_3.jpg"
+  ],
+  "x_hook": "Schurke knackt gratis 10 Kisten, steckt alles ein und gibt mir 12 Silber Händlerwert."
+}

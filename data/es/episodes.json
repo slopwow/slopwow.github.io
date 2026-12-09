@@ -722,5 +722,94 @@
       "data/es/episodes/es032/page_3.jpg"
     ],
     "x_hook": "El jefe más difícil de cualquier Caza: decidir a qué mascota sacar del establo."
+  },
+  {
+    "episode_id": "es033",
+    "episode_number": 33,
+    "story_key": "forever_tank_service_for_gold",
+    "subreddit": "",
+    "title": "Servicio de tanque: 30g + todos los verdes + propina",
+    "subtitle": "Hacer una mazmo chill ya trae menú de restaurante fino, hasta que la Bruja revienta el precio.",
+    "created_at": "2026-12-09T06:34:26Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Pícara gnoma",
+      "Guerrera orca",
+      "Bruja humana"
+    ],
+    "full_image_rel": "data/es/episodes/es033/episode_full.jpg",
+    "thumb_image_rel": "data/es/episodes/es033/thumb.jpg",
+    "page_images_rel": [
+      "data/es/episodes/es033/page_1.jpg",
+      "data/es/episodes/es033/page_2.jpg",
+      "data/es/episodes/es033/page_3.jpg"
+    ],
+    "x_hook": "Vendo servicio de tanque: 30g + verdes. La Bruja: Mi Abisario trabaja por 1 fragmento."
+  },
+  {
+    "episode_id": "es034",
+    "episode_number": 34,
+    "story_key": "forever_tryhard_lv35_dungeon",
+    "subreddit": "",
+    "title": "Pidiendo logs y frascos para una mazmo nivel 35",
+    "subtitle": "Exigió buffos de mundo en el Monasterio Escarlata y murió en el primer pull de basura.",
+    "created_at": "2026-12-09T06:35:17Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Paladina no-muerta",
+      "Sacerdotisa elfa de la noche"
+    ],
+    "full_image_rel": "data/es/episodes/es034/episode_full.jpg",
+    "thumb_image_rel": "data/es/episodes/es034/thumb.jpg",
+    "page_images_rel": [
+      "data/es/episodes/es034/page_1.jpg",
+      "data/es/episodes/es034/page_2.jpg",
+      "data/es/episodes/es034/page_3.jpg"
+    ],
+    "x_hook": "Pide logs y frascos para una mazmo de nivel 35 y muere en el primer pull."
+  },
+  {
+    "episode_id": "es035",
+    "episode_number": 35,
+    "story_key": "forever_bubble_cancel_macro_fail",
+    "subreddit": "",
+    "title": "Macro pro de pompa-cancel: auto-KO en 0,1 segundos",
+    "subtitle": "Presumió su macro secreto de tanque Pala y lo aporreó por pánico hasta quitárselo al instante.",
+    "created_at": "2026-12-09T06:36:10Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Paladina no-muerta",
+      "Sacerdotisa elfa de la noche"
+    ],
+    "full_image_rel": "data/es/episodes/es035/episode_full.jpg",
+    "thumb_image_rel": "data/es/episodes/es035/thumb.jpg",
+    "page_images_rel": [
+      "data/es/episodes/es035/page_1.jpg",
+      "data/es/episodes/es035/page_2.jpg",
+      "data/es/episodes/es035/page_3.jpg"
+    ],
+    "x_hook": "Todo Pala que pone la pompa y /cancelaura en el mismo botón."
+  },
+  {
+    "episode_id": "es036",
+    "episode_number": 36,
+    "story_key": "forever_rogue_lockbox_tax",
+    "subreddit": "",
+    "title": "Abrir cofres gratis: se quedó el botín y pagó precio vendedor",
+    "subtitle": "Le dio 10 cofres cerrados a una Pícara majísima y recibió 12 platas y una bomba de humo.",
+    "created_at": "2026-12-09T06:36:54Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Guerrera orca",
+      "Pícara gnoma"
+    ],
+    "full_image_rel": "data/es/episodes/es036/episode_full.jpg",
+    "thumb_image_rel": "data/es/episodes/es036/thumb.jpg",
+    "page_images_rel": [
+      "data/es/episodes/es036/page_1.jpg",
+      "data/es/episodes/es036/page_2.jpg",
+      "data/es/episodes/es036/page_3.jpg"
+    ],
+    "x_hook": "Me abrió 10 cofres gratis, se quedó los azules y me devolvió 12 platas de vendedor."
   }
 ]

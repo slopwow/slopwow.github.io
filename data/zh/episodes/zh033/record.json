@@ -1,0 +1,23 @@
+{
+  "episode_id": "zh033",
+  "episode_number": 33,
+  "story_key": "forever_tank_service_for_gold",
+  "subreddit": "",
+  "title": "收費坦克菜單：30 金＋全收綠裝＋服務費",
+  "subtitle": "打個輕鬆小本被當成高級餐廳敲竹槓，結果術士的藍胖直接跳出來搶生意。",
+  "created_at": "2026-12-09T06:34:26Z",
+  "cut_count": 6,
+  "cast_used": [
+    "地精盜賊",
+    "獸人戰士",
+    "人類術士"
+  ],
+  "full_image_rel": "data/zh/episodes/zh033/episode_full.jpg",
+  "thumb_image_rel": "data/zh/episodes/zh033/thumb.jpg",
+  "page_images_rel": [
+    "data/zh/episodes/zh033/page_1.jpg",
+    "data/zh/episodes/zh033/page_2.jpg",
+    "data/zh/episodes/zh033/page_3.jpg"
+  ],
+  "x_hook": "收費坦本 30G 加綠裝全包。術士：我家藍胖只要一顆靈魂碎片喔。"
+}

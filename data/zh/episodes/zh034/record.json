@@ -1,0 +1,22 @@
+{
+  "episode_id": "zh034",
+  "episode_number": 34,
+  "story_key": "forever_tryhard_lv35_dungeon",
+  "subreddit": "",
+  "title": "打個 35 級小本也要查分喝精煉的壓力怪",
+  "subtitle": "在血色修道院嚴格審查世界增益跟天賦，結果開第一波小怪自己先躺地板。",
+  "created_at": "2026-12-09T06:35:17Z",
+  "cut_count": 6,
+  "cast_used": [
+    "不死族聖騎士",
+    "夜精靈牧師"
+  ],
+  "full_image_rel": "data/zh/episodes/zh034/episode_full.jpg",
+  "thumb_image_rel": "data/zh/episodes/zh034/thumb.jpg",
+  "page_images_rel": [
+    "data/zh/episodes/zh034/page_1.jpg",
+    "data/zh/episodes/zh034/page_2.jpg",
+    "data/zh/episodes/zh034/page_3.jpg"
+  ],
+  "x_hook": "35 級練等小本也要查 WCL 喝滿藥水，結果第一波小怪就先躺平。"
+}

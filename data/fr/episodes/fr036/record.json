@@ -1,0 +1,22 @@
+{
+  "episode_id": "fr036",
+  "episode_number": 36,
+  "story_key": "forever_rogue_lockbox_tax",
+  "subreddit": "",
+  "title": "Crochetage gratuit — Elle garde le stuff, rend le prix PNJ",
+  "subtitle": "Il confie 10 coffrets à une Fufu sympa et repart avec 12 pièces d'argent et un écran de fumée.",
+  "created_at": "2026-12-09T06:36:54Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Guerrière orque",
+    "Voleuse gnome"
+  ],
+  "full_image_rel": "data/fr/episodes/fr036/episode_full.jpg",
+  "thumb_image_rel": "data/fr/episodes/fr036/thumb.jpg",
+  "page_images_rel": [
+    "data/fr/episodes/fr036/page_1.jpg",
+    "data/fr/episodes/fr036/page_2.jpg",
+    "data/fr/episodes/fr036/page_3.jpg"
+  ],
+  "x_hook": "Crochetage gratuit : elle garde les bleus et me rend 12 pièces d'argent prix marchand."
+}

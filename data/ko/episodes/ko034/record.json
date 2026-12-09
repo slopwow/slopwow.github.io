@@ -1,0 +1,22 @@
+{
+  "episode_id": "ko034",
+  "episode_number": 34,
+  "story_key": "forever_tryhard_lv35_dungeon",
+  "subreddit": "",
+  "title": "35렙 인던에서 공대 로그·풀도핑 검사하는 빡겜러",
+  "subtitle": "붉은십자군 수도원 앞에서 영약·월드버프를 따지더니 첫 쫄 무리에 바로 누운 성기사.",
+  "created_at": "2026-12-09T06:35:17Z",
+  "cut_count": 6,
+  "cast_used": [
+    "언데드 성기사",
+    "나이트엘프 사제"
+  ],
+  "full_image_rel": "data/ko/episodes/ko034/episode_full.jpg",
+  "thumb_image_rel": "data/ko/episodes/ko034/thumb.jpg",
+  "page_images_rel": [
+    "data/ko/episodes/ko034/page_1.jpg",
+    "data/ko/episodes/ko034/page_2.jpg",
+    "data/ko/episodes/ko034/page_3.jpg"
+  ],
+  "x_hook": "35렙 렙업 인던에서 로그·영약 검사하다 첫 풀링에 3초 컷 난 빡겜러."
+}

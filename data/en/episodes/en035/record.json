@@ -1,0 +1,22 @@
+{
+  "episode_id": "en035",
+  "episode_number": 35,
+  "story_key": "forever_bubble_cancel_macro_fail",
+  "subreddit": "",
+  "title": "Pro Bubble-Cancel Macro: 0.1-Second Self-KO",
+  "subtitle": "Bragged about his secret Paladin bubble-cancel tech, then panic-mashed it off in 0.1 seconds.",
+  "created_at": "2026-12-09T06:36:10Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Undead Paladin",
+    "Night Elf Priest"
+  ],
+  "full_image_rel": "data/en/episodes/en035/episode_full.jpg",
+  "thumb_image_rel": "data/en/episodes/en035/thumb.jpg",
+  "page_images_rel": [
+    "data/en/episodes/en035/page_1.jpg",
+    "data/en/episodes/en035/page_2.jpg",
+    "data/en/episodes/en035/page_3.jpg"
+  ],
+  "x_hook": "Every Paladin who puts /cast Divine Shield and /cancelaura on the same button."
+}

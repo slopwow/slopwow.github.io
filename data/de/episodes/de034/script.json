@@ -1,0 +1,120 @@
+{
+  "episode_number": 34,
+  "source_post_no": "eu_es_81167",
+  "source_title": "Log-Check & Fläschchen für ne Level-35-Inze",
+  "source_url": "",
+  "subtitle": "Verlangt Worldbuffs fürs Scharlachrote Kloster und stirbt dann an der ersten Trash-Gruppe.",
+  "cuts": [
+    {
+      "cut_index": 1,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "언데드 성기사",
+        "나이트엘프 사제"
+      ],
+      "speaker": "언데드 성기사",
+      "dialogue": "Stopp! Erstmal Logs linken und Gear checken vorm Pull!",
+      "wordless": false,
+      "visual_prompt": "Comedic overly intense inspection shot. Left: Undead Paladin (cute skull hood, plate armor) leaning way in holding a giant magnifying glass and thick clipboard with fiery aura lines, scrutinizing intensely. Right: relaxed Night Elf Priest (lavender hair, purple robe, no halo/wings) blinking calmly holding a simple wooden wand. Clean #FFFFFF top margin.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 2,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "언데드 성기사",
+        "나이트엘프 사제"
+      ],
+      "speaker": "언데드 성기사",
+      "dialogue": "Kein Fläschchen? Keine Worldbuffs? Nicht mal Meta-Spec?!",
+      "wordless": false,
+      "visual_prompt": "Wide comedic visual metaphor. Left: sweating tryhard Undead Paladin surrounded by floating glowing potion flasks, golden buff scrolls, and spreadsheets, shouting dramatically pointing at a checklist. Center-left: Night Elf Priest calmly sipping juice with one raised eyebrow. Leave top-right 42% completely open #FFFFFF for tooltip.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "Scharlachrotes Kloster (St. 35)",
+        "wowhead_item_id": null,
+        "quality": "uncommon",
+        "slot_left": "Level-Inze",
+        "slot_right": "15 Min. entspannt",
+        "lines": [
+          "Empfohlenes Gear: Egal",
+          "Nötige Fläschchen: 0",
+          "Tryhard-Ego: 999"
+        ],
+        "equip_effects": [
+          "Passiv: Der erste Pull erdet den lautesten Profi."
+        ],
+        "icon_name": "spell_holy_sealofmight",
+        "preferred_corner": "top_right",
+        "target_width": 288
+      }
+    },
+    {
+      "cut_index": 3,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "언데드 성기사"
+      ],
+      "speaker": "언데드 성기사",
+      "dialogue": "Schau mal nem ECHTEN Profi zu – OH MEIN UMHANG!!",
+      "wordless": false,
+      "visual_prompt": "Slapstick disaster action shot. Undead Paladin heroically charging straight into three tiny cute SD scarlet monk mobs while tripping face-first over his own cloak, dropping glowing flasks everywhere with comic star bursts and dust puffs. Clean #FFFFFF top margin.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 4,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "언데드 성기사"
+      ],
+      "speaker": null,
+      "dialogue": null,
+      "wordless": true,
+      "visual_prompt": "Giant silent close-up freeze-frame of defeated Undead Paladin lying completely flat face-down on the floor with swirling X eyes, tiny glowing purple potion puddle, and a miniature soul spirit floating up from his skull hood on clean #FFFFFF.",
+      "tail_target": "center",
+      "bubble_side": null,
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 5,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "나이트엘프 사제"
+      ],
+      "speaker": "나이트엘프 사제",
+      "dialogue": "Piu. Piu. Piu. So, Raum mit dem Zauberstab leer.",
+      "wordless": false,
+      "visual_prompt": "Effortless deadpan hero shot. Left-center: calm Night Elf Priest yawning gently while casually firing tiny glowing sparkle bolts from her wooden wand, bonking the three tiny cute SD scarlet mobs dizzy with zero effort. Clean #FFFFFF top margin.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 6,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "나이트엘프 사제",
+        "언데드 성기사"
+      ],
+      "speaker": "나이트엘프 사제",
+      "dialogue": "Hier dein Rezz, Profi. Willst meine Zauberstab-Logs sehen?",
+      "wordless": false,
+      "visual_prompt": "Boomerang punchline. Left: Night Elf Priest crouching down casting a gentle golden resurrection beam while holding the Paladin's dropped clipboard with a deadpan smirk. Right: revived Undead Paladin sitting cross-legged blushing furiously in shame with tiny steam puffs. Clean #FFFFFF margins.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    }
+  ]
+}

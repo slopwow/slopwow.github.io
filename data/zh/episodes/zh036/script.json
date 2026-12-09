@@ -1,0 +1,120 @@
+{
+  "episode_number": 36,
+  "source_post_no": "kr_ep109_139620",
+  "source_title": "免費代開保險箱：寶物全吞，只退商店價",
+  "source_url": "",
+  "subtitle": "把 10 個重垃圾箱直接交易給好心盜賊，結果只拿回 12 銀幣跟一團消失煙霧。",
+  "cuts": [
+    {
+      "cut_index": 1,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "오크 전사",
+        "노움 도적"
+      ],
+      "speaker": "오크 전사",
+      "dialogue": "免費代開箱？太佛了吧！這 10 個重箱子拜託妳囉！",
+      "wordless": false,
+      "visual_prompt": "Warm trusting trade scene. Left: cheerful Orc Warrior struggling to carry a tall wobbly stack of ten iron-bound locked treasure boxes with hopeful sparkles. Right: friendly smiling Gnome Rogue (blonde bangs, pink/blue twin pigtails, no hairpins) holding shiny lockpicks giving a big enthusiastic thumbs-up. Clean #FFFFFF top margin.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 2,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "노움 도적"
+      ],
+      "speaker": "노움 도적",
+      "dialogue": "哇，亮晶晶藍戒跟寶石…我就先笑納啦～",
+      "wordless": false,
+      "visual_prompt": "Wide comedic sneak-looting visual metaphor. Left-center: mischievous Gnome Rogue crouching behind a stack of opened wooden lockboxes with sparkling starry greedy eyes, stuffing glowing blue rare rings, rubies, and gold trinkets rapidly into her overflowing leather backpack with cute purple mischief puffs. Leave top-right 42% completely open #FFFFFF for tooltip.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "沉重的保險箱 (x10)",
+        "wowhead_item_id": null,
+        "quality": "uncommon",
+        "slot_left": "已上鎖",
+        "slot_right": "需要開鎖",
+        "lines": [
+          "內含：稀有藍裝與寶石",
+          "交易注意：別整疊交出去！",
+          "盜賊估價：現金 12 銀幣"
+        ],
+        "equip_effects": [
+          "提醒：請務必放在下方「不進行交易」欄位。"
+        ],
+        "icon_name": "inv_box_01",
+        "preferred_corner": "top_right",
+        "target_width": 288
+      }
+    },
+    {
+      "cut_index": 3,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "노움 도적",
+        "오크 전사"
+      ],
+      "speaker": "노움 도적",
+      "dialogue": "全開好囉！給妳 12 銀幣，照商店價一毛不少！",
+      "wordless": false,
+      "visual_prompt": "Hilarious shameless handoff shot. Left: angelic innocent-smiling Gnome Rogue standing in front of her bulging backpack (with a glowing blue ring sticking out the top), politely handing over a tiny pouch with just a few dull silver coins. Right: confused Orc Warrior staring down at the tiny coins with question marks. Clean #FFFFFF top margin.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 4,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "오크 전사"
+      ],
+      "speaker": null,
+      "dialogue": null,
+      "wordless": true,
+      "visual_prompt": "Giant silent close-up freeze-frame of Orc Warrior staring down at three tiny silver coins in his open palm with blank wide disbelief eyes, tiny twitching eyebrow, and comic shock sweat drops on clean #FFFFFF.",
+      "tail_target": "center",
+      "bubble_side": null,
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 5,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "오크 전사",
+        "노움 도적"
+      ],
+      "speaker": "노움 도적",
+      "dialogue": "欸我有付商店價耶！先消失閃人囉，掰掰！",
+      "wordless": false,
+      "visual_prompt": "Dynamic comedic confrontation. Left: outraged Orc Warrior pointing sharply at the shiny blue treasure spilling out of the Rogue's backpack with angry steam puffs. Right: Gnome Rogue cheerfully popping a tiny smoke-bomb puff already turning half-transparent in Stealth waving innocently. Clean #FFFFFF top margin.",
+      "tail_target": "right",
+      "bubble_side": "right",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 6,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "오크 전사"
+      ],
+      "speaker": "오크 전사",
+      "dialogue": "10 個箱子換 12 銀幣…這很符合盜賊職業設定。",
+      "wordless": false,
+      "visual_prompt": "Boomerang punchline. Left-center: speechless Orc Warrior standing alone beside ten empty broken open boxes and a tiny lingering smoke cloud where the Rogue vanished, staring gloomily at his 12 silver coins with a single dramatic sweat drop. Clean #FFFFFF margins.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    }
+  ]
+}

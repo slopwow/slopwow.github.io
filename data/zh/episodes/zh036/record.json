@@ -1,0 +1,22 @@
+{
+  "episode_id": "zh036",
+  "episode_number": 36,
+  "story_key": "forever_rogue_lockbox_tax",
+  "subreddit": "",
+  "title": "免費代開保險箱：寶物全吞，只退商店價",
+  "subtitle": "把 10 個重垃圾箱直接交易給好心盜賊，結果只拿回 12 銀幣跟一團消失煙霧。",
+  "created_at": "2026-12-09T06:36:54Z",
+  "cut_count": 6,
+  "cast_used": [
+    "獸人戰士",
+    "地精盜賊"
+  ],
+  "full_image_rel": "data/zh/episodes/zh036/episode_full.jpg",
+  "thumb_image_rel": "data/zh/episodes/zh036/thumb.jpg",
+  "page_images_rel": [
+    "data/zh/episodes/zh036/page_1.jpg",
+    "data/zh/episodes/zh036/page_2.jpg",
+    "data/zh/episodes/zh036/page_3.jpg"
+  ],
+  "x_hook": "盜賊免費幫開 10 個箱子，結果藍裝全吞只給我 12 銀商店價。"
+}

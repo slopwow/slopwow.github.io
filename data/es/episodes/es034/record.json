@@ -1,0 +1,22 @@
+{
+  "episode_id": "es034",
+  "episode_number": 34,
+  "story_key": "forever_tryhard_lv35_dungeon",
+  "subreddit": "",
+  "title": "Pidiendo logs y frascos para una mazmo nivel 35",
+  "subtitle": "Exigió buffos de mundo en el Monasterio Escarlata y murió en el primer pull de basura.",
+  "created_at": "2026-12-09T06:35:17Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Paladina no-muerta",
+    "Sacerdotisa elfa de la noche"
+  ],
+  "full_image_rel": "data/es/episodes/es034/episode_full.jpg",
+  "thumb_image_rel": "data/es/episodes/es034/thumb.jpg",
+  "page_images_rel": [
+    "data/es/episodes/es034/page_1.jpg",
+    "data/es/episodes/es034/page_2.jpg",
+    "data/es/episodes/es034/page_3.jpg"
+  ],
+  "x_hook": "Pide logs y frascos para una mazmo de nivel 35 y muere en el primer pull."
+}

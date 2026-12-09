@@ -1,0 +1,22 @@
+{
+  "episode_id": "zh035",
+  "episode_number": 35,
+  "story_key": "forever_bubble_cancel_macro_fail",
+  "subreddit": "",
+  "title": "高手秒消無敵巨集：0.1 秒原地蒸發術",
+  "subtitle": "得意展示防騎隱藏保命巨集，結果緊張連按兩下直接把無敵秒關變肉餅。",
+  "created_at": "2026-12-09T06:36:10Z",
+  "cut_count": 6,
+  "cast_used": [
+    "不死族聖騎士",
+    "夜精靈牧師"
+  ],
+  "full_image_rel": "data/zh/episodes/zh035/episode_full.jpg",
+  "thumb_image_rel": "data/zh/episodes/zh035/thumb.jpg",
+  "page_images_rel": [
+    "data/zh/episodes/zh035/page_1.jpg",
+    "data/zh/episodes/zh035/page_2.jpg",
+    "data/zh/episodes/zh035/page_3.jpg"
+  ],
+  "x_hook": "每個把聖盾術跟取消增益綁在同一顆按鍵上的聖騎士下場。"
+}

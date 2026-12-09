@@ -1,0 +1,22 @@
+{
+  "episode_id": "de035",
+  "episode_number": 35,
+  "story_key": "forever_bubble_cancel_macro_fail",
+  "subreddit": "",
+  "title": "Profi-Angstblase-Makro: In 0,1 Sekunden selbst gekillt",
+  "subtitle": "Gibt mit dem Geheim-Makro zum Blase-Abbrechen an – und hämmert es vor Panik sofort wieder weg.",
+  "created_at": "2026-12-09T06:36:10Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Untote Paladina",
+    "Nachtelf-Priesterin"
+  ],
+  "full_image_rel": "data/de/episodes/de035/episode_full.jpg",
+  "thumb_image_rel": "data/de/episodes/de035/thumb.jpg",
+  "page_images_rel": [
+    "data/de/episodes/de035/page_1.jpg",
+    "data/de/episodes/de035/page_2.jpg",
+    "data/de/episodes/de035/page_3.jpg"
+  ],
+  "x_hook": "Jeder Pala, der Angstblase und /cancelaura auf dieselbe Taste legt."
+}

@@ -1,0 +1,120 @@
+{
+  "episode_number": 36,
+  "source_post_no": "kr_ep109_139620",
+  "source_title": "Gratis Schlösserknacken – Loot behalten, Händlerpreis gezahlt",
+  "source_url": "",
+  "subtitle": "10 Schließkassetten nett rübergehandelt, 12 Silber und eine Rauchbombe zurückbekommen.",
+  "cuts": [
+    {
+      "cut_index": 1,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "오크 전사",
+        "노움 도적"
+      ],
+      "speaker": "오크 전사",
+      "dialogue": "Gratis Schlösserknacken? Geil! Hab hier 10 schwere Kassetten!",
+      "wordless": false,
+      "visual_prompt": "Warm trusting trade scene. Left: cheerful Orc Warrior struggling to carry a tall wobbly stack of ten iron-bound locked treasure boxes with hopeful sparkles. Right: friendly smiling Gnome Rogue (blonde bangs, pink/blue twin pigtails, no hairpins) holding shiny lockpicks giving a big enthusiastic thumbs-up. Clean #FFFFFF top margin.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 2,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "노움 도적"
+      ],
+      "speaker": "노움 도적",
+      "dialogue": "Ui, ein blauer Ring… Edelsteine… nehm ich mal kurz~",
+      "wordless": false,
+      "visual_prompt": "Wide comedic sneak-looting visual metaphor. Left-center: mischievous Gnome Rogue crouching behind a stack of opened wooden lockboxes with sparkling starry greedy eyes, stuffing glowing blue rare rings, rubies, and gold trinkets rapidly into her overflowing leather backpack with cute purple mischief puffs. Leave top-right 42% completely open #FFFFFF for tooltip.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "Schwere Plunderkiste (x10)",
+        "wowhead_item_id": null,
+        "quality": "uncommon",
+        "slot_left": "Verschlossen",
+        "slot_right": "Schlossknacken",
+        "lines": [
+          "Inhalt: Blaue BoEs & Edelsteine",
+          "Handel: Niemals alle 10 weggeben!",
+          "Schurken-Kurs: 12 Silber bar"
+        ],
+        "equip_effects": [
+          "Warnung: Immer das Feld 'Wird nicht gehandelt' nutzen."
+        ],
+        "icon_name": "inv_box_01",
+        "preferred_corner": "top_right",
+        "target_width": 288
+      }
+    },
+    {
+      "cut_index": 3,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "노움 도적",
+        "오크 전사"
+      ],
+      "speaker": "노움 도적",
+      "dialogue": "Fertig! Hier sind 12 Silber – voller Händlerpreis!",
+      "wordless": false,
+      "visual_prompt": "Hilarious shameless handoff shot. Left: angelic innocent-smiling Gnome Rogue standing in front of her bulging backpack (with a glowing blue ring sticking out the top), politely handing over a tiny pouch with just a few dull silver coins. Right: confused Orc Warrior staring down at the tiny coins with question marks. Clean #FFFFFF top margin.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 4,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "오크 전사"
+      ],
+      "speaker": null,
+      "dialogue": null,
+      "wordless": true,
+      "visual_prompt": "Giant silent close-up freeze-frame of Orc Warrior staring down at three tiny silver coins in his open palm with blank wide disbelief eyes, tiny twitching eyebrow, and comic shock sweat drops on clean #FFFFFF.",
+      "tail_target": "center",
+      "bubble_side": null,
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 5,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "오크 전사",
+        "노움 도적"
+      ],
+      "speaker": "노움 도적",
+      "dialogue": "Ey, fairer Händlerwert! Muss weg – Verschwinden, tschö!",
+      "wordless": false,
+      "visual_prompt": "Dynamic comedic confrontation. Left: outraged Orc Warrior pointing sharply at the shiny blue treasure spilling out of the Rogue's backpack with angry steam puffs. Right: Gnome Rogue cheerfully popping a tiny smoke-bomb puff already turning half-transparent in Stealth waving innocently. Clean #FFFFFF top margin.",
+      "tail_target": "right",
+      "bubble_side": "right",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 6,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "오크 전사"
+      ],
+      "speaker": "오크 전사",
+      "dialogue": "10 Kassetten gegen 12 Silber… echtes Schurken-RP.",
+      "wordless": false,
+      "visual_prompt": "Boomerang punchline. Left-center: speechless Orc Warrior standing alone beside ten empty broken open boxes and a tiny lingering smoke cloud where the Rogue vanished, staring gloomily at his 12 silver coins with a single dramatic sweat drop. Clean #FFFFFF margins.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    }
+  ]
+}

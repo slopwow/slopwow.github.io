@@ -1270,5 +1270,155 @@
     ],
     "x_hook": "Le vrai boss ultime du Hunt : choisir qui virer des 3 places d'écurie.",
     "canonical_url": "https://slopwow.github.io/fr/episodes/fr032.html"
+  },
+  {
+    "episode_id": "fr033",
+    "episode_number": 33,
+    "story_key": "forever_tank_service_for_gold",
+    "subreddit": "",
+    "title": "Service Tank : 30 po + tous les verts + pourboire",
+    "subtitle": "Un DJ chill coûte désormais un menu gastronomique… jusqu'à ce que la Démo casse les prix.",
+    "created_at": "2026-12-09T06:34:26Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Voleuse gnome",
+      "Guerrière orque",
+      "Démoniste humaine"
+    ],
+    "cast_chips": [
+      {
+        "id": "gnome_rogue",
+        "name": "Voleuse gnome",
+        "color": "#FFC107"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "Guerrière orque",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "human_warlock",
+        "name": "Démoniste humaine",
+        "color": "#6A1B9A"
+      }
+    ],
+    "full_image": "assets/episodes/fr033/episode_full.jpg?v=fd2254a8",
+    "thumb_image": "assets/episodes/fr033/thumb.jpg?v=39c0c7aa",
+    "page_images": [
+      "assets/episodes/fr033/page_1.jpg?v=9b629b4b",
+      "assets/episodes/fr033/page_2.jpg?v=eccf5de7",
+      "assets/episodes/fr033/page_3.jpg?v=36fe1d6e"
+    ],
+    "x_hook": "Vend service tank 30 po + verts. La Démo : Mon marcheur du Vide bosse pour 1 éclat.",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr033.html"
+  },
+  {
+    "episode_id": "fr034",
+    "episode_number": 34,
+    "story_key": "forever_tryhard_lv35_dungeon",
+    "subreddit": "",
+    "title": "Logs et flacons exigés pour un DJ niveau 35",
+    "subtitle": "Il demande des world buffs pour le Monastère, puis meurt sur le tout premier pack.",
+    "created_at": "2026-12-09T06:35:17Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Paladine mort-vivante",
+      "Prêtresse elfe de la nuit"
+    ],
+    "cast_chips": [
+      {
+        "id": "undead_paladin",
+        "name": "Paladine mort-vivante",
+        "color": "#9E9E9E"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Prêtresse elfe de la nuit",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/fr034/episode_full.jpg?v=0af1b3f1",
+    "thumb_image": "assets/episodes/fr034/thumb.jpg?v=a6928d9f",
+    "page_images": [
+      "assets/episodes/fr034/page_1.jpg?v=3db911cd",
+      "assets/episodes/fr034/page_2.jpg?v=0e00df90",
+      "assets/episodes/fr034/page_3.jpg?v=f07bf976"
+    ],
+    "x_hook": "Le tryhard qui demande tes logs au Monastère niv. 35 et wipe au premier pull.",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr034.html"
+  },
+  {
+    "episode_id": "fr035",
+    "episode_number": 35,
+    "story_key": "forever_bubble_cancel_macro_fail",
+    "subreddit": "",
+    "title": "Macro bulle-cancel de pro : auto-KO en 0,1 seconde",
+    "subtitle": "Il vante sa macro secrète de tank Pala, puis spamme la touche par panique et l'annule direct.",
+    "created_at": "2026-12-09T06:36:10Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Paladine mort-vivante",
+      "Prêtresse elfe de la nuit"
+    ],
+    "cast_chips": [
+      {
+        "id": "undead_paladin",
+        "name": "Paladine mort-vivante",
+        "color": "#9E9E9E"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Prêtresse elfe de la nuit",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/fr035/episode_full.jpg?v=88f66c7a",
+    "thumb_image": "assets/episodes/fr035/thumb.jpg?v=de78dc20",
+    "page_images": [
+      "assets/episodes/fr035/page_1.jpg?v=f8bf04f5",
+      "assets/episodes/fr035/page_2.jpg?v=4e4fe320",
+      "assets/episodes/fr035/page_3.jpg?v=49a2f988"
+    ],
+    "x_hook": "Tous les Paloufs qui mettent leur bulle et /cancelaura sur la même touche.",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr035.html"
+  },
+  {
+    "episode_id": "fr036",
+    "episode_number": 36,
+    "story_key": "forever_rogue_lockbox_tax",
+    "subreddit": "",
+    "title": "Crochetage gratuit — Elle garde le stuff, rend le prix PNJ",
+    "subtitle": "Il confie 10 coffrets à une Fufu sympa et repart avec 12 pièces d'argent et un écran de fumée.",
+    "created_at": "2026-12-09T06:36:54Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Guerrière orque",
+      "Voleuse gnome"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "Guerrière orque",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "Voleuse gnome",
+        "color": "#FFC107"
+      }
+    ],
+    "full_image": "assets/episodes/fr036/episode_full.jpg?v=f4414f63",
+    "thumb_image": "assets/episodes/fr036/thumb.jpg?v=c224d132",
+    "page_images": [
+      "assets/episodes/fr036/page_1.jpg?v=c37e551d",
+      "assets/episodes/fr036/page_2.jpg?v=0c143aa1",
+      "assets/episodes/fr036/page_3.jpg?v=a023c52d"
+    ],
+    "x_hook": "Crochetage gratuit : elle garde les bleus et me rend 12 pièces d'argent prix marchand.",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr036.html"
   }
 ]

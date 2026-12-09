@@ -1,0 +1,22 @@
+{
+  "episode_id": "fr034",
+  "episode_number": 34,
+  "story_key": "forever_tryhard_lv35_dungeon",
+  "subreddit": "",
+  "title": "Logs et flacons exigés pour un DJ niveau 35",
+  "subtitle": "Il demande des world buffs pour le Monastère, puis meurt sur le tout premier pack.",
+  "created_at": "2026-12-09T06:35:17Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Paladine mort-vivante",
+    "Prêtresse elfe de la nuit"
+  ],
+  "full_image_rel": "data/fr/episodes/fr034/episode_full.jpg",
+  "thumb_image_rel": "data/fr/episodes/fr034/thumb.jpg",
+  "page_images_rel": [
+    "data/fr/episodes/fr034/page_1.jpg",
+    "data/fr/episodes/fr034/page_2.jpg",
+    "data/fr/episodes/fr034/page_3.jpg"
+  ],
+  "x_hook": "Le tryhard qui demande tes logs au Monastère niv. 35 et wipe au premier pull."
+}

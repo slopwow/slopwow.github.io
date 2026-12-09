@@ -1270,5 +1270,155 @@
     ],
     "x_hook": "每個獵人最難打的尾王：獸欄 3 格滿了到底要放生誰。",
     "canonical_url": "https://slopwow.github.io/zh/episodes/zh032.html"
+  },
+  {
+    "episode_id": "zh033",
+    "episode_number": 33,
+    "story_key": "forever_tank_service_for_gold",
+    "subreddit": "",
+    "title": "收費坦克菜單：30 金＋全收綠裝＋服務費",
+    "subtitle": "打個輕鬆小本被當成高級餐廳敲竹槓，結果術士的藍胖直接跳出來搶生意。",
+    "created_at": "2026-12-09T06:34:26Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "地精盜賊",
+      "獸人戰士",
+      "人類術士"
+    ],
+    "cast_chips": [
+      {
+        "id": "gnome_rogue",
+        "name": "地精盜賊",
+        "color": "#FFC107"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "獸人戰士",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "human_warlock",
+        "name": "人類術士",
+        "color": "#6A1B9A"
+      }
+    ],
+    "full_image": "assets/episodes/zh033/episode_full.jpg?v=cb7ccaab",
+    "thumb_image": "assets/episodes/zh033/thumb.jpg?v=94841375",
+    "page_images": [
+      "assets/episodes/zh033/page_1.jpg?v=e38c7cab",
+      "assets/episodes/zh033/page_2.jpg?v=7661b521",
+      "assets/episodes/zh033/page_3.jpg?v=755e018e"
+    ],
+    "x_hook": "收費坦本 30G 加綠裝全包。術士：我家藍胖只要一顆靈魂碎片喔。",
+    "canonical_url": "https://slopwow.github.io/zh/episodes/zh033.html"
+  },
+  {
+    "episode_id": "zh034",
+    "episode_number": 34,
+    "story_key": "forever_tryhard_lv35_dungeon",
+    "subreddit": "",
+    "title": "打個 35 級小本也要查分喝精煉的壓力怪",
+    "subtitle": "在血色修道院嚴格審查世界增益跟天賦，結果開第一波小怪自己先躺地板。",
+    "created_at": "2026-12-09T06:35:17Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "不死族聖騎士",
+      "夜精靈牧師"
+    ],
+    "cast_chips": [
+      {
+        "id": "undead_paladin",
+        "name": "不死族聖騎士",
+        "color": "#9E9E9E"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "夜精靈牧師",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/zh034/episode_full.jpg?v=abe4ccf9",
+    "thumb_image": "assets/episodes/zh034/thumb.jpg?v=6e298ccf",
+    "page_images": [
+      "assets/episodes/zh034/page_1.jpg?v=de26da68",
+      "assets/episodes/zh034/page_2.jpg?v=744a2400",
+      "assets/episodes/zh034/page_3.jpg?v=f1bcc82f"
+    ],
+    "x_hook": "35 級練等小本也要查 WCL 喝滿藥水，結果第一波小怪就先躺平。",
+    "canonical_url": "https://slopwow.github.io/zh/episodes/zh034.html"
+  },
+  {
+    "episode_id": "zh035",
+    "episode_number": 35,
+    "story_key": "forever_bubble_cancel_macro_fail",
+    "subreddit": "",
+    "title": "高手秒消無敵巨集：0.1 秒原地蒸發術",
+    "subtitle": "得意展示防騎隱藏保命巨集，結果緊張連按兩下直接把無敵秒關變肉餅。",
+    "created_at": "2026-12-09T06:36:10Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "不死族聖騎士",
+      "夜精靈牧師"
+    ],
+    "cast_chips": [
+      {
+        "id": "undead_paladin",
+        "name": "不死族聖騎士",
+        "color": "#9E9E9E"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "夜精靈牧師",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/zh035/episode_full.jpg?v=303c85de",
+    "thumb_image": "assets/episodes/zh035/thumb.jpg?v=892b1a35",
+    "page_images": [
+      "assets/episodes/zh035/page_1.jpg?v=2d0c1d21",
+      "assets/episodes/zh035/page_2.jpg?v=834512f4",
+      "assets/episodes/zh035/page_3.jpg?v=5af96fae"
+    ],
+    "x_hook": "每個把聖盾術跟取消增益綁在同一顆按鍵上的聖騎士下場。",
+    "canonical_url": "https://slopwow.github.io/zh/episodes/zh035.html"
+  },
+  {
+    "episode_id": "zh036",
+    "episode_number": 36,
+    "story_key": "forever_rogue_lockbox_tax",
+    "subreddit": "",
+    "title": "免費代開保險箱：寶物全吞，只退商店價",
+    "subtitle": "把 10 個重垃圾箱直接交易給好心盜賊，結果只拿回 12 銀幣跟一團消失煙霧。",
+    "created_at": "2026-12-09T06:36:54Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "獸人戰士",
+      "地精盜賊"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "獸人戰士",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "地精盜賊",
+        "color": "#FFC107"
+      }
+    ],
+    "full_image": "assets/episodes/zh036/episode_full.jpg?v=3d76dfd6",
+    "thumb_image": "assets/episodes/zh036/thumb.jpg?v=ee0017fe",
+    "page_images": [
+      "assets/episodes/zh036/page_1.jpg?v=95b74d2f",
+      "assets/episodes/zh036/page_2.jpg?v=996e8c2b",
+      "assets/episodes/zh036/page_3.jpg?v=2779af1f"
+    ],
+    "x_hook": "盜賊免費幫開 10 個箱子，結果藍裝全吞只給我 12 銀商店價。",
+    "canonical_url": "https://slopwow.github.io/zh/episodes/zh036.html"
   }
 ]

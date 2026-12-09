@@ -1270,5 +1270,155 @@
     ],
     "x_hook": "El jefe más difícil de cualquier Caza: decidir a qué mascota sacar del establo.",
     "canonical_url": "https://slopwow.github.io/es/episodes/es032.html"
+  },
+  {
+    "episode_id": "es033",
+    "episode_number": 33,
+    "story_key": "forever_tank_service_for_gold",
+    "subreddit": "",
+    "title": "Servicio de tanque: 30g + todos los verdes + propina",
+    "subtitle": "Hacer una mazmo chill ya trae menú de restaurante fino, hasta que la Bruja revienta el precio.",
+    "created_at": "2026-12-09T06:34:26Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Pícara gnoma",
+      "Guerrera orca",
+      "Bruja humana"
+    ],
+    "cast_chips": [
+      {
+        "id": "gnome_rogue",
+        "name": "Pícara gnoma",
+        "color": "#FFC107"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "Guerrera orca",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "human_warlock",
+        "name": "Bruja humana",
+        "color": "#6A1B9A"
+      }
+    ],
+    "full_image": "assets/episodes/es033/episode_full.jpg?v=d23b79e4",
+    "thumb_image": "assets/episodes/es033/thumb.jpg?v=39c0c7aa",
+    "page_images": [
+      "assets/episodes/es033/page_1.jpg?v=2b822940",
+      "assets/episodes/es033/page_2.jpg?v=639fca06",
+      "assets/episodes/es033/page_3.jpg?v=2e13c4a3"
+    ],
+    "x_hook": "Vendo servicio de tanque: 30g + verdes. La Bruja: Mi Abisario trabaja por 1 fragmento.",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es033.html"
+  },
+  {
+    "episode_id": "es034",
+    "episode_number": 34,
+    "story_key": "forever_tryhard_lv35_dungeon",
+    "subreddit": "",
+    "title": "Pidiendo logs y frascos para una mazmo nivel 35",
+    "subtitle": "Exigió buffos de mundo en el Monasterio Escarlata y murió en el primer pull de basura.",
+    "created_at": "2026-12-09T06:35:17Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Paladina no-muerta",
+      "Sacerdotisa elfa de la noche"
+    ],
+    "cast_chips": [
+      {
+        "id": "undead_paladin",
+        "name": "Paladina no-muerta",
+        "color": "#9E9E9E"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Sacerdotisa elfa de la noche",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/es034/episode_full.jpg?v=5f29be99",
+    "thumb_image": "assets/episodes/es034/thumb.jpg?v=a6928d9f",
+    "page_images": [
+      "assets/episodes/es034/page_1.jpg?v=e08e562f",
+      "assets/episodes/es034/page_2.jpg?v=ffa17cd7",
+      "assets/episodes/es034/page_3.jpg?v=b970c146"
+    ],
+    "x_hook": "Pide logs y frascos para una mazmo de nivel 35 y muere en el primer pull.",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es034.html"
+  },
+  {
+    "episode_id": "es035",
+    "episode_number": 35,
+    "story_key": "forever_bubble_cancel_macro_fail",
+    "subreddit": "",
+    "title": "Macro pro de pompa-cancel: auto-KO en 0,1 segundos",
+    "subtitle": "Presumió su macro secreto de tanque Pala y lo aporreó por pánico hasta quitárselo al instante.",
+    "created_at": "2026-12-09T06:36:10Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Paladina no-muerta",
+      "Sacerdotisa elfa de la noche"
+    ],
+    "cast_chips": [
+      {
+        "id": "undead_paladin",
+        "name": "Paladina no-muerta",
+        "color": "#9E9E9E"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Sacerdotisa elfa de la noche",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/es035/episode_full.jpg?v=645b3836",
+    "thumb_image": "assets/episodes/es035/thumb.jpg?v=de78dc20",
+    "page_images": [
+      "assets/episodes/es035/page_1.jpg?v=d4350d7e",
+      "assets/episodes/es035/page_2.jpg?v=dbe9c715",
+      "assets/episodes/es035/page_3.jpg?v=bc298aa9"
+    ],
+    "x_hook": "Todo Pala que pone la pompa y /cancelaura en el mismo botón.",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es035.html"
+  },
+  {
+    "episode_id": "es036",
+    "episode_number": 36,
+    "story_key": "forever_rogue_lockbox_tax",
+    "subreddit": "",
+    "title": "Abrir cofres gratis: se quedó el botín y pagó precio vendedor",
+    "subtitle": "Le dio 10 cofres cerrados a una Pícara majísima y recibió 12 platas y una bomba de humo.",
+    "created_at": "2026-12-09T06:36:54Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Guerrera orca",
+      "Pícara gnoma"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "Guerrera orca",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "Pícara gnoma",
+        "color": "#FFC107"
+      }
+    ],
+    "full_image": "assets/episodes/es036/episode_full.jpg?v=745d8013",
+    "thumb_image": "assets/episodes/es036/thumb.jpg?v=c224d132",
+    "page_images": [
+      "assets/episodes/es036/page_1.jpg?v=ea47dda1",
+      "assets/episodes/es036/page_2.jpg?v=db564612",
+      "assets/episodes/es036/page_3.jpg?v=b5209dec"
+    ],
+    "x_hook": "Me abrió 10 cofres gratis, se quedó los azules y me devolvió 12 platas de vendedor.",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es036.html"
   }
 ]

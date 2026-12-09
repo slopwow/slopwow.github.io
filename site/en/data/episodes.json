@@ -1270,5 +1270,155 @@
     ],
     "x_hook": "Every Classic Hunter's hardest raid boss: choosing who gets evicted from 3 stable slots.",
     "canonical_url": "https://slopwow.github.io/en/episodes/en032.html"
+  },
+  {
+    "episode_id": "en033",
+    "episode_number": 33,
+    "story_key": "forever_tank_service_for_gold",
+    "subreddit": "",
+    "title": "Tank Services: 30g + Unwanted Greens + Tip",
+    "subtitle": "Tanking a chill dungeon now comes with a fine-dining menu—until the Warlock undercuts him.",
+    "created_at": "2026-12-09T06:34:26Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Gnome Rogue",
+      "Orc Warrior",
+      "Human Warlock"
+    ],
+    "cast_chips": [
+      {
+        "id": "gnome_rogue",
+        "name": "Gnome Rogue",
+        "color": "#FFC107"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "Orc Warrior",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "human_warlock",
+        "name": "Human Warlock",
+        "color": "#6A1B9A"
+      }
+    ],
+    "full_image": "assets/episodes/en033/episode_full.jpg?v=d76409af",
+    "thumb_image": "assets/episodes/en033/thumb.jpg?v=39c0c7aa",
+    "page_images": [
+      "assets/episodes/en033/page_1.jpg?v=b86ee613",
+      "assets/episodes/en033/page_2.jpg?v=18e686cf",
+      "assets/episodes/en033/page_3.jpg?v=3af93da3"
+    ],
+    "x_hook": "WTS Tank Service: 30g + all greens + 15% tip. Warlock: My blueberry works for 1 shard.",
+    "canonical_url": "https://slopwow.github.io/en/episodes/en033.html"
+  },
+  {
+    "episode_id": "en034",
+    "episode_number": 34,
+    "story_key": "forever_tryhard_lv35_dungeon",
+    "subreddit": "",
+    "title": "Checking World Buffs & Logs for a Level 35 Dungeon",
+    "subtitle": "Demanded flasks and parse logs for Scarlet Monastery, then died on the first trash pack.",
+    "created_at": "2026-12-09T06:35:17Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Undead Paladin",
+      "Night Elf Priest"
+    ],
+    "cast_chips": [
+      {
+        "id": "undead_paladin",
+        "name": "Undead Paladin",
+        "color": "#9E9E9E"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Night Elf Priest",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/en034/episode_full.jpg?v=9dc420cc",
+    "thumb_image": "assets/episodes/en034/thumb.jpg?v=a6928d9f",
+    "page_images": [
+      "assets/episodes/en034/page_1.jpg?v=21e652b3",
+      "assets/episodes/en034/page_2.jpg?v=6053d0bf",
+      "assets/episodes/en034/page_3.jpg?v=1b83c8f9"
+    ],
+    "x_hook": "Bro brought a spreadsheet to a Level 35 dungeon and wiped to pull #1.",
+    "canonical_url": "https://slopwow.github.io/en/episodes/en034.html"
+  },
+  {
+    "episode_id": "en035",
+    "episode_number": 35,
+    "story_key": "forever_bubble_cancel_macro_fail",
+    "subreddit": "",
+    "title": "Pro Bubble-Cancel Macro: 0.1-Second Self-KO",
+    "subtitle": "Bragged about his secret Paladin bubble-cancel tech, then panic-mashed it off in 0.1 seconds.",
+    "created_at": "2026-12-09T06:36:10Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Undead Paladin",
+      "Night Elf Priest"
+    ],
+    "cast_chips": [
+      {
+        "id": "undead_paladin",
+        "name": "Undead Paladin",
+        "color": "#9E9E9E"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Night Elf Priest",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/en035/episode_full.jpg?v=bc8405e3",
+    "thumb_image": "assets/episodes/en035/thumb.jpg?v=de78dc20",
+    "page_images": [
+      "assets/episodes/en035/page_1.jpg?v=3014ea53",
+      "assets/episodes/en035/page_2.jpg?v=a1d6cff6",
+      "assets/episodes/en035/page_3.jpg?v=c7912d26"
+    ],
+    "x_hook": "Every Paladin who puts /cast Divine Shield and /cancelaura on the same button.",
+    "canonical_url": "https://slopwow.github.io/en/episodes/en035.html"
+  },
+  {
+    "episode_id": "en036",
+    "episode_number": 36,
+    "story_key": "forever_rogue_lockbox_tax",
+    "subreddit": "",
+    "title": "Free Lockpicking — Kept the Loot, Paid Vendor Price",
+    "subtitle": "Handed a friendly Rogue 10 lockboxes; got back 12 silver and a fresh smoke bomb.",
+    "created_at": "2026-12-09T06:36:54Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Orc Warrior",
+      "Gnome Rogue"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "Orc Warrior",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "Gnome Rogue",
+        "color": "#FFC107"
+      }
+    ],
+    "full_image": "assets/episodes/en036/episode_full.jpg?v=07a83aac",
+    "thumb_image": "assets/episodes/en036/thumb.jpg?v=c224d132",
+    "page_images": [
+      "assets/episodes/en036/page_1.jpg?v=2cf53a47",
+      "assets/episodes/en036/page_2.jpg?v=8b77a6f9",
+      "assets/episodes/en036/page_3.jpg?v=c54dd890"
+    ],
+    "x_hook": "Rogue offered free lockpicking, kept the blue BoE loot, and paid me vendor value.",
+    "canonical_url": "https://slopwow.github.io/en/episodes/en036.html"
   }
 ]

@@ -722,5 +722,94 @@
       "data/zh/episodes/zh032/page_3.jpg"
     ],
     "x_hook": "每個獵人最難打的尾王：獸欄 3 格滿了到底要放生誰。"
+  },
+  {
+    "episode_id": "zh033",
+    "episode_number": 33,
+    "story_key": "forever_tank_service_for_gold",
+    "subreddit": "",
+    "title": "收費坦克菜單：30 金＋全收綠裝＋服務費",
+    "subtitle": "打個輕鬆小本被當成高級餐廳敲竹槓，結果術士的藍胖直接跳出來搶生意。",
+    "created_at": "2026-12-09T06:34:26Z",
+    "cut_count": 6,
+    "cast_used": [
+      "地精盜賊",
+      "獸人戰士",
+      "人類術士"
+    ],
+    "full_image_rel": "data/zh/episodes/zh033/episode_full.jpg",
+    "thumb_image_rel": "data/zh/episodes/zh033/thumb.jpg",
+    "page_images_rel": [
+      "data/zh/episodes/zh033/page_1.jpg",
+      "data/zh/episodes/zh033/page_2.jpg",
+      "data/zh/episodes/zh033/page_3.jpg"
+    ],
+    "x_hook": "收費坦本 30G 加綠裝全包。術士：我家藍胖只要一顆靈魂碎片喔。"
+  },
+  {
+    "episode_id": "zh034",
+    "episode_number": 34,
+    "story_key": "forever_tryhard_lv35_dungeon",
+    "subreddit": "",
+    "title": "打個 35 級小本也要查分喝精煉的壓力怪",
+    "subtitle": "在血色修道院嚴格審查世界增益跟天賦，結果開第一波小怪自己先躺地板。",
+    "created_at": "2026-12-09T06:35:17Z",
+    "cut_count": 6,
+    "cast_used": [
+      "不死族聖騎士",
+      "夜精靈牧師"
+    ],
+    "full_image_rel": "data/zh/episodes/zh034/episode_full.jpg",
+    "thumb_image_rel": "data/zh/episodes/zh034/thumb.jpg",
+    "page_images_rel": [
+      "data/zh/episodes/zh034/page_1.jpg",
+      "data/zh/episodes/zh034/page_2.jpg",
+      "data/zh/episodes/zh034/page_3.jpg"
+    ],
+    "x_hook": "35 級練等小本也要查 WCL 喝滿藥水，結果第一波小怪就先躺平。"
+  },
+  {
+    "episode_id": "zh035",
+    "episode_number": 35,
+    "story_key": "forever_bubble_cancel_macro_fail",
+    "subreddit": "",
+    "title": "高手秒消無敵巨集：0.1 秒原地蒸發術",
+    "subtitle": "得意展示防騎隱藏保命巨集，結果緊張連按兩下直接把無敵秒關變肉餅。",
+    "created_at": "2026-12-09T06:36:10Z",
+    "cut_count": 6,
+    "cast_used": [
+      "不死族聖騎士",
+      "夜精靈牧師"
+    ],
+    "full_image_rel": "data/zh/episodes/zh035/episode_full.jpg",
+    "thumb_image_rel": "data/zh/episodes/zh035/thumb.jpg",
+    "page_images_rel": [
+      "data/zh/episodes/zh035/page_1.jpg",
+      "data/zh/episodes/zh035/page_2.jpg",
+      "data/zh/episodes/zh035/page_3.jpg"
+    ],
+    "x_hook": "每個把聖盾術跟取消增益綁在同一顆按鍵上的聖騎士下場。"
+  },
+  {
+    "episode_id": "zh036",
+    "episode_number": 36,
+    "story_key": "forever_rogue_lockbox_tax",
+    "subreddit": "",
+    "title": "免費代開保險箱：寶物全吞，只退商店價",
+    "subtitle": "把 10 個重垃圾箱直接交易給好心盜賊，結果只拿回 12 銀幣跟一團消失煙霧。",
+    "created_at": "2026-12-09T06:36:54Z",
+    "cut_count": 6,
+    "cast_used": [
+      "獸人戰士",
+      "地精盜賊"
+    ],
+    "full_image_rel": "data/zh/episodes/zh036/episode_full.jpg",
+    "thumb_image_rel": "data/zh/episodes/zh036/thumb.jpg",
+    "page_images_rel": [
+      "data/zh/episodes/zh036/page_1.jpg",
+      "data/zh/episodes/zh036/page_2.jpg",
+      "data/zh/episodes/zh036/page_3.jpg"
+    ],
+    "x_hook": "盜賊免費幫開 10 個箱子，結果藍裝全吞只給我 12 銀商店價。"
   }
 ]

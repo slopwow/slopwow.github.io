@@ -1,0 +1,22 @@
+{
+  "episode_id": "de034",
+  "episode_number": 34,
+  "story_key": "forever_tryhard_lv35_dungeon",
+  "subreddit": "",
+  "title": "Log-Check & Fläschchen für ne Level-35-Inze",
+  "subtitle": "Verlangt Worldbuffs fürs Scharlachrote Kloster und stirbt dann an der ersten Trash-Gruppe.",
+  "created_at": "2026-12-09T06:35:17Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Untote Paladina",
+    "Nachtelf-Priesterin"
+  ],
+  "full_image_rel": "data/de/episodes/de034/episode_full.jpg",
+  "thumb_image_rel": "data/de/episodes/de034/thumb.jpg",
+  "page_images_rel": [
+    "data/de/episodes/de034/page_1.jpg",
+    "data/de/episodes/de034/page_2.jpg",
+    "data/de/episodes/de034/page_3.jpg"
+  ],
+  "x_hook": "Wenn der Tryhard für ne Level-35-Ini Logs checkt und beim ersten Pull umkippt."
+}

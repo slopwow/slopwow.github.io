@@ -1,0 +1,173 @@
+{
+  "passed": true,
+  "total_overlap_px": 0,
+  "total_tooltip_overlap_px": 0,
+  "border_pure_white": true,
+  "cut_count": 6,
+  "page_count": 3,
+  "page_sizes": [
+    [
+      900,
+      1320
+    ],
+    [
+      900,
+      1320
+    ],
+    [
+      900,
+      1320
+    ]
+  ],
+  "full_size": [
+    900,
+    4464
+  ],
+  "thumb_size": [
+    800,
+    600
+  ],
+  "watermarked": true,
+  "watermark_url": "slopwow.github.io/de",
+  "cuts": [
+    {
+      "wordless": false,
+      "bubble_count": 1,
+      "overlap_px": 0,
+      "min_clearance_px": 15.0,
+      "font_size": 23,
+      "art_bbox": [
+        170,
+        364,
+        728,
+        817
+      ],
+      "tail_target": "left",
+      "bubble_center": [
+        382.3,
+        234.9
+      ],
+      "bubble_side_resolved": "left",
+      "art_height_ratio": 0.5458,
+      "cut_index": 1,
+      "slot": "top",
+      "page": 1
+    },
+    {
+      "wordless": false,
+      "bubble_count": 1,
+      "overlap_px": 0,
+      "min_clearance_px": 17.7,
+      "font_size": 18,
+      "art_bbox": [
+        15,
+        32,
+        395,
+        404
+      ],
+      "tail_target": "left",
+      "bubble_side_resolved": "right",
+      "layout_mode_resolved": "side_tooltip_right",
+      "has_item_tooltip": true,
+      "tooltip_bbox": [
+        552,
+        261,
+        828,
+        422
+      ],
+      "tooltip_overlap_px": 0,
+      "art_height_ratio": 0.8532,
+      "cut_index": 2,
+      "slot": "bottom",
+      "page": 1
+    },
+    {
+      "wordless": false,
+      "bubble_count": 1,
+      "overlap_px": 0,
+      "min_clearance_px": 25.5,
+      "font_size": 23,
+      "art_bbox": [
+        91,
+        206,
+        868,
+        817
+      ],
+      "tail_target": "left",
+      "bubble_center": [
+        416.1,
+        72.2
+      ],
+      "bubble_side_resolved": "left",
+      "art_height_ratio": 0.7361,
+      "cut_index": 3,
+      "slot": "top",
+      "page": 2
+    },
+    {
+      "wordless": true,
+      "bubble_count": 0,
+      "overlap_px": 0,
+      "min_clearance_px": 999.0,
+      "font_size": null,
+      "art_bbox": [
+        194,
+        14,
+        649,
+        435
+      ],
+      "art_cx": 421.5,
+      "art_height_ratio": 0.9656,
+      "cut_index": 4,
+      "slot": "bottom",
+      "page": 2
+    },
+    {
+      "wordless": false,
+      "bubble_count": 1,
+      "overlap_px": 0,
+      "min_clearance_px": 36.6,
+      "font_size": 23,
+      "art_bbox": [
+        71,
+        300,
+        827,
+        817
+      ],
+      "tail_target": "left",
+      "bubble_center": [
+        308.4,
+        166.0
+      ],
+      "bubble_side_resolved": "left",
+      "art_height_ratio": 0.6229,
+      "cut_index": 5,
+      "slot": "top",
+      "page": 3
+    },
+    {
+      "wordless": false,
+      "bubble_count": 1,
+      "overlap_px": 0,
+      "min_clearance_px": 7.3,
+      "font_size": 18,
+      "art_bbox": [
+        182,
+        123,
+        660,
+        429
+      ],
+      "tail_target": "left",
+      "bubble_center": [
+        298.0,
+        56.7
+      ],
+      "bubble_side_resolved": "left",
+      "layout_mode_resolved": "top_left",
+      "art_height_ratio": 0.7018,
+      "cut_index": 6,
+      "slot": "bottom",
+      "page": 3
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "episode_id": "de033",
+  "episode_number": 33,
+  "story_key": "forever_tank_service_for_gold",
+  "subreddit": "",
+  "title": "Tank-Service: 30g + alle grünen Items + Trinkgeld",
+  "subtitle": "Für ne gemütliche Inze reicht die Speisekarte – bis der Hexer den Preis komplett unterbietet.",
+  "created_at": "2026-12-09T06:34:26Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Gnom-Schurkin",
+    "Ork-Kriegerin",
+    "Menschen-Hexenmeisterin"
+  ],
+  "full_image_rel": "data/de/episodes/de033/episode_full.jpg",
+  "thumb_image_rel": "data/de/episodes/de033/thumb.jpg",
+  "page_images_rel": [
+    "data/de/episodes/de033/page_1.jpg",
+    "data/de/episodes/de033/page_2.jpg",
+    "data/de/episodes/de033/page_3.jpg"
+  ],
+  "x_hook": "Biete Tank-Service für 30g + grüne Items. Hexer: Mein Leerwandler macht's für 1 Splitter."
+}

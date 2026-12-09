@@ -1,0 +1,119 @@
+{
+  "episode_number": 35,
+  "source_post_no": "kr_ep097_145676",
+  "source_title": "Macro bulle-cancel de pro : auto-KO en 0,1 seconde",
+  "source_url": "",
+  "subtitle": "Il vante sa macro secrète de tank Pala, puis spamme la touche par panique et l'annule direct.",
+  "cuts": [
+    {
+      "cut_index": 1,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "언데드 성기사",
+        "나이트엘프 사제"
+      ],
+      "speaker": "언데드 성기사",
+      "dialogue": "Mate cette tech secrète de tank : la macro bulle-cancel !",
+      "wordless": false,
+      "visual_prompt": "Smug classroom-lecture pose. Left: proud Undead Paladin puffing out his chest holding up one finger with glowing golden sparkles lecturing like a master tactician. Right: Night Elf Priest healer listening politely with half-lidded eyes and a tiny sweat drop. Clean #FFFFFF top margin.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 2,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "언데드 성기사"
+      ],
+      "speaker": "언데드 성기사",
+      "dialogue": "Un clic active la bulle, un deuxième l'annule proprement !",
+      "wordless": false,
+      "visual_prompt": "Wide comedic visual metaphor shot. Left-center: Undead Paladin proudly showing off a shiny glowing golden bubble button with a tiny manual lever labeled with lightning sparks, grinning confidently inside a shimmering translucent golden shield sphere. Leave top-right 42% completely open #FFFFFF for tooltip.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "Macro Bulle-Cancel Pro",
+        "wowhead_item_id": null,
+        "quality": "rare",
+        "slot_left": "Macro 1 touche",
+        "slot_right": "Haut risque",
+        "lines": [
+          "/cast Bouclier divin",
+          "/cancelaura Bouclier divin",
+          "Durée en panique : 0,1 s"
+        ],
+        "equip_effects": [
+          "Utiliser : Annule instantanément ta propre survie."
+        ],
+        "icon_name": "spell_holy_divineintervention",
+        "preferred_corner": "top_right",
+        "target_width": 288
+      }
+    },
+    {
+      "cut_index": 3,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "언데드 성기사"
+      ],
+      "speaker": "언데드 성기사",
+      "dialogue": "GROS COUP EN APPROCHE — JE SPAM ! NON ELLE A SAUTÉ !!",
+      "wordless": false,
+      "visual_prompt": "Frantic panic action shot. Undead Paladin terrified with huge wide eyes, frantically mashing the glowing button ten times in a row with rapid motion-blur hands as a huge cute SD ogre boss hammer swings down overhead—his golden bubble flickers ON and POPs OFF instantly in 0.1 seconds with tiny pop puffs! Clean #FFFFFF top margin.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 4,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "나이트엘프 사제"
+      ],
+      "speaker": null,
+      "dialogue": null,
+      "wordless": true,
+      "visual_prompt": "Giant silent close-up freeze-frame of Night Elf Priest healer blinking slowly with flat unimpressed eyes and one sweat drop while watching the golden bubble pop instantly in the reflection of her eyes on clean #FFFFFF.",
+      "tail_target": "center",
+      "bubble_side": null,
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 5,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "언데드 성기사"
+      ],
+      "speaker": "언데드 성기사",
+      "dialogue": "Bon… j'ai peut-être cliqué deux fois en 0,1 seconde.",
+      "wordless": false,
+      "visual_prompt": "Cartoon slapstick pancake aftermath. Undead Paladin comically squashed paper-flat like a pancake on the dungeon floor with dizzy spiral eyes, tiny floating golden bubble soap pops rising around him, and waving one tiny flattened arm. Clean #FFFFFF top margin.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 6,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "나이트엘프 사제",
+        "언데드 성기사"
+      ],
+      "speaker": "나이트엘프 사제",
+      "dialogue": "Record mondial : 0,1 seconde d'invincibilité. Bravo.",
+      "wordless": false,
+      "visual_prompt": "Deadpan boomerang punchline. Left: Night Elf Priest calmly peeling the flattened Undead Paladin off the floor with a wooden spatula while glowing a soft healing light. Right: tiny dazed Paladin whispering excuses with tiny sweat puffs. Clean #FFFFFF margins.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    }
+  ]
+}

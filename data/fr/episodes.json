@@ -722,5 +722,94 @@
       "data/fr/episodes/fr032/page_3.jpg"
     ],
     "x_hook": "Le vrai boss ultime du Hunt : choisir qui virer des 3 places d'écurie."
+  },
+  {
+    "episode_id": "fr033",
+    "episode_number": 33,
+    "story_key": "forever_tank_service_for_gold",
+    "subreddit": "",
+    "title": "Service Tank : 30 po + tous les verts + pourboire",
+    "subtitle": "Un DJ chill coûte désormais un menu gastronomique… jusqu'à ce que la Démo casse les prix.",
+    "created_at": "2026-12-09T06:34:26Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Voleuse gnome",
+      "Guerrière orque",
+      "Démoniste humaine"
+    ],
+    "full_image_rel": "data/fr/episodes/fr033/episode_full.jpg",
+    "thumb_image_rel": "data/fr/episodes/fr033/thumb.jpg",
+    "page_images_rel": [
+      "data/fr/episodes/fr033/page_1.jpg",
+      "data/fr/episodes/fr033/page_2.jpg",
+      "data/fr/episodes/fr033/page_3.jpg"
+    ],
+    "x_hook": "Vend service tank 30 po + verts. La Démo : Mon marcheur du Vide bosse pour 1 éclat."
+  },
+  {
+    "episode_id": "fr034",
+    "episode_number": 34,
+    "story_key": "forever_tryhard_lv35_dungeon",
+    "subreddit": "",
+    "title": "Logs et flacons exigés pour un DJ niveau 35",
+    "subtitle": "Il demande des world buffs pour le Monastère, puis meurt sur le tout premier pack.",
+    "created_at": "2026-12-09T06:35:17Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Paladine mort-vivante",
+      "Prêtresse elfe de la nuit"
+    ],
+    "full_image_rel": "data/fr/episodes/fr034/episode_full.jpg",
+    "thumb_image_rel": "data/fr/episodes/fr034/thumb.jpg",
+    "page_images_rel": [
+      "data/fr/episodes/fr034/page_1.jpg",
+      "data/fr/episodes/fr034/page_2.jpg",
+      "data/fr/episodes/fr034/page_3.jpg"
+    ],
+    "x_hook": "Le tryhard qui demande tes logs au Monastère niv. 35 et wipe au premier pull."
+  },
+  {
+    "episode_id": "fr035",
+    "episode_number": 35,
+    "story_key": "forever_bubble_cancel_macro_fail",
+    "subreddit": "",
+    "title": "Macro bulle-cancel de pro : auto-KO en 0,1 seconde",
+    "subtitle": "Il vante sa macro secrète de tank Pala, puis spamme la touche par panique et l'annule direct.",
+    "created_at": "2026-12-09T06:36:10Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Paladine mort-vivante",
+      "Prêtresse elfe de la nuit"
+    ],
+    "full_image_rel": "data/fr/episodes/fr035/episode_full.jpg",
+    "thumb_image_rel": "data/fr/episodes/fr035/thumb.jpg",
+    "page_images_rel": [
+      "data/fr/episodes/fr035/page_1.jpg",
+      "data/fr/episodes/fr035/page_2.jpg",
+      "data/fr/episodes/fr035/page_3.jpg"
+    ],
+    "x_hook": "Tous les Paloufs qui mettent leur bulle et /cancelaura sur la même touche."
+  },
+  {
+    "episode_id": "fr036",
+    "episode_number": 36,
+    "story_key": "forever_rogue_lockbox_tax",
+    "subreddit": "",
+    "title": "Crochetage gratuit — Elle garde le stuff, rend le prix PNJ",
+    "subtitle": "Il confie 10 coffrets à une Fufu sympa et repart avec 12 pièces d'argent et un écran de fumée.",
+    "created_at": "2026-12-09T06:36:54Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Guerrière orque",
+      "Voleuse gnome"
+    ],
+    "full_image_rel": "data/fr/episodes/fr036/episode_full.jpg",
+    "thumb_image_rel": "data/fr/episodes/fr036/thumb.jpg",
+    "page_images_rel": [
+      "data/fr/episodes/fr036/page_1.jpg",
+      "data/fr/episodes/fr036/page_2.jpg",
+      "data/fr/episodes/fr036/page_3.jpg"
+    ],
+    "x_hook": "Crochetage gratuit : elle garde les bleus et me rend 12 pièces d'argent prix marchand."
   }
 ]

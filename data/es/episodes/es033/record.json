@@ -1,0 +1,23 @@
+{
+  "episode_id": "es033",
+  "episode_number": 33,
+  "story_key": "forever_tank_service_for_gold",
+  "subreddit": "",
+  "title": "Servicio de tanque: 30g + todos los verdes + propina",
+  "subtitle": "Hacer una mazmo chill ya trae menú de restaurante fino, hasta que la Bruja revienta el precio.",
+  "created_at": "2026-12-09T06:34:26Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Pícara gnoma",
+    "Guerrera orca",
+    "Bruja humana"
+  ],
+  "full_image_rel": "data/es/episodes/es033/episode_full.jpg",
+  "thumb_image_rel": "data/es/episodes/es033/thumb.jpg",
+  "page_images_rel": [
+    "data/es/episodes/es033/page_1.jpg",
+    "data/es/episodes/es033/page_2.jpg",
+    "data/es/episodes/es033/page_3.jpg"
+  ],
+  "x_hook": "Vendo servicio de tanque: 30g + verdes. La Bruja: Mi Abisario trabaja por 1 fragmento."
+}

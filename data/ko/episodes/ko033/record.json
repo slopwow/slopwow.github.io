@@ -1,0 +1,23 @@
+{
+  "episode_id": "ko033",
+  "episode_number": 33,
+  "story_key": "forever_tank_service_for_gold",
+  "subreddit": "",
+  "title": "용병 탱커 메뉴판: 30골 + 녹템 전량 + 팁 15%",
+  "subtitle": "가볍게 인던 한 판 돌자 했더니 고급 코스요리 견적서를 내민 탱커와 흑마의 역습.",
+  "created_at": "2026-12-09T06:34:26Z",
+  "cut_count": 6,
+  "cast_used": [
+    "노움 도적",
+    "오크 전사",
+    "인간 흑마법사"
+  ],
+  "full_image_rel": "data/ko/episodes/ko033/episode_full.jpg",
+  "thumb_image_rel": "data/ko/episodes/ko033/thumb.jpg",
+  "page_images_rel": [
+    "data/ko/episodes/ko033/page_1.jpg",
+    "data/ko/episodes/ko033/page_2.jpg",
+    "data/ko/episodes/ko033/page_3.jpg"
+  ],
+  "x_hook": "용병 탱 30골+녹템 전량 받습니다 vs 흑마: 우리 보이드 영조 1개면 탱 서줌."
+}
