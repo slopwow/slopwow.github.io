@@ -231,6 +231,11 @@
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://slopwow.github.io/en/episodes/en041.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
     <loc>https://slopwow.github.io/de/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -452,6 +457,11 @@
   </url>
   <url>
     <loc>https://slopwow.github.io/de/episodes/de040.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://slopwow.github.io/de/episodes/de041.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -681,6 +691,11 @@
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://slopwow.github.io/fr/episodes/fr041.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
     <loc>https://slopwow.github.io/es/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -902,6 +917,11 @@
   </url>
   <url>
     <loc>https://slopwow.github.io/es/episodes/es040.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://slopwow.github.io/es/episodes/es041.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -1131,6 +1151,11 @@
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://slopwow.github.io/zh/episodes/zh041.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
     <loc>https://slopwow.github.io/ko/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -1352,6 +1377,11 @@
   </url>
   <url>
     <loc>https://slopwow.github.io/ko/episodes/ko040.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://slopwow.github.io/ko/episodes/ko041.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>

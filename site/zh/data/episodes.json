@@ -1564,5 +1564,53 @@
     ],
     "x_hook": "35 級：「先練滿等再說話！」→ 練到 60 →「不好玩你幹嘛玩到 60？」",
     "canonical_url": "https://slopwow.github.io/zh/episodes/zh040.html"
+  },
+  {
+    "episode_id": "zh041",
+    "episode_number": 41,
+    "story_key": "forever_kids_in_bed_fake_dc",
+    "subreddit": "",
+    "title": "「小孩都哄睡了吧？」結果自己家的沒哄的坦",
+    "subtitle": "坦克要求黑石深淵兩小時全程不准跳車，隊友一個個假斷線閃人，最後先溜的居然是坦自己。",
+    "created_at": "2026-12-11T05:29:39Z",
+    "date_short": "2026-12-11",
+    "cut_count": 6,
+    "cast_used": [
+      "牛頭人德魯伊",
+      "地精盜賊",
+      "人類術士",
+      "不死族聖騎士"
+    ],
+    "cast_chips": [
+      {
+        "id": "tauren_druid",
+        "name": "牛頭人德魯伊",
+        "color": "#8D6E63"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "地精盜賊",
+        "color": "#FFC107"
+      },
+      {
+        "id": "human_warlock",
+        "name": "人類術士",
+        "color": "#6A1B9A"
+      },
+      {
+        "id": "undead_paladin",
+        "name": "不死族聖騎士",
+        "color": "#9E9E9E"
+      }
+    ],
+    "full_image": "assets/episodes/zh041/episode_full.jpg?v=f44be9a0",
+    "thumb_image": "assets/episodes/zh041/thumb.jpg?v=103ca885",
+    "page_images": [
+      "assets/episodes/zh041/page_1.jpg?v=b1ebb2a9",
+      "assets/episodes/zh041/page_2.jpg?v=353dcdde",
+      "assets/episodes/zh041/page_3.jpg?v=513c8b5c"
+    ],
+    "x_hook": "坦：「小孩都哄睡了吧？不准跳車！」同一個坦，40 分鐘後：",
+    "canonical_url": "https://slopwow.github.io/zh/episodes/zh041.html"
   }
 ]

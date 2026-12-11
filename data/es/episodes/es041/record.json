@@ -1,0 +1,24 @@
+{
+  "episode_id": "es041",
+  "episode_number": 41,
+  "story_key": "forever_kids_in_bed_fake_dc",
+  "subreddit": "",
+  "title": "«¿Los niños ya duermen?» – El tanque que olvidó al suyo",
+  "subtitle": "El tanque exige 2 horas de BRD sin abandonos, el grupo finge desconexiones uno a uno… y al final el que se pira es él.",
+  "created_at": "2026-12-11T05:29:39Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Druida tauren",
+    "Pícara gnoma",
+    "Bruja humana",
+    "Paladina no-muerta"
+  ],
+  "full_image_rel": "data/es/episodes/es041/episode_full.jpg",
+  "thumb_image_rel": "data/es/episodes/es041/thumb.jpg",
+  "page_images_rel": [
+    "data/es/episodes/es041/page_1.jpg",
+    "data/es/episodes/es041/page_2.jpg",
+    "data/es/episodes/es041/page_3.jpg"
+  ],
+  "x_hook": "Tanque: «¿Los niños ya duermen? ¡Nadie se pira!» El mismo tanque, 40 minutos después:"
+}

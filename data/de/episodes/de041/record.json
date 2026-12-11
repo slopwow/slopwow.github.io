@@ -1,0 +1,24 @@
+{
+  "episode_id": "de041",
+  "episode_number": 41,
+  "story_key": "forever_kids_in_bed_fake_dc",
+  "subreddit": "",
+  "title": "„Kinder alle im Bett?“ – Der Tank, der sein eigenes vergaß",
+  "subtitle": "Der Tank verlangt 2 Stunden BRT ohne Leaver, die Gruppe täuscht nacheinander DCs vor – und dann haut er selbst ab.",
+  "created_at": "2026-12-11T05:29:39Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Tauren-Druidin",
+    "Gnom-Schurkin",
+    "Menschen-Hexenmeisterin",
+    "Untote Paladina"
+  ],
+  "full_image_rel": "data/de/episodes/de041/episode_full.jpg",
+  "thumb_image_rel": "data/de/episodes/de041/thumb.jpg",
+  "page_images_rel": [
+    "data/de/episodes/de041/page_1.jpg",
+    "data/de/episodes/de041/page_2.jpg",
+    "data/de/episodes/de041/page_3.jpg"
+  ],
+  "x_hook": "Tank: „Kinder alle im Bett? Keiner leavt!“ Derselbe Tank, 40 Minuten später:"
+}

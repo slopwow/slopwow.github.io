@@ -1564,5 +1564,53 @@
     ],
     "x_hook": "Stufe 35: 'Werd erstmal 60!' -> Wird 60 -> 'Wenn's dir nicht gefällt, warum bist du 60?!'",
     "canonical_url": "https://slopwow.github.io/de/episodes/de040.html"
+  },
+  {
+    "episode_id": "de041",
+    "episode_number": 41,
+    "story_key": "forever_kids_in_bed_fake_dc",
+    "subreddit": "",
+    "title": "„Kinder alle im Bett?“ – Der Tank, der sein eigenes vergaß",
+    "subtitle": "Der Tank verlangt 2 Stunden BRT ohne Leaver, die Gruppe täuscht nacheinander DCs vor – und dann haut er selbst ab.",
+    "created_at": "2026-12-11T05:29:39Z",
+    "date_short": "2026-12-11",
+    "cut_count": 6,
+    "cast_used": [
+      "Tauren-Druidin",
+      "Gnom-Schurkin",
+      "Menschen-Hexenmeisterin",
+      "Untote Paladina"
+    ],
+    "cast_chips": [
+      {
+        "id": "tauren_druid",
+        "name": "Tauren-Druidin",
+        "color": "#8D6E63"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "Gnom-Schurkin",
+        "color": "#FFC107"
+      },
+      {
+        "id": "human_warlock",
+        "name": "Menschen-Hexenmeisterin",
+        "color": "#6A1B9A"
+      },
+      {
+        "id": "undead_paladin",
+        "name": "Untote Paladina",
+        "color": "#9E9E9E"
+      }
+    ],
+    "full_image": "assets/episodes/de041/episode_full.jpg?v=c1876dcf",
+    "thumb_image": "assets/episodes/de041/thumb.jpg?v=f2518ff1",
+    "page_images": [
+      "assets/episodes/de041/page_1.jpg?v=b13cc077",
+      "assets/episodes/de041/page_2.jpg?v=3b1d8da1",
+      "assets/episodes/de041/page_3.jpg?v=f2ba2e4f"
+    ],
+    "x_hook": "Tank: „Kinder alle im Bett? Keiner leavt!“ Derselbe Tank, 40 Minuten später:",
+    "canonical_url": "https://slopwow.github.io/de/episodes/de041.html"
   }
 ]

@@ -899,5 +899,29 @@
       "data/fr/episodes/fr040/page_3.jpg"
     ],
     "x_hook": "Niv. 35 : 'Passe 60 avant de juger !' -> Passe 60 -> 'Pourquoi t'as pex 60 si t'aimes pas ?'"
+  },
+  {
+    "episode_id": "fr041",
+    "episode_number": 41,
+    "story_key": "forever_kids_in_bed_fake_dc",
+    "subreddit": "",
+    "title": "« Les gosses sont couchés ? » – Le tank qui a oublié le sien",
+    "subtitle": "Le tank exige 2 heures de BRD sans abandon, le groupe fait des fausses déco un par un… puis c'est lui qui file.",
+    "created_at": "2026-12-11T05:29:39Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Druidesse taurène",
+      "Voleuse gnome",
+      "Démoniste humaine",
+      "Paladine mort-vivante"
+    ],
+    "full_image_rel": "data/fr/episodes/fr041/episode_full.jpg",
+    "thumb_image_rel": "data/fr/episodes/fr041/thumb.jpg",
+    "page_images_rel": [
+      "data/fr/episodes/fr041/page_1.jpg",
+      "data/fr/episodes/fr041/page_2.jpg",
+      "data/fr/episodes/fr041/page_3.jpg"
+    ],
+    "x_hook": "Le tank : « Les gosses sont couchés ? Personne ne quitte ! » Le même tank, 40 minutes plus tard :"
   }
 ]

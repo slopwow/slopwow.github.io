@@ -1564,5 +1564,53 @@
     ],
     "x_hook": "Nv. 35: '¡Sube al 60 para opinar!' -> Sube al 60 -> 'Si no te gusta, ¿pa qué subiste?'",
     "canonical_url": "https://slopwow.github.io/es/episodes/es040.html"
+  },
+  {
+    "episode_id": "es041",
+    "episode_number": 41,
+    "story_key": "forever_kids_in_bed_fake_dc",
+    "subreddit": "",
+    "title": "«¿Los niños ya duermen?» – El tanque que olvidó al suyo",
+    "subtitle": "El tanque exige 2 horas de BRD sin abandonos, el grupo finge desconexiones uno a uno… y al final el que se pira es él.",
+    "created_at": "2026-12-11T05:29:39Z",
+    "date_short": "2026-12-11",
+    "cut_count": 6,
+    "cast_used": [
+      "Druida tauren",
+      "Pícara gnoma",
+      "Bruja humana",
+      "Paladina no-muerta"
+    ],
+    "cast_chips": [
+      {
+        "id": "tauren_druid",
+        "name": "Druida tauren",
+        "color": "#8D6E63"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "Pícara gnoma",
+        "color": "#FFC107"
+      },
+      {
+        "id": "human_warlock",
+        "name": "Bruja humana",
+        "color": "#6A1B9A"
+      },
+      {
+        "id": "undead_paladin",
+        "name": "Paladina no-muerta",
+        "color": "#9E9E9E"
+      }
+    ],
+    "full_image": "assets/episodes/es041/episode_full.jpg?v=6067a4b9",
+    "thumb_image": "assets/episodes/es041/thumb.jpg?v=f2518ff1",
+    "page_images": [
+      "assets/episodes/es041/page_1.jpg?v=dfd0ef79",
+      "assets/episodes/es041/page_2.jpg?v=a0340b08",
+      "assets/episodes/es041/page_3.jpg?v=beff0cb0"
+    ],
+    "x_hook": "Tanque: «¿Los niños ya duermen? ¡Nadie se pira!» El mismo tanque, 40 minutos después:",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es041.html"
   }
 ]

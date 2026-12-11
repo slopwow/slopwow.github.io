@@ -1564,5 +1564,53 @@
     ],
     "x_hook": "Lv 35: 'Hit 60 before judging!' -> Hits 60 -> 'If you didn't like it, why'd you hit 60?!'",
     "canonical_url": "https://slopwow.github.io/en/episodes/en040.html"
+  },
+  {
+    "episode_id": "en041",
+    "episode_number": 41,
+    "story_key": "forever_kids_in_bed_fake_dc",
+    "subreddit": "",
+    "title": "\"Kids All in Bed?\" — The Tank Who Forgot Their Own",
+    "subtitle": "The tank demanded a 2-hour BRD commitment, watched the party fake-DC one by one, then bailed for the most legit reason of all.",
+    "created_at": "2026-12-11T05:29:39Z",
+    "date_short": "2026-12-11",
+    "cut_count": 6,
+    "cast_used": [
+      "Tauren Druid",
+      "Gnome Rogue",
+      "Human Warlock",
+      "Undead Paladin"
+    ],
+    "cast_chips": [
+      {
+        "id": "tauren_druid",
+        "name": "Tauren Druid",
+        "color": "#8D6E63"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "Gnome Rogue",
+        "color": "#FFC107"
+      },
+      {
+        "id": "human_warlock",
+        "name": "Human Warlock",
+        "color": "#6A1B9A"
+      },
+      {
+        "id": "undead_paladin",
+        "name": "Undead Paladin",
+        "color": "#9E9E9E"
+      }
+    ],
+    "full_image": "assets/episodes/en041/episode_full.jpg?v=2548a671",
+    "thumb_image": "assets/episodes/en041/thumb.jpg?v=f2518ff1",
+    "page_images": [
+      "assets/episodes/en041/page_1.jpg?v=308a5c99",
+      "assets/episodes/en041/page_2.jpg?v=b154a8a6",
+      "assets/episodes/en041/page_3.jpg?v=519972b5"
+    ],
+    "x_hook": "Tank: 'Everyone's kids in bed? Nobody bails!' Also the tank, 40 minutes later:",
+    "canonical_url": "https://slopwow.github.io/en/episodes/en041.html"
   }
 ]

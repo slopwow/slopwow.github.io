@@ -1564,5 +1564,53 @@
     ],
     "x_hook": "Niv. 35 : 'Passe 60 avant de juger !' -> Passe 60 -> 'Pourquoi t'as pex 60 si t'aimes pas ?'",
     "canonical_url": "https://slopwow.github.io/fr/episodes/fr040.html"
+  },
+  {
+    "episode_id": "fr041",
+    "episode_number": 41,
+    "story_key": "forever_kids_in_bed_fake_dc",
+    "subreddit": "",
+    "title": "« Les gosses sont couchés ? » – Le tank qui a oublié le sien",
+    "subtitle": "Le tank exige 2 heures de BRD sans abandon, le groupe fait des fausses déco un par un… puis c'est lui qui file.",
+    "created_at": "2026-12-11T05:29:39Z",
+    "date_short": "2026-12-11",
+    "cut_count": 6,
+    "cast_used": [
+      "Druidesse taurène",
+      "Voleuse gnome",
+      "Démoniste humaine",
+      "Paladine mort-vivante"
+    ],
+    "cast_chips": [
+      {
+        "id": "tauren_druid",
+        "name": "Druidesse taurène",
+        "color": "#8D6E63"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "Voleuse gnome",
+        "color": "#FFC107"
+      },
+      {
+        "id": "human_warlock",
+        "name": "Démoniste humaine",
+        "color": "#6A1B9A"
+      },
+      {
+        "id": "undead_paladin",
+        "name": "Paladine mort-vivante",
+        "color": "#9E9E9E"
+      }
+    ],
+    "full_image": "assets/episodes/fr041/episode_full.jpg?v=fc743a3c",
+    "thumb_image": "assets/episodes/fr041/thumb.jpg?v=f2518ff1",
+    "page_images": [
+      "assets/episodes/fr041/page_1.jpg?v=29f2a7d8",
+      "assets/episodes/fr041/page_2.jpg?v=1b71de69",
+      "assets/episodes/fr041/page_3.jpg?v=04b1a70b"
+    ],
+    "x_hook": "Le tank : « Les gosses sont couchés ? Personne ne quitte ! » Le même tank, 40 minutes plus tard :",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr041.html"
   }
 ]

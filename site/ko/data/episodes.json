@@ -1564,5 +1564,53 @@
     ],
     "x_hook": "35렙: '만렙 찍고 말해!' → 60 만렙 달성 → '재미없는데 만렙을 왜 찍음?'",
     "canonical_url": "https://slopwow.github.io/ko/episodes/ko040.html"
+  },
+  {
+    "episode_id": "ko041",
+    "episode_number": 41,
+    "story_key": "forever_kids_in_bed_fake_dc",
+    "subreddit": "",
+    "title": "\"다들 애 재웠죠?\" 묻던 탱커, 정작 자기 애는 안 재움",
+    "subtitle": "나락 2시간 풀클 탈주 금지를 외친 탱커, 파티원들이 하나둘 가짜 튕김으로 증발하더니 마지막엔 본인이 제일 먼저 튀었다.",
+    "created_at": "2026-12-11T05:29:39Z",
+    "date_short": "2026-12-11",
+    "cut_count": 6,
+    "cast_used": [
+      "타우렌 드루이드",
+      "노움 도적",
+      "인간 흑마법사",
+      "언데드 성기사"
+    ],
+    "cast_chips": [
+      {
+        "id": "tauren_druid",
+        "name": "타우렌 드루이드",
+        "color": "#8D6E63"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "노움 도적",
+        "color": "#FFC107"
+      },
+      {
+        "id": "human_warlock",
+        "name": "인간 흑마법사",
+        "color": "#6A1B9A"
+      },
+      {
+        "id": "undead_paladin",
+        "name": "언데드 성기사",
+        "color": "#9E9E9E"
+      }
+    ],
+    "full_image": "assets/episodes/ko041/episode_full.jpg?v=7e75f7a1",
+    "thumb_image": "assets/episodes/ko041/thumb.jpg?v=f2518ff1",
+    "page_images": [
+      "assets/episodes/ko041/page_1.jpg?v=990a2a6f",
+      "assets/episodes/ko041/page_2.jpg?v=1d8d5efa",
+      "assets/episodes/ko041/page_3.jpg?v=3f8476e3"
+    ],
+    "x_hook": "탱커: \"다들 애 재웠죠? 탈주 금지!\" 40분 뒤 같은 탱커:",
+    "canonical_url": "https://slopwow.github.io/ko/episodes/ko041.html"
   }
 ]

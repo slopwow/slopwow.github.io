@@ -1,0 +1,122 @@
+{
+  "episode_number": 41,
+  "source_post_no": "eu_de_340829",
+  "source_title": "\"Kids All in Bed?\" — The Tank Who Forgot Their Own",
+  "source_url": "",
+  "subtitle": "The tank demanded a 2-hour BRD commitment, watched the party fake-DC one by one, then bailed for the most legit reason of all.",
+  "cuts": [
+    {
+      "cut_index": 1,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "타우렌 드루이드",
+        "노움 도적"
+      ],
+      "speaker": "타우렌 드루이드",
+      "dialogue": "BRD full clear, 2 hours. Kids all in bed? Nobody bails mid-run!",
+      "wordless": false,
+      "visual_prompt": "Pompous briefing at a dungeon entrance. Left: Tauren Druid tank standing proudly on a small wooden crate, one fist on hip, holding up a giant golden sand hourglass like a strict coach with determined sparkles. Right: Gnome Rogue nodding way too innocently with an angelic smile, hands hidden behind her back, a tiny sweat drop. Clean #FFFFFF top margin.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 2,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "노움 도적",
+        "타우렌 드루이드"
+      ],
+      "speaker": "노움 도적",
+      "dialogue": "Uh oh, lag spike... I'm DCing... DCing~",
+      "wordless": false,
+      "visual_prompt": "Wide comedic visual metaphor mid-dungeon on a stone floor. Left-center: Gnome Rogue mid-vanish, her body dissolving into a big fluffy purple smoke puff with a sly wink and tongue out, only her green goggles left floating in the air. Center: Tauren Druid tank turning around in shock with bulging eyes and a startled sweat drop. Leave top-right 42% completely open #FFFFFF for tooltip.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "Suspicious Disconnect",
+        "wowhead_item_id": null,
+        "quality": "epic",
+        "slot_left": "Rogue Secret Art",
+        "slot_right": "Instant",
+        "lines": [
+          "Triggers: before last boss / no loot",
+          "Reconnect chance: 0%",
+          "Excuses: lag, router, mom"
+        ],
+        "equip_effects": [
+          "Use: Vanish from the group without a trace."
+        ],
+        "icon_name": "ability_vanish",
+        "preferred_corner": "top_right",
+        "target_width": 288
+      }
+    },
+    {
+      "cut_index": 3,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "타우렌 드루이드",
+        "인간 흑마법사"
+      ],
+      "speaker": "인간 흑마법사",
+      "dialogue": "OMG my router's on fire! brb (never)",
+      "wordless": false,
+      "visual_prompt": "Second betrayal shot. Left: horrified Tauren Druid reaching out with both arms, crying anime tears. Right: Human Warlock casually stepping backward into a swirling purple portal, waving goodbye with a fake panicked face and fanning away a small cartoon smoke puff, while her round Voidwalker happily carries her backpack into the portal. Clean #FFFFFF top margin.",
+      "tail_target": "right",
+      "bubble_side": "right",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 4,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "타우렌 드루이드"
+      ],
+      "speaker": null,
+      "dialogue": null,
+      "wordless": true,
+      "visual_prompt": "Giant silent close-up freeze-frame of Tauren Druid's face, trembling lip, hollow white shocked eyes and a single glistening tear, a tiny tumbleweed rolling past her shoulder and a lonely sweat drop on clean #FFFFFF.",
+      "tail_target": "center",
+      "bubble_side": null,
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 5,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "타우렌 드루이드",
+        "언데드 성기사"
+      ],
+      "speaker": "타우렌 드루이드",
+      "dialogue": "...Wait. My kid just woke up. GG, gotta go!",
+      "wordless": false,
+      "visual_prompt": "Hypocrisy reveal shot. Left: Tauren Druid sweating bullets with a sheepish awkward grin, holding a tiny pastel baby rattle in one hand and a glowing blue hearthstone in the other, already half-turning to leave. Right: Undead Paladin staring at her with flat shocked deadpan eyes, shield on her back. Clean #FFFFFF top margin.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 6,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "타우렌 드루이드",
+        "언데드 성기사"
+      ],
+      "speaker": "언데드 성기사",
+      "dialogue": "You checked everyone's kids. Except yours.",
+      "wordless": false,
+      "visual_prompt": "Boomerang punchline. Left: tiny distant Tauren Druid dashing away inside a swirl of blue hearthstone light with speed lines and dust puffs. Right: Undead Paladin standing completely alone with a dead-eyed deadpan stare, arms crossed, while a tiny cute SD fire elemental boss beside her also looks awkward with a sweat drop. Clean #FFFFFF margins.",
+      "tail_target": "right",
+      "bubble_side": "right",
+      "item_tooltip": null
+    }
+  ]
+}

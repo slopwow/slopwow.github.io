@@ -899,5 +899,29 @@
       "data/en/episodes/en040/page_3.jpg"
     ],
     "x_hook": "Lv 35: 'Hit 60 before judging!' -> Hits 60 -> 'If you didn't like it, why'd you hit 60?!'"
+  },
+  {
+    "episode_id": "en041",
+    "episode_number": 41,
+    "story_key": "forever_kids_in_bed_fake_dc",
+    "subreddit": "",
+    "title": "\"Kids All in Bed?\" — The Tank Who Forgot Their Own",
+    "subtitle": "The tank demanded a 2-hour BRD commitment, watched the party fake-DC one by one, then bailed for the most legit reason of all.",
+    "created_at": "2026-12-11T05:29:39Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Tauren Druid",
+      "Gnome Rogue",
+      "Human Warlock",
+      "Undead Paladin"
+    ],
+    "full_image_rel": "data/en/episodes/en041/episode_full.jpg",
+    "thumb_image_rel": "data/en/episodes/en041/thumb.jpg",
+    "page_images_rel": [
+      "data/en/episodes/en041/page_1.jpg",
+      "data/en/episodes/en041/page_2.jpg",
+      "data/en/episodes/en041/page_3.jpg"
+    ],
+    "x_hook": "Tank: 'Everyone's kids in bed? Nobody bails!' Also the tank, 40 minutes later:"
   }
 ]
