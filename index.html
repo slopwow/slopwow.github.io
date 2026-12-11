@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en" data-type="product">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>SlopWowToon — Original Six-Panel Fantasy MMO Comics</title>
+  <meta name="description" content="Original six-panel fantasy MMO comedy strips starring nine chibi adventurers in English, Deutsch, Français, Español, 繁體中文, and 한국어.">
+  <meta property="og:site_name" content="SlopWowToon">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="SlopWowToon — Original Six-Panel Fantasy MMO Comics">
+  <meta property="og:description" content="Read 41 original six-panel chibi MMO comedy strips free in six languages.">
+  <meta property="og:url" content="https://slopwow.github.io/">
+  <meta property="og:image" content="https://slopwow.github.io/en/assets/branding/og_card_1200x630.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@slopwowtoon">
+  <meta name="twitter:title" content="SlopWowToon">
+  <meta name="twitter:description" content="Original six-panel fantasy MMO comedy strips in 6 languages.">
+  <meta name="twitter:image" content="https://slopwow.github.io/en/assets/branding/og_card_1200x630.png">
+  <link rel="canonical" href="https://slopwow.github.io/">
+  <link rel="alternate" hreflang="en" href="https://slopwow.github.io/en/">
+  <link rel="alternate" hreflang="de" href="https://slopwow.github.io/de/">
+  <link rel="alternate" hreflang="fr" href="https://slopwow.github.io/fr/">
+  <link rel="alternate" hreflang="es" href="https://slopwow.github.io/es/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://slopwow.github.io/zh/">
+  <link rel="alternate" hreflang="ko" href="https://slopwow.github.io/ko/">
+  <link rel="alternate" hreflang="x-default" href="https://slopwow.github.io/en/">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="en/assets/en_style.css?v=291a9b4a">
+
+  <script>
+  (function () {
+    if (window.location.search.indexOf("lang=choose") !== -1) return;
+    var map = {"en": "en/", "de": "de/", "fr": "fr/", "es": "es/", "zh": "zh/", "ko": "ko/"};
+    var isFile = window.location.protocol === "file:";
+    function go(code) {
+      var dir = map[code] || "en/";
+      window.location.replace(isFile ? dir + "index.html" : dir);
+    }
+    try {
+      var saved = (window.localStorage.getItem("slopwow_pref_lang_v1") || "").toLowerCase();
+      if (saved === "ko_reddit") saved = "ko";
+      if (map[saved]) { go(saved); return; }
+      var langs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || "en"];
+      for (var i = 0; i < langs.length; i++) {
+        var base = String(langs[i] || "").toLowerCase().split("-")[0];
+        if (map[base]) { go(base); return; }
+      }
+    } catch (e) {}
+    go("en");
+  })();
+  </script>
+  <style>
+    .portal-shell { max-width: 960px; margin: 0 auto; padding: 64px 20px 80px; }
+    .portal-kicker { margin: 0 0 10px; font-family: var(--font-mono, monospace); font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted, #5c5f66); }
+    .portal-h1 { margin: 0 0 12px; font-size: clamp(34px, 5vw, 52px); letter-spacing: -0.03em; line-height: 1.05; }
+    .portal-sub { margin: 0 0 32px; font-size: 16px; color: var(--muted, #5c5f66); max-width: 560px; line-height: 1.6; }
+    .portal-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr)); gap: 14px; }
+    .portal-lang-card { display: flex; flex-direction: column; gap: 6px; padding: 20px 22px; border: 1.5px solid var(--ink, #141414); border-radius: 4px; background: #fff; color: var(--ink, #141414); text-decoration: none; transition: background-color 0.15s ease, transform 0.15s ease; }
+    .portal-lang-card:hover { background: var(--surface, #f5f5f3); transform: translateY(-2px); }
+    .portal-lang-code { font-family: var(--font-mono, monospace); font-size: 12px; font-weight: 600; color: var(--accent, #1a4be0); }
+    .portal-lang-name { font-size: 19px; font-weight: 600; }
+    .portal-lang-tag { font-size: 13px; color: var(--muted, #5c5f66); line-height: 1.5; }
+    .portal-foot { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--border, #e5e5e2); display: flex; flex-wrap: wrap; gap: 18px; font-size: 14px; color: var(--muted, #5c5f66); }
+    .portal-foot a { color: var(--ink, #141414); text-decoration: underline; text-underline-offset: 3px; }
+  </style>
+</head>
+<body data-page="portal">
+  <main class="portal-shell">
+    <p class="portal-kicker">41 strips · 6 languages · @slopwowtoon</p>
+    <h1 class="portal-h1">SlopWowToon</h1>
+    <p class="portal-sub">Original six-panel fantasy MMO comedy strips starring nine chibi adventurers. Choose your language edition below.</p>
+    <nav class="portal-grid" aria-label="Language editions">
+      <a class="portal-lang-card" href="en/index.html" data-locale="en"><span class="portal-lang-code">EN</span><strong class="portal-lang-name">English</strong><span class="portal-lang-tag">Original six-panel fantasy MMO comic strips</span></a><a class="portal-lang-card" href="de/index.html" data-locale="de"><span class="portal-lang-code">DE</span><strong class="portal-lang-name">Deutsch</strong><span class="portal-lang-tag">Originale Sechs-Panel-MMO-Comics auf Deutsch</span></a><a class="portal-lang-card" href="fr/index.html" data-locale="fr"><span class="portal-lang-code">FR</span><strong class="portal-lang-name">Français</strong><span class="portal-lang-tag">BD humoristiques MMO originales en six cases</span></a><a class="portal-lang-card" href="es/index.html" data-locale="es"><span class="portal-lang-code">ES</span><strong class="portal-lang-name">Español</strong><span class="portal-lang-tag">Tiras cómicas MMO originales de seis viñetas</span></a><a class="portal-lang-card" href="zh/index.html" data-locale="zh"><span class="portal-lang-code">ZH</span><strong class="portal-lang-name">繁體中文</strong><span class="portal-lang-tag">艾澤拉斯六格原創魔獸喜劇漫畫</span></a><a class="portal-lang-card" href="ko/index.html" data-locale="ko"><span class="portal-lang-code">KR</span><strong class="portal-lang-name">한국어</strong><span class="portal-lang-tag">와우 포에버 6컷 웹툰</span></a>
+    </nav>
+    <footer class="portal-foot">
+      <a href="en/about.html">About</a>
+      <a href="en/privacy.html">Privacy</a>
+      <a href="https://x.com/slopwowtoon" target="_blank" rel="noopener noreferrer">X (@slopwowtoon)</a>
+    </footer>
+  </main>
+</body>
+</html>

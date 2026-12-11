@@ -1,0 +1,1616 @@
+[
+  {
+    "episode_id": "es001",
+    "episode_number": 1,
+    "story_key": "forever_free_summons_end",
+    "subreddit": "",
+    "title": "Hoy se acabaron las invocaciones gratis",
+    "subtitle": "Una Bruja gasta cuatro fragmentos de alma invocando al grupo y la expulsan justo antes del pull.",
+    "created_at": "2026-12-04T06:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "Guerrera orca",
+      "Bruja humana",
+      "Pícara gnoma"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "Guerrera orca",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "human_warlock",
+        "name": "Bruja humana",
+        "color": "#6A1B9A"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "Pícara gnoma",
+        "color": "#FFC107"
+      }
+    ],
+    "full_image": "assets/episodes/es001/episode_full.jpg?v=02b8216f",
+    "thumb_image": "assets/episodes/es001/thumb.jpg?v=8265fac5",
+    "page_images": [
+      "assets/episodes/es001/page_1.jpg?v=2f68d7f7",
+      "assets/episodes/es001/page_2.jpg?v=6a96773c",
+      "assets/episodes/es001/page_3.jpg?v=2273c7db"
+    ],
+    "x_hook": "Gastas 4 fragmentos de alma invocando a todos -> te echan a los 2 segundos para meter un Mago. El dolor eterno del Brujo.",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es001.html"
+  },
+  {
+    "episode_id": "es002",
+    "episode_number": 2,
+    "story_key": "forever_six_hours_brd",
+    "subreddit": "",
+    "title": "Seis horas en Profundidades de Roca Negra",
+    "subtitle": "Una sanadora novata ama las mazmorras… hasta que un recorrido completo por BRD la destroza.",
+    "created_at": "2026-12-04T07:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "Druida tauren",
+      "Pícara gnoma",
+      "Bruja humana"
+    ],
+    "cast_chips": [
+      {
+        "id": "tauren_druid",
+        "name": "Druida tauren",
+        "color": "#8D6E63"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "Pícara gnoma",
+        "color": "#FFC107"
+      },
+      {
+        "id": "human_warlock",
+        "name": "Bruja humana",
+        "color": "#6A1B9A"
+      }
+    ],
+    "full_image": "assets/episodes/es002/episode_full.jpg?v=16f03fa0",
+    "thumb_image": "assets/episodes/es002/thumb.jpg?v=aa911ae1",
+    "page_images": [
+      "assets/episodes/es002/page_1.jpg?v=c9e503ef",
+      "assets/episodes/es002/page_2.jpg?v=4dfe79ec",
+      "assets/episodes/es002/page_3.jpg?v=4a5dcdde"
+    ],
+    "x_hook": "'¡Las mazmorras son divertidísimas! Roca Negra será rapidita, ¿no?' Famosas últimas palabras antes de 6 horas de laberinto.",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es002.html"
+  },
+  {
+    "episode_id": "es003",
+    "episode_number": 3,
+    "story_key": "forever_two_mice_duskwood",
+    "subreddit": "",
+    "title": "Dos ratoncitos en Bosque del Ocaso",
+    "subtitle": "Una Pícara se esconde de Puntos en una tienda y descubre que ya tenía inquilina.",
+    "created_at": "2026-12-04T08:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "Pícara gnoma",
+      "Cazadora enana"
+    ],
+    "cast_chips": [
+      {
+        "id": "gnome_rogue",
+        "name": "Pícara gnoma",
+        "color": "#FFC107"
+      },
+      {
+        "id": "dwarf_hunter",
+        "name": "Cazadora enana",
+        "color": "#2E7D32"
+      }
+    ],
+    "full_image": "assets/episodes/es003/episode_full.jpg?v=1de9df84",
+    "thumb_image": "assets/episodes/es003/thumb.jpg?v=003fe7fa",
+    "page_images": [
+      "assets/episodes/es003/page_1.jpg?v=20963682",
+      "assets/episodes/es003/page_2.jpg?v=7a8a5cc1",
+      "assets/episodes/es003/page_3.jpg?v=bdf9af2e"
+    ],
+    "x_hook": "Te metes en una tienda de Bosque del Ocaso para esconderte de Puntos -> y ya hay una Cazadora agachada dentro.",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es003.html"
+  },
+  {
+    "episode_id": "es004",
+    "episode_number": 4,
+    "story_key": "forever_chest_steal_thanks",
+    "subreddit": "",
+    "title": "¡Gracias por limpiar el bicho!",
+    "subtitle": "Una Druida pelea con un Gnoll por un cofre de misión y una Pícara se lo lleva en sus narices.",
+    "created_at": "2026-12-04T09:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "Druida tauren",
+      "Pícara gnoma"
+    ],
+    "cast_chips": [
+      {
+        "id": "tauren_druid",
+        "name": "Druida tauren",
+        "color": "#8D6E63"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "Pícara gnoma",
+        "color": "#FFC107"
+      }
+    ],
+    "full_image": "assets/episodes/es004/episode_full.jpg?v=ad1617b8",
+    "thumb_image": "assets/episodes/es004/thumb.jpg?v=54eb434b",
+    "page_images": [
+      "assets/episodes/es004/page_1.jpg?v=7b86deea",
+      "assets/episodes/es004/page_2.jpg?v=593e8140",
+      "assets/episodes/es004/page_3.jpg?v=7a8d85ca"
+    ],
+    "x_hook": "Sudando contra el Gnoll del cofre de misión -> llega una Pícara, lo abre, saluda '¡Gracias!' y sale corriendo con Sprint.",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es004.html"
+  },
+  {
+    "episode_id": "es005",
+    "episode_number": 5,
+    "story_key": "forever_wrong_bubble_bop",
+    "subreddit": "",
+    "title": "Burbuja equivocada, ¡buena suerte!",
+    "subtitle": "Ante una emboscada de la Horda, una Paladina confunde Bendición de protección con Escudo divino.",
+    "created_at": "2026-12-04T10:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "Maga celeste",
+      "Paladina no-muerta",
+      "Guerrera orca"
+    ],
+    "cast_chips": [
+      {
+        "id": "skyborne_mage",
+        "name": "Maga celeste",
+        "color": "#29B6F6"
+      },
+      {
+        "id": "undead_paladin",
+        "name": "Paladina no-muerta",
+        "color": "#9E9E9E"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "Guerrera orca",
+        "color": "#4CAF50"
+      }
+    ],
+    "full_image": "assets/episodes/es005/episode_full.jpg?v=5d7c54ec",
+    "thumb_image": "assets/episodes/es005/thumb.jpg?v=2db4999c",
+    "page_images": [
+      "assets/episodes/es005/page_1.jpg?v=650d1521",
+      "assets/episodes/es005/page_2.jpg?v=a95ef00f",
+      "assets/episodes/es005/page_3.jpg?v=fd48a873"
+    ],
+    "x_hook": "'¡Emboscada Horda! ¡Bendición de protección ya!' -> La Paladina entra en pánico, se tira SU burbuja y huye.",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es005.html"
+  },
+  {
+    "episode_id": "es006",
+    "episode_number": 6,
+    "story_key": "forever_infinite_bread_glitch",
+    "subreddit": "",
+    "title": "El truco del pan infinito",
+    "subtitle": "Una Maga novata intenta hacerse rica subastando su agua y pan conjurados gratis.",
+    "created_at": "2026-12-04T11:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "Maga celeste",
+      "Cazadora enana"
+    ],
+    "cast_chips": [
+      {
+        "id": "skyborne_mage",
+        "name": "Maga celeste",
+        "color": "#29B6F6"
+      },
+      {
+        "id": "dwarf_hunter",
+        "name": "Cazadora enana",
+        "color": "#2E7D32"
+      }
+    ],
+    "full_image": "assets/episodes/es006/episode_full.jpg?v=f7d3f646",
+    "thumb_image": "assets/episodes/es006/thumb.jpg?v=061021ab",
+    "page_images": [
+      "assets/episodes/es006/page_1.jpg?v=03fdfc1c",
+      "assets/episodes/es006/page_2.jpg?v=db9c9dfd",
+      "assets/episodes/es006/page_3.jpg?v=4a2eee72"
+    ],
+    "x_hook": "El primer plan de negocio de todo Mago nuevo: conjurar agua infinita, venderla en la subasta y comprar Ventormenta.",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es006.html"
+  },
+  {
+    "episode_id": "es007",
+    "episode_number": 7,
+    "story_key": "forever_tank_tax_green_loot",
+    "subreddit": "",
+    "title": "Impuesto de tanque en botín verde",
+    "subtitle": "Una sanadora tira Codicia por un verde cualquiera y descubre una norma de mazmorra inventada.",
+    "created_at": "2026-12-04T12:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "Druida tauren",
+      "Guerrera orca",
+      "Pícara gnoma"
+    ],
+    "cast_chips": [
+      {
+        "id": "tauren_druid",
+        "name": "Druida tauren",
+        "color": "#8D6E63"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "Guerrera orca",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "Pícara gnoma",
+        "color": "#FFC107"
+      }
+    ],
+    "full_image": "assets/episodes/es007/episode_full.jpg?v=d8566ecc",
+    "thumb_image": "assets/episodes/es007/thumb.jpg?v=16dc044c",
+    "page_images": [
+      "assets/episodes/es007/page_1.jpg?v=e4bf5d22",
+      "assets/episodes/es007/page_2.jpg?v=8359c555",
+      "assets/episodes/es007/page_3.jpg?v=d7fdb4ff"
+    ],
+    "x_hook": "Tira Codicia a un verde -> El tanque grita '¡TODOS LOS VERDES SON DEL TANQUE!' y expulsa a la sanadora que ya se iba.",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es007.html"
+  },
+  {
+    "episode_id": "es008",
+    "episode_number": 8,
+    "story_key": "forever_lv30_mage_reality",
+    "subreddit": "",
+    "title": "Maga nivel 30: baño de realidad",
+    "subtitle": "Dos jabalíes bajan los humos a una Maga novata… justo antes de enamorarse de su primera mazmorra.",
+    "created_at": "2026-12-04T13:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "Maga celeste",
+      "Guerrera orca",
+      "Sacerdotisa elfa de la noche"
+    ],
+    "cast_chips": [
+      {
+        "id": "skyborne_mage",
+        "name": "Maga celeste",
+        "color": "#29B6F6"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "Guerrera orca",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Sacerdotisa elfa de la noche",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/es008/episode_full.jpg?v=c3349c27",
+    "thumb_image": "assets/episodes/es008/thumb.jpg?v=e660c416",
+    "page_images": [
+      "assets/episodes/es008/page_1.jpg?v=4699c03e",
+      "assets/episodes/es008/page_2.jpg?v=768ffa56",
+      "assets/episodes/es008/page_3.jpg?v=978c7ebc"
+    ],
+    "x_hook": "Morir contra dos jabalíes -> esperar un hechizo épico al nivel 30 -> recibir Descarga de Escarcha rango 5 -> enamorarte de tu primera mazmorra.",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es008.html"
+  },
+  {
+    "episode_id": "es009",
+    "episode_number": 9,
+    "story_key": "forever_paladin_needs_cloth",
+    "subreddit": "",
+    "title": "Si me lo puedo equipar, tiro Necesidad",
+    "subtitle": "Una Paladina tanque tira Necesidad por maza cuerpo a cuerpo, martillo de sanación y tela.",
+    "created_at": "2026-12-04T14:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "Sacerdotisa elfa de la noche",
+      "Paladina no-muerta",
+      "Maga celeste"
+    ],
+    "cast_chips": [
+      {
+        "id": "nightelf_priest",
+        "name": "Sacerdotisa elfa de la noche",
+        "color": "#7E57C2"
+      },
+      {
+        "id": "undead_paladin",
+        "name": "Paladina no-muerta",
+        "color": "#9E9E9E"
+      },
+      {
+        "id": "skyborne_mage",
+        "name": "Maga celeste",
+        "color": "#29B6F6"
+      }
+    ],
+    "full_image": "assets/episodes/es009/episode_full.jpg?v=3c514fdc",
+    "thumb_image": "assets/episodes/es009/thumb.jpg?v=ee0ebe6b",
+    "page_images": [
+      "assets/episodes/es009/page_1.jpg?v=32bf0cdd",
+      "assets/episodes/es009/page_2.jpg?v=2abd2079",
+      "assets/episodes/es009/page_3.jpg?v=1ee3fd3b"
+    ],
+    "x_hook": "Paladín tanque tira Necesidad a maza melee, martillo heal Y tela de mago: 'Si me lo puedo equipar, tiro Necesidad.'",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es009.html"
+  },
+  {
+    "episode_id": "es010",
+    "episode_number": 10,
+    "story_key": "forever_six_stacks_water",
+    "subreddit": "",
+    "title": "Seis lotes de agua de Mago, por favor",
+    "subtitle": "Una Maga ofrece agua gratis antes de empezar y recibe un pedido mayorista de 120 botellas.",
+    "created_at": "2026-12-04T15:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "Maga celeste",
+      "Druida tauren",
+      "Cazadora enana"
+    ],
+    "cast_chips": [
+      {
+        "id": "skyborne_mage",
+        "name": "Maga celeste",
+        "color": "#29B6F6"
+      },
+      {
+        "id": "tauren_druid",
+        "name": "Druida tauren",
+        "color": "#8D6E63"
+      },
+      {
+        "id": "dwarf_hunter",
+        "name": "Cazadora enana",
+        "color": "#2E7D32"
+      }
+    ],
+    "full_image": "assets/episodes/es010/episode_full.jpg?v=bbda9f54",
+    "thumb_image": "assets/episodes/es010/thumb.jpg?v=55d3836a",
+    "page_images": [
+      "assets/episodes/es010/page_1.jpg?v=ccc7e03b",
+      "assets/episodes/es010/page_2.jpg?v=919e8f7a",
+      "assets/episodes/es010/page_3.jpg?v=580a0eed"
+    ],
+    "x_hook": "'¿Alguien quiere agua?' -> La sanadora pide 6 lotes, ¡120 botellas! Maga: '¿Tengo cara de máquina expendedora?!'",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es010.html"
+  },
+  {
+    "episode_id": "es011",
+    "episode_number": 11,
+    "story_key": "forever_reset_damage_meter",
+    "subreddit": "",
+    "title": "Reinicia tu medidor de daño",
+    "subtitle": "Una Bruja presumida insulta el DPS de la Cazadora hasta que le recuerdan reiniciar el medidor.",
+    "created_at": "2026-12-04T16:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "Bruja humana",
+      "Cazadora enana",
+      "Chamana trol"
+    ],
+    "cast_chips": [
+      {
+        "id": "human_warlock",
+        "name": "Bruja humana",
+        "color": "#6A1B9A"
+      },
+      {
+        "id": "dwarf_hunter",
+        "name": "Cazadora enana",
+        "color": "#2E7D32"
+      },
+      {
+        "id": "troll_shaman",
+        "name": "Chamana trol",
+        "color": "#00ACC1"
+      }
+    ],
+    "full_image": "assets/episodes/es011/episode_full.jpg?v=edf7c324",
+    "thumb_image": "assets/episodes/es011/thumb.jpg?v=d4315725",
+    "page_images": [
+      "assets/episodes/es011/page_1.jpg?v=785105fa",
+      "assets/episodes/es011/page_2.jpg?v=83c978a9",
+      "assets/episodes/es011/page_3.jpg?v=41082d46"
+    ],
+    "x_hook": "Bruja critica el DPS -> 'Eh, no reiniciaste el medidor desde la mazmorra anterior.' -> Le da a Reset -> Última y abandona el grupo.",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es011.html"
+  },
+  {
+    "episode_id": "es012",
+    "episode_number": 12,
+    "story_key": "forever_newbie_tank_pep_talk",
+    "subreddit": "",
+    "title": "Charla motivacional para tanques novatos",
+    "subtitle": "Una Guerrera veterana anima a una tanque principiante y de paso fulmina a todos los DPS.",
+    "created_at": "2026-12-04T17:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "Paladina no-muerta",
+      "Guerrera orca",
+      "Cazadora enana"
+    ],
+    "cast_chips": [
+      {
+        "id": "undead_paladin",
+        "name": "Paladina no-muerta",
+        "color": "#9E9E9E"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "Guerrera orca",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "dwarf_hunter",
+        "name": "Cazadora enana",
+        "color": "#2E7D32"
+      }
+    ],
+    "full_image": "assets/episodes/es012/episode_full.jpg?v=383d3879",
+    "thumb_image": "assets/episodes/es012/thumb.jpg?v=24effbbd",
+    "page_images": [
+      "assets/episodes/es012/page_1.jpg?v=5a8cfc8e",
+      "assets/episodes/es012/page_2.jpg?v=9a72d1b5",
+      "assets/episodes/es012/page_3.jpg?v=9335eced"
+    ],
+    "x_hook": "Tanque veterana animando a una novata: '¡Nunca temas tanquear! Total, todos los cobardes se hicieron DPS.'",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es012.html"
+  },
+  {
+    "episode_id": "es013",
+    "episode_number": 13,
+    "story_key": "forever_wall_skip",
+    "subreddit": "",
+    "title": "¡Daos la vuelta, no puedo saltar si miráis!",
+    "subtitle": "Una orgullosa tanque orca frena a todo el grupo antes de un pequeño salto de mazmorra.",
+    "created_at": "2026-12-07T08:00:00Z",
+    "date_short": "2026-12-07",
+    "cut_count": 6,
+    "cast_used": [
+      "Guerrera orca",
+      "Sacerdotisa elfa de la noche",
+      "Pícara gnoma"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "Guerrera orca",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Sacerdotisa elfa de la noche",
+        "color": "#7E57C2"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "Pícara gnoma",
+        "color": "#FFC107"
+      }
+    ],
+    "full_image": "assets/episodes/es013/episode_full.jpg?v=2c146ea5",
+    "thumb_image": "assets/episodes/es013/thumb.jpg?v=c9cc612c",
+    "page_images": [
+      "assets/episodes/es013/page_1.jpg?v=652a26c5",
+      "assets/episodes/es013/page_2.jpg?v=ee99ee8c",
+      "assets/episodes/es013/page_3.jpg?v=0c12db25"
+    ],
+    "x_hook": "El tanque antes de un atajo: 'Todos de espaldas. Literalmente no puedo saltar si me miran.' *20 segundos de saltitos* 'Listo, ya podéis mirar.'",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es013.html"
+  },
+  {
+    "episode_id": "es014",
+    "episode_number": 14,
+    "story_key": "forever_fake_bear_tank",
+    "subreddit": "",
+    "title": "¡Druida tanque falso (solo el healer lo nota)!",
+    "subtitle": "Una druida en rama gato se apunta de tanque jurando que «siempre funciona» mientras el healer suda sangre.",
+    "created_at": "2026-12-08T00:00:00Z",
+    "date_short": "2026-12-08",
+    "cut_count": 6,
+    "cast_used": [
+      "Druida tauren",
+      "Sacerdotisa elfa de la noche"
+    ],
+    "cast_chips": [
+      {
+        "id": "tauren_druid",
+        "name": "Druida tauren",
+        "color": "#8D6E63"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Sacerdotisa elfa de la noche",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/es014/episode_full.jpg?v=61442080",
+    "thumb_image": "assets/episodes/es014/thumb.jpg?v=7a8d1313",
+    "page_images": [
+      "assets/episodes/es014/page_1.jpg?v=4b18abdf",
+      "assets/episodes/es014/page_2.jpg?v=5b10f269",
+      "assets/episodes/es014/page_3.jpg?v=b6f6c135"
+    ],
+    "x_hook": "Druida gato apuntándose de tanque: '¡Nunca nadie se ha quejado!' Healer rodeada de frascos vacíos: '¡Porque SOLO el healer nota tus 0 talentos de tanque!'",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es014.html"
+  },
+  {
+    "episode_id": "es015",
+    "episode_number": 15,
+    "story_key": "forever_pvp_ganker_karma",
+    "subreddit": "",
+    "title": "10 niveles por encima… ¡y aún así pierde!",
+    "subtitle": "Una Pícara engreída embosca a una Maga celeste 10 niveles menor y acaba humillada en un 1v1 justo.",
+    "created_at": "2026-12-08T01:00:00Z",
+    "date_short": "2026-12-08",
+    "cut_count": 6,
+    "cast_used": [
+      "Pícara gnoma",
+      "Maga celeste"
+    ],
+    "cast_chips": [
+      {
+        "id": "gnome_rogue",
+        "name": "Pícara gnoma",
+        "color": "#FFC107"
+      },
+      {
+        "id": "skyborne_mage",
+        "name": "Maga celeste",
+        "color": "#29B6F6"
+      }
+    ],
+    "full_image": "assets/episodes/es015/episode_full.jpg?v=e9291131",
+    "thumb_image": "assets/episodes/es015/thumb.jpg?v=5e15c34e",
+    "page_images": [
+      "assets/episodes/es015/page_1.jpg?v=0a2e1279",
+      "assets/episodes/es015/page_2.jpg?v=fd36e4df",
+      "assets/episodes/es015/page_3.jpg?v=59a90870"
+    ],
+    "x_hook": "Ganker con 10 niveles de ventaja ataca a una Maga con vida llena, acaba en oveja y huye gritando: '¡La próxima espero a que estés al 10% de vida!'",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es015.html"
+  },
+  {
+    "episode_id": "es016",
+    "episode_number": 16,
+    "story_key": "forever_hunter_weapon",
+    "subreddit": "",
+    "title": "¡Toda arma es arma de Cazador!",
+    "subtitle": "Una Cazadora jura tirar Necesidad solo a sus mejoras reales… hasta que cae el bastón +22 Sanación.",
+    "created_at": "2026-12-07T11:00:00Z",
+    "date_short": "2026-12-07",
+    "cut_count": 6,
+    "cast_used": [
+      "Cazadora enana",
+      "Sacerdotisa elfa de la noche"
+    ],
+    "cast_chips": [
+      {
+        "id": "dwarf_hunter",
+        "name": "Cazadora enana",
+        "color": "#2E7D32"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Sacerdotisa elfa de la noche",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/es016/episode_full.jpg?v=c1d1f462",
+    "thumb_image": "assets/episodes/es016/thumb.jpg?v=20235017",
+    "page_images": [
+      "assets/episodes/es016/page_1.jpg?v=c98c0fdb",
+      "assets/episodes/es016/page_2.jpg?v=a3dfd3bc",
+      "assets/episodes/es016/page_3.jpg?v=2f5906fa"
+    ],
+    "x_hook": "Cazadora antes del jefe: 'Solo tiro Necesidad a mejoras reales.' *Cae bastón +22 Sanación* Tira 99 Necesidad: '¡Es BiS para Aliviar mascota!'",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es016.html"
+  },
+  {
+    "episode_id": "es017",
+    "episode_number": 17,
+    "story_key": "forever_mind_control_cliff",
+    "subreddit": "",
+    "title": "Dejó de subir nivel por tirar gente de riscos",
+    "subtitle": "Una Sacerdotisa entró por los clips de Control mental y ahora ficha 2 horas diarias en el risco.",
+    "created_at": "2026-12-08T02:10:00Z",
+    "date_short": "2026-12-08",
+    "cut_count": 6,
+    "cast_used": [
+      "Sacerdotisa elfa de la noche",
+      "Guerrera orca",
+      "Cazadora enana"
+    ],
+    "cast_chips": [
+      {
+        "id": "nightelf_priest",
+        "name": "Sacerdotisa elfa de la noche",
+        "color": "#7E57C2"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "Guerrera orca",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "dwarf_hunter",
+        "name": "Cazadora enana",
+        "color": "#2E7D32"
+      }
+    ],
+    "full_image": "assets/episodes/es017/episode_full.jpg?v=b2745fd0",
+    "thumb_image": "assets/episodes/es017/thumb.jpg?v=f55438c5",
+    "page_images": [
+      "assets/episodes/es017/page_1.jpg?v=0fc60340",
+      "assets/episodes/es017/page_2.jpg?v=7bdc7f0a",
+      "assets/episodes/es017/page_3.jpg?v=6752e19f"
+    ],
+    "x_hook": "Entró por los vídeos de Control mental -> 2 horas diarias tirando gente en Mil Agujas y Bahía del Botín. '¡Subiré de nivel el mes que viene!'",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es017.html"
+  },
+  {
+    "episode_id": "es018",
+    "episode_number": 18,
+    "story_key": "forever_veteran_hunter_pull",
+    "subreddit": "",
+    "title": "La veterana de 20 años que pullea 3 grupos",
+    "subtitle": "Una Cazadora 'de hace 20 años' adelanta al tanque, tira Multidisparo a 3 grupos y pide aplausos.",
+    "created_at": "2026-12-08T02:20:00Z",
+    "date_short": "2026-12-08",
+    "cut_count": 6,
+    "cast_used": [
+      "Guerrera orca",
+      "Druida tauren",
+      "Cazadora enana"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "Guerrera orca",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "tauren_druid",
+        "name": "Druida tauren",
+        "color": "#8D6E63"
+      },
+      {
+        "id": "dwarf_hunter",
+        "name": "Cazadora enana",
+        "color": "#2E7D32"
+      }
+    ],
+    "full_image": "assets/episodes/es018/episode_full.jpg?v=dca91f59",
+    "thumb_image": "assets/episodes/es018/thumb.jpg?v=5f91a5e5",
+    "page_images": [
+      "assets/episodes/es018/page_1.jpg?v=29aa7a11",
+      "assets/episodes/es018/page_2.jpg?v=22022650",
+      "assets/episodes/es018/page_3.jpg?v=b2f52348"
+    ],
+    "x_hook": "'¡Llevo 20 años jugando!' -> Multidisparo a 3 grupos -> '¡Sin mí no avanzáis nada!'",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es018.html"
+  },
+  {
+    "episode_id": "es019",
+    "episode_number": 19,
+    "story_key": "forever_healer_strike",
+    "subreddit": "",
+    "title": "Haz DPS, vida al 100%, ahorra maná y sin botín",
+    "subtitle": "El grupo exige lo imposible a su sanadora hasta que se planta en huelga de bebida.",
+    "created_at": "2026-12-08T02:30:00Z",
+    "date_short": "2026-12-08",
+    "cut_count": 6,
+    "cast_used": [
+      "Sacerdotisa elfa de la noche",
+      "Guerrera orca",
+      "Maga celeste"
+    ],
+    "cast_chips": [
+      {
+        "id": "nightelf_priest",
+        "name": "Sacerdotisa elfa de la noche",
+        "color": "#7E57C2"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "Guerrera orca",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "skyborne_mage",
+        "name": "Maga celeste",
+        "color": "#29B6F6"
+      }
+    ],
+    "full_image": "assets/episodes/es019/episode_full.jpg?v=21297599",
+    "thumb_image": "assets/episodes/es019/thumb.jpg?v=171cf15f",
+    "page_images": [
+      "assets/episodes/es019/page_1.jpg?v=09e8419b",
+      "assets/episodes/es019/page_2.jpg?v=204de857",
+      "assets/episodes/es019/page_3.jpg?v=049ce42d"
+    ],
+    "x_hook": "'Healer, haz DPS, vida al 100%, ahorra maná y NO tires a poder con hechizos.' Healer: '¿También tanqueo y hago todo el DPS yo sola?'",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es019.html"
+  },
+  {
+    "episode_id": "es020",
+    "episode_number": 20,
+    "story_key": "forever_quit_at_59_ding_60",
+    "subreddit": "",
+    "title": "Hoy dejo el juego... (para renacer a nivel 60)",
+    "subtitle": "Una Guerrera anuncia muy seria que deja el juego, solo para trolear con su subida a nivel 60.",
+    "created_at": "2026-12-08T02:40:00Z",
+    "date_short": "2026-12-08",
+    "cut_count": 6,
+    "cast_used": [
+      "Guerrera orca",
+      "Chamana trol",
+      "Druida tauren"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "Guerrera orca",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "troll_shaman",
+        "name": "Chamana trol",
+        "color": "#00ACC1"
+      },
+      {
+        "id": "tauren_druid",
+        "name": "Druida tauren",
+        "color": "#8D6E63"
+      }
+    ],
+    "full_image": "assets/episodes/es020/episode_full.jpg?v=4705835a",
+    "thumb_image": "assets/episodes/es020/thumb.jpg?v=15dc11bb",
+    "page_images": [
+      "assets/episodes/es020/page_1.jpg?v=f98310ca",
+      "assets/episodes/es020/page_2.jpg?v=15c7db6d",
+      "assets/episodes/es020/page_3.jpg?v=9ba6d904"
+    ],
+    "x_hook": "Guerrera: 'Hoy dejo este juego.' Amiga: '¡Si casi eres 60!' Guerrera: 'Mi yo débil de nivel 59 lo deja... ¡y renazco a NIVEL MÁXIMO!'",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es020.html"
+  },
+  {
+    "episode_id": "es021",
+    "episode_number": 21,
+    "story_key": "forever_delay_the_raid",
+    "subreddit": "",
+    "title": "Hay que retrasar la banda (motivo serio)",
+    "subtitle": "Una Paladina solemne pide retrasar la apertura de la banda por una razón brutalmente honesta.",
+    "created_at": "2026-12-08T02:50:00Z",
+    "date_short": "2026-12-08",
+    "cut_count": 6,
+    "cast_used": [
+      "Paladina no-muerta",
+      "Guerrera orca"
+    ],
+    "cast_chips": [
+      {
+        "id": "undead_paladin",
+        "name": "Paladina no-muerta",
+        "color": "#9E9E9E"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "Guerrera orca",
+        "color": "#4CAF50"
+      }
+    ],
+    "full_image": "assets/episodes/es021/episode_full.jpg?v=032a6d24",
+    "thumb_image": "assets/episodes/es021/thumb.jpg?v=f4334c6c",
+    "page_images": [
+      "assets/episodes/es021/page_1.jpg?v=acb07fda",
+      "assets/episodes/es021/page_2.jpg?v=2b8b1df5",
+      "assets/episodes/es021/page_3.jpg?v=8e8e6f6e"
+    ],
+    "x_hook": "'Hay que retrasar la apertura de la banda.' '¿Algún bug o balanceo?' 'No, es que todavía no soy nivel 60. Buen juego.'",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es021.html"
+  },
+  {
+    "episode_id": "es022",
+    "episode_number": 22,
+    "story_key": "forever_mage_water_rank",
+    "subreddit": "",
+    "title": "Cómo hacer estallar a un Mago en 1 segundo",
+    "subtitle": "Pedir agua gratis, recibir Agua cristalina de rango máximo… y exigir «la de más nivel».",
+    "created_at": "2026-12-08T03:00:00Z",
+    "date_short": "2026-12-08",
+    "cut_count": 5,
+    "cast_used": [
+      "Pícara gnoma",
+      "Maga celeste"
+    ],
+    "cast_chips": [
+      {
+        "id": "gnome_rogue",
+        "name": "Pícara gnoma",
+        "color": "#FFC107"
+      },
+      {
+        "id": "skyborne_mage",
+        "name": "Maga celeste",
+        "color": "#29B6F6"
+      }
+    ],
+    "full_image": "assets/episodes/es022/episode_full.jpg?v=9f205929",
+    "thumb_image": "assets/episodes/es022/thumb.jpg?v=49af03c5",
+    "page_images": [
+      "assets/episodes/es022/page_1.jpg?v=8f7d34ad",
+      "assets/episodes/es022/page_2.jpg?v=44ffc6a1",
+      "assets/episodes/es022/page_3.jpg?v=0f782563"
+    ],
+    "x_hook": "'Mago, ¿me das agua gratis?' -> Le da Agua cristalina de rango máximo -> 'No, dame la de nivel más alto.' -> Bandera de duelo al instante.",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es022.html"
+  },
+  {
+    "episode_id": "es023",
+    "episode_number": 23,
+    "story_key": "forever_lone_wolf_bear",
+    "subreddit": "",
+    "title": "Tira Necesidad para venderlo… y Lobo solitario CON mascota",
+    "subtitle": "Una Cazadora vende el collar azul al mercader y luego descubren su talento de 'sin mascota'.",
+    "created_at": "2026-12-08T03:10:00Z",
+    "date_short": "2026-12-08",
+    "cut_count": 6,
+    "cast_used": [
+      "Cazadora enana",
+      "Chamana trol",
+      "Bruja humana"
+    ],
+    "cast_chips": [
+      {
+        "id": "dwarf_hunter",
+        "name": "Cazadora enana",
+        "color": "#2E7D32"
+      },
+      {
+        "id": "troll_shaman",
+        "name": "Chamana trol",
+        "color": "#00ACC1"
+      },
+      {
+        "id": "human_warlock",
+        "name": "Bruja humana",
+        "color": "#6A1B9A"
+      }
+    ],
+    "full_image": "assets/episodes/es023/episode_full.jpg?v=a28c090b",
+    "thumb_image": "assets/episodes/es023/thumb.jpg?v=91c5b325",
+    "page_images": [
+      "assets/episodes/es023/page_1.jpg?v=537c29c8",
+      "assets/episodes/es023/page_2.jpg?v=e17ee108",
+      "assets/episodes/es023/page_3.jpg?v=eb8ddf50"
+    ],
+    "x_hook": "Gana collar azul con Necesidad -> lo vende al NPC -> le inspeccionan los talentos -> lleva 'Lobo solitario' (+20% SIN mascota) paseando con su oso.",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es023.html"
+  },
+  {
+    "episode_id": "es024",
+    "episode_number": 24,
+    "story_key": "forever_boat_dance_battle",
+    "subreddit": "",
+    "title": "Novata en el barco: duelo de baile contra la Horda",
+    "subtitle": "Sale de la zona inicial al nivel 14 y acaba en un duelo de /bailar con la Horda en Bahía del Botín.",
+    "created_at": "2026-12-08T03:20:00Z",
+    "date_short": "2026-12-08",
+    "cut_count": 6,
+    "cast_used": [
+      "Sacerdotisa elfa de la noche",
+      "Pícara gnoma",
+      "Guerrera orca"
+    ],
+    "cast_chips": [
+      {
+        "id": "nightelf_priest",
+        "name": "Sacerdotisa elfa de la noche",
+        "color": "#7E57C2"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "Pícara gnoma",
+        "color": "#FFC107"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "Guerrera orca",
+        "color": "#4CAF50"
+      }
+    ],
+    "full_image": "assets/episodes/es024/episode_full.jpg?v=6437d90f",
+    "thumb_image": "assets/episodes/es024/thumb.jpg?v=ea8565b3",
+    "page_images": [
+      "assets/episodes/es024/page_1.jpg?v=477c30ba",
+      "assets/episodes/es024/page_2.jpg?v=87b8bee0",
+      "assets/episodes/es024/page_3.jpg?v=01d3047b"
+    ],
+    "x_hook": "Una novata confunde a un jugador de la Horda con un jefe -> se lo cruza en el barco -> no comparten idioma, ¡así que duelo de /bailar!",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es024.html"
+  },
+  {
+    "episode_id": "es025",
+    "episode_number": 25,
+    "story_key": "forever_full_demo_warlock",
+    "subreddit": "",
+    "title": "0 Aflicción, 0 Destrucción, 44 Demonología",
+    "subtitle": "Le pregunta a la Bruja su especialización y descubre el árbol 0/44/0 más puro de todo Azeroth.",
+    "created_at": "2026-12-08T03:30:00Z",
+    "date_short": "2026-12-08",
+    "cut_count": 6,
+    "cast_used": [
+      "Guerrera orca",
+      "Bruja humana"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "Guerrera orca",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "human_warlock",
+        "name": "Bruja humana",
+        "color": "#6A1B9A"
+      }
+    ],
+    "full_image": "assets/episodes/es025/episode_full.jpg?v=b251a159",
+    "thumb_image": "assets/episodes/es025/thumb.jpg?v=573378ee",
+    "page_images": [
+      "assets/episodes/es025/page_1.jpg?v=aea0a1ce",
+      "assets/episodes/es025/page_2.jpg?v=e712c03c",
+      "assets/episodes/es025/page_3.jpg?v=575f8e9f"
+    ],
+    "x_hook": "'¿Eres Aflicción o Destrucción?' Bruja: 'Ninguna: 0/44/0, puse TODOS los puntos en Demonología.' Guerrera: 'Respeto absoluto.'",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es025.html"
+  },
+  {
+    "episode_id": "es026",
+    "episode_number": 26,
+    "story_key": "forever_hunter_ignores_los",
+    "subreddit": "",
+    "title": "Pull con LoS de tanque novata… arruinado por una Cazadora",
+    "subtitle": "La tanque pide esconderse tras el pilar y la Cazadora se queda en medio echando un 1v1.",
+    "created_at": "2026-12-08T03:40:00Z",
+    "date_short": "2026-12-08",
+    "cut_count": 6,
+    "cast_used": [
+      "Guerrera orca",
+      "Sacerdotisa elfa de la noche",
+      "Cazadora enana"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "Guerrera orca",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Sacerdotisa elfa de la noche",
+        "color": "#7E57C2"
+      },
+      {
+        "id": "dwarf_hunter",
+        "name": "Cazadora enana",
+        "color": "#2E7D32"
+      }
+    ],
+    "full_image": "assets/episodes/es026/episode_full.jpg?v=b11bbf44",
+    "thumb_image": "assets/episodes/es026/thumb.jpg?v=65a5c52b",
+    "page_images": [
+      "assets/episodes/es026/page_1.jpg?v=9f91e193",
+      "assets/episodes/es026/page_2.jpg?v=768bc202",
+      "assets/episodes/es026/page_3.jpg?v=062ef847"
+    ],
+    "x_hook": "Tanque: '¡Todos detrás del muro para cortar visión!' Cazadora en medio: '¡Desde aquí llego! ¡Oso, ataca!' -> '¿Por qué te enfadas si vamos 1v1 genial?'",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es026.html"
+  },
+  {
+    "episode_id": "es027",
+    "episode_number": 27,
+    "story_key": "forever_brd_moira_quest_betrayal",
+    "subreddit": "",
+    "title": "2 horas en BRD: «¡No toques a Moira!»",
+    "subtitle": "Guía al grupo durante dos horas con una sola condición, pero el pícaro la revienta «por el botín» y tira piedra.",
+    "created_at": "2026-12-08T08:13:43Z",
+    "date_short": "2026-12-08",
+    "cut_count": 6,
+    "cast_used": [
+      "Druida tauren",
+      "Paladina no-muerta",
+      "Pícara gnoma"
+    ],
+    "cast_chips": [
+      {
+        "id": "tauren_druid",
+        "name": "Druida tauren",
+        "color": "#8D6E63"
+      },
+      {
+        "id": "undead_paladin",
+        "name": "Paladina no-muerta",
+        "color": "#9E9E9E"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "Pícara gnoma",
+        "color": "#FFC107"
+      }
+    ],
+    "full_image": "assets/episodes/es027/episode_full.jpg?v=e21a3a90",
+    "thumb_image": "assets/episodes/es027/thumb.jpg?v=cda70aca",
+    "page_images": [
+      "assets/episodes/es027/page_1.jpg?v=329f6592",
+      "assets/episodes/es027/page_2.jpg?v=09ead33e",
+      "assets/episodes/es027/page_3.jpg?v=7336bcb6"
+    ],
+    "x_hook": "2 horas guiando una mazmo completa en BRD con UNA regla: no tocar a Moira. La matan \"por el botín\" y sueltan \"ty bb\" + piedra de hogar.",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es027.html"
+  },
+  {
+    "episode_id": "es028",
+    "episode_number": 28,
+    "story_key": "forever_everyone_needs_offspec",
+    "subreddit": "",
+    "title": "Todos tiran Necesidad «para mi off-spec»",
+    "subtitle": "El healer tira a botín DPS y el tanque también, así que la Maga pura DPS se inventa una especialización nueva.",
+    "created_at": "2026-12-09T01:16:17Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Maga celeste",
+      "Guerrera orca",
+      "Sacerdotisa elfa de la noche"
+    ],
+    "cast_chips": [
+      {
+        "id": "skyborne_mage",
+        "name": "Maga celeste",
+        "color": "#29B6F6"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "Guerrera orca",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Sacerdotisa elfa de la noche",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/es028/episode_full.jpg?v=da53e9ba",
+    "thumb_image": "assets/episodes/es028/thumb.jpg?v=3b5ea2fd",
+    "page_images": [
+      "assets/episodes/es028/page_1.jpg?v=96af8cd1",
+      "assets/episodes/es028/page_2.jpg?v=24ce1ec4",
+      "assets/episodes/es028/page_3.jpg?v=2b5d680a"
+    ],
+    "x_hook": "El healer tira Necesidad a equipo caster (\"off-spec\") y el tanque al hacha DPS (\"por la cola\"). La Maga se venga tirando al escudo de tanque.",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es028.html"
+  },
+  {
+    "episode_id": "es029",
+    "episode_number": 29,
+    "story_key": "forever_hr_everything_pug",
+    "subreddit": "",
+    "title": "LFM Mazmo rápida — Solo una «pequeña» lista HR",
+    "subtitle": "Todo el botín está reservado y aun así el líder exige tanque y healer al instante.",
+    "created_at": "2026-12-09T06:12:38Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Pícara gnoma",
+      "Guerrera orca",
+      "Druida tauren"
+    ],
+    "cast_chips": [
+      {
+        "id": "gnome_rogue",
+        "name": "Pícara gnoma",
+        "color": "#FFC107"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "Guerrera orca",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "tauren_druid",
+        "name": "Druida tauren",
+        "color": "#8D6E63"
+      }
+    ],
+    "full_image": "assets/episodes/es029/episode_full.jpg?v=1ff50e63",
+    "thumb_image": "assets/episodes/es029/thumb.jpg?v=f5b99ddc",
+    "page_images": [
+      "assets/episodes/es029/page_1.jpg?v=e5d479b2",
+      "assets/episodes/es029/page_2.jpg?v=88ce459a",
+      "assets/episodes/es029/page_3.jpg?v=0709fab1"
+    ],
+    "x_hook": "¡LFM mazmo rápida, falta tank + heal! (Solo 47 objetos HR)",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es029.html"
+  },
+  {
+    "episode_id": "es030",
+    "episode_number": 30,
+    "story_key": "forever_southshore_ghost_marathon",
+    "subreddit": "",
+    "title": "Todos los caminos llevan al cementerio de Costasur",
+    "subtitle": "Mueres en cualquier punto del norte y te toca maratón fantasma de tres mapas.",
+    "created_at": "2026-12-09T06:14:40Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Maga celeste",
+      "Sacerdotisa elfa de la noche"
+    ],
+    "cast_chips": [
+      {
+        "id": "skyborne_mage",
+        "name": "Maga celeste",
+        "color": "#29B6F6"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Sacerdotisa elfa de la noche",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/es030/episode_full.jpg?v=df332d7e",
+    "thumb_image": "assets/episodes/es030/thumb.jpg?v=fe9b0cf7",
+    "page_images": [
+      "assets/episodes/es030/page_1.jpg?v=c0c034e3",
+      "assets/episodes/es030/page_2.jpg?v=3de14798",
+      "assets/episodes/es030/page_3.jpg?v=5bef9b60"
+    ],
+    "x_hook": "¿Mueres en Alterac? Costasur. ¿Bosque de Argénteos? Costasur otra vez.",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es030.html"
+  },
+  {
+    "episode_id": "es031",
+    "episode_number": 31,
+    "story_key": "forever_patch_day_ui_wiped",
+    "subreddit": "",
+    "title": "Día de parche: UI y teclas borradas en pleno pull",
+    "subtitle": "Entra justo al pull del jefe y solo tiene Ataque, Bola de Fuego rango 1 y Piedra de hogar.",
+    "created_at": "2026-12-09T06:16:38Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Guerrera orca",
+      "Maga celeste"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "Guerrera orca",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "skyborne_mage",
+        "name": "Maga celeste",
+        "color": "#29B6F6"
+      }
+    ],
+    "full_image": "assets/episodes/es031/episode_full.jpg?v=f10356d0",
+    "thumb_image": "assets/episodes/es031/thumb.jpg?v=20fbde8f",
+    "page_images": [
+      "assets/episodes/es031/page_1.jpg?v=2937d1ca",
+      "assets/episodes/es031/page_2.jpg?v=c0fe8693",
+      "assets/episodes/es031/page_3.jpg?v=4f13d10f"
+    ],
+    "x_hook": "Cuando el parche te reinicia todas las teclas justo al pullear al jefe.",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es031.html"
+  },
+  {
+    "episode_id": "es032",
+    "episode_number": 32,
+    "story_key": "forever_hunter_three_stable_slots",
+    "subreddit": "",
+    "title": "3 huecos de establo contra cada bestia adorable",
+    "subtitle": "Encontró una lechuza rara, pero no pudo contra la mirada mortal de su osito.",
+    "created_at": "2026-12-09T06:18:30Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Cazadora enana",
+      "Druida tauren"
+    ],
+    "cast_chips": [
+      {
+        "id": "dwarf_hunter",
+        "name": "Cazadora enana",
+        "color": "#2E7D32"
+      },
+      {
+        "id": "tauren_druid",
+        "name": "Druida tauren",
+        "color": "#8D6E63"
+      }
+    ],
+    "full_image": "assets/episodes/es032/episode_full.jpg?v=6cf6cd98",
+    "thumb_image": "assets/episodes/es032/thumb.jpg?v=73e01bfd",
+    "page_images": [
+      "assets/episodes/es032/page_1.jpg?v=e5a6c350",
+      "assets/episodes/es032/page_2.jpg?v=36f7880b",
+      "assets/episodes/es032/page_3.jpg?v=5e71ae8e"
+    ],
+    "x_hook": "El jefe más difícil de cualquier Caza: decidir a qué mascota sacar del establo.",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es032.html"
+  },
+  {
+    "episode_id": "es033",
+    "episode_number": 33,
+    "story_key": "forever_tank_service_for_gold",
+    "subreddit": "",
+    "title": "Servicio de tanque: 30g + todos los verdes + propina",
+    "subtitle": "Hacer una mazmo chill ya trae menú de restaurante fino, hasta que la Bruja revienta el precio.",
+    "created_at": "2026-12-09T06:34:26Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Pícara gnoma",
+      "Guerrera orca",
+      "Bruja humana"
+    ],
+    "cast_chips": [
+      {
+        "id": "gnome_rogue",
+        "name": "Pícara gnoma",
+        "color": "#FFC107"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "Guerrera orca",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "human_warlock",
+        "name": "Bruja humana",
+        "color": "#6A1B9A"
+      }
+    ],
+    "full_image": "assets/episodes/es033/episode_full.jpg?v=d23b79e4",
+    "thumb_image": "assets/episodes/es033/thumb.jpg?v=39c0c7aa",
+    "page_images": [
+      "assets/episodes/es033/page_1.jpg?v=2b822940",
+      "assets/episodes/es033/page_2.jpg?v=639fca06",
+      "assets/episodes/es033/page_3.jpg?v=2e13c4a3"
+    ],
+    "x_hook": "Vendo servicio de tanque: 30g + verdes. La Bruja: Mi Abisario trabaja por 1 fragmento.",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es033.html"
+  },
+  {
+    "episode_id": "es034",
+    "episode_number": 34,
+    "story_key": "forever_tryhard_lv35_dungeon",
+    "subreddit": "",
+    "title": "Pidiendo logs y frascos para una mazmo nivel 35",
+    "subtitle": "Exigió buffos de mundo en el Monasterio Escarlata y murió en el primer pull de basura.",
+    "created_at": "2026-12-09T06:35:17Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Paladina no-muerta",
+      "Sacerdotisa elfa de la noche"
+    ],
+    "cast_chips": [
+      {
+        "id": "undead_paladin",
+        "name": "Paladina no-muerta",
+        "color": "#9E9E9E"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Sacerdotisa elfa de la noche",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/es034/episode_full.jpg?v=5f29be99",
+    "thumb_image": "assets/episodes/es034/thumb.jpg?v=a6928d9f",
+    "page_images": [
+      "assets/episodes/es034/page_1.jpg?v=e08e562f",
+      "assets/episodes/es034/page_2.jpg?v=ffa17cd7",
+      "assets/episodes/es034/page_3.jpg?v=b970c146"
+    ],
+    "x_hook": "Pide logs y frascos para una mazmo de nivel 35 y muere en el primer pull.",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es034.html"
+  },
+  {
+    "episode_id": "es035",
+    "episode_number": 35,
+    "story_key": "forever_bubble_cancel_macro_fail",
+    "subreddit": "",
+    "title": "Macro pro de pompa-cancel: auto-KO en 0,1 segundos",
+    "subtitle": "Presumió su macro secreto de tanque Pala y lo aporreó por pánico hasta quitárselo al instante.",
+    "created_at": "2026-12-09T06:36:10Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Paladina no-muerta",
+      "Sacerdotisa elfa de la noche"
+    ],
+    "cast_chips": [
+      {
+        "id": "undead_paladin",
+        "name": "Paladina no-muerta",
+        "color": "#9E9E9E"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Sacerdotisa elfa de la noche",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/es035/episode_full.jpg?v=645b3836",
+    "thumb_image": "assets/episodes/es035/thumb.jpg?v=de78dc20",
+    "page_images": [
+      "assets/episodes/es035/page_1.jpg?v=d4350d7e",
+      "assets/episodes/es035/page_2.jpg?v=dbe9c715",
+      "assets/episodes/es035/page_3.jpg?v=bc298aa9"
+    ],
+    "x_hook": "Todo Pala que pone la pompa y /cancelaura en el mismo botón.",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es035.html"
+  },
+  {
+    "episode_id": "es036",
+    "episode_number": 36,
+    "story_key": "forever_rogue_lockbox_tax",
+    "subreddit": "",
+    "title": "Abrir cofres gratis: se quedó el botín y pagó precio vendedor",
+    "subtitle": "Le dio 10 cofres cerrados a una Pícara majísima y recibió 12 platas y una bomba de humo.",
+    "created_at": "2026-12-09T06:36:54Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Guerrera orca",
+      "Pícara gnoma"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "Guerrera orca",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "Pícara gnoma",
+        "color": "#FFC107"
+      }
+    ],
+    "full_image": "assets/episodes/es036/episode_full.jpg?v=745d8013",
+    "thumb_image": "assets/episodes/es036/thumb.jpg?v=c224d132",
+    "page_images": [
+      "assets/episodes/es036/page_1.jpg?v=ea47dda1",
+      "assets/episodes/es036/page_2.jpg?v=db564612",
+      "assets/episodes/es036/page_3.jpg?v=b5209dec"
+    ],
+    "x_hook": "Me abrió 10 cofres gratis, se quedó los azules y me devolvió 12 platas de vendedor.",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es036.html"
+  },
+  {
+    "episode_id": "es037",
+    "episode_number": 37,
+    "story_key": "forever_ah_bait_flip_karma",
+    "subreddit": "",
+    "title": "Trampa de 11 cobres en subasta: barrida 40 veces",
+    "subtitle": "Puso telas cebo a 11 cobres para engañar novatos y se las compraron todas en 3 segundos.",
+    "created_at": "2026-12-09T06:52:17Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Pícara gnoma",
+      "Chamana trol"
+    ],
+    "cast_chips": [
+      {
+        "id": "gnome_rogue",
+        "name": "Pícara gnoma",
+        "color": "#FFC107"
+      },
+      {
+        "id": "troll_shaman",
+        "name": "Chamana trol",
+        "color": "#00ACC1"
+      }
+    ],
+    "full_image": "assets/episodes/es037/episode_full.jpg?v=263affdb",
+    "thumb_image": "assets/episodes/es037/thumb.jpg?v=8fbde389",
+    "page_images": [
+      "assets/episodes/es037/page_1.jpg?v=ebc96160",
+      "assets/episodes/es037/page_2.jpg?v=0e143e2e",
+      "assets/episodes/es037/page_3.jpg?v=3b9f2870"
+    ],
+    "x_hook": "Cuando el estafador de 11 cobres en subasta se topa con un francotirador.",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es037.html"
+  },
+  {
+    "episode_id": "es038",
+    "episode_number": 38,
+    "story_key": "forever_camping_bonfire_stare",
+    "subreddit": "",
+    "title": "Hoguera encendida a dos dedos de mi saco de dormir",
+    "subtitle": "Quería descansar tranquila para ganar XP y apareció una Sacer sin parpadear asando nubes.",
+    "created_at": "2026-12-09T06:53:01Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Guerrera orca",
+      "Sacerdotisa elfa de la noche"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "Guerrera orca",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Sacerdotisa elfa de la noche",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/es038/episode_full.jpg?v=75170f85",
+    "thumb_image": "assets/episodes/es038/thumb.jpg?v=bd1524f8",
+    "page_images": [
+      "assets/episodes/es038/page_1.jpg?v=27fd9868",
+      "assets/episodes/es038/page_2.jpg?v=8194ead0",
+      "assets/episodes/es038/page_3.jpg?v=bec7a613"
+    ],
+    "x_hook": "Toda la ciudad vacía y me planta la hoguera pegada a la frente.",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es038.html"
+  },
+  {
+    "episode_id": "es039",
+    "episode_number": 39,
+    "story_key": "forever_stormwind_indoor_rain",
+    "subreddit": "",
+    "title": "Ciudad de mármol — Lloviendo a cántaros dentro del techo",
+    "subtitle": "Presumió la gran arquitectura de Ventormenta justo antes del diluvio dentro de la Subasta.",
+    "created_at": "2026-12-09T06:53:47Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Maga celeste",
+      "Chamana trol"
+    ],
+    "cast_chips": [
+      {
+        "id": "skyborne_mage",
+        "name": "Maga celeste",
+        "color": "#29B6F6"
+      },
+      {
+        "id": "troll_shaman",
+        "name": "Chamana trol",
+        "color": "#00ACC1"
+      }
+    ],
+    "full_image": "assets/episodes/es039/episode_full.jpg?v=8675db70",
+    "thumb_image": "assets/episodes/es039/thumb.jpg?v=0fadbdc2",
+    "page_images": [
+      "assets/episodes/es039/page_1.jpg?v=e7e2af5f",
+      "assets/episodes/es039/page_2.jpg?v=5b746dcc",
+      "assets/episodes/es039/page_3.jpg?v=fe098a3a"
+    ],
+    "x_hook": "Presumiendo arquitectura de mármol mientras llueve a cántaros dentro de la Subasta.",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es039.html"
+  },
+  {
+    "episode_id": "es040",
+    "episode_number": 40,
+    "story_key": "forever_hit_max_level_catch22",
+    "subreddit": "",
+    "title": "La trampa ancestral del MMO: ¡Sube al 60 primero!",
+    "subtitle": "¿Aún no eres 60? No sabes nada. ¿Ya eres 60? ¡¿Entonces por qué jugaste 200 horas?!",
+    "created_at": "2026-12-09T06:54:35Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Guerrera orca",
+      "Chamana trol"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "Guerrera orca",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "troll_shaman",
+        "name": "Chamana trol",
+        "color": "#00ACC1"
+      }
+    ],
+    "full_image": "assets/episodes/es040/episode_full.jpg?v=e3313511",
+    "thumb_image": "assets/episodes/es040/thumb.jpg?v=c18c956d",
+    "page_images": [
+      "assets/episodes/es040/page_1.jpg?v=2365b278",
+      "assets/episodes/es040/page_2.jpg?v=33ad0637",
+      "assets/episodes/es040/page_3.jpg?v=ea695e4f"
+    ],
+    "x_hook": "Nv. 35: '¡Sube al 60 para opinar!' -> Sube al 60 -> 'Si no te gusta, ¿pa qué subiste?'",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es040.html"
+  },
+  {
+    "episode_id": "es041",
+    "episode_number": 41,
+    "story_key": "forever_kids_in_bed_fake_dc",
+    "subreddit": "",
+    "title": "«¿Los niños ya duermen?» – El tanque que olvidó al suyo",
+    "subtitle": "El tanque exige 2 horas de BRD sin abandonos, el grupo finge desconexiones uno a uno… y al final el que se pira es él.",
+    "created_at": "2026-12-11T05:29:39Z",
+    "date_short": "2026-12-11",
+    "cut_count": 6,
+    "cast_used": [
+      "Druida tauren",
+      "Pícara gnoma",
+      "Bruja humana",
+      "Paladina no-muerta"
+    ],
+    "cast_chips": [
+      {
+        "id": "tauren_druid",
+        "name": "Druida tauren",
+        "color": "#8D6E63"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "Pícara gnoma",
+        "color": "#FFC107"
+      },
+      {
+        "id": "human_warlock",
+        "name": "Bruja humana",
+        "color": "#6A1B9A"
+      },
+      {
+        "id": "undead_paladin",
+        "name": "Paladina no-muerta",
+        "color": "#9E9E9E"
+      }
+    ],
+    "full_image": "assets/episodes/es041/episode_full.jpg?v=6067a4b9",
+    "thumb_image": "assets/episodes/es041/thumb.jpg?v=f2518ff1",
+    "page_images": [
+      "assets/episodes/es041/page_1.jpg?v=dfd0ef79",
+      "assets/episodes/es041/page_2.jpg?v=a0340b08",
+      "assets/episodes/es041/page_3.jpg?v=beff0cb0"
+    ],
+    "x_hook": "Tanque: «¿Los niños ya duermen? ¡Nadie se pira!» El mismo tanque, 40 minutos después:",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es041.html"
+  }
+]

@@ -1,0 +1,1616 @@
+[
+  {
+    "episode_id": "fr001",
+    "episode_number": 1,
+    "story_key": "forever_free_summons_end",
+    "subreddit": "",
+    "title": "Fini les TP gratuits dès aujourd'hui",
+    "subtitle": "Une Démoniste brûle quatre fragments d'âme pour invoquer tout le groupe… et se fait virer aussitôt.",
+    "created_at": "2026-12-04T06:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "Guerrière orque",
+      "Démoniste humaine",
+      "Voleuse gnome"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "Guerrière orque",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "human_warlock",
+        "name": "Démoniste humaine",
+        "color": "#6A1B9A"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "Voleuse gnome",
+        "color": "#FFC107"
+      }
+    ],
+    "full_image": "assets/episodes/fr001/episode_full.jpg?v=a8893c90",
+    "thumb_image": "assets/episodes/fr001/thumb.jpg?v=8265fac5",
+    "page_images": [
+      "assets/episodes/fr001/page_1.jpg?v=e41b0ff5",
+      "assets/episodes/fr001/page_2.jpg?v=7c36ff50",
+      "assets/episodes/fr001/page_3.jpg?v=63c2c066"
+    ],
+    "x_hook": "4 fragments d'âme dépensés pour invoquer tout le monde -> virée 2 secondes plus tard pour un Mage. La vie de Démoniste.",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr001.html"
+  },
+  {
+    "episode_id": "fr002",
+    "episode_number": 2,
+    "story_key": "forever_six_hours_brd",
+    "subreddit": "",
+    "title": "Six heures aux Profondeurs de Rochenoire",
+    "subtitle": "Une soigneuse débutante adore les donjons… jusqu'à ce qu'un run complet de BRD la brise.",
+    "created_at": "2026-12-04T07:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "Druidesse taurène",
+      "Voleuse gnome",
+      "Démoniste humaine"
+    ],
+    "cast_chips": [
+      {
+        "id": "tauren_druid",
+        "name": "Druidesse taurène",
+        "color": "#8D6E63"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "Voleuse gnome",
+        "color": "#FFC107"
+      },
+      {
+        "id": "human_warlock",
+        "name": "Démoniste humaine",
+        "color": "#6A1B9A"
+      }
+    ],
+    "full_image": "assets/episodes/fr002/episode_full.jpg?v=ecf6c357",
+    "thumb_image": "assets/episodes/fr002/thumb.jpg?v=aa911ae1",
+    "page_images": [
+      "assets/episodes/fr002/page_1.jpg?v=951d846b",
+      "assets/episodes/fr002/page_2.jpg?v=0abe7be3",
+      "assets/episodes/fr002/page_3.jpg?v=9fc0b64d"
+    ],
+    "x_hook": "'Les donjons c'est trop cool ! Les Profondeurs de Rochenoire ça va être rapide, non ?' 6 heures plus tard...",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr002.html"
+  },
+  {
+    "episode_id": "fr003",
+    "episode_number": 3,
+    "story_key": "forever_two_mice_duskwood",
+    "subreddit": "",
+    "title": "Deux petites souris au Bois de la Pénombre",
+    "subtitle": "Une Voleuse se cache de Balafré dans une tente… et découvre qu'elle n'est pas seule.",
+    "created_at": "2026-12-04T08:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "Voleuse gnome",
+      "Chasseresse naine"
+    ],
+    "cast_chips": [
+      {
+        "id": "gnome_rogue",
+        "name": "Voleuse gnome",
+        "color": "#FFC107"
+      },
+      {
+        "id": "dwarf_hunter",
+        "name": "Chasseresse naine",
+        "color": "#2E7D32"
+      }
+    ],
+    "full_image": "assets/episodes/fr003/episode_full.jpg?v=7e8ed69c",
+    "thumb_image": "assets/episodes/fr003/thumb.jpg?v=003fe7fa",
+    "page_images": [
+      "assets/episodes/fr003/page_1.jpg?v=b629fc85",
+      "assets/episodes/fr003/page_2.jpg?v=b2e72285",
+      "assets/episodes/fr003/page_3.jpg?v=f98880b3"
+    ],
+    "x_hook": "Tu te caches dans une tente pour éviter Balafré au Bois de la Pénombre -> et tu croises le regard de la Chasseuse déjà planquée !",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr003.html"
+  },
+  {
+    "episode_id": "fr004",
+    "episode_number": 4,
+    "story_key": "forever_chest_steal_thanks",
+    "subreddit": "",
+    "title": "Merci d'avoir nettoyé le mob !",
+    "subtitle": "Une Druide sue face à un Gnoll gardant un coffre de quête… qu'une Voleuse lui chipe sous le nez.",
+    "created_at": "2026-12-04T09:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "Druidesse taurène",
+      "Voleuse gnome"
+    ],
+    "cast_chips": [
+      {
+        "id": "tauren_druid",
+        "name": "Druidesse taurène",
+        "color": "#8D6E63"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "Voleuse gnome",
+        "color": "#FFC107"
+      }
+    ],
+    "full_image": "assets/episodes/fr004/episode_full.jpg?v=d4569292",
+    "thumb_image": "assets/episodes/fr004/thumb.jpg?v=54eb434b",
+    "page_images": [
+      "assets/episodes/fr004/page_1.jpg?v=0bf106fc",
+      "assets/episodes/fr004/page_2.jpg?v=4489bfa2",
+      "assets/episodes/fr004/page_3.jpg?v=c4c215c4"
+    ],
+    "x_hook": "Tu combats le Gnoll devant le coffre de quête -> une Voleuse passe, le prend, dit merci et lance Sprint.",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr004.html"
+  },
+  {
+    "episode_id": "fr005",
+    "episode_number": 5,
+    "story_key": "forever_wrong_bubble_bop",
+    "subreddit": "",
+    "title": "Mauvaise bulle, bon courage !",
+    "subtitle": "Sous une embuscade Horde, une Paladine confond Bénédiction de protection et Bouclier divin.",
+    "created_at": "2026-12-04T10:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "Mage céleste",
+      "Paladine mort-vivante",
+      "Guerrière orque"
+    ],
+    "cast_chips": [
+      {
+        "id": "skyborne_mage",
+        "name": "Mage céleste",
+        "color": "#29B6F6"
+      },
+      {
+        "id": "undead_paladin",
+        "name": "Paladine mort-vivante",
+        "color": "#9E9E9E"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "Guerrière orque",
+        "color": "#4CAF50"
+      }
+    ],
+    "full_image": "assets/episodes/fr005/episode_full.jpg?v=010a63fd",
+    "thumb_image": "assets/episodes/fr005/thumb.jpg?v=2db4999c",
+    "page_images": [
+      "assets/episodes/fr005/page_1.jpg?v=b7146249",
+      "assets/episodes/fr005/page_2.jpg?v=c60b0274",
+      "assets/episodes/fr005/page_3.jpg?v=60cb40c7"
+    ],
+    "x_hook": "'Embuscade Horde ! Béné de protec, vite !' -> La Paladine panique, lance sa PROPRE bulle et détale !",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr005.html"
+  },
+  {
+    "episode_id": "fr006",
+    "episode_number": 6,
+    "story_key": "forever_infinite_bread_glitch",
+    "subreddit": "",
+    "title": "Le glitch du pain infini",
+    "subtitle": "Une jeune Mage pense devenir riche à Hurlevent en vendant son eau invoquée à l'hôtel des ventes.",
+    "created_at": "2026-12-04T11:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "Mage céleste",
+      "Chasseresse naine"
+    ],
+    "cast_chips": [
+      {
+        "id": "skyborne_mage",
+        "name": "Mage céleste",
+        "color": "#29B6F6"
+      },
+      {
+        "id": "dwarf_hunter",
+        "name": "Chasseresse naine",
+        "color": "#2E7D32"
+      }
+    ],
+    "full_image": "assets/episodes/fr006/episode_full.jpg?v=566e2a50",
+    "thumb_image": "assets/episodes/fr006/thumb.jpg?v=061021ab",
+    "page_images": [
+      "assets/episodes/fr006/page_1.jpg?v=d6f9601e",
+      "assets/episodes/fr006/page_2.jpg?v=c7803965",
+      "assets/episodes/fr006/page_3.jpg?v=a5649de4"
+    ],
+    "x_hook": "Le plan de carrière de tout nouveau Mage : invoquer du pain à l'infini, tout vendre à l'HV, acheter Hurlevent.",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr006.html"
+  },
+  {
+    "episode_id": "fr007",
+    "episode_number": 7,
+    "story_key": "forever_tank_tax_green_loot",
+    "subreddit": "",
+    "title": "La taxe du tank sur le loot vert",
+    "subtitle": "Une soigneuse fait Cupi sur un objet vert banal et découvre une règle de donjon inédite.",
+    "created_at": "2026-12-04T12:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "Druidesse taurène",
+      "Guerrière orque",
+      "Voleuse gnome"
+    ],
+    "cast_chips": [
+      {
+        "id": "tauren_druid",
+        "name": "Druidesse taurène",
+        "color": "#8D6E63"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "Guerrière orque",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "Voleuse gnome",
+        "color": "#FFC107"
+      }
+    ],
+    "full_image": "assets/episodes/fr007/episode_full.jpg?v=043345d0",
+    "thumb_image": "assets/episodes/fr007/thumb.jpg?v=16dc044c",
+    "page_images": [
+      "assets/episodes/fr007/page_1.jpg?v=9681d531",
+      "assets/episodes/fr007/page_2.jpg?v=688e7a6f",
+      "assets/episodes/fr007/page_3.jpg?v=54020f47"
+    ],
+    "x_hook": "Fait Cupi sur un loot vert -> Le tank hurle 'TOUS LES VERTS SONT POUR LE TANK !' et vire la soigneuse qui partait déjà.",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr007.html"
+  },
+  {
+    "episode_id": "fr008",
+    "episode_number": 8,
+    "story_key": "forever_lv30_mage_reality",
+    "subreddit": "",
+    "title": "Mage niveau 30 : retour sur terre",
+    "subtitle": "Deux sangliers calment une jeune Mage trop sûre d'elle… avant que son premier donjon ne la conquière.",
+    "created_at": "2026-12-04T13:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "Mage céleste",
+      "Guerrière orque",
+      "Prêtresse elfe de la nuit"
+    ],
+    "cast_chips": [
+      {
+        "id": "skyborne_mage",
+        "name": "Mage céleste",
+        "color": "#29B6F6"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "Guerrière orque",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Prêtresse elfe de la nuit",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/fr008/episode_full.jpg?v=92e2a5f3",
+    "thumb_image": "assets/episodes/fr008/thumb.jpg?v=e660c416",
+    "page_images": [
+      "assets/episodes/fr008/page_1.jpg?v=e4eee1c6",
+      "assets/episodes/fr008/page_2.jpg?v=6d4169e2",
+      "assets/episodes/fr008/page_3.jpg?v=85dbd107"
+    ],
+    "x_hook": "Mourir contre deux sangliers -> attendre un sort épique au niv. 30 -> recevoir Éclair de givre rang 5 -> tomber amoureuse de son premier donjon !",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr008.html"
+  },
+  {
+    "episode_id": "fr009",
+    "episode_number": 9,
+    "story_key": "forever_paladin_needs_cloth",
+    "subreddit": "",
+    "title": "Si je peux l'équiper, je fais Besoin",
+    "subtitle": "Au Monastère écarlate, une Paladine tank fait Besoin sur la mêlée, le soin ET le tissu.",
+    "created_at": "2026-12-04T14:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "Prêtresse elfe de la nuit",
+      "Paladine mort-vivante",
+      "Mage céleste"
+    ],
+    "cast_chips": [
+      {
+        "id": "nightelf_priest",
+        "name": "Prêtresse elfe de la nuit",
+        "color": "#7E57C2"
+      },
+      {
+        "id": "undead_paladin",
+        "name": "Paladine mort-vivante",
+        "color": "#9E9E9E"
+      },
+      {
+        "id": "skyborne_mage",
+        "name": "Mage céleste",
+        "color": "#29B6F6"
+      }
+    ],
+    "full_image": "assets/episodes/fr009/episode_full.jpg?v=61b9d83e",
+    "thumb_image": "assets/episodes/fr009/thumb.jpg?v=ee0ebe6b",
+    "page_images": [
+      "assets/episodes/fr009/page_1.jpg?v=aeda53ea",
+      "assets/episodes/fr009/page_2.jpg?v=f6b37075",
+      "assets/episodes/fr009/page_3.jpg?v=ab917d26"
+    ],
+    "x_hook": "Paladin tank fait Besoin sur la masse mêlée, le marteau heal ET le tissu mage. 'Si je peux l'équiper, c'est Besoin.'",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr009.html"
+  },
+  {
+    "episode_id": "fr010",
+    "episode_number": 10,
+    "story_key": "forever_six_stacks_water",
+    "subreddit": "",
+    "title": "Six piles d'eau de Mage, s'il te plaît !",
+    "subtitle": "Une Mage propose gentiment de l'eau gratuite et reçoit une commande en gros de 120 bouteilles.",
+    "created_at": "2026-12-04T15:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "Mage céleste",
+      "Druidesse taurène",
+      "Chasseresse naine"
+    ],
+    "cast_chips": [
+      {
+        "id": "skyborne_mage",
+        "name": "Mage céleste",
+        "color": "#29B6F6"
+      },
+      {
+        "id": "tauren_druid",
+        "name": "Druidesse taurène",
+        "color": "#8D6E63"
+      },
+      {
+        "id": "dwarf_hunter",
+        "name": "Chasseresse naine",
+        "color": "#2E7D32"
+      }
+    ],
+    "full_image": "assets/episodes/fr010/episode_full.jpg?v=3dd79dba",
+    "thumb_image": "assets/episodes/fr010/thumb.jpg?v=55d3836a",
+    "page_images": [
+      "assets/episodes/fr010/page_1.jpg?v=d02037ac",
+      "assets/episodes/fr010/page_2.jpg?v=640a50f1",
+      "assets/episodes/fr010/page_3.jpg?v=61e21fd5"
+    ],
+    "x_hook": "'Quelqu'un veut de l'eau ?' -> La soigneuse demande 6 piles, 120 bouteilles ! La Mage : 'J'ai l'air d'un distributeur ?!'",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr010.html"
+  },
+  {
+    "episode_id": "fr011",
+    "episode_number": 11,
+    "story_key": "forever_reset_damage_meter",
+    "subreddit": "",
+    "title": "Réinitialise ton Damage Meter",
+    "subtitle": "Une Démoniste arrogante critique le DPS de la Chasseuse… avant d'appuyer sur Reset.",
+    "created_at": "2026-12-04T16:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "Démoniste humaine",
+      "Chasseresse naine",
+      "Chamane trolle"
+    ],
+    "cast_chips": [
+      {
+        "id": "human_warlock",
+        "name": "Démoniste humaine",
+        "color": "#6A1B9A"
+      },
+      {
+        "id": "dwarf_hunter",
+        "name": "Chasseresse naine",
+        "color": "#2E7D32"
+      },
+      {
+        "id": "troll_shaman",
+        "name": "Chamane trolle",
+        "color": "#00ACC1"
+      }
+    ],
+    "full_image": "assets/episodes/fr011/episode_full.jpg?v=73b830c3",
+    "thumb_image": "assets/episodes/fr011/thumb.jpg?v=d4315725",
+    "page_images": [
+      "assets/episodes/fr011/page_1.jpg?v=1b5b5f5e",
+      "assets/episodes/fr011/page_2.jpg?v=eb907e73",
+      "assets/episodes/fr011/page_3.jpg?v=3c141f3a"
+    ],
+    "x_hook": "Démoniste qui critique le DPS -> 'Euh, t'as pas reset depuis le donjon d'avant.' -> Clique Reset -> Bonne dernière et quitte le groupe !",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr011.html"
+  },
+  {
+    "episode_id": "fr012",
+    "episode_number": 12,
+    "story_key": "forever_newbie_tank_pep_talk",
+    "subreddit": "",
+    "title": "Discours de motivation pour tank débutant",
+    "subtitle": "Une Guerrière vétérane rassure un jeune tank nerveux… et tacle gratuitement tous les DPS.",
+    "created_at": "2026-12-04T17:00:00Z",
+    "date_short": "2026-12-04",
+    "cut_count": 6,
+    "cast_used": [
+      "Paladine mort-vivante",
+      "Guerrière orque",
+      "Chasseresse naine"
+    ],
+    "cast_chips": [
+      {
+        "id": "undead_paladin",
+        "name": "Paladine mort-vivante",
+        "color": "#9E9E9E"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "Guerrière orque",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "dwarf_hunter",
+        "name": "Chasseresse naine",
+        "color": "#2E7D32"
+      }
+    ],
+    "full_image": "assets/episodes/fr012/episode_full.jpg?v=d2b20d22",
+    "thumb_image": "assets/episodes/fr012/thumb.jpg?v=24effbbd",
+    "page_images": [
+      "assets/episodes/fr012/page_1.jpg?v=b1536d83",
+      "assets/episodes/fr012/page_2.jpg?v=e120c306",
+      "assets/episodes/fr012/page_3.jpg?v=0f29f6ac"
+    ],
+    "x_hook": "Tank vétérane encourageant un débutant : 'N'aie jamais peur de tanker ! De toute façon, tous les lâches jouent DPS.'",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr012.html"
+  },
+  {
+    "episode_id": "fr013",
+    "episode_number": 13,
+    "story_key": "forever_wall_skip",
+    "subreddit": "",
+    "title": "Tournez-vous, je rate le saut sinon !",
+    "subtitle": "Une tank orque arrête tout le groupe devant un petit muret pour une raison bien connue.",
+    "created_at": "2026-12-07T08:00:00Z",
+    "date_short": "2026-12-07",
+    "cut_count": 6,
+    "cast_used": [
+      "Guerrière orque",
+      "Prêtresse elfe de la nuit",
+      "Voleuse gnome"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "Guerrière orque",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Prêtresse elfe de la nuit",
+        "color": "#7E57C2"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "Voleuse gnome",
+        "color": "#FFC107"
+      }
+    ],
+    "full_image": "assets/episodes/fr013/episode_full.jpg?v=8fc5bc06",
+    "thumb_image": "assets/episodes/fr013/thumb.jpg?v=c9cc612c",
+    "page_images": [
+      "assets/episodes/fr013/page_1.jpg?v=629622c0",
+      "assets/episodes/fr013/page_2.jpg?v=ff8e8b85",
+      "assets/episodes/fr013/page_3.jpg?v=b52ae0df"
+    ],
+    "x_hook": "Le tank avant un skip de donjon : 'Tournez-vous tous. J'arrive littéralement pas à sauter si on me regarde.' *20 secondes de petits sauts* 'C'est bon, vous pouvez regarder.'",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr013.html"
+  },
+  {
+    "episode_id": "fr014",
+    "episode_number": 14,
+    "story_key": "forever_fake_bear_tank",
+    "subreddit": "",
+    "title": "Les Fakes drood tank, on vous voit !",
+    "subtitle": "Une druide spé chat tag en tank en jurant que « ça passe toujours »… grâce au heal en sueur.",
+    "created_at": "2026-12-08T00:00:00Z",
+    "date_short": "2026-12-08",
+    "cut_count": 6,
+    "cast_used": [
+      "Druidesse taurène",
+      "Prêtresse elfe de la nuit"
+    ],
+    "cast_chips": [
+      {
+        "id": "tauren_druid",
+        "name": "Druidesse taurène",
+        "color": "#8D6E63"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Prêtresse elfe de la nuit",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/fr014/episode_full.jpg?v=83aa4683",
+    "thumb_image": "assets/episodes/fr014/thumb.jpg?v=7a8d1313",
+    "page_images": [
+      "assets/episodes/fr014/page_1.jpg?v=e0cf3847",
+      "assets/episodes/fr014/page_2.jpg?v=c5cc857a",
+      "assets/episodes/fr014/page_3.jpg?v=9cbd8309"
+    ],
+    "x_hook": "Drood spé chat qui tag tank : 'On m'a jamais rien dit, ça passe toujours !' Le heal au bord du malaise : 'Parce qu'il n'y a QUE le heal qui voit tes 0 talents tank !'",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr014.html"
+  },
+  {
+    "episode_id": "fr015",
+    "episode_number": 15,
+    "story_key": "forever_pvp_ganker_karma",
+    "subreddit": "",
+    "title": "10 niveaux de plus… et tu perds quand même ?",
+    "subtitle": "Une voleuse saute sur une Mage céleste 10 niveaux en dessous — et se fait humilier en 1v1 réglo.",
+    "created_at": "2026-12-08T01:00:00Z",
+    "date_short": "2026-12-08",
+    "cut_count": 6,
+    "cast_used": [
+      "Voleuse gnome",
+      "Mage céleste"
+    ],
+    "cast_chips": [
+      {
+        "id": "gnome_rogue",
+        "name": "Voleuse gnome",
+        "color": "#FFC107"
+      },
+      {
+        "id": "skyborne_mage",
+        "name": "Mage céleste",
+        "color": "#29B6F6"
+      }
+    ],
+    "full_image": "assets/episodes/fr015/episode_full.jpg?v=f25230dc",
+    "thumb_image": "assets/episodes/fr015/thumb.jpg?v=5e15c34e",
+    "page_images": [
+      "assets/episodes/fr015/page_1.jpg?v=9dcda7c3",
+      "assets/episodes/fr015/page_2.jpg?v=57432d9e",
+      "assets/episodes/fr015/page_3.jpg?v=1b376033"
+    ],
+    "x_hook": "Ganker PvP avec 10 niveaux d'avance : engage de face une Mage full vie, finit en mouton et fuit en criant 'La prochaine fois j'attends que t'aies 10% PV !'",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr015.html"
+  },
+  {
+    "episode_id": "fr016",
+    "episode_number": 16,
+    "story_key": "forever_hunter_weapon",
+    "subreddit": "",
+    "title": "Tout est une arme de Chasseur !",
+    "subtitle": "Une Chasseuse jure de ne faire Besoin que sur ses vrais upgrades… jusqu'au bâton +22 Soins.",
+    "created_at": "2026-12-07T11:00:00Z",
+    "date_short": "2026-12-07",
+    "cut_count": 6,
+    "cast_used": [
+      "Chasseresse naine",
+      "Prêtresse elfe de la nuit"
+    ],
+    "cast_chips": [
+      {
+        "id": "dwarf_hunter",
+        "name": "Chasseresse naine",
+        "color": "#2E7D32"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Prêtresse elfe de la nuit",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/fr016/episode_full.jpg?v=ce2dab8d",
+    "thumb_image": "assets/episodes/fr016/thumb.jpg?v=20235017",
+    "page_images": [
+      "assets/episodes/fr016/page_1.jpg?v=6b9ea3f2",
+      "assets/episodes/fr016/page_2.jpg?v=253eac98",
+      "assets/episodes/fr016/page_3.jpg?v=992a3eaa"
+    ],
+    "x_hook": "Chasseuse avant le boss : 'Je fais Besoin que sur mes vrais upgrades.' *Un bâton +22 Soins tombe* Besoin 99 : 'C'est BiS pour Guérison du familier !'",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr016.html"
+  },
+  {
+    "episode_id": "fr017",
+    "episode_number": 17,
+    "story_key": "forever_mind_control_cliff",
+    "subreddit": "",
+    "title": "Zéro pex : 2h par jour de Contrôle mental",
+    "subtitle": "Venue sur WoW pour jeter des gens des falaises, cette Prêtresse a oublié de monter de niveau.",
+    "created_at": "2026-12-08T02:10:00Z",
+    "date_short": "2026-12-08",
+    "cut_count": 6,
+    "cast_used": [
+      "Prêtresse elfe de la nuit",
+      "Guerrière orque",
+      "Chasseresse naine"
+    ],
+    "cast_chips": [
+      {
+        "id": "nightelf_priest",
+        "name": "Prêtresse elfe de la nuit",
+        "color": "#7E57C2"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "Guerrière orque",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "dwarf_hunter",
+        "name": "Chasseresse naine",
+        "color": "#2E7D32"
+      }
+    ],
+    "full_image": "assets/episodes/fr017/episode_full.jpg?v=0f303c53",
+    "thumb_image": "assets/episodes/fr017/thumb.jpg?v=f55438c5",
+    "page_images": [
+      "assets/episodes/fr017/page_1.jpg?v=cf7c7628",
+      "assets/episodes/fr017/page_2.jpg?v=809ac075",
+      "assets/episodes/fr017/page_3.jpg?v=3853517d"
+    ],
+    "x_hook": "Venue pour les clips de Contrôle mental -> 2h par jour entre Mille pointes, viaduc de Thandol et bateau de Baie-du-Butin. 'Je pexerai le mois prochain !'",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr017.html"
+  },
+  {
+    "episode_id": "fr018",
+    "episode_number": 18,
+    "story_key": "forever_veteran_hunter_pull",
+    "subreddit": "",
+    "title": "La vétérane de 20 ans qui pull 3 packs",
+    "subtitle": "Une Chasseuse « 20 ans d'expérience » double le tank, lance Flèches multiples et réclame un merci.",
+    "created_at": "2026-12-08T02:20:00Z",
+    "date_short": "2026-12-08",
+    "cut_count": 6,
+    "cast_used": [
+      "Guerrière orque",
+      "Druidesse taurène",
+      "Chasseresse naine"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "Guerrière orque",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "tauren_druid",
+        "name": "Druidesse taurène",
+        "color": "#8D6E63"
+      },
+      {
+        "id": "dwarf_hunter",
+        "name": "Chasseresse naine",
+        "color": "#2E7D32"
+      }
+    ],
+    "full_image": "assets/episodes/fr018/episode_full.jpg?v=2a60bb4f",
+    "thumb_image": "assets/episodes/fr018/thumb.jpg?v=5f91a5e5",
+    "page_images": [
+      "assets/episodes/fr018/page_1.jpg?v=ffeda8db",
+      "assets/episodes/fr018/page_2.jpg?v=543b0835",
+      "assets/episodes/fr018/page_3.jpg?v=5919f29e"
+    ],
+    "x_hook": "'J'ai 20 ans de WoW, suivez-moi !' -> Flèches multiples sur 3 packs -> 'Heureusement que je suis là !'",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr018.html"
+  },
+  {
+    "episode_id": "fr019",
+    "episode_number": 19,
+    "story_key": "forever_healer_strike",
+    "subreddit": "",
+    "title": "DPS, full vie, gère ta mana et pas de loot !",
+    "subtitle": "Le groupe exige l'impossible de sa soigneuse… qui se met aussitôt en grève de la boisson.",
+    "created_at": "2026-12-08T02:30:00Z",
+    "date_short": "2026-12-08",
+    "cut_count": 6,
+    "cast_used": [
+      "Prêtresse elfe de la nuit",
+      "Guerrière orque",
+      "Mage céleste"
+    ],
+    "cast_chips": [
+      {
+        "id": "nightelf_priest",
+        "name": "Prêtresse elfe de la nuit",
+        "color": "#7E57C2"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "Guerrière orque",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "skyborne_mage",
+        "name": "Mage céleste",
+        "color": "#29B6F6"
+      }
+    ],
+    "full_image": "assets/episodes/fr019/episode_full.jpg?v=1e0645c4",
+    "thumb_image": "assets/episodes/fr019/thumb.jpg?v=171cf15f",
+    "page_images": [
+      "assets/episodes/fr019/page_1.jpg?v=f2238046",
+      "assets/episodes/fr019/page_2.jpg?v=7ba4d8ff",
+      "assets/episodes/fr019/page_3.jpg?v=5a1ecc8b"
+    ],
+    "x_hook": "'Heal, DPS un peu, tiens tout le monde full vie, gère ta mana et touche pas au stuff puissance !' Le heal : 'Je tanke et je DPS solo aussi ?'",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr019.html"
+  },
+  {
+    "episode_id": "fr020",
+    "episode_number": 20,
+    "story_key": "forever_quit_at_59_ding_60",
+    "subreddit": "",
+    "title": "J'arrête WoW aujourd'hui... (Ding 60 !)",
+    "subtitle": "Une Guerrière annonce solennellement qu'elle arrête le jeu — pour piéger son amie avec son Ding 60.",
+    "created_at": "2026-12-08T02:40:00Z",
+    "date_short": "2026-12-08",
+    "cut_count": 6,
+    "cast_used": [
+      "Guerrière orque",
+      "Chamane trolle",
+      "Druidesse taurène"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "Guerrière orque",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "troll_shaman",
+        "name": "Chamane trolle",
+        "color": "#00ACC1"
+      },
+      {
+        "id": "tauren_druid",
+        "name": "Druidesse taurène",
+        "color": "#8D6E63"
+      }
+    ],
+    "full_image": "assets/episodes/fr020/episode_full.jpg?v=b01e9e87",
+    "thumb_image": "assets/episodes/fr020/thumb.jpg?v=15dc11bb",
+    "page_images": [
+      "assets/episodes/fr020/page_1.jpg?v=192826e2",
+      "assets/episodes/fr020/page_2.jpg?v=223295a8",
+      "assets/episodes/fr020/page_3.jpg?v=c6e7fb4c"
+    ],
+    "x_hook": "Guerrière : 'J'arrête ce jeu aujourd'hui.' Amie paniquée : 'T'es presque 60 !' Guerrière : 'Mon faible moi niveau 59 arrête... je renais NIVEAU MAX !'",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr020.html"
+  },
+  {
+    "episode_id": "fr021",
+    "episode_number": 21,
+    "story_key": "forever_delay_the_raid",
+    "subreddit": "",
+    "title": "Il faut reporter le raid ! (Raison sérieuse)",
+    "subtitle": "Une Paladine très solennelle exige le report du raid… pour une raison d'une honnêteté désarmante.",
+    "created_at": "2026-12-08T02:50:00Z",
+    "date_short": "2026-12-08",
+    "cut_count": 6,
+    "cast_used": [
+      "Paladine mort-vivante",
+      "Guerrière orque"
+    ],
+    "cast_chips": [
+      {
+        "id": "undead_paladin",
+        "name": "Paladine mort-vivante",
+        "color": "#9E9E9E"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "Guerrière orque",
+        "color": "#4CAF50"
+      }
+    ],
+    "full_image": "assets/episodes/fr021/episode_full.jpg?v=ae53dffc",
+    "thumb_image": "assets/episodes/fr021/thumb.jpg?v=f4334c6c",
+    "page_images": [
+      "assets/episodes/fr021/page_1.jpg?v=c4bfda99",
+      "assets/episodes/fr021/page_2.jpg?v=87fa43fd",
+      "assets/episodes/fr021/page_3.jpg?v=6e573e47"
+    ],
+    "x_hook": "'Il faut absolument reporter l'ouverture du raid.' 'Un bug ? L'équilibrage ?' 'Non, je suis juste pas encore niveau 60.'",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr021.html"
+  },
+  {
+    "episode_id": "fr022",
+    "episode_number": 22,
+    "story_key": "forever_mage_water_rank",
+    "subreddit": "",
+    "title": "Comment faire vriller un Mage en 1 seconde",
+    "subtitle": "Réclamer de l'eau gratuite, recevoir de l'Eau cristalline rang max… et demander « la meilleure ».",
+    "created_at": "2026-12-08T03:00:00Z",
+    "date_short": "2026-12-08",
+    "cut_count": 5,
+    "cast_used": [
+      "Voleuse gnome",
+      "Mage céleste"
+    ],
+    "cast_chips": [
+      {
+        "id": "gnome_rogue",
+        "name": "Voleuse gnome",
+        "color": "#FFC107"
+      },
+      {
+        "id": "skyborne_mage",
+        "name": "Mage céleste",
+        "color": "#29B6F6"
+      }
+    ],
+    "full_image": "assets/episodes/fr022/episode_full.jpg?v=ac24f7e0",
+    "thumb_image": "assets/episodes/fr022/thumb.jpg?v=49af03c5",
+    "page_images": [
+      "assets/episodes/fr022/page_1.jpg?v=e0c8a0b5",
+      "assets/episodes/fr022/page_2.jpg?v=fdf9c7d9",
+      "assets/episodes/fr022/page_3.jpg?v=cdcab07e"
+    ],
+    "x_hook": "'Mage, t'as de l'eau gratuite ?' -> Donne de l'Eau cristalline rang max -> 'Non, donne celle de plus haut niveau.' -> Drapeau de duel planté.",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr022.html"
+  },
+  {
+    "episode_id": "fr023",
+    "episode_number": 23,
+    "story_key": "forever_lone_wolf_bear",
+    "subreddit": "",
+    "title": "Besoin pour revendre… et Loup solitaire AVEC familier",
+    "subtitle": "Une Chasseuse vend au marchand le collier bleu gagné au Besoin, puis révèle son talent Loup solitaire.",
+    "created_at": "2026-12-08T03:10:00Z",
+    "date_short": "2026-12-08",
+    "cut_count": 6,
+    "cast_used": [
+      "Chasseresse naine",
+      "Chamane trolle",
+      "Démoniste humaine"
+    ],
+    "cast_chips": [
+      {
+        "id": "dwarf_hunter",
+        "name": "Chasseresse naine",
+        "color": "#2E7D32"
+      },
+      {
+        "id": "troll_shaman",
+        "name": "Chamane trolle",
+        "color": "#00ACC1"
+      },
+      {
+        "id": "human_warlock",
+        "name": "Démoniste humaine",
+        "color": "#6A1B9A"
+      }
+    ],
+    "full_image": "assets/episodes/fr023/episode_full.jpg?v=96550727",
+    "thumb_image": "assets/episodes/fr023/thumb.jpg?v=91c5b325",
+    "page_images": [
+      "assets/episodes/fr023/page_1.jpg?v=f916012c",
+      "assets/episodes/fr023/page_2.jpg?v=45f5c149",
+      "assets/episodes/fr023/page_3.jpg?v=715acd19"
+    ],
+    "x_hook": "Fait Besoin sur un collier bleu -> le vend au marchand -> le groupe inspecte ses talents -> Loup solitaire (+20% sans familier) avec son ourson juste à côté !",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr023.html"
+  },
+  {
+    "episode_id": "fr024",
+    "episode_number": 24,
+    "story_key": "forever_boat_dance_battle",
+    "subreddit": "",
+    "title": "Débutante sur le bateau : battle de danse avec la Horde",
+    "subtitle": "Tout juste sortie de la zone de départ au niv. 14, elle finit en battle /danser sur le bateau de Baie-du-Butin.",
+    "created_at": "2026-12-08T03:20:00Z",
+    "date_short": "2026-12-08",
+    "cut_count": 6,
+    "cast_used": [
+      "Prêtresse elfe de la nuit",
+      "Voleuse gnome",
+      "Guerrière orque"
+    ],
+    "cast_chips": [
+      {
+        "id": "nightelf_priest",
+        "name": "Prêtresse elfe de la nuit",
+        "color": "#7E57C2"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "Voleuse gnome",
+        "color": "#FFC107"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "Guerrière orque",
+        "color": "#4CAF50"
+      }
+    ],
+    "full_image": "assets/episodes/fr024/episode_full.jpg?v=c991cd31",
+    "thumb_image": "assets/episodes/fr024/thumb.jpg?v=ea8565b3",
+    "page_images": [
+      "assets/episodes/fr024/page_1.jpg?v=40a75a62",
+      "assets/episodes/fr024/page_2.jpg?v=11cc91c3",
+      "assets/episodes/fr024/page_3.jpg?v=961a6b2e"
+    ],
+    "x_hook": "Une débutante prend son premier joueur Horde pour un boss -> le croise sur le bateau -> aucune langue commune, donc battle de /danser !",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr024.html"
+  },
+  {
+    "episode_id": "fr025",
+    "episode_number": 25,
+    "story_key": "forever_full_demo_warlock",
+    "subreddit": "",
+    "title": "0 Affliction, 0 Destruction, 44 Démonologie",
+    "subtitle": "La Guerrière demande sa spé à la Démoniste — et découvre le plus pur arbre 0/44/0 d'Azeroth.",
+    "created_at": "2026-12-08T03:30:00Z",
+    "date_short": "2026-12-08",
+    "cut_count": 6,
+    "cast_used": [
+      "Guerrière orque",
+      "Démoniste humaine"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "Guerrière orque",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "human_warlock",
+        "name": "Démoniste humaine",
+        "color": "#6A1B9A"
+      }
+    ],
+    "full_image": "assets/episodes/fr025/episode_full.jpg?v=52baecfd",
+    "thumb_image": "assets/episodes/fr025/thumb.jpg?v=573378ee",
+    "page_images": [
+      "assets/episodes/fr025/page_1.jpg?v=1a34cac5",
+      "assets/episodes/fr025/page_2.jpg?v=da33e0a5",
+      "assets/episodes/fr025/page_3.jpg?v=527caec6"
+    ],
+    "x_hook": "'T'es Affli ou Destru ?' Démoniste : 'Aucun des deux — 0/44/0, j'ai cliqué TOUTE la branche Démonologie de haut en bas.' Respect absolu.",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr025.html"
+  },
+  {
+    "episode_id": "fr026",
+    "episode_number": 26,
+    "story_key": "forever_hunter_ignores_los",
+    "subreddit": "",
+    "title": "Pull LoS du tank débutant… ruiné par une Chasseuse zen",
+    "subtitle": "Le tank demande à tous de se cacher derrière le pilier — la Chasseuse reste au milieu faire son 1v1.",
+    "created_at": "2026-12-08T03:40:00Z",
+    "date_short": "2026-12-08",
+    "cut_count": 6,
+    "cast_used": [
+      "Guerrière orque",
+      "Prêtresse elfe de la nuit",
+      "Chasseresse naine"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "Guerrière orque",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Prêtresse elfe de la nuit",
+        "color": "#7E57C2"
+      },
+      {
+        "id": "dwarf_hunter",
+        "name": "Chasseresse naine",
+        "color": "#2E7D32"
+      }
+    ],
+    "full_image": "assets/episodes/fr026/episode_full.jpg?v=ef007479",
+    "thumb_image": "assets/episodes/fr026/thumb.jpg?v=65a5c52b",
+    "page_images": [
+      "assets/episodes/fr026/page_1.jpg?v=a0bf9fe5",
+      "assets/episodes/fr026/page_2.jpg?v=7813e0b9",
+      "assets/episodes/fr026/page_3.jpg?v=19476d64"
+    ],
+    "x_hook": "Tank débutant : 'Cachez-vous derrière le mur pour casser la ligne de vue !' Chasseuse : 'Oh, j'ai la portée d'ici !' -> 'Mon 1v1 se passe bien, pourquoi tu râles ?'",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr026.html"
+  },
+  {
+    "episode_id": "fr027",
+    "episode_number": 27,
+    "story_key": "forever_brd_moira_quest_betrayal",
+    "subreddit": "",
+    "title": "2h de BRD full run : « Touchez pas à Moira ! »",
+    "subtitle": "Elle guide tout le PU dans les Profondeurs pendant 2 heures pour une seule quête — avant qu'un DPS ne la fume « pour le butin ».",
+    "created_at": "2026-12-08T08:13:43Z",
+    "date_short": "2026-12-08",
+    "cut_count": 6,
+    "cast_used": [
+      "Druidesse taurène",
+      "Paladine mort-vivante",
+      "Voleuse gnome"
+    ],
+    "cast_chips": [
+      {
+        "id": "tauren_druid",
+        "name": "Druidesse taurène",
+        "color": "#8D6E63"
+      },
+      {
+        "id": "undead_paladin",
+        "name": "Paladine mort-vivante",
+        "color": "#9E9E9E"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "Voleuse gnome",
+        "color": "#FFC107"
+      }
+    ],
+    "full_image": "assets/episodes/fr027/episode_full.jpg?v=0a5bd856",
+    "thumb_image": "assets/episodes/fr027/thumb.jpg?v=cda70aca",
+    "page_images": [
+      "assets/episodes/fr027/page_1.jpg?v=4e434fdd",
+      "assets/episodes/fr027/page_2.jpg?v=4441f4dc",
+      "assets/episodes/fr027/page_3.jpg?v=03fa4e3a"
+    ],
+    "x_hook": "2h à carry un PU en BRD avec UNE consigne : touchez pas à Moira ! Le DPS la fume « pour le butin » puis « ty a+++ » + pierre de foyer.",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr027.html"
+  },
+  {
+    "episode_id": "fr028",
+    "episode_number": 28,
+    "story_key": "forever_everyone_needs_offspec",
+    "subreddit": "",
+    "title": "Tout le PU fait Besoin « pour ma spé off ! »",
+    "subtitle": "Le heal fait Besoin sur du stuff DPS, le tank aussi — alors la Mage pure DPS s'invente une spé off de génie.",
+    "created_at": "2026-12-09T01:16:17Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Mage céleste",
+      "Guerrière orque",
+      "Prêtresse elfe de la nuit"
+    ],
+    "cast_chips": [
+      {
+        "id": "skyborne_mage",
+        "name": "Mage céleste",
+        "color": "#29B6F6"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "Guerrière orque",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Prêtresse elfe de la nuit",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/fr028/episode_full.jpg?v=f76b454b",
+    "thumb_image": "assets/episodes/fr028/thumb.jpg?v=3b5ea2fd",
+    "page_images": [
+      "assets/episodes/fr028/page_1.jpg?v=4968c757",
+      "assets/episodes/fr028/page_2.jpg?v=71b974f8",
+      "assets/episodes/fr028/page_3.jpg?v=8fbfea79"
+    ],
+    "x_hook": "Le heal fait Besoin sur du stuff DPS (« spé off ! »), le tank aussi (« j'avais la flemme de tag DPS »). La Mage fait donc Besoin sur le bouclier de tank.",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr028.html"
+  },
+  {
+    "episode_id": "fr029",
+    "episode_number": 29,
+    "story_key": "forever_hr_everything_pug",
+    "subreddit": "",
+    "title": "LFM DJ rapide — Juste une « petite » liste HR",
+    "subtitle": "Tout le butin est réservé, mais le chef s'étonne que personne ne vienne tanker.",
+    "created_at": "2026-12-09T06:12:38Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Voleuse gnome",
+      "Guerrière orque",
+      "Druidesse taurène"
+    ],
+    "cast_chips": [
+      {
+        "id": "gnome_rogue",
+        "name": "Voleuse gnome",
+        "color": "#FFC107"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "Guerrière orque",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "tauren_druid",
+        "name": "Druidesse taurène",
+        "color": "#8D6E63"
+      }
+    ],
+    "full_image": "assets/episodes/fr029/episode_full.jpg?v=8e8ce74d",
+    "thumb_image": "assets/episodes/fr029/thumb.jpg?v=f5b99ddc",
+    "page_images": [
+      "assets/episodes/fr029/page_1.jpg?v=67d2fdad",
+      "assets/episodes/fr029/page_2.jpg?v=c83c688e",
+      "assets/episodes/fr029/page_3.jpg?v=8e1c2cda"
+    ],
+    "x_hook": "LFM DJ PU, manque tank + heal ! (Promis, juste 47 loots HR)",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr029.html"
+  },
+  {
+    "episode_id": "fr030",
+    "episode_number": 30,
+    "story_key": "forever_southshore_ghost_marathon",
+    "subreddit": "",
+    "title": "Tous les chemins mènent au cimetière d'Austrivage",
+    "subtitle": "Tu meurs n'importe où au nord ? Cadeau : 10 minutes de marathon en fantôme.",
+    "created_at": "2026-12-09T06:14:40Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Mage céleste",
+      "Prêtresse elfe de la nuit"
+    ],
+    "cast_chips": [
+      {
+        "id": "skyborne_mage",
+        "name": "Mage céleste",
+        "color": "#29B6F6"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Prêtresse elfe de la nuit",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/fr030/episode_full.jpg?v=dd5f76a6",
+    "thumb_image": "assets/episodes/fr030/thumb.jpg?v=fe9b0cf7",
+    "page_images": [
+      "assets/episodes/fr030/page_1.jpg?v=9bce074f",
+      "assets/episodes/fr030/page_2.jpg?v=26bb6a41",
+      "assets/episodes/fr030/page_3.jpg?v=b52c1a30"
+    ],
+    "x_hook": "Tu meurs à Alterac ? Austrivage. Forêt des Pins argentés ? Austrivage.",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr030.html"
+  },
+  {
+    "episode_id": "fr031",
+    "episode_number": 31,
+    "story_key": "forever_patch_day_ui_wiped",
+    "subreddit": "",
+    "title": "Jour de patch : Raccourcis rasés en plein pull",
+    "subtitle": "Connectée pile pour le boss : barre vide avec Attaque, Boule de feu rang 1 et Pierre de foyer.",
+    "created_at": "2026-12-09T06:16:38Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Guerrière orque",
+      "Mage céleste"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "Guerrière orque",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "skyborne_mage",
+        "name": "Mage céleste",
+        "color": "#29B6F6"
+      }
+    ],
+    "full_image": "assets/episodes/fr031/episode_full.jpg?v=8bd965fd",
+    "thumb_image": "assets/episodes/fr031/thumb.jpg?v=20fbde8f",
+    "page_images": [
+      "assets/episodes/fr031/page_1.jpg?v=7b0b1b66",
+      "assets/episodes/fr031/page_2.jpg?v=b43ac1d0",
+      "assets/episodes/fr031/page_3.jpg?v=6fcebe61"
+    ],
+    "x_hook": "Quand la MAJ efface toute ton interface au moment exact où le tank pull.",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr031.html"
+  },
+  {
+    "episode_id": "fr032",
+    "episode_number": 32,
+    "story_key": "forever_hunter_three_stable_slots",
+    "subreddit": "",
+    "title": "3 places d'écurie contre toutes les bêtes mignonnes",
+    "subtitle": "Elle croise une chouette rare, mais son bébé ours dégaine le regard le plus fatal d'Azeroth.",
+    "created_at": "2026-12-09T06:18:30Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Chasseresse naine",
+      "Druidesse taurène"
+    ],
+    "cast_chips": [
+      {
+        "id": "dwarf_hunter",
+        "name": "Chasseresse naine",
+        "color": "#2E7D32"
+      },
+      {
+        "id": "tauren_druid",
+        "name": "Druidesse taurène",
+        "color": "#8D6E63"
+      }
+    ],
+    "full_image": "assets/episodes/fr032/episode_full.jpg?v=7a7a0923",
+    "thumb_image": "assets/episodes/fr032/thumb.jpg?v=73e01bfd",
+    "page_images": [
+      "assets/episodes/fr032/page_1.jpg?v=c7658464",
+      "assets/episodes/fr032/page_2.jpg?v=d98542f7",
+      "assets/episodes/fr032/page_3.jpg?v=10629d50"
+    ],
+    "x_hook": "Le vrai boss ultime du Hunt : choisir qui virer des 3 places d'écurie.",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr032.html"
+  },
+  {
+    "episode_id": "fr033",
+    "episode_number": 33,
+    "story_key": "forever_tank_service_for_gold",
+    "subreddit": "",
+    "title": "Service Tank : 30 po + tous les verts + pourboire",
+    "subtitle": "Un DJ chill coûte désormais un menu gastronomique… jusqu'à ce que la Démo casse les prix.",
+    "created_at": "2026-12-09T06:34:26Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Voleuse gnome",
+      "Guerrière orque",
+      "Démoniste humaine"
+    ],
+    "cast_chips": [
+      {
+        "id": "gnome_rogue",
+        "name": "Voleuse gnome",
+        "color": "#FFC107"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "Guerrière orque",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "human_warlock",
+        "name": "Démoniste humaine",
+        "color": "#6A1B9A"
+      }
+    ],
+    "full_image": "assets/episodes/fr033/episode_full.jpg?v=fd2254a8",
+    "thumb_image": "assets/episodes/fr033/thumb.jpg?v=39c0c7aa",
+    "page_images": [
+      "assets/episodes/fr033/page_1.jpg?v=9b629b4b",
+      "assets/episodes/fr033/page_2.jpg?v=eccf5de7",
+      "assets/episodes/fr033/page_3.jpg?v=36fe1d6e"
+    ],
+    "x_hook": "Vend service tank 30 po + verts. La Démo : Mon marcheur du Vide bosse pour 1 éclat.",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr033.html"
+  },
+  {
+    "episode_id": "fr034",
+    "episode_number": 34,
+    "story_key": "forever_tryhard_lv35_dungeon",
+    "subreddit": "",
+    "title": "Logs et flacons exigés pour un DJ niveau 35",
+    "subtitle": "Il demande des world buffs pour le Monastère, puis meurt sur le tout premier pack.",
+    "created_at": "2026-12-09T06:35:17Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Paladine mort-vivante",
+      "Prêtresse elfe de la nuit"
+    ],
+    "cast_chips": [
+      {
+        "id": "undead_paladin",
+        "name": "Paladine mort-vivante",
+        "color": "#9E9E9E"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Prêtresse elfe de la nuit",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/fr034/episode_full.jpg?v=0af1b3f1",
+    "thumb_image": "assets/episodes/fr034/thumb.jpg?v=a6928d9f",
+    "page_images": [
+      "assets/episodes/fr034/page_1.jpg?v=3db911cd",
+      "assets/episodes/fr034/page_2.jpg?v=0e00df90",
+      "assets/episodes/fr034/page_3.jpg?v=f07bf976"
+    ],
+    "x_hook": "Le tryhard qui demande tes logs au Monastère niv. 35 et wipe au premier pull.",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr034.html"
+  },
+  {
+    "episode_id": "fr035",
+    "episode_number": 35,
+    "story_key": "forever_bubble_cancel_macro_fail",
+    "subreddit": "",
+    "title": "Macro bulle-cancel de pro : auto-KO en 0,1 seconde",
+    "subtitle": "Il vante sa macro secrète de tank Pala, puis spamme la touche par panique et l'annule direct.",
+    "created_at": "2026-12-09T06:36:10Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Paladine mort-vivante",
+      "Prêtresse elfe de la nuit"
+    ],
+    "cast_chips": [
+      {
+        "id": "undead_paladin",
+        "name": "Paladine mort-vivante",
+        "color": "#9E9E9E"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Prêtresse elfe de la nuit",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/fr035/episode_full.jpg?v=88f66c7a",
+    "thumb_image": "assets/episodes/fr035/thumb.jpg?v=de78dc20",
+    "page_images": [
+      "assets/episodes/fr035/page_1.jpg?v=f8bf04f5",
+      "assets/episodes/fr035/page_2.jpg?v=4e4fe320",
+      "assets/episodes/fr035/page_3.jpg?v=49a2f988"
+    ],
+    "x_hook": "Tous les Paloufs qui mettent leur bulle et /cancelaura sur la même touche.",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr035.html"
+  },
+  {
+    "episode_id": "fr036",
+    "episode_number": 36,
+    "story_key": "forever_rogue_lockbox_tax",
+    "subreddit": "",
+    "title": "Crochetage gratuit — Elle garde le stuff, rend le prix PNJ",
+    "subtitle": "Il confie 10 coffrets à une Fufu sympa et repart avec 12 pièces d'argent et un écran de fumée.",
+    "created_at": "2026-12-09T06:36:54Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Guerrière orque",
+      "Voleuse gnome"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "Guerrière orque",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "Voleuse gnome",
+        "color": "#FFC107"
+      }
+    ],
+    "full_image": "assets/episodes/fr036/episode_full.jpg?v=f4414f63",
+    "thumb_image": "assets/episodes/fr036/thumb.jpg?v=c224d132",
+    "page_images": [
+      "assets/episodes/fr036/page_1.jpg?v=c37e551d",
+      "assets/episodes/fr036/page_2.jpg?v=0c143aa1",
+      "assets/episodes/fr036/page_3.jpg?v=a023c52d"
+    ],
+    "x_hook": "Crochetage gratuit : elle garde les bleus et me rend 12 pièces d'argent prix marchand.",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr036.html"
+  },
+  {
+    "episode_id": "fr037",
+    "episode_number": 37,
+    "story_key": "forever_ah_bait_flip_karma",
+    "subreddit": "",
+    "title": "Arnaque à 11 cuivres à l'HV : snipée 40 fois de suite",
+    "subtitle": "Elle pose des appâts à 11 pièces de cuivre pour piéger les débutants et perd tout en 3 secondes.",
+    "created_at": "2026-12-09T06:52:17Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Voleuse gnome",
+      "Chamane trolle"
+    ],
+    "cast_chips": [
+      {
+        "id": "gnome_rogue",
+        "name": "Voleuse gnome",
+        "color": "#FFC107"
+      },
+      {
+        "id": "troll_shaman",
+        "name": "Chamane trolle",
+        "color": "#00ACC1"
+      }
+    ],
+    "full_image": "assets/episodes/fr037/episode_full.jpg?v=4c538ec8",
+    "thumb_image": "assets/episodes/fr037/thumb.jpg?v=8fbde389",
+    "page_images": [
+      "assets/episodes/fr037/page_1.jpg?v=5072248a",
+      "assets/episodes/fr037/page_2.jpg?v=3964fe67",
+      "assets/episodes/fr037/page_3.jpg?v=2948acff"
+    ],
+    "x_hook": "Quand l'appât à 11 pièces de cuivre à l'HV tombe sur un sniper sous caféine.",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr037.html"
+  },
+  {
+    "episode_id": "fr038",
+    "episode_number": 38,
+    "story_key": "forever_camping_bonfire_stare",
+    "subreddit": "",
+    "title": "Feu de camp allumé à deux centimètres de mon sac de couchage",
+    "subtitle": "Elle voulait juste prendre son XP reposé au calme… une Prêtresse débarque sans cligner des yeux.",
+    "created_at": "2026-12-09T06:53:01Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Guerrière orque",
+      "Prêtresse elfe de la nuit"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "Guerrière orque",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Prêtresse elfe de la nuit",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/fr038/episode_full.jpg?v=fc094e24",
+    "thumb_image": "assets/episodes/fr038/thumb.jpg?v=bd1524f8",
+    "page_images": [
+      "assets/episodes/fr038/page_1.jpg?v=0bcb23d7",
+      "assets/episodes/fr038/page_2.jpg?v=aa99979b",
+      "assets/episodes/fr038/page_3.jpg?v=0ae71dff"
+    ],
+    "x_hook": "Toute la capitale est vide et elle plante son feu de camp sur mon oreiller.",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr038.html"
+  },
+  {
+    "episode_id": "fr039",
+    "episode_number": 39,
+    "story_key": "forever_stormwind_indoor_rain",
+    "subreddit": "",
+    "title": "Palais de marbre — Il pleut à travers le plafond",
+    "subtitle": "Elle vante la grande architecture de Hurlevent juste avant l'averse en plein Hôtel des ventes.",
+    "created_at": "2026-12-09T06:53:47Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Mage céleste",
+      "Chamane trolle"
+    ],
+    "cast_chips": [
+      {
+        "id": "skyborne_mage",
+        "name": "Mage céleste",
+        "color": "#29B6F6"
+      },
+      {
+        "id": "troll_shaman",
+        "name": "Chamane trolle",
+        "color": "#00ACC1"
+      }
+    ],
+    "full_image": "assets/episodes/fr039/episode_full.jpg?v=1a0ec013",
+    "thumb_image": "assets/episodes/fr039/thumb.jpg?v=0fadbdc2",
+    "page_images": [
+      "assets/episodes/fr039/page_1.jpg?v=d6702658",
+      "assets/episodes/fr039/page_2.jpg?v=a4df3d07",
+      "assets/episodes/fr039/page_3.jpg?v=c5f3d1d7"
+    ],
+    "x_hook": "L'Alliance vante son marbre royal pendant qu'il pleut dans l'Hôtel des ventes.",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr039.html"
+  },
+  {
+    "episode_id": "fr040",
+    "episode_number": 40,
+    "story_key": "forever_hit_max_level_catch22",
+    "subreddit": "",
+    "title": "Le piège éternel des MMO : Passe 60 d'abord !",
+    "subtitle": "Pas encore 60 ? T'y connais rien. Déjà 60 ? Alors pourquoi t'y as joué 200 heures ?!",
+    "created_at": "2026-12-09T06:54:35Z",
+    "date_short": "2026-12-09",
+    "cut_count": 6,
+    "cast_used": [
+      "Guerrière orque",
+      "Chamane trolle"
+    ],
+    "cast_chips": [
+      {
+        "id": "orc_warrior",
+        "name": "Guerrière orque",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "troll_shaman",
+        "name": "Chamane trolle",
+        "color": "#00ACC1"
+      }
+    ],
+    "full_image": "assets/episodes/fr040/episode_full.jpg?v=7829098f",
+    "thumb_image": "assets/episodes/fr040/thumb.jpg?v=c18c956d",
+    "page_images": [
+      "assets/episodes/fr040/page_1.jpg?v=181f38c7",
+      "assets/episodes/fr040/page_2.jpg?v=3c929f07",
+      "assets/episodes/fr040/page_3.jpg?v=c608b39b"
+    ],
+    "x_hook": "Niv. 35 : 'Passe 60 avant de juger !' -> Passe 60 -> 'Pourquoi t'as pex 60 si t'aimes pas ?'",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr040.html"
+  },
+  {
+    "episode_id": "fr041",
+    "episode_number": 41,
+    "story_key": "forever_kids_in_bed_fake_dc",
+    "subreddit": "",
+    "title": "« Les gosses sont couchés ? » – Le tank qui a oublié le sien",
+    "subtitle": "Le tank exige 2 heures de BRD sans abandon, le groupe fait des fausses déco un par un… puis c'est lui qui file.",
+    "created_at": "2026-12-11T05:29:39Z",
+    "date_short": "2026-12-11",
+    "cut_count": 6,
+    "cast_used": [
+      "Druidesse taurène",
+      "Voleuse gnome",
+      "Démoniste humaine",
+      "Paladine mort-vivante"
+    ],
+    "cast_chips": [
+      {
+        "id": "tauren_druid",
+        "name": "Druidesse taurène",
+        "color": "#8D6E63"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "Voleuse gnome",
+        "color": "#FFC107"
+      },
+      {
+        "id": "human_warlock",
+        "name": "Démoniste humaine",
+        "color": "#6A1B9A"
+      },
+      {
+        "id": "undead_paladin",
+        "name": "Paladine mort-vivante",
+        "color": "#9E9E9E"
+      }
+    ],
+    "full_image": "assets/episodes/fr041/episode_full.jpg?v=fc743a3c",
+    "thumb_image": "assets/episodes/fr041/thumb.jpg?v=f2518ff1",
+    "page_images": [
+      "assets/episodes/fr041/page_1.jpg?v=29f2a7d8",
+      "assets/episodes/fr041/page_2.jpg?v=1b71de69",
+      "assets/episodes/fr041/page_3.jpg?v=04b1a70b"
+    ],
+    "x_hook": "Le tank : « Les gosses sont couchés ? Personne ne quitte ! » Le même tank, 40 minutes plus tard :",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr041.html"
+  }
+]
