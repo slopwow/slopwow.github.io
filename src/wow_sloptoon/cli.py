@@ -385,9 +385,14 @@ def cmd_scout_global(args: argparse.Namespace, settings: Settings) -> int:
         load_posts_from_json,
         rank_global_stories,
     )
-    from wow_sloptoon.global_workflow import collect_produced_global_source_ids
+    from wow_sloptoon.global_workflow import (
+        collect_existing_archive_digests,
+        collect_produced_global_source_ids,
+    )
 
     existing_ids = collect_produced_global_source_ids(settings.project_root)
+    archive_digests = collect_existing_archive_digests(settings.project_root)
+    fresh_only = bool(getattr(args, "fresh_only", False))
 
     if args.from_json:
         json_path = Path(args.from_json).expanduser().resolve()
@@ -398,7 +403,9 @@ def cmd_scout_global(args: argparse.Namespace, settings: Settings) -> int:
         ranked = rank_global_stories(
             posts,
             existing_source_ids=existing_ids,
+            existing_archive_digests=archive_digests,
             include_skipped=args.include_skipped,
+            fresh_only=fresh_only,
         )[: max(1, args.limit)]
         report = GlobalScoutReport(candidates=ranked, scanned_sources=[str(json_path.name)])
     else:
@@ -409,17 +416,20 @@ def cmd_scout_global(args: argparse.Namespace, settings: Settings) -> int:
             cultures=cultures,
             source_ids=source_ids,
             existing_source_ids=existing_ids,
+            existing_archive_digests=archive_digests,
             limit_total=args.limit,
-            enrich_top_per_source=0 if args.no_body else 5,
+            enrich_top_per_source=0 if args.no_body else 8,
             include_skipped=args.include_skipped,
+            fresh_only=fresh_only,
         )
 
     if args.json:
         print(json.dumps(report.model_dump(mode="json"), ensure_ascii=False, indent=2))
         return 0
 
+    mode_tag = " [FRESH-ONLY]" if fresh_only else ""
     print(
-        f"Global WoW Story Scout: {len(report.candidates)} candidate(s) from "
+        f"Global WoW Story Scout{mode_tag}: {len(report.candidates)} candidate(s) from "
         f"{len(report.scanned_sources)} source(s)"
         + (f" ({len(report.blocked_sources)} blocked)" if report.blocked_sources else "")
         + (f" ({len(report.failed_sources)} failed)" if report.failed_sources else "")
@@ -434,11 +444,18 @@ def cmd_scout_global(args: argparse.Namespace, settings: Settings) -> int:
         p = cand.post
         ev = cand.evaluation
         themes = ",".join(ev.universal_themes) or "-"
+        if ev.saturated_topics:
+            eps_tag = ",".join(ev.archive_overlap_episodes)
+            fresh_tag = f"[OVERLAP:{','.join(ev.saturated_topics)} -> {eps_tag}]"
+        else:
+            fresh_tag = "[FRESH]"
         print(
-            f"  {rank:2d}. [{ev.verdict:9s} {ev.total_score:5.1f}] [{p.culture_code}] "
+            f"  {rank:2d}. [{ev.verdict:9s} {ev.total_score:5.1f}] {fresh_tag} [{p.culture_code}] "
             f"({p.community}) {p.title}"
         )
-        print(f"      themes={themes} | likes={p.likes} replies={p.comments_count} | {p.url}")
+        print(
+            f"      id={p.source_id} | themes={themes} | likes={p.likes} replies={p.comments_count} | {p.url}"
+        )
     return 0
 
 
@@ -667,6 +684,8 @@ def cmd_prep_cuts(args: argparse.Namespace, settings: Settings) -> int:
         )
         for item in res["briefs"]:
             print(f"  cut_{item['cut_index']:02d} ({item['aspect_ratio']}): {item['brief_file']}")
+    for warn in res.get("topic_overlap_warnings") or []:
+        print(f"  [TOPIC OVERLAP WARN] {warn}", file=sys.stderr)
     return 0
 
 
@@ -870,6 +889,11 @@ def build_parser() -> argparse.ArgumentParser:
     p_gscout.add_argument("--limit", type=int, default=15, help="Maximum ranked candidates to return.")
     p_gscout.add_argument("--no-body", action="store_true", help="Rank from list metadata without fetching topic bodies.")
     p_gscout.add_argument("--include-skipped", action="store_true", help="Include SKIP-verdict posts in output.")
+    p_gscout.add_argument(
+        "--fresh-only",
+        action="store_true",
+        help="Exclude candidates overlapping already-covered archive topic families.",
+    )
     p_gscout.add_argument("--from-json", type=Path, default=None, help="Evaluate an offline JSON export or Reddit listing file.")
     p_gscout.add_argument("--json", action="store_true", help="Output structured JSON report.")
     p_gscout.set_defaults(func=cmd_scout_global)

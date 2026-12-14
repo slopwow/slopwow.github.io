@@ -622,6 +622,110 @@ def test_builtin_default_engine_and_optional_flow_prompt_staging(tmp_path: Path)
         prep_global_cuts(example_bundle, project_root=tmp_path, engine="invalid")  # type: ignore[arg-type]
 
 
+def test_global_workflow_blocks_legacy_kr_reports_duplicate_sources_and_warns_topic_overlap(tmp_path: Path) -> None:
+    """New global episodes must block legacy KR gallery re-ports & duplicate source threads and warn on archive topic overlap."""
+    import shutil
+
+    import pytest
+
+    from wow_sloptoon.global_workflow import (
+        collect_produced_global_source_ids,
+        is_legacy_kr_source_id,
+        prep_global_cuts,
+        publish_global_bundle,
+    )
+
+    # 1. Legacy KR ID detector catches all retired Korean gallery formats without blocking overseas IDs
+    for bad in ("kr_ep097_145676", "ep118", "dc_wowforever:150210", "145676"):
+        assert is_legacy_kr_source_id(bad), f"Should block legacy KR ID: {bad}"
+    for good in ("blizz_eu_de:340829", "ptt_wow_zh:M.1795135552.A.E95", "eu_es_81247"):
+        assert not is_legacy_kr_source_id(good), f"Should allow overseas ID: {good}"
+
+    # Stage minimal assets into tmp_path
+    shutil.copytree(PROJECT_ROOT / "assets" / "turnarounds", tmp_path / "assets" / "turnarounds")
+    for fname in ("style_master_ep077.jpg", "style_master_ep025.jpg", "diorama_style_ref.jpg"):
+        src = PROJECT_ROOT / "assets" / fname
+        if src.exists():
+            shutil.copy2(src, tmp_path / "assets" / fname)
+
+    base_bundle = json.loads(
+        (PROJECT_ROOT / ".agents" / "skills" / "slopwow-produce" / "references" / "bundle_example.json").read_text(
+            encoding="utf-8"
+        )
+    )
+
+    def _write_bundle(name: str, overrides: dict) -> Path:
+        data = json.loads(json.dumps(base_bundle))
+        data.update(overrides)
+        p = tmp_path / f"{name}.json"
+        p.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+        return p
+
+    raw_dir = tmp_path / "raw"
+    raw_dir.mkdir()
+    for idx in range(1, 5):
+        im = Image.new("RGB", (800, 600), (255, 255, 255))
+        d = ImageDraw.Draw(im)
+        d.ellipse([300, 260, 500, 520], fill=(120, 180, 220), outline=(20, 20, 20), width=4)
+        im.save(raw_dir / f"cut_{idx:02d}.png")
+
+    # 2. `--from-kr` and legacy KR `source_post_no` are hard-blocked for brand-new episodes
+    valid_b = _write_bundle(
+        "ep1_tank",
+        {"story_key": "forever_tank_service_50g", "source_post_no": "blizz_eu_de:340748"},
+    )
+    with pytest.raises(ValueError, match="permanently retired"):
+        prep_global_cuts(valid_b, project_root=tmp_path, from_kr_ep="ep097")
+
+    kr_b = _write_bundle(
+        "kr_leak",
+        {"story_key": "forever_kr_leak_test", "source_post_no": "kr_ep097_145676"},
+    )
+    with pytest.raises(ValueError, match="permanently blocked"):
+        prep_global_cuts(kr_b, project_root=tmp_path)
+    with pytest.raises(ValueError, match="permanently blocked"):
+        publish_global_bundle(kr_b, raw_dir=raw_dir, project_root=tmp_path, rebuild_x_kit=False, rebuild_site=False)
+
+    # 3. Publish EP1 (`blizz_eu_de:340748`), then verify cross-format duplicate `eu_de_340748` is blocked
+    pub = publish_global_bundle(
+        valid_b, raw_dir=raw_dir, project_root=tmp_path, rebuild_x_kit=False, rebuild_site=False
+    )
+    assert pub["episode_number"] == 1
+    produced = collect_produced_global_source_ids(tmp_path)
+    assert {"blizz_eu_de:340748", "eu_de_340748", "de340748"}.issubset(produced)
+
+    dup_src_b = _write_bundle(
+        "dup_source",
+        {"story_key": "forever_different_slug_same_thread", "source_post_no": "eu_de_340748"},
+    )
+    with pytest.raises(ValueError, match="already been produced"):
+        prep_global_cuts(dup_src_b, project_root=tmp_path)
+
+    # 4. Brand-new overseas thread repeating the same saturated topic emits `topic_overlap_warnings`
+    overlap_data = json.loads(json.dumps(base_bundle))
+    overlap_data["story_key"] = "forever_another_tank_tax"
+    overlap_data["source_post_no"] = "blizz_eu_fr:999888"
+    overlap_data["locales"]["en"]["title"] = "Tank Tax 50g Again"
+    overlap_data["locales"]["en"]["subtitle"] = "Tank services charging 50g per dungeon."
+    overlap_p = tmp_path / "overlap.json"
+    overlap_p.write_text(json.dumps(overlap_data, ensure_ascii=False), encoding="utf-8")
+
+    prep_overlap = prep_global_cuts(overlap_p, project_root=tmp_path)
+    assert prep_overlap["topic_overlap_warnings"], "Expected archive topic overlap warning"
+    assert any("tank_mercenary_tax" in w for w in prep_overlap["topic_overlap_warnings"])
+
+    # 5. Maintenance overwrite of existing story_key remains allowed
+    pub_overwrite = publish_global_bundle(
+        valid_b,
+        raw_dir=raw_dir,
+        project_root=tmp_path,
+        overwrite=True,
+        rebuild_x_kit=False,
+        rebuild_site=False,
+    )
+    assert pub_overwrite["episode_number"] == 1
+
+
 
 
 

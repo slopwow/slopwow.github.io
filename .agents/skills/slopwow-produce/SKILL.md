@@ -5,7 +5,7 @@ description: >-
   새 채팅에서 0원(기본 내장 image-generator 단일 통일)으로 처음부터 끝까지
   제작·검수·테스트·배포하는 만화 제작 전용 표준 런북.
   (X 홍보는 독립 프로젝트 ../sloptoon-x 전담)
-  "슬롭툰 만들어줘", "신규 에피소드 제작", "글로벌 6개국 추가", "한국 에피 글로벌 이식",
+  "슬롭툰 만들어줘", "신규 에피소드 제작", "글로벌 6개국 추가",
   "slopwow-produce" 요청 시 사용한다.
 ---
 
@@ -21,28 +21,22 @@ description: >-
 
 1. **유료 API 0원 잠금**: `SLOPTOON_ALLOW_PAID_API=1` 명시 승인 전에는 `artist.py`/`writer.py` 유료 Gemini API를 절대 호출하지 않습니다. 원화는 **기본 내장 `image-generator` 서브에이전트(`Generate ONCE only`, Dual-Master 3-Ref 락)**로 생성해 2~2.5등신 SD 화풍·캐스트 외형 정본(예: 언데드 성기사 은발 단발)을 100% 일관 유지합니다(`--engine flow`는 사용자 명시 요청 시에만 보조 사용).
 2. **6개국 완전 동기화 락**: 신규 화는 반드시 `cli publish-global`로 `en`·`de`·`fr`·`es`·`zh`·`ko` 6개국 전체에 **동일 `episode_number`·동일 `story_key`·동일 순서**로 원자적 배포합니다. 글로벌 화에 `cli compose`나 `cli generate`를 사용하지 않습니다.
-3. **금지 콘텐츠**: 미출시 하드코어(`hardcore`/`wowhardcore`/`하드코어`/`專家模式`), 한국판(`/ko/`) `역수출`·`레딧`, URL 내 `reddit`, 비한국어 툴팁의 `wowhead_item_id`·한글·스크린샷 경로, 공개 페이지 `r/...`·닉네임·길드명, `@slopwowtoon` 외 서브 X 핸들을 금지합니다.
-4. **외부 게시 금지**: 이 프로젝트(`sloptoon`)는 자체 정적 아카이브(`slopwow.github.io`) 빌드·배포만 수행하며, X 업로드나 디시인사이드 등 외부 커뮤니티 게시를 수행하지 않습니다.
-
----
-
-## 경로 선택
-
-- **경로 A (신규 오리지널 6개국 제작)**: 해외/국내 와우 포에버 커뮤니티 소재로 원화를 새로 그려 `#N` 6개국 동시 출시.
-- **경로 B (기존 한국 `/` 에피소드 6개국 이식)**: `data/episodes/epXXX/`의 현대 2~2.5등신 SD 원화(`total_overlap_px == 0`)에서 말풍선을 무손실 제거해 원화 재생성 없이 6개국 동시 출시.
+3. **해외 신규 소재 전용 락 (`#43+`)**: 기존 한국 포에버갤 재이식(`--from-kr`, `data/episodes/epXXX`, `kr_ep...`)은 코드 차원에서 영구 차단되었습니다. 모든 신규 에피소드는 `cli scout-global --fresh-only`로 발굴한 **해외 포럼(EN/DE/FR/ES/TW)·대만 PTT WOW의 `[FRESH]` 완전 신규 썰**만 사용하며, 기존 연재작(`#01`~`#N`)과 겹치지 않는 주제를 고르고 `bundle.json`의 `source_post_no`에 정본 `source_id`(예: `blizz_eu_de:341000`, `ptt_wow_zh:M...`)를 반드시 기록합니다.
+4. **금지 콘텐츠**: 미출시 하드코어(`hardcore`/`wowhardcore`/`하드코어`/`專家模式`), 한국판(`/ko/`) `역수출`·`레딧`, URL 내 `reddit`, 비한국어 툴팁의 `wowhead_item_id`·한글·스크린샷 경로, 공개 페이지 `r/...`·닉네임·길드명, `@slopwowtoon` 외 서브 X 핸들을 금지합니다.
+5. **외부 게시 금지**: 이 프로젝트(`sloptoon`)는 자체 정적 아카이브(`slopwow.github.io`) 빌드·배포만 수행하며, X 업로드나 디시인사이드 등 외부 커뮤니티 게시를 수행하지 않습니다.
 
 ---
 
 ## 표준 6단계 절차
 
-### 1. 소재 선정
-- **경로 A**: 아래 명령으로 이미 제작된 소재를 자동 제외하고 후보를 정찰합니다.
+### 1. 해외 신규 소재 선정 (`[FRESH]` 전용)
+- 아래 명령으로 이미 제작된 스레드(포맷 무관 자동 정규화)와 기존 연재작 중복 주제를 제외하고 해외 포럼·PTT WOW 신규 후보를 정찰합니다.
   ```powershell
-  python -m wow_sloptoon.cli scout-global --limit 15
+  python -m wow_sloptoon.cli scout-global --fresh-only --limit 15
   ```
-  - 미출시 하드코어·밸런스 징징·패치노트·구인글을 제외하고, 원글을 안 읽어도 10초 안에 빵 터지는 **와우 포에버 보편 인간극 갓스토리** 1편을 고릅니다.
-  - 사용자가 직접 주제·URL·한국 에피소드 번호를 지정했다면 해당 소재를 사용합니다.
-- **경로 B**: 이식할 `data/episodes/epXXX/script.json`과 `audit.json`(`total_overlap_px == 0`, `total_tooltip_overlap_px == 0`)을 읽고, 구화풍이면 이식 대신 경로 A로 리드로우합니다.
+  - 출력된 `[FRESH]` 후보 중 미출시 하드코어·밸런스/너프 징징·토큰/결제·스트리머 분쟁이 아닌 **실제 플레이어 체험담/인간극 썰** 1편을 고르고, 원글 URL 본문·댓글을 직접 읽어 팩트를 확인합니다.
+  - **필수**: 선택한 글의 정본 `id=` 값(예: `ptt_wow_zh:M.1795135552.A.E95`, `blizz_eu_de:339511`)을 `bundle.json`의 `source_post_no`에 그대로 기입합니다(중복 제작 영구 방지).
+  - 사용자가 직접 해외 스레드 URL이나 오리지널 주제를 지정했다면 해당 소재를 사용하되, 기존 `#01`~`#N` 주제와 겹치지 않도록 확인합니다.
 
 ### 2. `GlobalEpisodeBundle` JSON 작성 (6개국 현지 커뮤니티 은어 초월 각색)
 - **필수 선행 조회**: 대사를 쓰기 전에 반드시 [**6개국 와우 커뮤니티 은어·줄임말 바이블 (`references/slang_bible.md`)**](./references/slang_bible.md)을 읽고 각국 실제 서버 줄임말·은어·파티창 반말 구어체를 적용합니다.
@@ -57,22 +51,17 @@ description: >-
   - **`episode_number` 생략**: `null`로 두면 `publish-global`이 6개국 공통 다음 번호(`max + 1`)를 자동 할당합니다.
 
 ### 3. 사전 감사 & 컷 준비 (`cli prep-cuts`) + Stage 1 (`cut_01` 앵커)
-- **경로 B (한국 `/` 에피소드 이식)**:
-  ```powershell
-  python -m wow_sloptoon.cli prep-cuts data/raw_cuts/<story_key>/bundle.json --from-kr epXXX
-  ```
-  - 6개국 대본 감사 통과 후 `data/en/_clean_cuts/epXXX/cut_01..0N.png`를 무손실 추출합니다. 추출된 컷 1~2장을 `read_file`로 확인한 뒤 바로 **5단계**로 건너뜁니다.
-- **경로 A — 1단계 (`cut_01` 앵커 준비)**:
+- **1단계 (`cut_01` 앵커 준비)**:
   ```powershell
   python -m wow_sloptoon.cli prep-cuts data/raw_cuts/<story_key>/bundle.json
   ```
-  - 기본값(`--engine builtin`)으로 실행하면 6개국 대본 감사 통과 후 `data/raw_cuts/enNNN/`에 Dual-Master 3-Ref **내장 `image-generator` 브리프(`cut_01_brief.txt`)**가 생성됩니다(임의 캐스트 설명 하드코딩 금지 — 반드시 `cli prep-cuts` 산출 브리프 사용).
+  - 기본값(`--engine builtin`)으로 실행하면 ① 구 한국 포에버갤 재이식·기제작 스레드 차단 ② 기존 아카이브 주제 중복 경고(`[TOPIC OVERLAP WARN]`) ③ 6개국 대본 감사 통과 후 `data/raw_cuts/enNNN/`에 Dual-Master 3-Ref **내장 `image-generator` 브리프(`cut_01_brief.txt`)**가 생성됩니다(임의 캐스트 설명 하드코딩 금지 — 반드시 `cli prep-cuts` 산출 브리프 사용).
   - **기본 엔진 — 내장 `image-generator` 서브에이전트 (0원, 2~2.5등신 SD 일관성 최우선)**:
     1. `cut_01_brief.txt` 전문을 그대로 `image-generator` 서브에이전트에 전달해 1회 생성합니다(`Generate ONCE only`).
     2. 생성된 이미지를 `data/raw_cuts/enNNN/cut_01.png`로 복사합니다.
   - **1단계 검수 기준**: `read_file`로 `cut_01.png`를 직접 확인(2~2.5등신 SD, 말풍선 여백 확보, 무텍스트, `assets/turnarounds/` 캐스트 외형·머리색 100% 일치 — 특히 언데드 성기사는 은발 단발). **캐릭터 주변의 귀여운 만화 이펙트(방구 뿡뿡/장난기 연기, 땀방울, 반짝임, 집중선 등)는 적극 허용하며 과도한 순백 집착으로 재생성하지 않습니다**(패널 전체가 어둡게 덮이거나 테두리·외형 이탈이 생긴 경우만 재생성).
 
-### 4. 2단계 (`cut_02..N` 생성 & 화자 좌우 실물 보정 — 경로 A 전용)
+### 4. 2단계 (`cut_02..N` 생성 & 화자 좌우 실물 보정)
 ```powershell
 python -m wow_sloptoon.cli prep-cuts data/raw_cuts/<story_key>/bundle.json --anchor data/raw_cuts/enNNN/cut_01.png
 ```
@@ -110,5 +99,5 @@ gh api repos/slopwow/slopwow.github.io/pages/builds/latest --jq "{status, commit
 ```text
 slopwow-produce 스킬을 사용해 SlopWowToon 글로벌 6개국(EN/DE/FR/ES/ZH/KO) 신규 에피소드 1편을 처음부터 끝까지 0원 파이프라인(내장 image-generator 단일 통일)으로 제작·검수·테스트·배포(slopwow.github.io)까지 완료해줘. (X 홍보는 별도 sloptoon-x 프로젝트에서 진행하므로 생략)
 말투 원칙: references/slang_bible.md를 참고해 각국 와우 커뮤니티 실제 말투·줄임말·은어·파티창 구어체를 적극 사용하고, 어색한 번역투·정중한 교과서체는 배제할 것.
-소재: scout-global로 와우 포에버 보편 갓스토리 자동 엄선 (직접 지정 시 여기에 주제/URL/한국 ep번호 입력)
+소재: scout-global --fresh-only로 해외 포럼·PTT에서 기존 연재작과 주제가 안 겹치는 완전 신규 와우 포에버 갓스토리 자동 엄선 (직접 지정 시 여기에 해외 스레드 URL 또는 주제 입력)
 ```

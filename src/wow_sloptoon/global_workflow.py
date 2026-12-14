@@ -26,12 +26,21 @@ from wow_sloptoon.global_editions import (
     compose_multilingual_episode,
     load_global_episodes,
 )
+from wow_sloptoon.global_scout import (
+    expand_global_source_id_aliases,
+    source_id_is_already_produced,
+)
 from wow_sloptoon.models import ComicCut, EpisodeScript, ItemTooltipSpec
 from wow_sloptoon.ref_composer import build_cut_cast_ref_sheet
+from wow_sloptoon.story_scoring import detect_archive_topic_overlap
 
 LocaleCode = Literal["en", "de", "fr", "es", "zh", "ko"]
 ArtEngine = Literal["flow", "builtin"]
 _STORY_KEY_RE = re.compile(r"^[a-z0-9][a-z0-9_-]{2,63}$")
+_LEGACY_KR_SOURCE_RE = re.compile(
+    r"^(?:kr_ep\d+(?:[._-].*)?|ep\d{2,4}(?:[._-].*)?|dc_wowforever:.*|\d{5,})$",
+    re.IGNORECASE,
+)
 
 
 class GlobalCutSkeleton(BaseModel):
@@ -195,24 +204,120 @@ def next_global_episode_number(project_root: Path) -> int:
     return max_nums["en"] + 1
 
 
+def is_legacy_kr_source_id(source_post_no: str) -> bool:
+    """Return True if `source_post_no` identifies a retired legacy Korean DCInside wowforever gallery post."""
+    val = (source_post_no or "").strip()
+    if not val:
+        return False
+    return bool(_LEGACY_KR_SOURCE_RE.match(val))
+
+
 def collect_produced_global_source_ids(project_root: Path) -> set[str]:
-    """Collect already-produced global `story_key` and `source_post_no` identifiers for scout dedup."""
+    """Collect already-produced global `story_key` and normalized `source_post_no` aliases for scout dedup."""
     root = Path(project_root)
     seen: set[str] = set()
     en_json = root / "data" / "en" / "episodes.json"
     for rec in load_global_episodes(en_json):
         if rec.story_key:
-            seen.add(rec.story_key)
+            seen.update(expand_global_source_id_aliases(rec.story_key))
         sc_path = root / "data" / "en" / "episodes" / rec.episode_id / "script.json"
         if sc_path.exists():
             try:
                 raw = json.loads(sc_path.read_text(encoding="utf-8"))
                 post_no = str(raw.get("source_post_no") or "").strip()
                 if post_no:
-                    seen.add(post_no)
+                    seen.update(expand_global_source_id_aliases(post_no))
             except Exception:
                 pass
     return seen
+
+
+def collect_existing_archive_digests(
+    project_root: Path,
+    *,
+    exclude_story_key: str | None = None,
+) -> list[tuple[str, str]]:
+    """Collect compact `(label, bilingual_digest)` records of existing global episodes for topic-overlap guards."""
+    root = Path(project_root)
+    en_recs = load_global_episodes(root / "data" / "en" / "episodes.json")
+    ko_recs = {r.episode_number: r for r in load_global_episodes(root / "data" / "ko" / "episodes.json")}
+    digests: list[tuple[str, str]] = []
+    skip_key = (exclude_story_key or "").strip()
+    for rec in en_recs:
+        if skip_key and rec.story_key == skip_key:
+            continue
+        ko = ko_recs.get(rec.episode_number)
+        parts = [
+            rec.story_key.replace("_", " "),
+            rec.title,
+            rec.subtitle,
+            ko.title if ko else "",
+            ko.subtitle if ko else "",
+        ]
+        digests.append((f"#{rec.episode_number:02d}:{rec.story_key}", " ".join(p for p in parts if p)))
+    return digests
+
+
+def _assert_fresh_overseas_source_policy(
+    bundle: GlobalEpisodeBundle,
+    *,
+    project_root: Path,
+    existing_records: list[Any],
+    from_kr_ep: str | None = None,
+    allow_legacy_kr: bool = False,
+) -> None:
+    """Block retired Korean DCInside gallery re-ports and duplicate source threads for brand-new global episodes."""
+    if from_kr_ep and not allow_legacy_kr:
+        raise ValueError(
+            "Legacy Korean DCInside wowforever re-ports (`--from-kr`) are permanently retired for new global episodes. "
+            "Pick a brand-new overseas forum / PTT story via `python -m wow_sloptoon.cli scout-global --fresh-only`."
+        )
+
+    is_existing_story = any(r.story_key == bundle.story_key for r in existing_records)
+    if is_existing_story or allow_legacy_kr:
+        return
+
+    src_id = bundle.source_post_no.strip()
+    if is_legacy_kr_source_id(src_id):
+        raise ValueError(
+            f"Legacy Korean gallery source_post_no {src_id!r} is permanently blocked for new global episodes. "
+            "Scout a fresh overseas forum or PTT WOW thread via `cli scout-global --fresh-only` "
+            "and store its canonical `source_id` (e.g. 'blizz_eu_de:...', 'ptt_wow_zh:...')."
+        )
+
+    if src_id:
+        produced_ids = collect_produced_global_source_ids(project_root)
+        if source_id_is_already_produced(src_id, produced_ids):
+            raise ValueError(
+                f"source_post_no {src_id!r} has already been produced in the global archive. "
+                "Pick an unproduced overseas forum / PTT thread via `cli scout-global --fresh-only`."
+            )
+
+
+def _check_bundle_topic_overlap(bundle: GlobalEpisodeBundle, project_root: Path) -> list[str]:
+    """Return human-readable warnings if a bundle's premise overlaps already-saturated archive themes."""
+    digests = collect_existing_archive_digests(project_root, exclude_story_key=bundle.story_key)
+    if not digests:
+        return []
+    title_parts = [bundle.story_key.replace("_", " ")]
+    body_parts: list[str] = []
+    for code in ("en", "ko"):
+        loc_tr = bundle.locales.get(code)
+        if loc_tr is not None:
+            title_parts.append(loc_tr.title)
+            title_parts.append(loc_tr.subtitle)
+            body_parts.extend(loc_tr.dialogues.values())
+    families, matched_eps = detect_archive_topic_overlap(
+        title=" ".join(title_parts),
+        body=" ".join(body_parts),
+        existing_archive_digests=digests,
+    )
+    if not families:
+        return []
+    return [
+        f"Archive topic overlap detected: families={families} already covered by {matched_eps}. "
+        "Prefer a completely fresh non-overlapping overseas story."
+    ]
 
 
 def audit_bundle_scripts(bundle: GlobalEpisodeBundle, episode_number: int) -> dict[str, Any]:
@@ -271,23 +376,36 @@ def prep_global_cuts(
     from_kr_ep: str | None = None,
     out_dir: Path | None = None,
     engine: ArtEngine = "builtin",
+    allow_legacy_kr: bool = False,
 ) -> dict[str, Any]:
-    """Audit all 6 scripts, then either extract KR clean cuts OR generate Dual-Master 3-Ref briefs/prompts.
+    """Audit all 6 scripts, enforce overseas fresh-source policy, and generate Dual-Master 3-Ref briefs/prompts.
 
     Defaults to `engine='builtin'` (Antigravity built-in `image-generator`, 0 API billing, strict
     Dual-Master 3-Ref SD canon consistency). Optional `engine='flow'` remains supported when explicitly
     requested alongside `cut_XX_flow_prompt.txt` and staged `flow_refs/`.
+    Legacy Korean gallery re-ports (`from_kr_ep` / `kr_ep*` / `epNNN`) are blocked for brand-new episodes
+    unless `allow_legacy_kr=True` is explicitly passed for maintenance.
     """
     if engine not in ("flow", "builtin"):
         raise ValueError(f"Unsupported art engine {engine!r}: choose 'flow' or 'builtin'.")
     root = Path(project_root).resolve()
     cfg = load_settings(project_root=root)
     bundle = load_global_bundle(bundle_path)
+    en_existing = load_global_episodes(root / "data" / "en" / "episodes.json")
+    _assert_fresh_overseas_source_policy(
+        bundle,
+        project_root=root,
+        existing_records=en_existing,
+        from_kr_ep=from_kr_ep,
+        allow_legacy_kr=allow_legacy_kr,
+    )
     ep_num = bundle.episode_number or next_global_episode_number(root)
 
     audit = audit_bundle_scripts(bundle, ep_num)
     if not audit["passed"]:
         raise ValueError("Global 6-locale pre-audit failed:\n  - " + "\n  - ".join(audit["errors"]))
+    overlap_warnings = _check_bundle_topic_overlap(bundle, root)
+    all_warnings = list(audit["warnings"]) + overlap_warnings
 
     en_script: EpisodeScript = audit["scripts"]["en"]
     ep_tag = f"en{ep_num:03d}"
@@ -314,7 +432,8 @@ def prep_global_cuts(
             "kr_episode_id": kr_id,
             "raw_dir": str(clean_out),
             "cut_paths": {str(k): str(v) for k, v in sorted(extracted.items())},
-            "warnings": audit["warnings"],
+            "topic_overlap_warnings": overlap_warnings,
+            "warnings": all_warnings,
         }
 
     # Path A: Fresh Dual-Master 3-Ref SD image generation (built-in image-generator default + optional flow)
@@ -420,7 +539,8 @@ def prep_global_cuts(
         "anchor_path": str(resolved_anchor) if resolved_anchor else None,
         "briefs": briefs,
         "parallel_batch_cut_indices": [[b["cut_index"] for b in batch] for batch in batches],
-        "warnings": audit["warnings"],
+        "topic_overlap_warnings": overlap_warnings,
+        "warnings": all_warnings,
     }
 
 
@@ -433,6 +553,7 @@ def publish_global_bundle(
     overwrite: bool = False,
     rebuild_x_kit: bool = True,
     rebuild_site: bool = True,
+    allow_legacy_kr: bool = False,
 ) -> dict[str, Any]:
     """Atomically compose all 6 locales from `bundle.json` + `raw_dir`, refresh X kit & rebuild `site/`."""
     from wow_sloptoon import site_builder
@@ -448,6 +569,13 @@ def publish_global_bundle(
             f"story_key {bundle.story_key!r} is already published as {dup.episode_id} (#{dup.episode_number}). "
             "Pass --overwrite to intentionally replace it."
         )
+
+    _assert_fresh_overseas_source_policy(
+        bundle,
+        project_root=root,
+        existing_records=en_existing,
+        allow_legacy_kr=allow_legacy_kr,
+    )
 
     if episode_number is not None:
         ep_num = episode_number

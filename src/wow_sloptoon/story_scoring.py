@@ -27,6 +27,8 @@ class StoryEvaluation(BaseModel):
     verdict: StoryVerdict
     universal_themes: list[str] = Field(default_factory=list)
     disqualifiers: list[str] = Field(default_factory=list)
+    saturated_topics: list[str] = Field(default_factory=list)
+    archive_overlap_episodes: list[str] = Field(default_factory=list)
     breakdown: dict[str, float] = Field(default_factory=dict)
 
 
@@ -138,6 +140,99 @@ UNIVERSAL_ARCHETYPES: tuple[tuple[str, re.Pattern[str], float], ...] = (
         )),
         10.0,
     ),
+    (
+        "wow_world_shenanigans",
+        compile_multilingual_terms((
+            "life tap", "flight path", "fishing", "cooking", "alchemy", "engineering", "blacksmith",
+            "mount", "auction", "hillsbrad", "barrens", "stranglethorn", "hyjal", "barrows",
+            "maze", "puzzle", "world boss", "duel", "tavern", "guild bank", "corpse run",
+            "aderlass", "flugpunkt", "angeln", "reittier", "auktionshaus", "schlingendorntal",
+            "connexion", "vol", "pêche", "monture", "hôtel des ventes", "strangleronce",
+            "transfusion", "montura", "pesca", "subasta", "vega de tuercespina",
+            "燒血", "生命分流", "鳥點", "釣魚", "坐騎", "拍賣", "希爾斯布萊德", "貧瘠之地",
+            "荊棘谷", "海山", "迷宮", "跑屍", "世界王", "決鬥", "術士", "牧師", "法師", "德魯伊",
+            "생명력 전환", "그리폰", "낚시", "탈것", "경매장", "가시덤불", "불모의 땅", "미궁",
+        )),
+        13.0,
+    ),
+)
+
+# Concrete topic families already heavily covered in existing #01-#42 episodes.
+# Used ONLY when `existing_archive_digests` is supplied so fresh overseas topics win cleanly.
+SATURATED_ARCHIVE_TOPIC_FAMILIES: tuple[tuple[str, re.Pattern[str], re.Pattern[str]], ...] = (
+    (
+        "loot_need_offspec",
+        compile_multilingual_terms((
+            "need roll", "rolled need", "offspec", "off-spec", "ninja", "lootverteilung",
+            "bedarf", "gier", "besoin", "cupi", "necesidad", "codicia", "hunter weapon",
+            "全需", "黑裝", "搶裝", "주특입", "부특", "입찰", "닌자",
+        )),
+        compile_multilingual_terms(("offspec", "needs cloth", "hunter weapon", "hr everything")),
+    ),
+    (
+        "tank_mercenary_tax",
+        compile_multilingual_terms((
+            "tank tax", "tank service", "tank services", "50g", "30g", "fürs tanken", "furs tanken",
+            "gold fürs tanken", "servicios de tanques", "hard reserve", "hard-reserve", "reserved",
+            "收費坦", "帶刷收費", "용병 탱커", "탱커 차비", "선입",
+        )),
+        compile_multilingual_terms(("tank service", "tank tax", "hr everything")),
+    ),
+    (
+        "mage_water_vending",
+        compile_multilingual_terms((
+            "mage water", "conjured water", "conjure water", "stacks of water", "infinite bread",
+            "wasser", "brot", "eau de mage", "agua de mago", "麵包水", "做水", "물빵", "결정수",
+        )),
+        compile_multilingual_terms(("mage water", "six stacks water", "infinite bread")),
+    ),
+    (
+        "rogue_lockbox_or_kick",
+        compile_multilingual_terms((
+            "lockbox", "lockpicking", "pick lock", "steal chest", "abrir cofres", "abrir un chest",
+            "truhe knacken", "開鎖箱", "금고", "도적 부캐",
+        )),
+        compile_multilingual_terms(("lockbox", "chest steal", "rogue alt")),
+    ),
+    (
+        "paladin_bubble_macro",
+        compile_multilingual_terms((
+            "bubble-hearth", "bubble hearth", "divine shield", "cancelaura", "angstblase",
+            "bulle-pdf", "pompa", "無敵爐石", "聖盾術", "천보", "보축", "무적귀환",
+        )),
+        compile_multilingual_terms(("wrong bubble", "bubble cancel")),
+    ),
+    (
+        "dungeon_leaver_fake_dc",
+        compile_multilingual_terms((
+            "fake dc", "leaver", "dungeonunfähig", "dungeonunfahig", "kinder ins bett",
+            "leave mid", "six hours brd", "假斷線", "跳車", "중간 탈주", "애 재웠",
+        )),
+        compile_multilingual_terms(("fake dc", "six hours brd")),
+    ),
+    (
+        "warlock_summon_taxi",
+        compile_multilingual_terms((
+            "free summon", "summon taxi", "summon everyone", "porten", "拉人", "공짜 소환", "소환 후",
+        )),
+        compile_multilingual_terms(("free summons",)),
+    ),
+    (
+        "hunter_pet_or_stable",
+        compile_multilingual_terms((
+            "stable slot", "stable slots", "lone wolf", "pet pull", "line of sight",
+            "establo", "stallplätze", "獸欄", "孤狼", "야수 우리", "고독한 늑대", "펫 보내",
+        )),
+        compile_multilingual_terms(("stable slots", "lone wolf", "ignores los", "hunter pull")),
+    ),
+    (
+        "tryhard_logs_or_meter",
+        compile_multilingual_terms((
+            "tryhard", "world buff", "world buffs", "damage meter", "dps meter", "warcraftlogs",
+            "parses", "hit 60 first", "빡겜러", "딜 미터기", "풀도핑", "만렙 찍고",
+        )),
+        compile_multilingual_terms(("tryhard lv35", "damage meter", "hit max level")),
+    ),
 )
 
 # (name, pattern, weight, mode) — mode="always" triggers in title OR body (never bypassed by extra themes);
@@ -159,6 +254,7 @@ DISQUALIFIERS: tuple[tuple[str, re.Pattern[str], float, Literal["always", "title
         compile_multilingual_terms(
             (
                 "subscription", "billing", "refund", "banned", "ban appeal", "suspended",
+                "wow token", "token price", "ficha (en", "ficha de wow", "exploit", "exploits",
                 "maintenance", "server down", "ticket", "abonnement", "facturation", "banni", "suspendu",
                 "suscripcion", "pago", "baneo", "mantenimiento",
                 "伺服器維護", "維護通知", "鎖帳", "封號", "封鎖", "被封鎖", "誤鎖", "儲值", "扣款",
@@ -166,7 +262,10 @@ DISQUALIFIERS: tuple[tuple[str, re.Pattern[str], float, Literal["always", "title
                 "결제", "환불", "영구정지", "정지", "서버점검", "점검", "먹티", "접속불가",
                 "접속 불가", "재설치", "방화벽", "오류",
             ),
-            raw_patterns=(r"(?<![A-Za-z0-9_])blz\d{5,}(?![A-Za-z0-9_])",),
+            raw_patterns=(
+                r"(?<![A-Za-z0-9_])blz\d{5,}(?![A-Za-z0-9_])",
+                r"(?<![A-Za-z0-9_])ficha\b.*\b\d+k(?![A-Za-z0-9_])",
+            ),
         ),
         -35.0,
         "always",
@@ -187,6 +286,9 @@ DISQUALIFIERS: tuple[tuple[str, re.Pattern[str], float, Literal["always", "title
         compile_multilingual_terms((
             "holly longdale", "ion hazzikostas", "ion", "microsoft", "activision", "ceo", "stock",
             "layoffs", "blizzard devs", "fire the devs", "devs", "horrible changes",
+            "ziqo", "asmongold", "sodapoppin", "xaryu", "savix", "streamer", "實況主", "스트리머",
+            "profitable", "closer to retail", "adieu wow", "quitting wow", "unsubscribing",
+            "decu par forever", "déçu par forever",
             "go back to retail", "manifesto", "bring back", "died for this", "fix dungeon",
             "please fix", "killed wow", "블리자드 코리아",
         )),
@@ -197,9 +299,16 @@ DISQUALIFIERS: tuple[tuple[str, re.Pattern[str], float, Literal["always", "title
         "design_wishlist_meta",
         compile_multilingual_terms((
             "should become", "class design", "game design", "rework", "retail dead", "dead game",
-            "devrait devenir", "devrait être",
+            "devrait devenir", "devrait être", "add dungeon/bg finders", "add dungeon finder",
+            "dungeon/bg finders", "zeitraubend", "spielspass fur berufstatige",
             "spoilers", "el futuro de", "futuro de wow",
-            "遊戲設計", "營運的建議", "對遊戲設計",
+            "future of", "raidlogging", "raidlog", "long-term", "long term", "classic andy",
+            "feels misled", "suggestions from", "not classic", "popcorn moment",
+            "was soll das blizzard", "was will blizzard", "diskriminierung", "zukunft von",
+            "spielerausgleich", "votre bilan", "un constat", "les raids forever sont sorti",
+            "diseño de", "diseno de", "propuesta de", "dungeon xp rate", "xp rate",
+            "i quit wow", "increased dungeon xp", "disincentivizing group content", "no xp dungeon change",
+            "遊戲設計", "營運的建議", "對遊戲設計", "垃圾設計", "設計師",
             "직업 개편", "밸런스 건의", "에 대한 건의", "공격대 출시를 앞두고", "관련 질문",
         )),
         -28.0,
@@ -207,20 +316,34 @@ DISQUALIFIERS: tuple[tuple[str, re.Pattern[str], float, Literal["always", "title
     ),
     (
         "balance_patch_rant",
-        compile_multilingual_terms((
-            "hotfix", "nerf", "nerfs", "nerfed", "buff", "buffs", "patch", "patch notes", "tuning",
-            "revert", "balance", "class tuning", "pvp-problem", "cancel wow",
-            "mise à jour", "actualización", "actualizacion",
-            "熱修", "藍帖", "改版", "削弱", "職業調整", "平衡",
-            "패치노트", "패치", "핫픽스", "너프", "버프", "밸런스", "상향", "하향",
-            "équilibre", "équilibrage", "equilibrio", "parche", "anpassung",
-        )),
+        compile_multilingual_terms(
+            (
+                "hotfix", "nerf", "nerfs", "nerfed", "buff", "buffs", "patch", "patch notes", "tuning",
+                "revert", "balance", "class tuning", "pvp-problem", "cancel wow",
+                "raidnerf", "bossnerf", "classnerf", "desequilibre", "desequilibres", "desequilibrio",
+                "mise à jour", "actualización", "actualizacion",
+                "熱修", "藍帖", "改版", "削弱", "職業調整", "平衡", "調整",
+                "패치노트", "패치", "핫픽스", "너프", "버프", "밸런스", "상향", "하향",
+                "équilibre", "équilibrage", "equilibrio", "parche", "anpassung",
+            ),
+            raw_patterns=(
+                r"(?<![A-Za-z0-9_])(?:raid|boss|class|pvp|spell|dungeon)nerfs?(?![A-Za-z0-9_])",
+            ),
+        ),
         -28.0,
         "title_or_heavy_body",
     ),
     (
         "tech_glitch_report",
-        compile_multilingual_terms(("bug", "bugs", "lag", "fps", "crash", "disconnect", "斷線", "튕김")),
+        compile_multilingual_terms(
+            (
+                "bug", "bugs", "lag", "fps", "crash", "disconnect", "latency", "high ping",
+                "delayed looting", "斷線", "튕김",
+            ),
+            raw_patterns=(
+                r"(?<![A-Za-z0-9_])\d{3,4}(?:,\d{3})?\s*ms(?![A-Za-z0-9_])",
+            ),
+        ),
         -26.0,
         "title_or_heavy_body",
     ),
@@ -244,6 +367,41 @@ TURN_AND_DIALOGUE_RE = re.compile(
 )
 
 
+def detect_archive_topic_overlap(
+    *,
+    title: str,
+    body: str = "",
+    existing_archive_digests: Sequence[tuple[str, str]] | None = None,
+) -> tuple[list[str], list[str]]:
+    """Detect whether a candidate repeats a topic family already covered in the existing archive."""
+    if not existing_archive_digests:
+        return [], []
+    folded_post = fold_latin_accents(f"{title or ''}\n{(body or '')[:800]}")
+    norm_entries = [
+        (ep, fold_latin_accents(re.sub(r"[_:]+", " ", f"{ep} {digest}")))
+        for ep, digest in existing_archive_digests
+    ]
+    archive_blob = "\n".join(text for _, text in norm_entries)
+
+    saturated: list[str] = []
+    matched_eps: list[str] = []
+    seen_eps: set[str] = set()
+    for family_name, post_pattern, archive_pattern in SATURATED_ARCHIVE_TOPIC_FAMILIES:
+        if not archive_pattern.search(archive_blob):
+            continue
+        title_hit = bool(post_pattern.search(fold_latin_accents(title or "")))
+        body_hits = len({m.group(0).lower() for m in post_pattern.finditer(folded_post)})
+        if title_hit or body_hits >= 2:
+            saturated.append(family_name)
+            for ep_label, norm_text in norm_entries:
+                if ep_label not in seen_eps and archive_pattern.search(norm_text):
+                    seen_eps.add(ep_label)
+                    matched_eps.append(ep_label)
+                    if len(matched_eps) >= 4:
+                        break
+    return saturated, matched_eps
+
+
 def score_universal_story(
     *,
     title: str,
@@ -253,6 +411,7 @@ def score_universal_story(
     comments_count: int = 0,
     community: str = "",
     url: str = "",
+    existing_archive_digests: Sequence[tuple[str, str]] | None = None,
 ) -> StoryEvaluation:
     """Score a community post for cross-cultural Universal God-Story comic suitability."""
     clean_title = (title or "").strip()
@@ -289,6 +448,13 @@ def score_universal_story(
             if mode == "always" or (disq_name in {"balance_patch_rant", "recruitment_trade"} and body_hits >= 2):
                 hard_disq_set.add(disq_name)
 
+    saturated_topics, overlap_eps = detect_archive_topic_overlap(
+        title=clean_title,
+        body=clean_body,
+        existing_archive_digests=existing_archive_digests,
+    )
+    saturation_penalty = -min(len(saturated_topics) * 18.0, 30.0) if saturated_topics else 0.0
+
     clarity = 0.0
     body_len = len(clean_body)
     if 80 <= body_len <= 2200:
@@ -321,10 +487,12 @@ def score_universal_story(
     if comments_count > 0:
         engagement += min(math.log1p(comments_count) * 3.0, 12.0)
 
-    total = round(archetype_score + clarity + engagement + penalty, 2)
+    total = round(archetype_score + clarity + engagement + penalty + saturation_penalty, 2)
 
     if hard_disq_set or not matched_themes or total < 24.0:
         verdict: StoryVerdict = "SKIP"
+    elif saturated_topics:
+        verdict = "MAYBE"
     elif total >= 58.0 and len(matched_themes) >= 2 and not disqualifiers:
         verdict = "GOD_STORY"
     elif total >= 38.0 and matched_themes and not disqualifiers:
@@ -337,10 +505,13 @@ def score_universal_story(
         verdict=verdict,
         universal_themes=matched_themes,
         disqualifiers=disqualifiers,
+        saturated_topics=saturated_topics,
+        archive_overlap_episodes=overlap_eps,
         breakdown={
             "archetype": round(archetype_score, 2),
             "clarity": round(clarity, 2),
             "engagement": round(engagement, 2),
             "penalty": round(penalty, 2),
+            "saturation": round(saturation_penalty, 2),
         },
     )

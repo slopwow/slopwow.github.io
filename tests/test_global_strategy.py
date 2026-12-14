@@ -497,8 +497,9 @@ def test_global_scout_parsers_block_isolation_and_cli_json_mode(
     assert len(loaded) == 1
     assert rank_global_stories(loaded)[0].evaluation.verdict == "GOD_STORY"
 
+    (tmp_path / "pyproject.toml").write_text('[project]\nname = "sloptoon-test"\n', encoding="utf-8")
     capsys.readouterr()
-    rc = cli.main(["scout-global", "--from-json", str(snap_path), "--json"])
+    rc = cli.main(["--project-root", str(tmp_path), "scout-global", "--from-json", str(snap_path), "--json"])
     assert rc == 0
     cli_out = json.loads(capsys.readouterr().out)
     assert len(cli_out["candidates"]) == 1
@@ -818,3 +819,126 @@ def test_global_scout_anti_bypass_staff_filter_ptt_and_reddit_thread_json(tmp_pa
     assert len(loaded_thread) == 1
     assert loaded_thread[0].comments == ["Same thing happened to me in Wailing Caverns!"]
     assert evaluate_universal_story(loaded_thread[0]).verdict == "GOD_STORY"
+
+
+def test_overseas_fresh_scout_cross_format_dedup_ptt_pagination_disqualifiers_and_topic_saturation() -> None:
+    """Verify cross-format dedup, KR default-off, PTT multi-page + low-push enrich, tightened disqualifiers, and saturation guard."""
+    from wow_sloptoon.global_scout import (
+        expand_global_source_id_aliases,
+        source_id_is_already_produced,
+    )
+
+    # 1. Cross-format source ID aliases match historical `eu_de_340748`, `fr135960`, `de340356`, and `blizz_*:<id>`
+    assert "blizz_eu_de:340748" in expand_global_source_id_aliases("eu_de_340748")
+    assert "blizz_eu_fr:135960" in expand_global_source_id_aliases("fr135960")
+    assert source_id_is_already_produced("blizz_eu_de:340748", {"eu_de_340748"})
+    assert source_id_is_already_produced("blizz_eu_fr:135960", {"fr135960"})
+    assert source_id_is_already_produced("blizz_eu_es:81247", {"eu_es_81247"})
+    assert not source_id_is_already_produced("blizz_eu_de:999999", {"eu_de_340748"})
+
+    # 2. KR Battle.net forum is disabled in default overseas scans; overseas forums + PTT remain enabled
+    assert SOURCE_BY_ID["blizz_kr_ko"].default_enabled is False
+    assert SOURCE_BY_ID["ptt_wow_zh"].default_enabled is True
+    assert SOURCE_BY_ID["blizz_eu_de"].default_enabled is True
+    assert "period=monthly" in SOURCE_BY_ID["blizz_eu_de"].list_url
+
+    # 3. Tightened disqualifiers filter real-world meta/nerf/token/streamer/latency noise
+    for noise in (
+        GlobalCommunityPost(
+            source_id="blizz_eu_de:340900", community="Blizzard EU-DE Forums", culture_code="de", source_lang="de",
+            title="Massiver Raidnerf nach 24h in Forever", body="Der Raid Boss wurde generft, Tank und Heiler weinen.", likes=90, comments_count=50,
+        ),
+        GlobalCommunityPost(
+            source_id="blizz_us_en:2449000", community="Blizzard US-EN Forums", culture_code="en", source_lang="en",
+            title="High latency in dungeons (2,264 ms)", body="My tank keeps wiping because world ping hits 2,264 ms.", likes=40, comments_count=20,
+        ),
+        GlobalCommunityPost(
+            source_id="blizz_eu_es:80936", community="Blizzard EU-ES Forums", culture_code="es", source_lang="es",
+            title="Ficha (en Europa) a 600k. Y ahora que?", body="El precio de la ficha no para de subir.", likes=57, comments_count=81,
+        ),
+        GlobalCommunityPost(
+            source_id="blizz_us_en:2419845", community="Blizzard US-EN Forums", culture_code="en", source_lang="en",
+            title="The Ziqo Punishment", body="Streamer punishment debate on mage pvp.", likes=500, comments_count=120,
+        ),
+        GlobalCommunityPost(
+            source_id="blizz_eu_en:650608", community="Blizzard EU-EN Forums", culture_code="en", source_lang="en",
+            title="Add Dungeon/BG Finders", body="Please add dungeon finder for tanks and healers.", likes=34, comments_count=13,
+        ),
+        GlobalCommunityPost(
+            source_id="blizz_eu_es:80967", community="Blizzard EU-ES Forums", culture_code="es", source_lang="es",
+            title="¿Qué es un exploit?", body="Debate sobre exploits en Forever.", likes=49, comments_count=40,
+        ),
+    ):
+        assert evaluate_universal_story(noise).verdict == "SKIP", f"Expected SKIP for {noise.source_id}: {noise.title}"
+
+    # 4. Multi-page PTT pagination (`上頁`) + low-push (`likes=4`) body enrichment via MockTransport
+    ptt_page1 = """
+    <div class="btn-group-paging"><a class="btn wide" href="/bbs/WOW/index100.html">‹ 上頁</a></div>
+    <div class="r-ent"><div class="nrec">5</div><div class="title"><a href="/bbs/WOW/M.101.A.html">[閒聊] 永恆很好玩</a></div></div>
+    """
+    ptt_page2 = """
+    <div class="r-ent"><div class="nrec">6</div><div class="title"><a href="/bbs/WOW/M.102.A.html">[閒聊] 術士燒血為什麼都不補？</a></div></div>
+    """
+    ptt_detail_102 = """
+    <div id="main-content">
+      <div class="article-metaline"><span>作者</span></div>
+      打副本遇到術士一直生命分流燒血燒到剩10%，結果奶媽完全不補他，大家在旁邊看笑死！
+      --
+      <span class="f2">※ 發信站: 批踢踢實業坊</span>
+      <div class="push"><span class="push-content">: 術士燒血本來就自己吸回來啊笑死</span></div>
+    </div>
+    """
+
+    def _ptt_handler(request: httpx.Request) -> httpx.Response:
+        u = str(request.url)
+        if u.endswith("/bbs/WOW/index.html"):
+            return httpx.Response(200, text=ptt_page1)
+        if u.endswith("/bbs/WOW/index100.html"):
+            return httpx.Response(200, text=ptt_page2)
+        if u.endswith("/bbs/WOW/M.102.A.html"):
+            return httpx.Response(200, text=ptt_detail_102)
+        return httpx.Response(404, text="not found")
+
+    with httpx.Client(transport=httpx.MockTransport(_ptt_handler)) as client:
+        scout = GlobalCommunityScout(client=client)
+        rep = scout.scout_sources(source_ids=["ptt_wow_zh"], enrich_top_per_source=5)
+    assert any(c.post.source_id == "ptt_wow_zh:M.102.A" and "生命分流" in c.post.body for c in rep.candidates)
+
+    # 5. Archive topic saturation guard penalizes repeated dungeon clichés and filters them under `fresh_only=True`
+    archive_digests = [
+        ("#28:forever_tank_service_50g", "forever tank service 50g Tank Charging 50g Per Dungeon"),
+    ]
+    already_done = GlobalCommunityPost(
+        source_id="blizz_eu_de:340748", community="Blizzard EU-DE Forums", culture_code="de", source_lang="de",
+        title="Gold fürs Tanken in Instanzen!", body="Unser Tank will 50g für die Inze, lol!", likes=80, comments_count=30,
+    )
+    saturated_repeat = GlobalCommunityPost(
+        source_id="blizz_eu_fr:999001", community="Blizzard EU-FR Forums", culture_code="fr", source_lang="fr",
+        title="Un tank demande 50g en donjon pour tank service",
+        body="Notre tank réclame 50g en tank service avant le premier boss, finalement tout le groupe rigole !",
+        likes=60, comments_count=25,
+    )
+    fresh_warlock = GlobalCommunityPost(
+        source_id="ptt_wow_zh:M.102.A", community="PTT WOW", culture_code="zh", source_lang="zh",
+        title="[閒聊] 術士燒血為什麼都不補？",
+        body="打副本遇到術士一直生命分流燒血燒到剩10%，結果補師淡定喝水完全不補他，大家笑死！",
+        likes=89, comments_count=30,
+    )
+    ranked_all = rank_global_stories(
+        [already_done, saturated_repeat, fresh_warlock],
+        existing_source_ids={"eu_de_340748"},
+        existing_archive_digests=archive_digests,
+        fresh_only=False,
+    )
+    assert [c.post.source_id for c in ranked_all] == ["ptt_wow_zh:M.102.A", "blizz_eu_fr:999001"]
+    assert ranked_all[0].evaluation.saturated_topics == []
+    assert "tank_mercenary_tax" in ranked_all[1].evaluation.saturated_topics
+    assert ranked_all[1].evaluation.verdict == "MAYBE"
+
+    ranked_fresh = rank_global_stories(
+        [already_done, saturated_repeat, fresh_warlock],
+        existing_source_ids={"eu_de_340748"},
+        existing_archive_digests=archive_digests,
+        fresh_only=True,
+    )
+    assert [c.post.source_id for c in ranked_fresh] == ["ptt_wow_zh:M.102.A"]

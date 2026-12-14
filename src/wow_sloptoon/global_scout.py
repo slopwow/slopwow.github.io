@@ -80,7 +80,7 @@ GLOBAL_COMMUNITY_SOURCES: tuple[CommunitySource, ...] = (
         culture_code="en",
         source_lang="en",
         kind="discourse",
-        list_url="https://us.forums.blizzard.com/en/wow/top.json?period=weekly",
+        list_url="https://us.forums.blizzard.com/en/wow/top.json?period=monthly",
         base_url="https://us.forums.blizzard.com/en/wow",
     ),
     CommunitySource(
@@ -89,7 +89,7 @@ GLOBAL_COMMUNITY_SOURCES: tuple[CommunitySource, ...] = (
         culture_code="en",
         source_lang="en",
         kind="discourse",
-        list_url="https://eu.forums.blizzard.com/en/wow/top.json?period=weekly",
+        list_url="https://eu.forums.blizzard.com/en/wow/top.json?period=monthly",
         base_url="https://eu.forums.blizzard.com/en/wow",
     ),
     CommunitySource(
@@ -98,7 +98,7 @@ GLOBAL_COMMUNITY_SOURCES: tuple[CommunitySource, ...] = (
         culture_code="de",
         source_lang="de",
         kind="discourse",
-        list_url="https://eu.forums.blizzard.com/de/wow/top.json?period=weekly",
+        list_url="https://eu.forums.blizzard.com/de/wow/top.json?period=monthly",
         base_url="https://eu.forums.blizzard.com/de/wow",
     ),
     CommunitySource(
@@ -107,7 +107,7 @@ GLOBAL_COMMUNITY_SOURCES: tuple[CommunitySource, ...] = (
         culture_code="fr",
         source_lang="fr",
         kind="discourse",
-        list_url="https://eu.forums.blizzard.com/fr/wow/top.json?period=weekly",
+        list_url="https://eu.forums.blizzard.com/fr/wow/top.json?period=monthly",
         base_url="https://eu.forums.blizzard.com/fr/wow",
     ),
     CommunitySource(
@@ -116,7 +116,7 @@ GLOBAL_COMMUNITY_SOURCES: tuple[CommunitySource, ...] = (
         culture_code="es",
         source_lang="es",
         kind="discourse",
-        list_url="https://eu.forums.blizzard.com/es/wow/top.json?period=weekly",
+        list_url="https://eu.forums.blizzard.com/es/wow/top.json?period=monthly",
         base_url="https://eu.forums.blizzard.com/es/wow",
     ),
     CommunitySource(
@@ -125,7 +125,7 @@ GLOBAL_COMMUNITY_SOURCES: tuple[CommunitySource, ...] = (
         culture_code="es",
         source_lang="es",
         kind="discourse",
-        list_url="https://us.forums.blizzard.com/es/wow/top.json?period=weekly",
+        list_url="https://us.forums.blizzard.com/es/wow/top.json?period=monthly",
         base_url="https://us.forums.blizzard.com/es/wow",
     ),
     CommunitySource(
@@ -134,7 +134,7 @@ GLOBAL_COMMUNITY_SOURCES: tuple[CommunitySource, ...] = (
         culture_code="zh",
         source_lang="zh",
         kind="discourse",
-        list_url="https://tw.forums.blizzard.com/zh/wow/top.json?period=weekly",
+        list_url="https://tw.forums.blizzard.com/zh/wow/top.json?period=monthly",
         base_url="https://tw.forums.blizzard.com/zh/wow",
     ),
     CommunitySource(
@@ -152,8 +152,9 @@ GLOBAL_COMMUNITY_SOURCES: tuple[CommunitySource, ...] = (
         culture_code="ko",
         source_lang="ko",
         kind="discourse",
-        list_url="https://kr.forums.blizzard.com/ko/wow/top.json?period=weekly",
+        list_url="https://kr.forums.blizzard.com/ko/wow/top.json?period=monthly",
         base_url="https://kr.forums.blizzard.com/ko/wow",
+        default_enabled=False,
     ),
     CommunitySource(
         id="reddit_classicwow",
@@ -177,6 +178,86 @@ GLOBAL_COMMUNITY_SOURCES: tuple[CommunitySource, ...] = (
 )
 
 SOURCE_BY_ID: dict[str, CommunitySource] = {s.id: s for s in GLOBAL_COMMUNITY_SOURCES}
+
+_SHORT_FORUM_PREFIX_MAP: dict[str, str] = {
+    "us_en": "blizz_us_en",
+    "eu_en": "blizz_eu_en",
+    "eu_de": "blizz_eu_de",
+    "eu_fr": "blizz_eu_fr",
+    "eu_es": "blizz_eu_es",
+    "latam_es": "blizz_latam_es",
+    "tw_zh": "blizz_tw_zh",
+    "kr_ko": "blizz_kr_ko",
+    "de": "blizz_eu_de",
+    "fr": "blizz_eu_fr",
+    "es": "blizz_eu_es",
+}
+
+
+def expand_global_source_id_aliases(raw_id: str) -> set[str]:
+    """Normalize any historical or canonical source ID into all matching dedup keys.
+
+    Ensures `blizz_eu_de:340748`, `eu_de_340748`, and `de340748` all match each other.
+    """
+    val = (raw_id or "").strip()
+    if not val:
+        return set()
+    low = val.lower()
+    aliases: set[str] = {val, low}
+
+    # Canonical `<source_id>:<item_id>` -> also emit legacy `<short>_<item_id>` & `<lang><item_id>`
+    if ":" in low:
+        src, item = low.split(":", 1)
+        item = item.strip()
+        if item:
+            aliases.add(f"{src}:{item}")
+            if src.startswith("blizz_"):
+                short = src[len("blizz_") :]
+                aliases.add(f"{short}_{item}")
+                if "_" in short:
+                    lang = short.split("_", 1)[1]
+                    aliases.add(f"{lang}{item}")
+            elif src == "ptt_wow_zh":
+                aliases.add(f"ptt_{item}")
+                aliases.add(item)
+            elif src.startswith("reddit_"):
+                aliases.add(f"reddit_{item}")
+    else:
+        # Legacy `eu_de_340748` or `ptt_M.123...` or `fr135960` -> emit canonical `blizz_*:<id>`
+        m_under = re.match(r"^(us_en|eu_en|eu_de|eu_fr|eu_es|latam_es|tw_zh|kr_ko)_(\d+)$", low)
+        if m_under:
+            prefix, tid = m_under.group(1), m_under.group(2)
+            canon = _SHORT_FORUM_PREFIX_MAP[prefix]
+            aliases.add(f"{canon}:{tid}")
+            aliases.add(f"{prefix.split('_', 1)[1]}{tid}")
+        m_compact = re.match(r"^(de|fr|es)(\d{4,})$", low)
+        if m_compact:
+            lang, tid = m_compact.group(1), m_compact.group(2)
+            canon = _SHORT_FORUM_PREFIX_MAP[lang]
+            aliases.add(f"{canon}:{tid}")
+            aliases.add(f"eu_{lang}_{tid}")
+        m_ptt = re.match(r"^(?:ptt_wow_zh[_:]|ptt_)(m\.\d+\.a\.[a-z0-9]+)$", low)
+        if m_ptt:
+            pid = m_ptt.group(1)
+            aliases.add(f"ptt_wow_zh:{pid}")
+            aliases.add(pid)
+    return aliases
+
+
+def source_id_is_already_produced(source_id: str, existing_source_ids: set[str]) -> bool:
+    """Return True if any canonical alias of `source_id` already exists in `existing_source_ids`."""
+    if not existing_source_ids:
+        return False
+    if source_id in existing_source_ids:
+        return True
+    cand_aliases = expand_global_source_id_aliases(source_id)
+    if cand_aliases & existing_source_ids:
+        return True
+    # Also check lowercase normalized forms when caller passed raw unexpanded IDs
+    low_existing = {x.lower() for x in existing_source_ids}
+    if cand_aliases & low_existing:
+        return True
+    return False
 
 
 class GlobalCommunityPost(BaseModel):
@@ -576,7 +657,11 @@ def load_posts_from_json(path: Path) -> list[GlobalCommunityPost]:
 # Cross-Cultural Universal God-Story Evaluator (delegated to `story_scoring.py`)
 # ---------------------------------------------------------------------------
 
-def evaluate_universal_story(post: GlobalCommunityPost) -> StoryEvaluation:
+def evaluate_universal_story(
+    post: GlobalCommunityPost,
+    *,
+    existing_archive_digests: Sequence[tuple[str, str]] | None = None,
+) -> StoryEvaluation:
     """Score a post for cross-cultural Universal God-Story comic suitability (zero-context readability)."""
     return score_universal_story(
         title=post.title,
@@ -586,6 +671,7 @@ def evaluate_universal_story(post: GlobalCommunityPost) -> StoryEvaluation:
         comments_count=post.comments_count,
         community=post.community,
         url=post.url,
+        existing_archive_digests=existing_archive_digests,
     )
 
 
@@ -593,22 +679,33 @@ def rank_global_stories(
     posts: Sequence[GlobalCommunityPost],
     *,
     existing_source_ids: set[str] | None = None,
+    existing_archive_digests: Sequence[tuple[str, str]] | None = None,
     include_skipped: bool = False,
+    fresh_only: bool = False,
 ) -> list[ScoutCandidate]:
     """Deduplicate, evaluate, and rank global WoW community stories best-first."""
-    skip_ids = existing_source_ids or set()
+    skip_ids: set[str] = set()
+    for raw in existing_source_ids or set():
+        skip_ids.update(expand_global_source_id_aliases(raw))
     seen: set[str] = set()
     ranked: list[ScoutCandidate] = []
     for post in posts:
-        if post.source_id in skip_ids or post.source_id in seen:
+        if source_id_is_already_produced(post.source_id, skip_ids) or post.source_id in seen:
             continue
         seen.add(post.source_id)
-        ev = evaluate_universal_story(post)
+        ev = evaluate_universal_story(post, existing_archive_digests=existing_archive_digests)
         if not include_skipped and ev.verdict == "SKIP":
+            continue
+        if fresh_only and ev.saturated_topics:
             continue
         ranked.append(ScoutCandidate(post=post, evaluation=ev))
     ranked.sort(
-        key=lambda c: (c.evaluation.total_score, len(c.evaluation.universal_themes), c.post.likes),
+        key=lambda c: (
+            not bool(c.evaluation.saturated_topics),
+            c.evaluation.total_score,
+            len(c.evaluation.universal_themes),
+            c.post.likes,
+        ),
         reverse=True,
     )
     return ranked
@@ -647,21 +744,55 @@ class GlobalCommunityScout:
         self,
         source: CommunitySource,
         *,
-        limit: int = 20,
+        limit: int = 60,
+        ptt_pages: int = 3,
         client: httpx.Client | None = None,
     ) -> list[GlobalCommunityPost]:
         resp = self._get(source.list_url, client=client)
+        max_items = max(1, int(limit))
         if source.kind == "discourse":
             posts = parse_discourse_topic_list(resp.json(), source)
+            # Also merge `/latest.json` best-effort so fresh player stories aren't buried under monthly meta debates
+            latest_url = f"{source.base_url.rstrip('/')}/latest.json"
+            if latest_url != source.list_url:
+                try:
+                    r_latest = self._get(latest_url, client=client)
+                    latest_parsed = parse_discourse_topic_list(r_latest.json(), source)
+                    if latest_parsed and max_items >= 20 and len(posts) > max_items - 20:
+                        posts = posts[: max(1, max_items - min(20, len(latest_parsed)))]
+                    seen_ids = {p.source_id for p in posts}
+                    for p in latest_parsed:
+                        if p.source_id not in seen_ids:
+                            seen_ids.add(p.source_id)
+                            posts.append(p)
+                except Exception:
+                    pass
         elif source.kind == "reddit_json":
             posts = parse_reddit_listing(resp.json(), source)
         elif source.kind == "reddit_atom":
             posts = parse_reddit_atom(resp.text, source)
         elif source.kind == "ptt_html":
             posts = parse_ptt_board_list(resp.text, source)
+            seen_ids = {p.source_id for p in posts}
+            cur_html = resp.text
+            for _ in range(max(0, int(ptt_pages) - 1)):
+                soup = BeautifulSoup(cur_html, "html.parser")
+                prev_a = next((a for a in soup.select("a.btn.wide") if "上頁" in a.get_text()), None)
+                if prev_a is None or not prev_a.get("href"):
+                    break
+                prev_url = urljoin(source.base_url, str(prev_a["href"]))
+                try:
+                    r_prev = self._get(prev_url, client=client)
+                except Exception:
+                    break
+                cur_html = r_prev.text
+                for p in parse_ptt_board_list(cur_html, source):
+                    if p.source_id not in seen_ids:
+                        seen_ids.add(p.source_id)
+                        posts.append(p)
         else:
             raise ValueError(f"Unsupported source kind: {source.kind!r}")
-        return posts[: max(1, int(limit))]
+        return posts[:max_items]
 
     @staticmethod
     def _needs_enrichment(post: GlobalCommunityPost, source: CommunitySource) -> bool:
@@ -698,11 +829,13 @@ class GlobalCommunityScout:
         *,
         cultures: Sequence[str] | None = None,
         source_ids: Sequence[str] | None = None,
-        limit_per_source: int = 20,
+        limit_per_source: int = 60,
         limit_total: int = 15,
-        enrich_top_per_source: int = 5,
+        enrich_top_per_source: int = 8,
         existing_source_ids: set[str] | None = None,
+        existing_archive_digests: Sequence[tuple[str, str]] | None = None,
         include_skipped: bool = False,
+        fresh_only: bool = False,
     ) -> GlobalScoutReport:
         """Scan public regional WoW communities, enrich promising candidates, and rank cross-culturally."""
         if source_ids:
@@ -740,11 +873,17 @@ class GlobalCommunityScout:
                     failed[src.id] = f"{type(exc).__name__}: {exc}"
                     continue
 
-                prelim = rank_global_stories(raw_posts, existing_source_ids=existing_source_ids, include_skipped=True)
-                # Enrich non-SKIP candidates first so high-like off-topic threads don't starve real candidates
+                prelim = rank_global_stories(
+                    raw_posts,
+                    existing_source_ids=existing_source_ids,
+                    existing_archive_digests=existing_archive_digests,
+                    include_skipped=True,
+                )
+                # Enrich non-SKIP fresh candidates first so saturated/off-topic rants don't starve real gems
                 prelim.sort(
                     key=lambda c: (
                         c.evaluation.verdict != "SKIP",
+                        not bool(c.evaluation.saturated_topics),
                         c.evaluation.total_score,
                         c.post.likes,
                     ),
@@ -755,9 +894,10 @@ class GlobalCommunityScout:
                 for cand in prelim:
                     post = cand.post
                     non_stub_disq = [d for d in cand.evaluation.disqualifiers if d != "title_only_stub"]
+                    min_likes = 3 if src.kind == "ptt_html" else 10
                     worth_enriching = (
                         cand.evaluation.verdict != "SKIP"
-                        or (not non_stub_disq and (post.likes >= 10 or post.comments_count >= 10))
+                        or (not non_stub_disq and (post.likes >= min_likes or post.comments_count >= 10))
                     )
                     if (
                         not detail_blocked
@@ -784,7 +924,9 @@ class GlobalCommunityScout:
         ranked = rank_global_stories(
             collected,
             existing_source_ids=existing_source_ids,
+            existing_archive_digests=existing_archive_digests,
             include_skipped=include_skipped,
+            fresh_only=fresh_only,
         )
         return GlobalScoutReport(
             candidates=ranked[: max(1, int(limit_total))],

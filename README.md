@@ -17,7 +17,7 @@
 ```text
 slopwow-produce 스킬을 사용해 SlopWowToon 글로벌 6개국(EN/DE/FR/ES/ZH/KO) 신규 에피소드 1편을 처음부터 끝까지 0원 파이프라인(내장 image-generator 단일 통일)으로 제작·검수·테스트·배포(slopwow.github.io)까지 완료해줘. (X 홍보는 별도 sloptoon-x 프로젝트에서 진행하므로 생략)
 말투 원칙: references/slang_bible.md를 참고해 각국 와우 커뮤니티 실제 말투·줄임말·은어·파티창 구어체를 적극 사용하고, 어색한 번역투·정중한 교과서체는 배제할 것.
-소재: scout-global로 와우 포에버 보편 갓스토리 자동 엄선 (직접 지정 시 여기에 주제/URL/한국 ep번호 입력)
+소재: scout-global --fresh-only로 해외 포럼·PTT에서 기존 연재작과 주제가 안 겹치는 완전 신규 와우 포에버 갓스토리 자동 엄선 (직접 지정 시 여기에 해외 스레드 URL 또는 주제 입력)
 ```
 - **서사·대사 원칙**:
   - 원글을 읽지 않아도 100% 이해되는 **4~7컷(권장 5~6컷)** 완결 구성 + **무언 대왕 클로즈업 정지 컷 최소 1컷**
@@ -79,8 +79,8 @@ SLOPTOON_ARCHIVE_BASE_URL=https://slopwow.github.io
 
 | 명령어 | 설명 |
 | :--- | :--- |
-| `python -m wow_sloptoon.cli scout-global --limit 15` | 글로벌 6대 문화권 와우 포에버 커뮤니티 소재 정찰·랭킹(이미 제작된 소재 자동 제외) |
-| `python -m wow_sloptoon.cli prep-cuts <bundle.json>` | 6개국 대본 사전 감사 + Dual-Master 3-Ref 내장 `image-generator` 브리프 생성(`--engine builtin\|flow`, `--anchor` 2단계 / `--from-kr epXXX` 클린 컷 추출) |
+| `python -m wow_sloptoon.cli scout-global --fresh-only --limit 15` | 해외 포럼·PTT WOW 완전 신규 소재 정찰·랭킹(기제작 스레드·기존 아카이브 중복 주제 자동 제외) |
+| `python -m wow_sloptoon.cli prep-cuts <bundle.json>` | 6개국 대본 사전 감사 + 구 한국갤 재이식 차단 + 중복 경고 + Dual-Master 3-Ref 내장 `image-generator` 브리프 생성(`--engine builtin\|flow`, `--anchor` 2단계) |
 | `python -m wow_sloptoon.cli publish-global <bundle.json> --raw-dir <dir>` | 6개국 동일 `#N` 원자적 조판(Q90 JPG · 0px 겹침) + `@slopwowtoon` X 킷 + `site/` 빌드 |
 | `python -m wow_sloptoon.cli scout` | 포에버갤(`wowforever`) 2026-11 정식 출시 이후 미제작 개념글 후보 탐색·랭킹 |
 | `python -m wow_sloptoon.cli generate --post-no <글번호> --dry-run` | API 호출 없이 콘티 JSON 생성 파이프라인만 미리 테스트 |
