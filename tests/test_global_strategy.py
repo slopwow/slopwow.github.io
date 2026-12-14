@@ -868,6 +868,18 @@ def test_overseas_fresh_scout_cross_format_dedup_ptt_pagination_disqualifiers_an
             source_id="blizz_eu_es:80967", community="Blizzard EU-ES Forums", culture_code="es", source_lang="es",
             title="¿Qué es un exploit?", body="Debate sobre exploits en Forever.", likes=49, comments_count=40,
         ),
+        GlobalCommunityPost(
+            source_id="blizz_eu_fr:135885", community="Blizzard EU-FR Forums", culture_code="fr", source_lang="fr",
+            title="La barrière de la langue gâche mon expérience sur WoW Forever",
+            body="En donjon personne ne parle français, la barrière de la langue est pénible.",
+            likes=48, comments_count=37,
+        ),
+        GlobalCommunityPost(
+            source_id="blizz_eu_en:651000", community="Blizzard EU-EN Forums", culture_code="en", source_lang="en",
+            title="Language barrier in EU dungeon groups",
+            body="Our tank and healer couldn't understand each other because of the language barrier.",
+            likes=65, comments_count=30,
+        ),
     ):
         assert evaluate_universal_story(noise).verdict == "SKIP", f"Expected SKIP for {noise.source_id}: {noise.title}"
 

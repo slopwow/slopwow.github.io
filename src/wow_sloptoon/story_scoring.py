@@ -334,6 +334,22 @@ DISQUALIFIERS: tuple[tuple[str, re.Pattern[str], float, Literal["always", "title
         "title_or_heavy_body",
     ),
     (
+        "language_barrier_regional",
+        compile_multilingual_terms((
+            "language barrier", "speak english", "english only", "non-english",
+            "french server", "german server", "spanish server", "spanish realm",
+            "barriere de la langue", "parler anglais", "serveur fr", "serveur francais",
+            "serveur anglais", "sprachbarriere", "englisch sprechen", "deutscher server",
+            "deutschen server", "nur englisch", "barrera del idioma", "barrera linguistica",
+            "hablar ingles", "servidor espanol", "servidor ingles",
+            "語言障礙", "語言不通", "不會英文", "全英文",
+            "언어 장벽", "언어장벽", "영알못", "영어 못해",
+            "wordplay", "pun only", "untranslatable", "말장난", "언어유희",
+        )),
+        -32.0,
+        "always",
+    ),
+    (
         "tech_glitch_report",
         compile_multilingual_terms(
             (
