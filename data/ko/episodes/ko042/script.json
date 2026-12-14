@@ -1,0 +1,121 @@
+{
+  "episode_number": 42,
+  "source_post_no": "eu_es_81247",
+  "source_title": "공주 대접받던 힐러, 도적 부캐 키우자마자 칼추방 당한 썰",
+  "source_url": "",
+  "subtitle": "본캐 복술 키울 땐 다들 천사 같았는데, 도적 부캐로 질문 한 마디 하자마자 바로 추방당했다.",
+  "cuts": [
+    {
+      "cut_index": 1,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "트롤 주술사",
+        "오크 전사"
+      ],
+      "speaker": "트롤 주술사",
+      "dialogue": "와우 포에버 진짜 훈훈하네! 힐러니까 다들 공주 대접해 줘~",
+      "wordless": false,
+      "visual_prompt": "Wholesome VIP royalty gag. Left: beaming Troll Shaman healer wearing a tiny sparkling yellow princess crown atop her sky-blue hood, floating gently with green healing leaf sparkles and happy blush. Right: enthusiastic Orc Warrior kneeling politely on a compact red velvet carpet offering a cute flower bouquet with admiring starburst eyes. Clean #FFFFFF top margin.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 2,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "노움 도적"
+      ],
+      "speaker": "노움 도적",
+      "dialogue": "이번엔 부캐로 도적 키워봐야지! 저기, 선퀘부터 하고 가나요?",
+      "wordless": false,
+      "visual_prompt": "Wide cheerful newbie alt arrival shot. Left-center: excited Gnome Rogue alt skipping happily beside a tiny stone dungeon archway holding a little blank quest parchment with innocent shiny eyes and cheerful sparkles. Leave top-right 42% completely open #FFFFFF for item tooltip.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "도적 부캐 (근딜)",
+        "wowhead_item_id": null,
+        "quality": "common",
+        "slot_left": "파티창 현실 체험",
+        "slot_right": "대기: 4시간",
+        "lines": [
+          "힐러 공주 레드카펫: 회수됨",
+          "유일한 취업처: 금고 따기",
+          "허용 질문 횟수: 0회"
+        ],
+        "equip_effects": [
+          "사용 효과: 파티창에 질문 1회 시 즉시 추방됩니다."
+        ],
+        "icon_name": "ability_stealth",
+        "preferred_corner": "top_right",
+        "target_width": 288
+      }
+    },
+    {
+      "cut_index": 3,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "오크 전사",
+        "노움 도적"
+      ],
+      "speaker": "오크 전사",
+      "dialogue": "근딜 도적이 질문까지 하네?! 바로 칼추방!",
+      "wordless": false,
+      "visual_prompt": "Slapstick instant-kick whiplash shot. Left: deadpan stern Orc Warrior dramatically pointing straight out with a giant cartoon boot-kick shockwave burst and grumpy steam puffs. Right: shocked Gnome Rogue launched flying backward heels-over-head through the air waving both arms with flying quest paper and comical dust puffs. Clean #FFFFFF top margin.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 4,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "노움 도적"
+      ],
+      "speaker": null,
+      "dialogue": null,
+      "wordless": true,
+      "visual_prompt": "Giant silent close-up freeze-frame of Gnome Rogue frozen in stunned disbelief with pale chalk-white shock face, tilted green goggles, huge watery anime tears, and gloomy purple shock lines on clean #FFFFFF.",
+      "tail_target": "center",
+      "bubble_side": null,
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 5,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "노움 도적",
+        "언데드 성기사"
+      ],
+      "speaker": "노움 도적",
+      "dialogue": "본캐 복술 키울 땐 다들 천사였는데! 유저들 왜 다 변했어?!",
+      "wordless": false,
+      "visual_prompt": "Dramatic accusation confrontation shot. Left: bawling furious Gnome Rogue waving both fists upward with comical anime tear fountains and dramatic sweat drops. Right: calm silver-haired Undead Paladin standing with arms crossed and totally unimpressed tired eyes, completely unfazed. Clean #FFFFFF top margin.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 6,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "언데드 성기사",
+        "노움 도적"
+      ],
+      "speaker": "언데드 성기사",
+      "dialogue": "똑같은 유저들이야. 네가 힐러 공주에서 도적으로 강등됐을 뿐. 자, 금고나 따.",
+      "wordless": false,
+      "visual_prompt": "Boomerang deadpan punchline. Left: silver-haired Undead Paladin casually pointing one finger down toward a small locked iron-banded wooden chest on the cobblestone with a flat deadpan stare. Right: Gnome Rogue turning pale stone-grey in utter realization shock as a tiny imaginary princess crown shatters into sparkles above her head. Clean #FFFFFF margins.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    }
+  ]
+}

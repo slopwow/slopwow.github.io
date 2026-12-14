@@ -1612,5 +1612,53 @@
     ],
     "x_hook": "Tank: 'Everyone's kids in bed? Nobody bails!' Also the tank, 40 minutes later:",
     "canonical_url": "https://slopwow.github.io/en/episodes/en041.html"
+  },
+  {
+    "episode_id": "en042",
+    "episode_number": 42,
+    "story_key": "forever_healer_princess_to_rogue_alt",
+    "subreddit": "",
+    "title": "From Healer Princess to Rogue Alt — Reality Hit Fast",
+    "subtitle": "Everyone rolled out the red carpet for her Resto Shaman, then insta-kicked her Rogue alt for asking one question.",
+    "created_at": "2026-12-14T06:05:40Z",
+    "date_short": "2026-12-14",
+    "cut_count": 6,
+    "cast_used": [
+      "Troll Shaman",
+      "Orc Warrior",
+      "Gnome Rogue",
+      "Undead Paladin"
+    ],
+    "cast_chips": [
+      {
+        "id": "troll_shaman",
+        "name": "Troll Shaman",
+        "color": "#00ACC1"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "Orc Warrior",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "Gnome Rogue",
+        "color": "#FFC107"
+      },
+      {
+        "id": "undead_paladin",
+        "name": "Undead Paladin",
+        "color": "#9E9E9E"
+      }
+    ],
+    "full_image": "assets/episodes/en042/episode_full.jpg?v=91b4e1b2",
+    "thumb_image": "assets/episodes/en042/thumb.jpg?v=7aea7de6",
+    "page_images": [
+      "assets/episodes/en042/page_1.jpg?v=0d57c1bf",
+      "assets/episodes/en042/page_2.jpg?v=fd218cac",
+      "assets/episodes/en042/page_3.jpg?v=a25ffe98"
+    ],
+    "x_hook": "Healer main: 'Wow, this community is so wholesome!' 10 minutes after rolling a Rogue alt:",
+    "canonical_url": "https://slopwow.github.io/en/episodes/en042.html"
   }
 ]

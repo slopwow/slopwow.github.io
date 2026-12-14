@@ -1612,5 +1612,53 @@
     ],
     "x_hook": "坦：「小孩都哄睡了吧？不准跳車！」同一個坦，40 分鐘後：",
     "canonical_url": "https://slopwow.github.io/zh/episodes/zh041.html"
+  },
+  {
+    "episode_id": "zh042",
+    "episode_number": 42,
+    "story_key": "forever_healer_princess_to_rogue_alt",
+    "subreddit": "",
+    "title": "從補師小公主變盜賊小號：一秒看清人性",
+    "subtitle": "本尊玩補薩時人人當公主捧，一換練盜賊小號打野團，才問一句話就被秒踢。",
+    "created_at": "2026-12-14T06:05:40Z",
+    "date_short": "2026-12-14",
+    "cut_count": 6,
+    "cast_used": [
+      "食人妖薩滿",
+      "獸人戰士",
+      "地精盜賊",
+      "不死族聖騎士"
+    ],
+    "cast_chips": [
+      {
+        "id": "troll_shaman",
+        "name": "食人妖薩滿",
+        "color": "#00ACC1"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "獸人戰士",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "地精盜賊",
+        "color": "#FFC107"
+      },
+      {
+        "id": "undead_paladin",
+        "name": "不死族聖騎士",
+        "color": "#9E9E9E"
+      }
+    ],
+    "full_image": "assets/episodes/zh042/episode_full.jpg?v=69d49f19",
+    "thumb_image": "assets/episodes/zh042/thumb.jpg?v=653209b5",
+    "page_images": [
+      "assets/episodes/zh042/page_1.jpg?v=f7c7eca5",
+      "assets/episodes/zh042/page_2.jpg?v=75d95b94",
+      "assets/episodes/zh042/page_3.jpg?v=5f8d1185"
+    ],
+    "x_hook": "玩補師：「這遊戲風氣超好！」換練盜賊小號十分鐘後：",
+    "canonical_url": "https://slopwow.github.io/zh/episodes/zh042.html"
   }
 ]

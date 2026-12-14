@@ -1,0 +1,24 @@
+{
+  "episode_id": "zh042",
+  "episode_number": 42,
+  "story_key": "forever_healer_princess_to_rogue_alt",
+  "subreddit": "",
+  "title": "從補師小公主變盜賊小號：一秒看清人性",
+  "subtitle": "本尊玩補薩時人人當公主捧，一換練盜賊小號打野團，才問一句話就被秒踢。",
+  "created_at": "2026-12-14T06:05:40Z",
+  "cut_count": 6,
+  "cast_used": [
+    "食人妖薩滿",
+    "獸人戰士",
+    "地精盜賊",
+    "不死族聖騎士"
+  ],
+  "full_image_rel": "data/zh/episodes/zh042/episode_full.jpg",
+  "thumb_image_rel": "data/zh/episodes/zh042/thumb.jpg",
+  "page_images_rel": [
+    "data/zh/episodes/zh042/page_1.jpg",
+    "data/zh/episodes/zh042/page_2.jpg",
+    "data/zh/episodes/zh042/page_3.jpg"
+  ],
+  "x_hook": "玩補師：「這遊戲風氣超好！」換練盜賊小號十分鐘後："
+}

@@ -1612,5 +1612,53 @@
     ],
     "x_hook": "Le tank : « Les gosses sont couchés ? Personne ne quitte ! » Le même tank, 40 minutes plus tard :",
     "canonical_url": "https://slopwow.github.io/fr/episodes/fr041.html"
+  },
+  {
+    "episode_id": "fr042",
+    "episode_number": 42,
+    "story_key": "forever_healer_princess_to_rogue_alt",
+    "subreddit": "",
+    "title": "De Princesse Heal à reroll Fufu : le retour sur terre",
+    "subtitle": "Chouchoutée en Chamy heal, elle reroll Fufu DPS et se fait kick du PU dès sa première question.",
+    "created_at": "2026-12-14T06:05:40Z",
+    "date_short": "2026-12-14",
+    "cut_count": 6,
+    "cast_used": [
+      "Chamane trolle",
+      "Guerrière orque",
+      "Voleuse gnome",
+      "Paladine mort-vivante"
+    ],
+    "cast_chips": [
+      {
+        "id": "troll_shaman",
+        "name": "Chamane trolle",
+        "color": "#00ACC1"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "Guerrière orque",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "Voleuse gnome",
+        "color": "#FFC107"
+      },
+      {
+        "id": "undead_paladin",
+        "name": "Paladine mort-vivante",
+        "color": "#9E9E9E"
+      }
+    ],
+    "full_image": "assets/episodes/fr042/episode_full.jpg?v=1cb1de7e",
+    "thumb_image": "assets/episodes/fr042/thumb.jpg?v=7aea7de6",
+    "page_images": [
+      "assets/episodes/fr042/page_1.jpg?v=6aabc2ef",
+      "assets/episodes/fr042/page_2.jpg?v=1df76141",
+      "assets/episodes/fr042/page_3.jpg?v=47760357"
+    ],
+    "x_hook": "En heal : « Trop bienveillante la commu ! » 10 minutes après avoir reroll Fufu :",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr042.html"
   }
 ]

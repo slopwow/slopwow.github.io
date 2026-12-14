@@ -1,0 +1,24 @@
+{
+  "episode_id": "en042",
+  "episode_number": 42,
+  "story_key": "forever_healer_princess_to_rogue_alt",
+  "subreddit": "",
+  "title": "From Healer Princess to Rogue Alt — Reality Hit Fast",
+  "subtitle": "Everyone rolled out the red carpet for her Resto Shaman, then insta-kicked her Rogue alt for asking one question.",
+  "created_at": "2026-12-14T06:05:40Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Troll Shaman",
+    "Orc Warrior",
+    "Gnome Rogue",
+    "Undead Paladin"
+  ],
+  "full_image_rel": "data/en/episodes/en042/episode_full.jpg",
+  "thumb_image_rel": "data/en/episodes/en042/thumb.jpg",
+  "page_images_rel": [
+    "data/en/episodes/en042/page_1.jpg",
+    "data/en/episodes/en042/page_2.jpg",
+    "data/en/episodes/en042/page_3.jpg"
+  ],
+  "x_hook": "Healer main: 'Wow, this community is so wholesome!' 10 minutes after rolling a Rogue alt:"
+}

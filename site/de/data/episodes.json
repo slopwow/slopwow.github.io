@@ -1612,5 +1612,53 @@
     ],
     "x_hook": "Tank: „Kinder alle im Bett? Keiner leavt!“ Derselbe Tank, 40 Minuten später:",
     "canonical_url": "https://slopwow.github.io/de/episodes/de041.html"
+  },
+  {
+    "episode_id": "de042",
+    "episode_number": 42,
+    "story_key": "forever_healer_princess_to_rogue_alt",
+    "subreddit": "",
+    "title": "Von der Heiler-Prinzessin zum Schurken-Twink – Realitätscheck",
+    "subtitle": "Als Heil-Schami lagen ihr alle zu Füßen, doch ihr Schurken-Twink fliegt schon nach einer Frage aus der Gruppe.",
+    "created_at": "2026-12-14T06:05:40Z",
+    "date_short": "2026-12-14",
+    "cut_count": 6,
+    "cast_used": [
+      "Troll-Schamanin",
+      "Ork-Kriegerin",
+      "Gnom-Schurkin",
+      "Untote Paladina"
+    ],
+    "cast_chips": [
+      {
+        "id": "troll_shaman",
+        "name": "Troll-Schamanin",
+        "color": "#00ACC1"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "Ork-Kriegerin",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "Gnom-Schurkin",
+        "color": "#FFC107"
+      },
+      {
+        "id": "undead_paladin",
+        "name": "Untote Paladina",
+        "color": "#9E9E9E"
+      }
+    ],
+    "full_image": "assets/episodes/de042/episode_full.jpg?v=376c543d",
+    "thumb_image": "assets/episodes/de042/thumb.jpg?v=7aea7de6",
+    "page_images": [
+      "assets/episodes/de042/page_1.jpg?v=af9ca35f",
+      "assets/episodes/de042/page_2.jpg?v=d659a6a5",
+      "assets/episodes/de042/page_3.jpg?v=079e657a"
+    ],
+    "x_hook": "Als Heiler: „Alle sind so nett!“ 10 Minuten später auf dem Schurken-Twink:",
+    "canonical_url": "https://slopwow.github.io/de/episodes/de042.html"
   }
 ]

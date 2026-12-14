@@ -923,5 +923,29 @@
       "data/es/episodes/es041/page_3.jpg"
     ],
     "x_hook": "Tanque: «¿Los niños ya duermen? ¡Nadie se pira!» El mismo tanque, 40 minutos después:"
+  },
+  {
+    "episode_id": "es042",
+    "episode_number": 42,
+    "story_key": "forever_healer_princess_to_rogue_alt",
+    "subreddit": "",
+    "title": "De princesita Healer a alter Pícaro: golpe de realidad",
+    "subtitle": "Con su Chamán healer la trataban de lujo, pero en cuanto se subió un alter Pícaro la echaron por preguntar.",
+    "created_at": "2026-12-14T06:05:40Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Chamana trol",
+      "Guerrera orca",
+      "Pícara gnoma",
+      "Paladina no-muerta"
+    ],
+    "full_image_rel": "data/es/episodes/es042/episode_full.jpg",
+    "thumb_image_rel": "data/es/episodes/es042/thumb.jpg",
+    "page_images_rel": [
+      "data/es/episodes/es042/page_1.jpg",
+      "data/es/episodes/es042/page_2.jpg",
+      "data/es/episodes/es042/page_3.jpg"
+    ],
+    "x_hook": "De healer: «¡Qué comunidad tan maja!» 10 minutos después con el alter Pícaro:"
   }
 ]

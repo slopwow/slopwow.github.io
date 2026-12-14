@@ -1612,5 +1612,53 @@
     ],
     "x_hook": "탱커: \"다들 애 재웠죠? 탈주 금지!\" 40분 뒤 같은 탱커:",
     "canonical_url": "https://slopwow.github.io/ko/episodes/ko041.html"
+  },
+  {
+    "episode_id": "ko042",
+    "episode_number": 42,
+    "story_key": "forever_healer_princess_to_rogue_alt",
+    "subreddit": "",
+    "title": "공주 대접받던 힐러, 도적 부캐 키우자마자 칼추방 당한 썰",
+    "subtitle": "본캐 복술 키울 땐 다들 천사 같았는데, 도적 부캐로 질문 한 마디 하자마자 바로 추방당했다.",
+    "created_at": "2026-12-14T06:05:40Z",
+    "date_short": "2026-12-14",
+    "cut_count": 6,
+    "cast_used": [
+      "트롤 주술사",
+      "오크 전사",
+      "노움 도적",
+      "언데드 성기사"
+    ],
+    "cast_chips": [
+      {
+        "id": "troll_shaman",
+        "name": "트롤 주술사",
+        "color": "#00ACC1"
+      },
+      {
+        "id": "orc_warrior",
+        "name": "오크 전사",
+        "color": "#4CAF50"
+      },
+      {
+        "id": "gnome_rogue",
+        "name": "노움 도적",
+        "color": "#FFC107"
+      },
+      {
+        "id": "undead_paladin",
+        "name": "언데드 성기사",
+        "color": "#9E9E9E"
+      }
+    ],
+    "full_image": "assets/episodes/ko042/episode_full.jpg?v=d6abe515",
+    "thumb_image": "assets/episodes/ko042/thumb.jpg?v=7aea7de6",
+    "page_images": [
+      "assets/episodes/ko042/page_1.jpg?v=bb7b9a8e",
+      "assets/episodes/ko042/page_2.jpg?v=4bc75016",
+      "assets/episodes/ko042/page_3.jpg?v=2fb3371e"
+    ],
+    "x_hook": "힐러 본캐: \"와우 유저들 진짜 착하네!\" 도적 부캐 키운 지 10분 뒤:",
+    "canonical_url": "https://slopwow.github.io/ko/episodes/ko042.html"
   }
 ]
