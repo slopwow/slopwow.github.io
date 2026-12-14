@@ -1,0 +1,22 @@
+{
+  "episode_id": "ko043",
+  "episode_number": 43,
+  "story_key": "forever_warlock_life_tap_strike",
+  "subreddit": "",
+  "title": "힐러 마나가 내 마나인데!",
+  "subtitle": "생명력 전환 1%까지 깎다 방생당한 흑마법사.",
+  "created_at": "2026-12-14T08:04:33Z",
+  "cut_count": 6,
+  "cast_used": [
+    "인간 흑마법사",
+    "나이트엘프 사제"
+  ],
+  "full_image_rel": "data/ko/episodes/ko043/episode_full.jpg",
+  "thumb_image_rel": "data/ko/episodes/ko043/thumb.jpg",
+  "page_images_rel": [
+    "data/ko/episodes/ko043/page_1.jpg",
+    "data/ko/episodes/ko043/page_2.jpg",
+    "data/ko/episodes/ko043/page_3.jpg"
+  ],
+  "x_hook": "물빵 대신 힐러 마나로 생명력 전환 땡기다 방생당한 흑마."
+}

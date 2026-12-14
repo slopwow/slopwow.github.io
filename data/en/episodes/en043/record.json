@@ -1,0 +1,22 @@
+{
+  "episode_id": "en043",
+  "episode_number": 43,
+  "story_key": "forever_warlock_life_tap_strike",
+  "subreddit": "",
+  "title": "Healer's Mana Is My Mana!",
+  "subtitle": "Warlock taps to 1% HP, healer goes on strike.",
+  "created_at": "2026-12-14T08:04:33Z",
+  "cut_count": 6,
+  "cast_used": [
+    "Human Warlock",
+    "Night Elf Priest"
+  ],
+  "full_image_rel": "data/en/episodes/en043/episode_full.jpg",
+  "thumb_image_rel": "data/en/episodes/en043/thumb.jpg",
+  "page_images_rel": [
+    "data/en/episodes/en043/page_1.jpg",
+    "data/en/episodes/en043/page_2.jpg",
+    "data/en/episodes/en043/page_3.jpg"
+  ],
+  "x_hook": "Every Warlock in WoW Forever treating the healer's mana bar as free water."
+}

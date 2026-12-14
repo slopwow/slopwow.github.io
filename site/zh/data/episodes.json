@@ -1660,5 +1660,41 @@
     ],
     "x_hook": "玩補師：「這遊戲風氣超好！」換練盜賊小號十分鐘後：",
     "canonical_url": "https://slopwow.github.io/zh/episodes/zh042.html"
+  },
+  {
+    "episode_id": "zh043",
+    "episode_number": 43,
+    "story_key": "forever_warlock_life_tap_strike",
+    "subreddit": "",
+    "title": "補師的魔就是我的魔！",
+    "subtitle": "術士燒血燒到殘血，補師氣到直接放生。",
+    "created_at": "2026-12-14T08:04:33Z",
+    "date_short": "2026-12-14",
+    "cut_count": 6,
+    "cast_used": [
+      "人類術士",
+      "夜精靈牧師"
+    ],
+    "cast_chips": [
+      {
+        "id": "human_warlock",
+        "name": "人類術士",
+        "color": "#6A1B9A"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "夜精靈牧師",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/zh043/episode_full.jpg?v=982b645e",
+    "thumb_image": "assets/episodes/zh043/thumb.jpg?v=1dc54fb6",
+    "page_images": [
+      "assets/episodes/zh043/page_1.jpg?v=71561de8",
+      "assets/episodes/zh043/page_2.jpg?v=b1643c1c",
+      "assets/episodes/zh043/page_3.jpg?v=8712733d"
+    ],
+    "x_hook": "打本遇到死不買水只顧生命分流的術士，補師直接放生。",
+    "canonical_url": "https://slopwow.github.io/zh/episodes/zh043.html"
   }
 ]

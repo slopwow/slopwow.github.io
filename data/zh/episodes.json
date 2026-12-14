@@ -947,5 +947,27 @@
       "data/zh/episodes/zh042/page_3.jpg"
     ],
     "x_hook": "玩補師：「這遊戲風氣超好！」換練盜賊小號十分鐘後："
+  },
+  {
+    "episode_id": "zh043",
+    "episode_number": 43,
+    "story_key": "forever_warlock_life_tap_strike",
+    "subreddit": "",
+    "title": "補師的魔就是我的魔！",
+    "subtitle": "術士燒血燒到殘血，補師氣到直接放生。",
+    "created_at": "2026-12-14T08:04:33Z",
+    "cut_count": 6,
+    "cast_used": [
+      "人類術士",
+      "夜精靈牧師"
+    ],
+    "full_image_rel": "data/zh/episodes/zh043/episode_full.jpg",
+    "thumb_image_rel": "data/zh/episodes/zh043/thumb.jpg",
+    "page_images_rel": [
+      "data/zh/episodes/zh043/page_1.jpg",
+      "data/zh/episodes/zh043/page_2.jpg",
+      "data/zh/episodes/zh043/page_3.jpg"
+    ],
+    "x_hook": "打本遇到死不買水只顧生命分流的術士，補師直接放生。"
   }
 ]

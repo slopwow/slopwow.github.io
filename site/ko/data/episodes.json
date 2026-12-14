@@ -1660,5 +1660,41 @@
     ],
     "x_hook": "힐러 본캐: \"와우 유저들 진짜 착하네!\" 도적 부캐 키운 지 10분 뒤:",
     "canonical_url": "https://slopwow.github.io/ko/episodes/ko042.html"
+  },
+  {
+    "episode_id": "ko043",
+    "episode_number": 43,
+    "story_key": "forever_warlock_life_tap_strike",
+    "subreddit": "",
+    "title": "힐러 마나가 내 마나인데!",
+    "subtitle": "생명력 전환 1%까지 깎다 방생당한 흑마법사.",
+    "created_at": "2026-12-14T08:04:33Z",
+    "date_short": "2026-12-14",
+    "cut_count": 6,
+    "cast_used": [
+      "인간 흑마법사",
+      "나이트엘프 사제"
+    ],
+    "cast_chips": [
+      {
+        "id": "human_warlock",
+        "name": "인간 흑마법사",
+        "color": "#6A1B9A"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "나이트엘프 사제",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/ko043/episode_full.jpg?v=f8f32f75",
+    "thumb_image": "assets/episodes/ko043/thumb.jpg?v=2616e095",
+    "page_images": [
+      "assets/episodes/ko043/page_1.jpg?v=52236181",
+      "assets/episodes/ko043/page_2.jpg?v=2da2a7be",
+      "assets/episodes/ko043/page_3.jpg?v=69c51641"
+    ],
+    "x_hook": "물빵 대신 힐러 마나로 생명력 전환 땡기다 방생당한 흑마.",
+    "canonical_url": "https://slopwow.github.io/ko/episodes/ko043.html"
   }
 ]

@@ -947,5 +947,27 @@
       "data/de/episodes/de042/page_3.jpg"
     ],
     "x_hook": "Als Heiler: „Alle sind so nett!“ 10 Minuten später auf dem Schurken-Twink:"
+  },
+  {
+    "episode_id": "de043",
+    "episode_number": 43,
+    "story_key": "forever_warlock_life_tap_strike",
+    "subreddit": "",
+    "title": "Heiler-Mana ist mein Mana!",
+    "subtitle": "Hexer tappt bis 1% HP, Heiler streikt.",
+    "created_at": "2026-12-14T08:04:33Z",
+    "cut_count": 6,
+    "cast_used": [
+      "Menschen-Hexenmeisterin",
+      "Nachtelf-Priesterin"
+    ],
+    "full_image_rel": "data/de/episodes/de043/episode_full.jpg",
+    "thumb_image_rel": "data/de/episodes/de043/thumb.jpg",
+    "page_images_rel": [
+      "data/de/episodes/de043/page_1.jpg",
+      "data/de/episodes/de043/page_2.jpg",
+      "data/de/episodes/de043/page_3.jpg"
+    ],
+    "x_hook": "Jeder Hexer in WoW Forever: Warum Wasser kaufen, wenn der Heiler Mana hat?"
   }
 ]

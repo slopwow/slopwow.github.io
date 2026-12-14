@@ -1660,5 +1660,41 @@
     ],
     "x_hook": "En heal : « Trop bienveillante la commu ! » 10 minutes après avoir reroll Fufu :",
     "canonical_url": "https://slopwow.github.io/fr/episodes/fr042.html"
+  },
+  {
+    "episode_id": "fr043",
+    "episode_number": 43,
+    "story_key": "forever_warlock_life_tap_strike",
+    "subreddit": "",
+    "title": "Le mana du heal, c'est le mien !",
+    "subtitle": "Le Démo tape jusqu'à 1% PV, le heal fait grève.",
+    "created_at": "2026-12-14T08:04:33Z",
+    "date_short": "2026-12-14",
+    "cut_count": 6,
+    "cast_used": [
+      "Démoniste humaine",
+      "Prêtresse elfe de la nuit"
+    ],
+    "cast_chips": [
+      {
+        "id": "human_warlock",
+        "name": "Démoniste humaine",
+        "color": "#6A1B9A"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Prêtresse elfe de la nuit",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/fr043/episode_full.jpg?v=83584935",
+    "thumb_image": "assets/episodes/fr043/thumb.jpg?v=2616e095",
+    "page_images": [
+      "assets/episodes/fr043/page_1.jpg?v=37dc6b95",
+      "assets/episodes/fr043/page_2.jpg?v=b0bc34dd",
+      "assets/episodes/fr043/page_3.jpg?v=c4aa96ad"
+    ],
+    "x_hook": "Chaque Démo sur WoW Forever qui transforme le mana du heal en eau gratuite.",
+    "canonical_url": "https://slopwow.github.io/fr/episodes/fr043.html"
   }
 ]

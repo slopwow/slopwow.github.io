@@ -1660,5 +1660,41 @@
     ],
     "x_hook": "Als Heiler: „Alle sind so nett!“ 10 Minuten später auf dem Schurken-Twink:",
     "canonical_url": "https://slopwow.github.io/de/episodes/de042.html"
+  },
+  {
+    "episode_id": "de043",
+    "episode_number": 43,
+    "story_key": "forever_warlock_life_tap_strike",
+    "subreddit": "",
+    "title": "Heiler-Mana ist mein Mana!",
+    "subtitle": "Hexer tappt bis 1% HP, Heiler streikt.",
+    "created_at": "2026-12-14T08:04:33Z",
+    "date_short": "2026-12-14",
+    "cut_count": 6,
+    "cast_used": [
+      "Menschen-Hexenmeisterin",
+      "Nachtelf-Priesterin"
+    ],
+    "cast_chips": [
+      {
+        "id": "human_warlock",
+        "name": "Menschen-Hexenmeisterin",
+        "color": "#6A1B9A"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Nachtelf-Priesterin",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/de043/episode_full.jpg?v=3310a64a",
+    "thumb_image": "assets/episodes/de043/thumb.jpg?v=2616e095",
+    "page_images": [
+      "assets/episodes/de043/page_1.jpg?v=c1503bd6",
+      "assets/episodes/de043/page_2.jpg?v=faee146e",
+      "assets/episodes/de043/page_3.jpg?v=570be698"
+    ],
+    "x_hook": "Jeder Hexer in WoW Forever: Warum Wasser kaufen, wenn der Heiler Mana hat?",
+    "canonical_url": "https://slopwow.github.io/de/episodes/de043.html"
   }
 ]

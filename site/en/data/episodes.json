@@ -1660,5 +1660,41 @@
     ],
     "x_hook": "Healer main: 'Wow, this community is so wholesome!' 10 minutes after rolling a Rogue alt:",
     "canonical_url": "https://slopwow.github.io/en/episodes/en042.html"
+  },
+  {
+    "episode_id": "en043",
+    "episode_number": 43,
+    "story_key": "forever_warlock_life_tap_strike",
+    "subreddit": "",
+    "title": "Healer's Mana Is My Mana!",
+    "subtitle": "Warlock taps to 1% HP, healer goes on strike.",
+    "created_at": "2026-12-14T08:04:33Z",
+    "date_short": "2026-12-14",
+    "cut_count": 6,
+    "cast_used": [
+      "Human Warlock",
+      "Night Elf Priest"
+    ],
+    "cast_chips": [
+      {
+        "id": "human_warlock",
+        "name": "Human Warlock",
+        "color": "#6A1B9A"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Night Elf Priest",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/en043/episode_full.jpg?v=5981106c",
+    "thumb_image": "assets/episodes/en043/thumb.jpg?v=2616e095",
+    "page_images": [
+      "assets/episodes/en043/page_1.jpg?v=648f7e15",
+      "assets/episodes/en043/page_2.jpg?v=c4df2e45",
+      "assets/episodes/en043/page_3.jpg?v=8c477cb5"
+    ],
+    "x_hook": "Every Warlock in WoW Forever treating the healer's mana bar as free water.",
+    "canonical_url": "https://slopwow.github.io/en/episodes/en043.html"
   }
 ]

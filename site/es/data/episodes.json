@@ -1660,5 +1660,41 @@
     ],
     "x_hook": "De healer: «¡Qué comunidad tan maja!» 10 minutos después con el alter Pícaro:",
     "canonical_url": "https://slopwow.github.io/es/episodes/es042.html"
+  },
+  {
+    "episode_id": "es043",
+    "episode_number": 43,
+    "story_key": "forever_warlock_life_tap_strike",
+    "subreddit": "",
+    "title": "¡El maná del heal es mío!",
+    "subtitle": "Bruja quema su vida al 1% y el heal se planta.",
+    "created_at": "2026-12-14T08:04:33Z",
+    "date_short": "2026-12-14",
+    "cut_count": 6,
+    "cast_used": [
+      "Bruja humana",
+      "Sacerdotisa elfa de la noche"
+    ],
+    "cast_chips": [
+      {
+        "id": "human_warlock",
+        "name": "Bruja humana",
+        "color": "#6A1B9A"
+      },
+      {
+        "id": "nightelf_priest",
+        "name": "Sacerdotisa elfa de la noche",
+        "color": "#7E57C2"
+      }
+    ],
+    "full_image": "assets/episodes/es043/episode_full.jpg?v=4d8a1ebe",
+    "thumb_image": "assets/episodes/es043/thumb.jpg?v=2616e095",
+    "page_images": [
+      "assets/episodes/es043/page_1.jpg?v=82a2e0ba",
+      "assets/episodes/es043/page_2.jpg?v=6508238c",
+      "assets/episodes/es043/page_3.jpg?v=8ac7f148"
+    ],
+    "x_hook": "Cada Bruja en WoW Forever usando el maná del heal como agua gratis.",
+    "canonical_url": "https://slopwow.github.io/es/episodes/es043.html"
   }
 ]

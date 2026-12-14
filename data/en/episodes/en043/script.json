@@ -1,0 +1,120 @@
+{
+  "episode_number": 43,
+  "source_post_no": "ptt_wow_zh:M.1795135552.A.E95",
+  "source_title": "Healer's Mana Is My Mana!",
+  "source_url": "",
+  "subtitle": "Warlock taps to 1% HP, healer goes on strike.",
+  "cuts": [
+    {
+      "cut_index": 1,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "인간 흑마법사",
+        "나이트엘프 사제"
+      ],
+      "speaker": "인간 흑마법사",
+      "dialogue": "Water? Never buy it!\nHealer's mana IS my mana!",
+      "wordless": false,
+      "visual_prompt": "Medium dungeon action gag on pure #FFFFFF margins. Left: smug Human Warlock strikes a proud pose tapping purple shadow sparks that visibly turn a red heart icon into bright blue mana droplets, while her round chubby purple Voidwalker companion beams proudly beside her. Right: exhausted Night Elf Priest sweats holding her golden cross staff as her blue mana flask rapidly drains empty. Cute floating shadow sparks and sweatdrops; zero text or letters.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 2,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "나이트엘프 사제",
+        "인간 흑마법사"
+      ],
+      "speaker": "나이트엘프 사제",
+      "dialogue": "Our tank took zero hits!\nWhy am I OOM healing YOU?!",
+      "wordless": false,
+      "visual_prompt": "Dynamic side-angle dungeon comedy leaving top-right corner wide open pure #FFFFFF for tooltip. Left: exasperated Night Elf Priest shakes her completely empty blue mana bottle while pointing accusingly toward center. Center-bottom: Human Warlock gleefully spams glowing purple shadow energy turning her own red HP bar down to a tiny blinking sliver while tossing an untouched bread loaf behind her; her panicked round purple Voidwalker desperately tries to hand her the bread with worried golden eyes. Zero text or numbers.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": {
+        "image_path": null,
+        "item_name": "Life Tap",
+        "wowhead_item_id": null,
+        "quality": "epic",
+        "slot_left": "Warlock Spell",
+        "slot_right": "Instant",
+        "lines": [
+          "Affliction",
+          "Converts own Health into Mana"
+        ],
+        "equip_effects": [
+          "Use: Turns the healer's mana bar into your personal water."
+        ],
+        "icon_name": "spell_shadow_burningspirit",
+        "preferred_corner": "top_right",
+        "target_width": 288
+      }
+    },
+    {
+      "cut_index": 3,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "나이트엘프 사제"
+      ],
+      "speaker": "나이트엘프 사제",
+      "dialogue": "Fine. No more heals for you.\nUse Drain Life or eat bread.",
+      "wordless": false,
+      "visual_prompt": "Crisp low-angle deadpan bust-up of Night Elf Priest alone on pure #FFFFFF margins. She calmly tucks her golden cross staff away behind her shoulder, crosses one arm, and sips peacefully from a cute porcelain teacup with half-lidded ice-cold unbothered eyes and tiny serene sparkles around her. Zero text.",
+      "tail_target": "center",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 4,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "인간 흑마법사",
+        "나이트엘프 사제"
+      ],
+      "speaker": "인간 흑마법사",
+      "dialogue": "Drain Life lowers my DPS!\nOne more Life Tap—I'm fine!",
+      "wordless": false,
+      "visual_prompt": "Wide comedic standoff on pure #FFFFFF margins. Left: stubborn Human Warlock ignores the bread loaf sitting by her feet and recklessly channels one more crackling purple shadow burst, shivering violently with only a paper-thin red spark left while her round purple Voidwalker flails both stubby arms in sheer panic with flying sweatdrops. Right: Night Elf Priest stands relaxed sipping her tea, watching deadpan without lifting a finger. Zero text.",
+      "tail_target": "left",
+      "bubble_side": "left",
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 5,
+      "aspect_ratio": "4:3",
+      "layout_slot": "top",
+      "characters": [
+        "인간 흑마법사"
+      ],
+      "speaker": null,
+      "dialogue": null,
+      "wordless": true,
+      "visual_prompt": "Extreme giant bust-up deadpan close-up (~75% height) of Human Warlock's face on pure #FFFFFF margins. A tiny harmless flying green dungeon slime sneeze bonks her cheek with a tiny cartoon puff star, instantly turning her eyes into wide blank shock dots as a tiny cute translucent ghost soul floats out the top of her hood with a giant sweatdrop. Zero text, zero numbers.",
+      "tail_target": "center",
+      "bubble_side": null,
+      "item_tooltip": null
+    },
+    {
+      "cut_index": 6,
+      "aspect_ratio": "16:9",
+      "layout_slot": "bottom",
+      "characters": [
+        "인간 흑마법사",
+        "나이트엘프 사제"
+      ],
+      "speaker": "나이트엘프 사제",
+      "dialogue": "At least your mana bar is full.\nEnjoy the corpse run, lock!",
+      "wordless": false,
+      "visual_prompt": "Boomerang punchline finale on pure #FFFFFF margins. Left: KO'd Human Warlock lies completely flat face-down on the stone tile with dizzy stars orbiting her hood while a bright glowing full blue mana crystal sparkles proudly over her head; her cute round purple Voidwalker sits faithfully beside her holding a tiny white flower with sad round golden eyes. Right: cool Night Elf Priest casually strolls away holding her teacup with her golden cross staff resting over her shoulder, tossing a tiny half-hearted sparkle glance back without stopping. Zero text.",
+      "tail_target": "right",
+      "bubble_side": "right",
+      "item_tooltip": null
+    }
+  ]
+}
