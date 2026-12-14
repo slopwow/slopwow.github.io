@@ -874,18 +874,18 @@ def build_parser() -> argparse.ArgumentParser:
     p_gscout.add_argument("--json", action="store_true", help="Output structured JSON report.")
     p_gscout.set_defaults(func=cmd_scout_global)
 
-    # prep-cuts (6-language global Flow Nano Banana 3 prompt / built-in brief / KR clean-cut preparation)
+    # prep-cuts (6-language global built-in image-generator brief / optional Flow prompt / KR clean-cut preparation)
     p_prep = subparsers.add_parser(
         "prep-cuts",
-        help="Audit a 6-language bundle.json and prepare Dual-Master 3-Ref Flow prompts, built-in briefs, or KR clean cuts.",
+        help="Audit a 6-language bundle.json and prepare Dual-Master 3-Ref built-in briefs, optional Flow prompts, or KR clean cuts.",
     )
     p_prep.add_argument("bundle", type=Path, help="Path to GlobalEpisodeBundle JSON file.")
     p_prep.add_argument(
         "--engine",
         type=str,
-        choices=["flow", "builtin"],
-        default="flow",
-        help="Primary 0-won art engine: 'flow' (Google Flow Nano Banana 3 2K, default) or 'builtin' (image-generator 1K fallback).",
+        choices=["builtin", "flow"],
+        default="builtin",
+        help="Primary 0-won art engine: 'builtin' (Antigravity built-in image-generator, default) or 'flow' (optional Google Flow).",
     )
     p_prep.add_argument("--anchor", type=Path, default=None, help="Approved Stage 1 cut_01 image path (triggers Stage 2 prompts/briefs).")
     p_prep.add_argument("--from-kr", type=str, default=None, help="Extract lossless clean cuts from an existing KR `/` episode (e.g. ep118).")

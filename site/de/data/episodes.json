@@ -1278,8 +1278,8 @@
     "subreddit": "",
     "title": "Tank-Service: 30g + alle grünen Items + Trinkgeld",
     "subtitle": "Für ne gemütliche Inze reicht die Speisekarte – bis der Hexer den Preis komplett unterbietet.",
-    "created_at": "2026-12-09T06:34:26Z",
-    "date_short": "2026-12-09",
+    "created_at": "2026-12-14T01:25:00Z",
+    "date_short": "2026-12-14",
     "cut_count": 6,
     "cast_used": [
       "Gnom-Schurkin",
@@ -1303,11 +1303,11 @@
         "color": "#6A1B9A"
       }
     ],
-    "full_image": "assets/episodes/de033/episode_full.jpg?v=365c5351",
+    "full_image": "assets/episodes/de033/episode_full.jpg?v=15c4ca5d",
     "thumb_image": "assets/episodes/de033/thumb.jpg?v=39c0c7aa",
     "page_images": [
       "assets/episodes/de033/page_1.jpg?v=2641041b",
-      "assets/episodes/de033/page_2.jpg?v=fad29135",
+      "assets/episodes/de033/page_2.jpg?v=c3299b9a",
       "assets/episodes/de033/page_3.jpg?v=fc4f6d20"
     ],
     "x_hook": "Biete Tank-Service für 30g + grüne Items. Hexer: Mein Leerwandler macht's für 1 Splitter.",
@@ -1320,8 +1320,8 @@
     "subreddit": "",
     "title": "Log-Check & Fläschchen für ne Level-35-Inze",
     "subtitle": "Verlangt Worldbuffs fürs Scharlachrote Kloster und stirbt dann an der ersten Trash-Gruppe.",
-    "created_at": "2026-12-09T06:35:17Z",
-    "date_short": "2026-12-09",
+    "created_at": "2026-12-14T01:27:09Z",
+    "date_short": "2026-12-14",
     "cut_count": 6,
     "cast_used": [
       "Untote Paladina",
@@ -1339,12 +1339,12 @@
         "color": "#7E57C2"
       }
     ],
-    "full_image": "assets/episodes/de034/episode_full.jpg?v=7d354358",
-    "thumb_image": "assets/episodes/de034/thumb.jpg?v=a6928d9f",
+    "full_image": "assets/episodes/de034/episode_full.jpg?v=58170921",
+    "thumb_image": "assets/episodes/de034/thumb.jpg?v=946e315a",
     "page_images": [
-      "assets/episodes/de034/page_1.jpg?v=0899063b",
-      "assets/episodes/de034/page_2.jpg?v=55063426",
-      "assets/episodes/de034/page_3.jpg?v=46d73ed7"
+      "assets/episodes/de034/page_1.jpg?v=d6a68488",
+      "assets/episodes/de034/page_2.jpg?v=8dbe2d36",
+      "assets/episodes/de034/page_3.jpg?v=fdd6a032"
     ],
     "x_hook": "Wenn der Tryhard für ne Level-35-Ini Logs checkt und beim ersten Pull umkippt.",
     "canonical_url": "https://slopwow.github.io/de/episodes/de034.html"
@@ -1356,8 +1356,8 @@
     "subreddit": "",
     "title": "Profi-Angstblase-Makro: In 0,1 Sekunden selbst gekillt",
     "subtitle": "Gibt mit dem Geheim-Makro zum Blase-Abbrechen an – und hämmert es vor Panik sofort wieder weg.",
-    "created_at": "2026-12-09T06:36:10Z",
-    "date_short": "2026-12-09",
+    "created_at": "2026-12-14T01:29:40Z",
+    "date_short": "2026-12-14",
     "cut_count": 6,
     "cast_used": [
       "Untote Paladina",
@@ -1375,12 +1375,12 @@
         "color": "#7E57C2"
       }
     ],
-    "full_image": "assets/episodes/de035/episode_full.jpg?v=e0fc87ed",
-    "thumb_image": "assets/episodes/de035/thumb.jpg?v=de78dc20",
+    "full_image": "assets/episodes/de035/episode_full.jpg?v=91bf199d",
+    "thumb_image": "assets/episodes/de035/thumb.jpg?v=47b08134",
     "page_images": [
-      "assets/episodes/de035/page_1.jpg?v=a6f0ee43",
-      "assets/episodes/de035/page_2.jpg?v=b2152e76",
-      "assets/episodes/de035/page_3.jpg?v=35b102a7"
+      "assets/episodes/de035/page_1.jpg?v=053952b5",
+      "assets/episodes/de035/page_2.jpg?v=0bb4f01b",
+      "assets/episodes/de035/page_3.jpg?v=d52c1854"
     ],
     "x_hook": "Jeder Pala, der Angstblase und /cancelaura auf dieselbe Taste legt.",
     "canonical_url": "https://slopwow.github.io/de/episodes/de035.html"
@@ -1572,8 +1572,8 @@
     "subreddit": "",
     "title": "„Kinder alle im Bett?“ – Der Tank, der sein eigenes vergaß",
     "subtitle": "Der Tank verlangt 2 Stunden BRT ohne Leaver, die Gruppe täuscht nacheinander DCs vor – und dann haut er selbst ab.",
-    "created_at": "2026-12-11T05:29:39Z",
-    "date_short": "2026-12-11",
+    "created_at": "2026-12-14T01:24:43Z",
+    "date_short": "2026-12-14",
     "cut_count": 6,
     "cast_used": [
       "Tauren-Druidin",
@@ -1603,12 +1603,12 @@
         "color": "#9E9E9E"
       }
     ],
-    "full_image": "assets/episodes/de041/episode_full.jpg?v=c1876dcf",
-    "thumb_image": "assets/episodes/de041/thumb.jpg?v=f2518ff1",
+    "full_image": "assets/episodes/de041/episode_full.jpg?v=1f5b114c",
+    "thumb_image": "assets/episodes/de041/thumb.jpg?v=1d748ed1",
     "page_images": [
-      "assets/episodes/de041/page_1.jpg?v=b13cc077",
-      "assets/episodes/de041/page_2.jpg?v=3b1d8da1",
-      "assets/episodes/de041/page_3.jpg?v=f2ba2e4f"
+      "assets/episodes/de041/page_1.jpg?v=da815feb",
+      "assets/episodes/de041/page_2.jpg?v=8cbf113e",
+      "assets/episodes/de041/page_3.jpg?v=a899aa0b"
     ],
     "x_hook": "Tank: „Kinder alle im Bett? Keiner leavt!“ Derselbe Tank, 40 Minuten später:",
     "canonical_url": "https://slopwow.github.io/de/episodes/de041.html"

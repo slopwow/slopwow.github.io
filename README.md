@@ -15,7 +15,7 @@
   - 새 채팅에서 아래 프롬프트 한 줄만 입력하면 워크스페이스 스킬 [`.agents/skills/slopwow-produce/SKILL.md`](./.agents/skills/slopwow-produce/SKILL.md)로 0원 제작·검수·배포까지 완료됩니다.
 
 ```text
-slopwow-produce 스킬을 사용해 SlopWowToon 글로벌 6개국(EN/DE/FR/ES/ZH/KO) 신규 에피소드 1편을 처음부터 끝까지 0원 파이프라인(기본 Google Flow Nano Banana 3 2K 무인 생성, 불가 시 내장 image-generator 폴백)으로 제작·검수·테스트·배포(slopwow.github.io)까지 완료해줘. (X 홍보는 별도 sloptoon-x 프로젝트에서 진행하므로 생략)
+slopwow-produce 스킬을 사용해 SlopWowToon 글로벌 6개국(EN/DE/FR/ES/ZH/KO) 신규 에피소드 1편을 처음부터 끝까지 0원 파이프라인(내장 image-generator 단일 통일)으로 제작·검수·테스트·배포(slopwow.github.io)까지 완료해줘. (X 홍보는 별도 sloptoon-x 프로젝트에서 진행하므로 생략)
 말투 원칙: references/slang_bible.md를 참고해 각국 와우 커뮤니티 실제 말투·줄임말·은어·파티창 구어체를 적극 사용하고, 어색한 번역투·정중한 교과서체는 배제할 것.
 소재: scout-global로 와우 포에버 보편 갓스토리 자동 엄선 (직접 지정 시 여기에 주제/URL/한국 ep번호 입력)
 ```
@@ -24,7 +24,7 @@ slopwow-produce 스킬을 사용해 SlopWowToon 글로벌 6개국(EN/DE/FR/ES/ZH
   - **말풍선당 1~2줄(16~30자) 찰진 와우 구어체**, 100% 익명화(직업 호칭만 사용), 원본 개념글 제목 100% 원문 일치
   - 4배 슈퍼샘플링 타원 말풍선(`overlap_px == 0`), 실제 와우 아이템 툴팁(`tooltip_overlap_px == 0`), 하단 `slopwow.github.io` 900×132 순백 유인 배너
 - **기본 0원 제작 파이프라인 & 유료 API 기본 잠금 (Hard Lock)**:
-  - **기본 0원 제작 (권장)**: ① 에이전트 대본(`bundle.json`) 직접 작성 → ② **기본 엔진 Google Flow `Nano Banana 3`(네이티브 2K, 0 크레딧)** 또는 **보조 폴백 내장 `image-generator`(1K, 0원)**로 컷 원화(`data/raw_cuts/<ep_id>/cut_*.png`) 생성 → ③ 로컬 `cli publish-global` · `cli build-site` 실행(0원)
+  - **기본 0원 제작 (권장)**: ① 에이전트 대본(`bundle.json`) 직접 작성 → ② **기본 엔진 내장 `image-generator`(구독 내장 0원, Dual-Master 3-Ref SD 화풍·캐스트 정본 일관 락)**로 컷 원화(`data/raw_cuts/<ep_id>/cut_*.png`) 생성 → ③ 로컬 `cli publish-global` · `cli build-site` 실행(0원)
   - **유료 API 명시 승인 시 (`SLOPTOON_ALLOW_PAID_API=1`, `google-genai >= 3.2.0` Interactions API)**: 대본 `gemini-4-hydrogen`, SD 원화 `gemini-nano-banana-3` / `gemini-nano-banana-2.1` (옵션: `gemini-3-pro-image`, `gemini-3.1-flash-lite-image`). 미승인 시 코드 차원에서 유료 호출이 자동 차단됩니다.
 
 ---
@@ -49,7 +49,7 @@ python -m http.server 8765 --directory site
 
 ## 2. 제작 파이프라인 & 유료 API 선택 설정 (`GEMINI_API_KEY`)
 
-기본 제작 워크플로우는 **API 과금 0원**(에이전트 대본 작성 + **기본 Google Flow `Nano Banana 3` 2K / 보조 폴백 내장 `image-generator` 1K** + 로컬 `cli publish-global` / `cli build-site`)으로 동작합니다. 환경변수에 `GEMINI_API_KEY`가 있더라도 **`SLOPTOON_ALLOW_PAID_API=1`을 명시 설정하지 않으면 유료 API 호출이 코드 차원에서 자동 차단(Hard Lock)**됩니다.
+기본 제작 워크플로우는 **API 과금 0원**(에이전트 대본 작성 + **기본 내장 `image-generator`** + 로컬 `cli publish-global` / `cli build-site`)으로 동작합니다. 환경변수에 `GEMINI_API_KEY`가 있더라도 **`SLOPTOON_ALLOW_PAID_API=1`을 명시 설정하지 않으면 유료 API 호출이 코드 차원에서 자동 차단(Hard Lock)**됩니다.
 
 유료 Gemini API 기반 CLI 무인 생성을 명시 승인해 사용할 경우에만 아래 설정을 적용하세요.
 
@@ -80,7 +80,7 @@ SLOPTOON_ARCHIVE_BASE_URL=https://slopwow.github.io
 | 명령어 | 설명 |
 | :--- | :--- |
 | `python -m wow_sloptoon.cli scout-global --limit 15` | 글로벌 6대 문화권 와우 포에버 커뮤니티 소재 정찰·랭킹(이미 제작된 소재 자동 제외) |
-| `python -m wow_sloptoon.cli prep-cuts <bundle.json>` | 6개국 대본 사전 감사 + Dual-Master 3-Ref Flow 프롬프트·`flow_refs/` & 내장 폴백 브리프 생성(`--engine flow\|builtin`, `--anchor` 2단계 / `--from-kr epXXX` 클린 컷 추출) |
+| `python -m wow_sloptoon.cli prep-cuts <bundle.json>` | 6개국 대본 사전 감사 + Dual-Master 3-Ref 내장 `image-generator` 브리프 생성(`--engine builtin\|flow`, `--anchor` 2단계 / `--from-kr epXXX` 클린 컷 추출) |
 | `python -m wow_sloptoon.cli publish-global <bundle.json> --raw-dir <dir>` | 6개국 동일 `#N` 원자적 조판(Q90 JPG · 0px 겹침) + `@slopwowtoon` X 킷 + `site/` 빌드 |
 | `python -m wow_sloptoon.cli scout` | 포에버갤(`wowforever`) 2026-11 정식 출시 이후 미제작 개념글 후보 탐색·랭킹 |
 | `python -m wow_sloptoon.cli generate --post-no <글번호> --dry-run` | API 호출 없이 콘티 JSON 생성 파이프라인만 미리 테스트 |

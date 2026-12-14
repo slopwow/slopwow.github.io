@@ -270,13 +270,13 @@ def prep_global_cuts(
     anchor_path: Path | None = None,
     from_kr_ep: str | None = None,
     out_dir: Path | None = None,
-    engine: ArtEngine = "flow",
+    engine: ArtEngine = "builtin",
 ) -> dict[str, Any]:
-    """Audit all 6 scripts, then either extract KR clean cuts OR generate Dual-Master 3-Ref prompts/briefs.
+    """Audit all 6 scripts, then either extract KR clean cuts OR generate Dual-Master 3-Ref briefs/prompts.
 
-    Defaults to `engine='flow'` (Google Flow Nano Banana 3, native 2K, 0 credits) while always emitting
-    retained built-in `image-generator` fallback briefs (`cut_XX_brief.txt`) alongside paste-ready
-    Flow prompts (`cut_XX_flow_prompt.txt`) and staged upload assets (`flow_refs/`).
+    Defaults to `engine='builtin'` (Antigravity built-in `image-generator`, 0 API billing, strict
+    Dual-Master 3-Ref SD canon consistency). Optional `engine='flow'` remains supported when explicitly
+    requested alongside `cut_XX_flow_prompt.txt` and staged `flow_refs/`.
     """
     if engine not in ("flow", "builtin"):
         raise ValueError(f"Unsupported art engine {engine!r}: choose 'flow' or 'builtin'.")
@@ -317,7 +317,7 @@ def prep_global_cuts(
             "warnings": audit["warnings"],
         }
 
-    # Path A: Fresh Dual-Master 3-Ref SD image generation (Flow Nano Banana 3 default + built-in fallback)
+    # Path A: Fresh Dual-Master 3-Ref SD image generation (built-in image-generator default + optional flow)
     raw_dir = Path(out_dir).expanduser().resolve() if out_dir else (root / "data" / "raw_cuts" / ep_tag)
     raw_dir.mkdir(parents=True, exist_ok=True)
     ref2_dir = root / "data" / "raw_cuts" / "_new_refs" / "ref2"

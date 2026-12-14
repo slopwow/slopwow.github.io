@@ -42,6 +42,7 @@ from wow_sloptoon.wow_lore import (
 
 
 _LEAN_CAST_GUARDRAILS: dict[str, str] = {
+    "undead_paladin": "silver bob hair (never black/dark hair), round white skull cap, white-gold cape",
     "dwarf_hunter": "smooth beardless girl chin (zero beard)",
     "gnome_rogue": "bare twin pigtails (no hairpins)",
     "human_warlock": "no imp",
@@ -238,10 +239,10 @@ def build_flow_cut_prompt(
     episode_anchor_path: Path | None = None,
     settings: Settings | None = None,
 ) -> tuple[str, list[Path]]:
-    """Build a paste-ready Dual-Master 3-Ref prompt for Google Flow Nano Banana 3 (primary 0-credit 2K engine).
+    """Build a paste-ready Dual-Master 3-Ref prompt for optional Google Flow (`--engine flow`).
 
-    Designed to be pasted directly into Google Flow (`flow.google.com`, Nano Banana 3, 2K, High thinking,
-    0 credits) after attaching the 3 returned reference images in order:
+    Intended only when explicitly opting into Google Flow (`flow.google.com`) after attaching
+    the 3 returned reference images in order:
     - Reference 1: `assets/style_master_ep077.jpg` (style only)
     - Reference 2: per-cut cast/pet combo board (`data/raw_cuts/_new_refs/ref2/...`)
     - Reference 3: `assets/style_master_ep025.jpg` (Stage 1) OR approved `cut_01` anchor (Stage 2)
@@ -290,7 +291,7 @@ def build_builtin_cut_brief(
     settings: Settings | None = None,
     filename_prefix: str | None = None,
 ) -> tuple[str, list[Path]]:
-    """Build a lean, visual-storytelling-first 3-Ref brief for retained zero-cost built-in `image-generator` fallback.
+    """Build a lean, visual-storytelling-first 3-Ref brief for the default zero-cost built-in `image-generator`.
 
     Two-Stage Dual-Master 3-Ref Lock (lets visual refs carry style & outfits so the prompt focuses on acting):
     - Ref 1: `assets/style_master_ep077.jpg` (fallback `diorama_style_ref.jpg`) — thin ink, 2-tier cel, lively SD faces
